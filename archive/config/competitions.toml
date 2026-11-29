@@ -1,0 +1,172 @@
+ [settings]
+data_dir = "data"
+player_statistics_filename = "{file_prefix}_{season}_players.csv"
+page_limit = 100
+request_delay_seconds = 3.0
+# Starting years of the seasons used by every scouting preparation stage.
+# For example, 2025 means the 2025-2026 season.
+scouting_season_years = [2025, 2026]
+team_embedding_completed_seasons = [2025]
+
+# Scheduled totals are validation bounds, never replacements for goalkeeper starts.
+[settings.team_embedding_matches]
+premier_league = 38
+la_liga = 38
+serie_a = 38
+bundesliga = 34
+ligue_1 = 34
+saudi_pro_league = 34
+turkish_super_lig = 34
+
+[settings.egyptian_match_groups."2025"]
+championship = 26
+relegation = 33
+reference_average = 29.5
+
+[settings.egyptian_match_groups."2026"]
+championship = 24
+relegation = 32
+reference_average = 28.0
+
+# Rows from other competitions that leaked into the Ligue 1 export.
+[settings.team_embedding_excluded_clubs."2025".ligue_1]
+names = ["Saint-Étienne", "Rodez AF"]
+
+detailed_fields = [
+    "rating", "totalRating", "countRating", "goals", "bigChancesCreated", "bigChancesMissed", "assists",
+    "expectedAssists", "goalsAssistsSum", "accuratePasses", "inaccuratePasses", "totalPasses",
+    "accuratePassesPercentage", "accurateOwnHalfPasses", "accurateOppositionHalfPasses",
+    "accurateFinalThirdPasses", "keyPasses", "successfulDribbles", "successfulDribblesPercentage",
+    "tackles", "interceptions", "yellowCards", "directRedCards", "redCards", "accurateCrosses",
+    "accurateCrossesPercentage", "totalShots", "shotsOnTarget", "shotsOffTarget", "groundDuelsWon",
+    "groundDuelsWonPercentage", "aerialDuelsWon", "aerialDuelsWonPercentage", "totalDuelsWon",
+    "totalDuelsWonPercentage", "minutesPlayed", "goalConversionPercentage", "penaltiesTaken",
+    "penaltyGoals", "penaltyWon", "penaltyConceded", "shotFromSetPiece", "freeKickGoal",
+    "goalsFromInsideTheBox", "goalsFromOutsideTheBox", "shotsFromInsideTheBox", "shotsFromOutsideTheBox",
+    "headedGoals", "leftFootGoals", "rightFootGoals", "accurateLongBalls", "accurateLongBallsPercentage",
+    "clearances", "errorLeadToGoal", "errorLeadToShot", "dispossessed", "possessionLost",
+    "possessionWonAttThird", "totalChippedPasses", "accurateChippedPasses", "touches", "wasFouled",
+    "fouls", "hitWoodwork", "ownGoals", "dribbledPast", "offsides", "blockedShots", "passToAssist",
+    "saves", "kilometersCovered", "numberOfSprints", "topSpeed", "cleanSheet", "penaltyFaced",
+    "penaltySave", "savedShotsFromInsideTheBox", "savedShotsFromOutsideTheBox", "goalsConcededInsideTheBox",
+    "goalsConcededOutsideTheBox", "punches", "runsOut", "successfulRunsOut", "highClaims",
+    "crossesNotClaimed", "matchesStarted", "penaltyConversion", "setPieceConversion", "totalAttemptAssist",
+    "totalContest", "totalCross", "duelLost", "aerialLost", "attemptPenaltyMiss", "attemptPenaltyPost",
+    "attemptPenaltyTarget", "totalLongBalls", "goalsConceded", "tacklesWon", "tacklesWonPercentage",
+    "scoringFrequency", "yellowRedCards", "savesCaught", "savesParried", "totalOwnHalfPasses",
+    "totalOppositionHalfPasses", "totwAppearances", "expectedGoals", "goalKicks", "ballRecovery",
+    "outfielderBlocks", "appearances",
+]
+
+[settings.season_weights]
+"2025" = 1.0
+"2026" = 1.0
+
+[[competitions]]
+name = "Premier League"
+slug = "premier_league"
+tournament_id = 17
+group = "Top 5 European Leagues"
+file_prefix = "PL"
+
+[[competitions]]
+name = "La Liga"
+slug = "la_liga"
+tournament_id = 8
+group = "Top 5 European Leagues"
+file_prefix = "liga"
+
+[[competitions]]
+name = "Serie A"
+slug = "serie_a"
+tournament_id = 23
+group = "Top 5 European Leagues"
+file_prefix = "serie"
+
+[[competitions]]
+name = "Bundesliga"
+slug = "bundesliga"
+tournament_id = 35
+group = "Top 5 European Leagues"
+file_prefix = "bund"
+
+[[competitions]]
+name = "Ligue 1"
+slug = "ligue_1"
+tournament_id = 34
+group = "Top 5 European Leagues"
+file_prefix = "ligue1"
+
+[[competitions]]
+name = "UEFA Champions League"
+slug = "uefa_champions_league"
+tournament_id = 7
+group = "European Club Competitions"
+file_prefix = "uefa_champions"
+
+[[competitions]]
+name = "UEFA Europa League"
+slug = "uefa_europa_league"
+tournament_id = 679
+group = "European Club Competitions"
+file_prefix = "uefa_europa"
+
+[[competitions]]
+name = "UEFA Conference League"
+slug = "uefa_conference_league"
+tournament_id = 17015
+group = "European Club Competitions"
+file_prefix = "uefa_conference"
+
+[[competitions]]
+name = "CAF Champions League"
+slug = "caf_champions_league"
+tournament_id = 1054
+group = "African Club Competitions"
+file_prefix = "caf_champions"
+
+[[competitions]]
+name = "CAF Confederation Cup"
+slug = "caf_confederation_cup"
+tournament_id = 1115
+group = "African Club Competitions"
+file_prefix = "caf_conf"
+ 
+[[competitions]]
+name = "Egyptian Premier League"
+slug = "egyptian_premier_league"
+tournament_id = 808
+group = "Egyptian Premier League"
+file_prefix = "EPL"
+
+# Disabled because the available files have extensive missing statistics.
+# Uncomment this block if Botola Pro data coverage improves.
+# [[competitions]]
+# name = "Botola Pro"
+# slug = "botola_pro"
+# tournament_id = 937
+# group = "Other Leagues"
+# file_prefix = "botola"
+
+# Disabled because the available files contain almost no usable statistics.
+# Uncomment this block if Algerian Ligue 1 data coverage improves.
+# [[competitions]]
+# name = "Algerian Ligue 1"
+# slug = "algerian_ligue_1"
+# tournament_id = 841
+# group = "Other Leagues"
+# file_prefix = "algerian"
+
+[[competitions]]
+name = "Trendyol Süper Lig"
+slug = "turkish_super_lig"
+tournament_id = 52
+group = "Other Leagues"
+file_prefix = "turkish"
+
+[[competitions]]
+name = "Saudi Pro League"
+slug = "saudi_pro_league"
+tournament_id = 955
+group = "Other Leagues"
+file_prefix = "saudi"

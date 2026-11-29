@@ -1,0 +1,605 @@
+team_source_id,team_name,player_source_id,player_name,player_position,jersey_number,market_value,contract_until,captured_at,team_slug,team_short_name,team_name_code,team_country,player_slug,player_short_name,player_first_name,player_last_name,player_date_of_birth,player_height_cm,player_preferred_foot,player_country
+2692,AC Milan,788255,Fikayo Tomori,D,23,9300000.0,2027-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,fikayo-tomori,F. Tomori,Fikayo,Tomori,1997-12-19,185,Right,England
+2692,AC Milan,1034303,Filippo Terracciano,D,42,4600000.0,2028-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,filippo-terracciano,F. Terracciano,Filippo,Terracciano,2003-02-08,181,Right,Italy
+2692,AC Milan,1001828,Koni De Winter,D,5,24000000.0,2030-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,de-winter-koni,K. De Winter,,,2002-06-12,191,Right,Belgium
+2692,AC Milan,965828,Mario Gila,D,34,31000000.0,2031-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,mario-gila,M. Gila,Mario,Gila,2000-08-29,185,Right,Spain
+2692,AC Milan,826195,Matteo Gabbia,D,46,17500000.0,2029-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,matteo-gabbia,M. Gabbia,Matteo,Gabbia,1999-10-21,185,Right,Italy
+2692,AC Milan,1899999,Sankhoun Diawara,D,13,2100000.0,2031-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,sankhoun-diawara,S. Diawara,Sankhoun Diawara,,2006-01-12,188,Left,France
+2692,AC Milan,965893,Strahinja Pavlović,D,31,38000000.0,2031-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,strahinja-pavlovic,S. Pavlović,Strahinja,Pavlovic,2001-05-24,194,Left,Serbia
+2692,AC Milan,1983939,Valeri Vladimirov,D,35,825000.0,2029-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,valeri-ivanov-vladimirov,V. I. Vladimirov ,Valeri Ivanov Vladimirov ,,2008-06-04,190,Right,Bulgaria
+2692,AC Milan,1169409,Alphadjo Cisse,F,70,21000000.0,2030-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,alphadjo-cisse,A. Cisse,,,2006-10-22,181,Right,Italy
+2692,AC Milan,817957,Christian Pulišić,F,11,38000000.0,2031-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,christian-pulisic,C. Pulišić,,,1998-09-18,177,Right,USA
+2692,AC Milan,1520771,Francesco Camarda,F,73,15500000.0,2031-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,camarda-francesco,F. Camarda,,,2008-03-10,189,Right,Italy
+2692,AC Milan,934510,Gonçalo Ramos,F,9,46000000.0,2031-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,goncalo-ramos,G. Ramos,Goncalo,Ramos,2001-06-20,185,Right,Portugal
+2692,AC Milan,2875358,Luca Menon,F,49,,,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,luca-menon,L. Menon,,,2009-03-07,179,Right,Italy
+2692,AC Milan,1403294,Lorenzo Torriani,G,96,1900000.0,2030-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,lorenzo-torriani,L. Torriani,,,2005-01-31,197,Right,Italy
+2692,AC Milan,1907240,Matteo Pittarella,G,37,97000.0,2028-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,matteo-pittarella,M. Pittarella,,,2008-05-26,194,Right,Italy
+2692,AC Milan,191210,Mike Maignan,G,16,22000000.0,2031-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,mike-maignan,M. Maignan,Mike,Maignan,1995-07-03,190,Right,France
+2692,AC Milan,136856,Pietro Terracciano,G,1,960000.0,2027-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,pietro-terracciano,P. Terracciano,Pietro,Terracciano,1990-03-08,193,Right,Italy
+2692,AC Milan,250737,Adrien Rabiot,M,12,17300000.0,2028-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,adrien-rabiot,A. Rabiot,Adrien,Rabiot,1995-04-03,191,Left,France
+2692,AC Milan,901891,Alexis Saelemaekers,M,56,18700000.0,2031-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,alexis-saelemaekers,A. Saelemaekers,Alexis,Saelemaekers,1999-06-27,180,Right,Belgium
+2692,AC Milan,1034082,Ardon Jashari,M,30,21000000.0,2030-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,ardon-jashari,A. Jashari,Ardon,Jashari,2002-07-30,180,Left,Switzerland
+2692,AC Milan,1622149,Christian Comotto,M,28,10900000.0,2031-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,christian-comotto,C. Comotto,,,2008-04-25,183,Right,Italy
+2692,AC Milan,1390489,Davide Bartesaghi,M,33,20000000.0,2030-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,davide-bartesaghi,D. Bartesaghi,,,2005-12-29,193,Left,Italy
+2692,AC Milan,1142233,Diego Moreira,M,22,44000000.0,2031-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,diego-moreira,D. Moreira,Diego,Moreira,2004-08-06,179,Left,Belgium
+2692,AC Milan,1858812,Lorenzo Ossola,M,40,775000.0,,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,lorenzo-ossola,L. Ossola,,,2007-02-13,178,Left,Italy
+2692,AC Milan,15466,Luka Modrić,M,14,3800000.0,2027-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,luka-modric,L. Modrić,,,1985-09-09,173,Right,Croatia
+2692,AC Milan,1090963,Omari Hutchinson,M,20,28000000.0,2027-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,omari-hutchinson,O. Hutchinson,,,2003-10-29,174,Left,England
+2692,AC Milan,805465,Pervis Estupiñán,M,2,11100000.0,2030-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,pervis-estupinan,P. Estupiñán,Pervis,Estupinan,1998-01-21,175,Left,Ecuador
+2692,AC Milan,284441,Ruben Loftus-Cheek,M,8,9000000.0,2027-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,ruben-loftus-cheek,R. Loftus-Cheek,Ruben,Loftus-Cheek,1996-01-23,191,Right,England
+2692,AC Milan,822470,Samuel Chukwueze,M,21,21000000.0,2028-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,samuel-chukwueze,S. Chukwueze,Samuel,Chukwueze,1999-05-22,172,Left,Nigeria
+2692,AC Milan,1000366,Warren Bondo,M,38,3800000.0,2029-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,warren-bondo,W. Bondo,,,2003-09-15,177,Right,France
+2692,AC Milan,983815,Yunus Musah,M,80,18600000.0,2028-06-30,2026-11-28T17:30:30+00:00,milan,Milan,ACM,Italy,yunus-musah,Y. Musah,,,2002-11-29,178,Right,USA
+2702,AS Roma,1384847,Daniele Ghilardi,D,87,19700000.0,2030-06-30,2026-11-28T17:30:33+00:00,roma,Roma,ASR,Italy,daniele-ghilardi,D. Ghilardi,Daniele,Ghilardi,2003-01-06,189,Right,Italy
+2702,AS Roma,848287,Evan Ndicka,D,5,34000000.0,2028-06-30,2026-11-28T17:30:33+00:00,roma,Roma,ASR,Italy,evan-ndicka,E. Ndicka,Evan,Ndicka,1999-08-20,190,Left,Côte d'Ivoire
+2702,AS Roma,611210,Gianluca Mancini,D,23,14600000.0,2029-06-30,2026-11-28T17:30:33+00:00,roma,Roma,ASR,Italy,gianluca-mancini,G. Mancini,Gianluca,Mancini,1996-04-17,190,Right,Italy
+2702,AS Roma,1184855,Konstantinos Koulierakis,D,3,19300000.0,2031-06-30,2026-11-28T17:30:33+00:00,roma,Roma,ASR,Italy,konstantinos-koulierakis,K. Koulierakis,Konstantinos,Koulierakis,2003-11-28,188,Left,Greece
+2702,AS Roma,928236,Leonardo Balerdi,D,26,16399999.0,2027-06-30,2026-11-28T17:30:33+00:00,roma,Roma,ASR,Italy,leonardo-balerdi,L. Balerdi,,,1999-01-26,188,Right,Argentina
+2702,AS Roma,353130,Mario Hermoso,D,22,6600000.0,2027-06-30,2026-11-28T17:30:33+00:00,roma,Roma,ASR,Italy,mario-hermoso,M. Hermoso,Mario,Hermoso,1995-06-18,184,Left,Spain
+2702,AS Roma,831799,Nahuel Molina,D,20,14600000.0,2030-06-30,2026-11-28T17:30:33+00:00,roma,Roma,ASR,Italy,nahuel-molina,N. Molina,Nahuel,Molina,1998-04-06,175,Right,Argentina
+2702,AS Roma,1923599,Antonio Arena,F,9,4200000.0,2028-06-30,2026-11-28T17:30:33+00:00,roma,Roma,ASR,Italy,antonio-arena,A. Arena,Antonio,Arena,2009-02-10,188,Left,Italy
+2702,AS Roma,803039,Donyell Malen,F,14,59000000.0,2030-06-30,2026-11-28T17:30:33+00:00,roma,Roma,ASR,Italy,donyell-malen,D. Malen,Donyell,Malen,1999-01-19,176,Right,Netherlands
+2702,AS Roma,555540,Lorenzo Pellegrini,F,7,8400000.0,2027-06-30,2026-11-28T17:30:33+00:00,roma,Roma,ASR,Italy,lorenzo-pellegrini,L. Pellegrini,Lorenzo,Pellegrini,1996-06-19,186,Both,Italy
+2702,AS Roma,1082406,Matías Soulé,F,18,36000000.0,2029-06-30,2026-11-28T17:30:33+00:00,roma,Roma,ASR,Italy,matias-soule,M. Soulé,,,2003-04-15,182,Left,Argentina
+2702,AS Roma,256219,Paulo Dybala,F,21,5200000.0,2027-06-30,2026-11-28T17:30:33+00:00,roma,Roma,ASR,Italy,paulo-dybala,P. Dybala,Paulo,Dybala,1993-11-15,177,Left,Argentina
+2702,AS Roma,1116577,Santiago Castro,F,9,29000000.0,2031-06-30,2026-11-28T17:30:33+00:00,roma,Roma,ASR,Italy,santiago-castro,S. Castro,Santiago Castro,,2004-09-18,178,Right,Argentina
+2702,AS Roma,925285,Devis Vásquez,G,32,725000.0,2027-06-30,2026-11-28T17:30:33+00:00,roma,Roma,ASR,Italy,devis-vasquez,D. Vásquez,Devis,Vasquez,1998-05-12,195,Right,Colombia
+2702,AS Roma,1652568,Giorgio De Marzi,G,70,93000.0,2027-06-30,2026-11-28T17:30:33+00:00,roma,Roma,ASR,Italy,giorgio-de-marzi,G. D. Marzi,,,2007-04-18,186,Right,USA
+2702,AS Roma,793986,Mile Svilar,G,99,33000000.0,2030-06-30,2026-11-28T17:30:33+00:00,roma,Roma,ASR,Italy,mile-svilar,M. Svilar,Mile,Svilar,1999-08-27,189,Right,Serbia
+2702,AS Roma,329175,Pierluigi Gollini,G,95,830000.0,2027-06-30,2026-11-28T17:30:33+00:00,roma,Roma,ASR,Italy,pierluigi-gollini,P. Gollini,Pierluigi,Gollini,1995-03-18,194,Right,Italy
+2702,AS Roma,186855,Bryan Cristante,M,4,7700000.0,2028-06-30,2026-11-28T17:30:33+00:00,roma,Roma,ASR,Italy,bryan-cristante,B. Cristante,Bryan,Cristante,1995-03-03,186,Right,Italy
+2702,AS Roma,982778,Devyne Rensch,M,2,7900000.0,2029-06-30,2026-11-28T17:30:33+00:00,roma,Roma,ASR,Italy,devyne-rensch,D. Rensch,,,2003-01-18,182,Both,Netherlands
+2702,AS Roma,1955992,Emanuele Lulli,M,77,8600000.0,2031-06-30,2026-11-28T17:30:33+00:00,roma,Roma,ASR,Italy,emanuele-lulli,E. Lulli,,,2007-08-17,184,Right,Italy
+2702,AS Roma,974087,Manu Koné,M,17,56000000.0,2029-06-30,2026-11-28T17:30:33+00:00,roma,Roma,ASR,Italy,manu-kone,M. Koné,,,2001-05-17,186,Right,France
+2702,AS Roma,100389,Marten de Roon,M,15,3100000.0,2028-06-30,2026-11-28T17:30:33+00:00,roma,Roma,ASR,Italy,marten-de-roon,M. de Roon,,,1991-03-29,185,Right,Netherlands
+2702,AS Roma,1175821,Niccolò Pisilli,M,61,31000000.0,2029-06-30,2026-11-28T17:30:33+00:00,roma,Roma,ASR,Italy,niccolo-pisilli,N. Pisilli,,,2004-09-23,180,Right,Italy
+2702,AS Roma,1410240,Rodrigo Mora,M,86,40000000.0,2031-06-30,2026-11-28T17:30:33+00:00,roma,Roma,ASR,Italy,mora-rodrigo,R. Mora,Rodrigo Mora,,2007-05-05,168,Right,Portugal
+2702,AS Roma,1134200,Wesley,M,43,43000000.0,2030-06-30,2026-11-28T17:30:33+00:00,roma,Roma,ASR,Italy,wesley-franca,Wesley,,,2003-09-06,178,Right,Brazil
+2686,Atalanta,1012176,Giorgio Scalvini,D,42,37000000.0,2031-06-30,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,giorgio-scalvini,G. Scalvini,Giorgio,Scalvini,2003-12-11,194,Right,Italy
+2686,Atalanta,1157713,Isak Hien,D,4,21000000.0,2028-06-30,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,isak-hien,I. Hien,Isak,Hien,1999-01-13,191,Right,Sweden
+2686,Atalanta,973437,Odilon Kossounou,D,3,15500000.0,2029-06-30,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,odilon-kossounou,O. Kossounou,,,2001-01-04,191,Right,Côte d'Ivoire
+2686,Atalanta,1432414,Relja Obrić,D,40,1500000.0,2028-06-30,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,relja-obric,R. Obrić,Relja Obric,,2006-04-11,194,Left,Slovenia
+2686,Atalanta,142148,Sead Kolašinac,D,23,4200000.0,2027-06-30,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,sead-kolasinac,S. Kolašinac,,,1993-06-20,183,Left,Bosnia & Herzegovina
+2686,Atalanta,1063373,Thomas Kristensen,D,31,17500000.0,2027-06-30,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,thomas-kristensen,T. Kristensen,Thomas Kristensen,,2002-01-17,197,Right,Denmark
+2686,Atalanta,960441,Charles De Ketelaere,F,17,32000000.0,2028-06-30,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,charles-de-ketelaere,C. De Ketelaere,Charles,De Ketelaere,2001-03-10,192,Left,Belgium
+2686,Atalanta,865651,Giacomo Raspadori,F,18,23000000.0,2030-06-30,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,giacomo-raspadori,G. Raspadori,Giacomo,Raspadori,2000-02-18,172,Both,Italy
+2686,Atalanta,807301,Gianluca Scamacca,F,9,27000000.0,2028-06-30,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,gianluca-scamacca,G. Scamacca,Gianluca,Scamacca,1999-01-01,195,Right,Italy
+2686,Atalanta,1065261,Jonathan Rowe,F,11,34000000.0,2027-06-30,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,jonathan-rowe,J. Rowe,Jon Rowe,,2003-04-30,173,Right,England
+2686,Atalanta,1019442,Kamaldeen Sulemana,F,7,16500000.0,2029-06-30,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,kamaldeen-sulemana,K. Sulemana,,,2002-02-15,174,Right,Ghana
+2686,Atalanta,839156,Nikola Krstović,F,90,29000000.0,2030-06-30,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,nikola-krstovic,N. Krstović,Nikola,Krstovic,2000-04-05,185,Right,Montenegro
+2686,Atalanta,865646,Marco Carnesecchi,G,29,31000000.0,2028-06-30,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,marco-carnesecchi,M. Carnesecchi,Marco,Carnesecchi,2000-07-01,192,Right,Italy
+2686,Atalanta,176301,Marco Sportiello,G,57,730000.0,2028-06-30,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,marco-sportiello,M. Sportiello,Marco,Sportiello,1992-05-10,192,Right,Italy
+2686,Atalanta,2048118,Mattia Sonzogni,G,51,,,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,mattia-sonzogni,M. Sonzogni,Mattia Sonzogni,,2009-07-30,191,Right,Italy
+2686,Atalanta,1194373,Piotr Pardel,G,60,290000.0,2027-06-30,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,pardel-piotr,P. Pardel,,,2005-01-31,188,Right,Poland
+2686,Atalanta,1165201,Thomas Pompei,G,22,270000.0,,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,thomas-pompei,T. Pompei,,,2006-04-07,188,Left,Italy
+2686,Atalanta,132318,Davide Zappacosta,M,77,3800000.0,2028-06-30,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,davide-zappacosta,D. Zappacosta,Davide,Zappacosta,1992-06-11,182,Right,Italy
+2686,Atalanta,838232,Eljif Elmas,M,99,12600000.0,2027-06-30,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,eljif-elmas,E. Elmas,Eljif,Elmas,1999-09-24,182,Right,North Macedonia
+2686,Atalanta,359226,Franck Kessié,M,19,10800000.0,2029-06-30,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,franck-kessie,F. Kessié,,,1996-12-19,183,Right,Côte d'Ivoire
+2686,Atalanta,902019,Gianluca Gaetano,M,70,11600000.0,2031-06-30,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,gianluca-gaetano,G. Gaetano,Gianluca,Gaetano,2000-05-05,183,Right,Italy
+2686,Atalanta,980624,Lazar Samardžić,M,10,15500000.0,2029-06-30,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,lazar-samardzic,L. Samardžić,Lazar,Samardzic,2002-02-24,183,Left,Serbia
+2686,Atalanta,1012177,Lorenzo Bernasconi,M,47,21000000.0,2030-06-30,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,lorenzo-bernasconi,L. Bernasconi,Lorenzo,Bernasconi,2003-11-16,190,Left,Italy
+2686,Atalanta,190437,Mario Pašalić,M,8,6200000.0,2028-06-30,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,mario-pasalic,M. Pašalić,,,1995-02-09,189,Right,Croatia
+2686,Atalanta,984184,Nicola Zalewski,M,59,18400000.0,2029-06-30,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,nicola-zalewski,N. Zalewski,Nicola,Zalewski,2002-01-23,175,Right,Poland
+2686,Atalanta,826185,Raoul Bellanova,M,16,14600000.0,2029-06-30,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,raoul-bellanova,R. Bellanova,Raoul,Bellanova,2000-05-17,188,Right,Italy
+2686,Atalanta,946888,Éderson,M,13,38000000.0,2031-06-30,2026-11-28T17:30:36+00:00,atalanta,Atalanta,ATA,Italy,ederson,Éderson,,,1999-07-07,183,Right,Brazil
+2685,Bologna,965778,Arthur Theate,D,3,14600000.0,2027-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,arthur-theate,A. Theate,Arthur,Theate,2000-05-25,186,Left,Belgium
+2685,Bologna,1486808,Eivind Helland,D,5,7400000.0,2030-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,eivind-helland,E. Helland,Eivind Helland,,2005-04-25,196,Right,Norway
+2685,Bologna,965264,Emil Holm,D,2,9000000.0,2028-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,emil-holm,E. Holm,Emil,Holm,2000-05-13,191,Right,Sweden
+2685,Bologna,855829,Juan Miranda,D,33,15700000.0,2028-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,juan-miranda,J. Miranda,Juan,Miranda,2000-01-19,185,Left,Spain
+2685,Bologna,14718,Lorenzo De Silvestri,D,29,540000.0,2027-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,lorenzo-de-silvestri,L. De Silvestri,,,1988-05-23,185,Right,Italy
+2685,Bologna,1085913,Martin Vitík,D,41,13400000.0,2029-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,martin-vitik,M. Vitík,Martin Vitík,,2003-01-21,192,Right,Czechia
+2685,Bologna,19352,Matteo Darmian,D,36,1300000.0,2027-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,matteo-darmian,M. Darmian,,,1989-12-02,182,Right,Italy
+2685,Bologna,928104,Nadir Zortea,D,20,6600000.0,2029-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,zortea-nadir,N. Zortea,,,1999-06-19,187,Right,Italy
+2685,Bologna,862697,Nicolò Casale,D,16,4099999.0,2028-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,nicolo-casale,N. Casale,Nicolo,Casale,1998-02-14,191,Right,Italy
+2685,Bologna,1120504,Rahim Alhassane,D,23,3300000.0,2030-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,abdel-rahim-alhassane,R. Alhassane,,,2002-01-01,184,Left,Niger
+2685,Bologna,933264,Torbjørn Heggem,D,14,14000000.0,2029-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,torbjorn-heggem,T. Heggem,Torbjorn,Heggem,1999-01-12,192,Left,Norway
+2685,Bologna,798820,Artem Dovbyk,F,9,13900000.0,2027-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,artem-dovbyk,A. Dovbyk,Artem,Dovbyk,1997-06-21,189,Left,Ukraine
+2685,Bologna,294597,Federico Bernardeschi,F,10,3600000.0,2027-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,federico-bernardeschi,F. Bernardeschi,Federico,Bernardeschi,1994-02-15,185,Left,Italy
+2685,Bologna,1937553,Jay Enem,F,22,6400000.0,2030-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,tyron-enem-jay-ifeanyi-junior,J. Enem,,,2003-03-11,193,Right,Netherlands
+2685,Bologna,971005,Nicolò Cambiaghi,F,28,12600000.0,2029-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,cambiaghi-nicolo,N. Cambiaghi,,,2000-12-28,173,Right,Italy
+2685,Bologna,958982,Roberto Piccoli,F,91,15100000.0,2027-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,roberto-piccoli,R. Piccoli,Roberto,Piccoli,2001-01-27,190,Right,Italy
+2685,Bologna,1100836,Samuel Mbangula,F,11,7300000.0,2027-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,samuel-mbangula,S. Mbangula,Samuel,Mbangula,2004-01-16,180,Right,Belgium
+2685,Bologna,2111460,Giacomo Giacomone,G,75,,2029-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,giacomo-giacomone,G. Giacomone,Giacomo Giacomone,,2008-06-17,,Right,Italy
+2685,Bologna,1530540,Massimo Pessina,G,25,4900000.0,2029-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,massimo-pessina,M. Pessina,,,2007-12-25,186,Right,Italy
+2685,Bologna,1526395,Ukko Happonen,G,72,46000.0,,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,ukko-happonen,U. Happonen,,,2007-03-13,193,Right,Finland
+2685,Bologna,44906,Łukasz Skorupski,G,1,1900000.0,2027-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,ukasz-skorupski,Ł. Skorupski,,,1991-05-05,187,Right,Poland
+2685,Bologna,826064,Jens Odgaard,M,21,11400000.0,2029-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,jens-odgaard,J. Odgaard,Jens,Odgaard,1999-03-31,188,Left,Denmark
+2685,Bologna,1929813,Kwesi Badori,M,34,110000.0,2029-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,kwesi-badori,K. Badori,,,2008-01-01,180,,Ghana
+2685,Bologna,907152,Lewis Ferguson,M,19,13000000.0,2028-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,lewis-ferguson,L. Ferguson,Lewis,Ferguson,1999-08-24,181,Right,Scotland
+2685,Bologna,1986578,Marco Libra,M,18,,,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,marco-libra-alvarado,M. Libra,,,2008-03-21,182,Right,Venezuela
+2685,Bologna,1510920,Mikel Amondarain,M,8,7700000.0,2031-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,mikel-amondarain,M. Amondarain,Mikel Amondarain,,2005-01-06,184,Right,Argentina
+2685,Bologna,814882,Nikola Moro,M,6,7200000.0,2027-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,nikola-moro,N. Moro,Nikola,Moro,1998-03-12,182,Right,Croatia
+2685,Bologna,1127191,Oussama El Azzouzi,M,17,1900000.0,2027-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,oussama-el-azzouzi,O. El Azzouzi,Oussama El Azzouzi,,2001-05-29,189,Right,Morocco
+2685,Bologna,793645,Riccardo Orsolini,M,7,15800000.0,2031-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,riccardo-orsolini,R. Orsolini,Riccardo,Orsolini,1997-01-24,183,Left,Italy
+2685,Bologna,928796,Tommaso Pobega,M,4,8199999.0,2028-06-30,2026-11-28T17:30:39+00:00,bologna,Bologna,BOL,Italy,tommaso-pobega,T. Pobega,,,1999-07-15,188,Both,Italy
+2719,Cagliari,964153,Adam Obert,D,33,8199999.0,2030-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,adam-obert,A. Obert,Adam,Obert,2002-08-23,186,Left,Slovakia
+2719,Cagliari,1485391,Juan Rodríguez,D,15,13200000.0,2030-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,rodriguez-juan,J. Rodríguez,Juan Rodríguez,,2005-05-30,190,Left,Uruguay
+2719,Cagliari,1798927,Nicola Grandu,D,36,280000.0,2029-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,nicola-grandu,N. Grandu,Nicola,Grandu,2006-07-15,165,Right,Italy
+2719,Cagliari,1392774,Raphael Kofler,D,22,5300000.0,2027-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,raphael-kofler,R. Kofler,,,2005-04-26,193,Right,Italy
+2719,Cagliari,1123175,Riyad Idrissi,D,3,4099999.0,2030-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,riyad-idrissi,R. Idrissi,,,2005-06-13,182,Left,Italy
+2719,Cagliari,360396,Yerry Mina,D,26,2300000.0,2028-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,yerry-mina,Y. Mina,Yerry,Mina,1994-09-23,195,Right,Colombia
+2719,Cagliari,905347,Yukinari Sugawara,D,28,5000000.0,2027-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,yukinari-sugawara,Y. Sugawara,Yukinari,Sugawara,2000-06-28,179,Right,Japan
+2719,Cagliari,945448,Zé Pedro,D,2,3200000.0,2028-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,ze-pedro,Zé Pedro,Jose Pedro,Ze Pedro,1997-06-06,187,Right,Portugal
+2719,Cagliari,1861673,Alessandro Sugamele,F,35,970000.0,2027-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,alessandro-sugamele,A. Sugamele,Alessandro Sugamele,,2007-02-22,185,Left,Italy
+2719,Cagliari,1031548,Alieu Fadera,F,39,4600000.0,2027-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,alieu-fadera,A. Fadera,Alieu,Fadera,2001-11-03,181,Right,Gambia
+2719,Cagliari,970928,Daniel Maldini,F,70,9600000.0,2027-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,daniel-maldini,D. Maldini,,,2001-10-11,187,Right,Italy
+2719,Cagliari,1035619,Kevin Carlos Omoruyi,F,9,3700000.0,2027-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,kevin-omoruyi,K. Carlos,Kevin,,2001-04-10,188,Right,Spain
+2719,Cagliari,788061,M'bala Nzola,F,18,2400000.0,2027-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,mbala-nzola,M. Nzola,M'bala,Nzola,1996-08-18,185,Left,Angola
+2719,Cagliari,975811,Mattia Felici,F,17,2600000.0,2027-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,mattia-felici,M. Felici,Mattia,Felici,2001-04-17,180,Right,Italy
+2719,Cagliari,2049928,Paul Mendy,F,31,11500000.0,2032-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,paul-mendy,P. Mendy,,,2007-01-13,196,Right,Senegal
+2719,Cagliari,1615784,Yael Trepy,F,19,1900000.0,2030-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,yael-trepy,Y. Trepy,Yael,Trepy,2006-01-01,191,Left,France
+2719,Cagliari,363380,Alen Sherri,G,12,775000.0,2028-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,alen-sherri,A. Sherri,Alen,Sherri,1997-12-15,196,Left,Albania
+2719,Cagliari,795926,Boris Radunović,G,23,485000.0,2029-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,boris-radunovic,B. Radunović,Boris,Radunovic,1996-05-26,193,Right,Serbia
+2719,Cagliari,947954,Elia Caprile,G,1,11300000.0,2029-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,elia-caprile,E. Caprile,,,2001-08-25,191,Right,Italy
+2719,Cagliari,328109,Alessandro Deiola,M,14,1400000.0,2029-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,alessandro-deiola,A. Deiola,Alessandro,Deiola,1995-08-01,189,Right,Italy
+2719,Cagliari,1417034,Alessandro Romano,M,4,14600000.0,2027-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,alessandro-romano,A. Romano,Alessandro Romano,,2006-06-17,180,Left,Italy
+2719,Cagliari,1899742,Demi Akarakiri,M,30,495000.0,2030-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,demi-akarakiri,D. Akarakiri,Demi Akarakiri,,2008-09-16,190,Right,England
+2719,Cagliari,928889,Giuseppe Aurelio,M,24,860000.0,2029-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,giuseppe-aurelio,G. Aurelio,,,2000-03-22,185,Left,Italy
+2719,Cagliari,545780,Harry Winks,M,6,2300000.0,2028-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,harry-winks,H. Winks,Harry,Winks,1996-02-02,178,Right,England
+2719,Cagliari,1151647,Ivan Sulev,M,32,205000.0,2029-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,ivan-sulev,I. Sulev,Ivan,Sulev,2006-01-01,180,Right,Bulgaria
+2719,Cagliari,1012179,Jacopo Fazzini,M,10,8199999.0,2027-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,jacopo-fazzini,J. Fazzini,Jacopo,Fazzini,2003-03-16,178,Right,Italy
+2719,Cagliari,1910527,Joseph Liteta,M,27,3800000.0,2030-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,joseph-liteta,J. Liteta,Joseph Liteta,,2006-02-22,175,Right,Zambia
+2719,Cagliari,928777,Michel Adopo,M,8,8199999.0,2029-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,michel-ndary-adopo,M. Adopo,,,2000-07-19,187,Right,France
+2719,Cagliari,1019953,Riccardo Ciervo,M,20,1900000.0,2027-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,riccardo-ciervo,R. Ciervo,,,2002-04-01,190,Right,Italy
+2719,Cagliari,287057,Roberto Gagliardini,M,21,1200000.0,2027-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,roberto-gagliardini,R. Gagliardini,Roberto,Gagliardini,1994-04-07,188,Right,Italy
+2719,Cagliari,1384651,Yanis Massolin,M,79,4300000.0,2027-06-30,2026-11-28T17:30:42+00:00,cagliari,Cagliari,CAG,Italy,yanis-massolin,Y. Massolin,Yanis Massolin,,2002-09-20,197,Left,France
+2704,Como,870211,Alberto Dossena,D,13,4700000.0,2028-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,alberto-dossena,A. Dossena,Alberto,Dossena,1998-10-13,195,Right,Italy
+2704,Como,295133,Edoardo Goldaniga,D,18,1900000.0,2028-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,edoardo-goldaniga,E. Goldaniga,Edoardo,Goldaniga,1993-11-02,193,Both,Italy
+2704,Como,974581,Ivan Smolčić,D,28,3800000.0,2031-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,ivan-smolcic,I. Smolčić,,,2000-08-17,181,Right,Croatia
+2704,Como,1403348,Jacobo Ramón,D,4,48000000.0,2030-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,jacobo-naveros,J. Ramón,,,2005-01-06,196,Right,Spain
+2704,Como,1112484,Kaiki,D,6,14800000.0,2027-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,kaiki,Kaiki,Kaiki,,2003-03-08,172,Left,Brazil
+2704,Como,226974,Marc Oliver Kempf,D,2,3400000.0,2029-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,marc-kempf,M. Kempf,Marc,Kempf,1995-01-28,186,Left,Germany
+2704,Como,826134,Trevoh Chalobah,D,99,37000000.0,2031-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,trevoh-chalobah,T. Chalobah,Trevoh,Chalobah,1999-07-05,190,Right,England
+2704,Como,1136721,Willy Kambwala,D,53,3100000.0,2027-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,kambwala-willy,W. Kambwala,Willy Kambwala,,2004-08-25,192,Right,DR Congo
+2704,Como,1002813,Yan Couto,D,27,17500000.0,2027-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,yan-couto,Y. Couto,Yan,Couto,2002-06-03,169,Right,Brazil
+2704,Como,1142238,Álex Valle,D,3,12900000.0,2029-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,valle-alex,Á. Valle,,,2004-04-25,178,Left,Spain
+2704,Como,894863,Anastasios Douvikas,F,9,24000000.0,2031-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,anastasios-douvikas,A. Douvikas,Anastasios,Douvikas,1999-08-02,184,Right,Greece
+2704,Como,1920406,Kevin Fustini,F,9,,,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,kevin-fustini,K. Fustini,Kevin Fustini,,2009-07-03,188,Both,Italy
+2704,Como,1475557,Mattia Liberali,F,30,10600000.0,2031-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,mattia-liberali,M. Liberali,Mattia Liberali,,2007-04-06,172,Left,Italy
+2704,Como,835601,Moise Kean,F,90,33000000.0,2031-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,moise-kean,M. Kean,Moise,Kean,2000-02-28,183,Right,Italy
+2704,Como,599114,Jean Butez,G,1,7700000.0,2030-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,jean-butez,J. Butez,Jean,Butez,1995-06-08,188,Right,France
+2704,Como,2270396,Lorenzo Ginelli,G,12,,,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,lorenzo-ginelli,L. Ginelli,Lorenzo Ginelli,Ginelli,2009-08-20,185,Right,Italy
+2704,Como,41444,Mauro Vigorito,G,22,155000.0,2027-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,mauro-vigorito,M. Vigorito,,,1990-05-22,186,Right,Italy
+2704,Como,920546,Robert Sánchez,G,97,13600000.0,2027-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,robert-sanchez,R. Sánchez,,,1997-11-18,197,Right,Spain
+2704,Como,1802689,Adrian Lahdo,M,15,9000000.0,2031-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,adrian-lahdo,A. Lahdo,,,2007-12-26,179,Right,Sweden
+2704,Como,1493689,Assane Diao,M,11,36000000.0,2029-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,assane-diao,A. Diao,,,2005-09-07,185,Right,Senegal
+2704,Como,2714470,Cristian Mazzara,M,57,77000.0,2028-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,cristian-mazzara,C. Mazzara,Cristian,Mazzara,2007-01-19,182,Left,Italy
+2704,Como,1177723,Jayden Addai,M,42,21000000.0,2030-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,jayden-addai,J. Addai,,,2005-08-26,176,Left,Netherlands
+2704,Como,1800245,Jesús Rodriguez,M,17,32000000.0,2030-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,jesus-rodriguez,J. Rodriguez,,,2005-11-21,185,Right,Spain
+2704,Como,911848,Lucas Da Cunha,M,7,27000000.0,2031-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,lucas-da-cunha,L. Da Cunha,Lucas,Da Cunha,2001-06-09,174,Left,France
+2704,Como,811629,Luis Milla,M,6,7300000.0,2029-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,luis-milla,L. Milla,Luis,Milla,1994-10-07,175,Right,Spain
+2704,Como,1090019,Martin Baturina,M,20,51000000.0,2030-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,martin-baturina,M. Baturina,,,2003-02-16,178,Right,Croatia
+2704,Como,1931505,Matteo Papaccioli,M,54,3600000.0,,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,matteo-papaccioli,M. Papaccioli,Matteo Papaccioli,,2008-05-09,175,Left,Italy
+2704,Como,859027,Maxence Caqueret,M,8,13400000.0,2029-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,maxence-caqueret,M. Caqueret,Maxence,Caqueret,2000-02-15,174,Right,France
+2704,Como,1086286,Máximo Perrone,M,5,34000000.0,2029-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,maximo-perrone,M. Perrone,Maximo Perrone,,2003-01-07,178,Left,Argentina
+2704,Como,1171451,Nico Paz,M,10,86000000.0,2028-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,nico-paz,N. Paz,,,2004-09-08,185,Left,Argentina
+2704,Como,930189,Samuele Ricci,M,21,20000000.0,2027-06-30,2026-11-28T17:30:45+00:00,como,Como,COM,Italy,samuele-ricci,S. Ricci,Samuele,Ricci,2001-08-21,182,Right,Italy
+2693,Fiorentina,822518,Dodô,D,2,17400000.0,2027-06-30,2026-11-28T17:30:48+00:00,fiorentina,Fiorentina,FIO,Italy,dodo,Dodô,Domilson,Dodo,1998-11-17,166,Right,Brazil
+2693,Fiorentina,972886,Fabiano Parisi,D,65,5500000.0,2029-06-30,2026-11-28T17:30:48+00:00,fiorentina,Fiorentina,FIO,Italy,fabiano-parisi,F. Parisi,,,2000-11-09,178,Left,Italy
+2693,Fiorentina,902031,João Mário,D,17,8600000.0,2027-06-30,2026-11-28T17:30:48+00:00,fiorentina,Fiorentina,FIO,Italy,joao-mario,J. Mário,Joao,Mario,2000-01-03,178,Both,Portugal
+2693,Fiorentina,893998,Luca Ranieri,D,6,6200000.0,2029-06-30,2026-11-28T17:30:48+00:00,fiorentina,Fiorentina,FIO,Italy,luca-ranieri,L. Ranieri,Luca,Ranieri,1999-04-23,187,Left,Italy
+2693,Fiorentina,847467,Marin Pongračić,D,5,5900000.0,2029-06-30,2026-11-28T17:30:48+00:00,fiorentina,Fiorentina,FIO,Italy,marin-pongracic,M. Pongračić,Marin,Pongracic,1997-09-11,193,Right,Croatia
+2693,Fiorentina,997103,Radu Drăguşin,D,3,14800000.0,2027-06-30,2026-11-28T17:30:48+00:00,fiorentina,Fiorentina,FIO,Italy,radu-dragusin,R. Drăguşin,,,2002-02-03,191,Right,Romania
+2693,Fiorentina,1907760,Viery,D,44,13200000.0,2031-06-30,2026-11-28T17:30:48+00:00,fiorentina,Fiorentina,FIO,Italy,viery,Viery,Viery,,2005-01-01,187,Left,Brazil
+2693,Fiorentina,1901143,Víctor Valdepeñas,D,21,10900000.0,2031-06-30,2026-11-28T17:30:48+00:00,fiorentina,Fiorentina,FIO,Italy,victor-valdepenas,V. Valdepeñas,,,2006-10-20,188,Left,Spain
+2693,Fiorentina,1184308,Álex Jiménez,D,20,19900000.0,2027-06-30,2026-11-28T17:30:48+00:00,fiorentina,Fiorentina,FIO,Italy,alex-jimenez,À. Jiménez,Alejandro Jiménez,,2005-05-08,177,Right,Spain
+2693,Fiorentina,1493157,Alieu Njie,F,25,14500000.0,2027-06-30,2026-11-28T17:30:48+00:00,fiorentina,Fiorentina,FIO,Italy,alieu-njie,A. Njie,,,2005-05-14,185,Right,Sweden
+2693,Fiorentina,987489,Beto,F,23,19300000.0,2030-06-30,2026-11-28T17:30:48+00:00,fiorentina,Fiorentina,FIO,Italy,beto,Beto,,,1998-01-31,194,Right,Guinea-Bissau
+2693,Fiorentina,2415458,Federico Croci,F,97,,,2026-11-28T17:30:48+00:00,fiorentina,Fiorentina,FIO,Italy,federico-croci,F. Croci,Federico,Croci,2010-07-01,170,Right,Italy
+2693,Fiorentina,1403559,Franco Mastantuono,F,30,44000000.0,2027-06-30,2026-11-28T17:30:48+00:00,fiorentina,Fiorentina,FIO,Italy,franco-mastantuono,F. Mastantuono,,,2007-08-14,177,Left,Argentina
+2693,Fiorentina,1099296,Mateo Pellegrino,F,32,21000000.0,2031-06-30,2026-11-28T17:30:48+00:00,fiorentina,Fiorentina,FIO,Italy,pellegrino-mateo,M. Pellegrino,,,2001-10-22,192,Left,Argentina
+2693,Fiorentina,893640,Riccardo Sottil,F,7,1500000.0,2027-06-30,2026-11-28T17:30:48+00:00,fiorentina,Fiorentina,FIO,Italy,riccardo-sottil,R. Sottil,,,1999-06-03,180,Right,Italy
+2693,Fiorentina,998951,Wilfried Gnonto,F,29,17300000.0,2027-06-30,2026-11-28T17:30:48+00:00,fiorentina,Fiorentina,FIO,Italy,wilfried-gnonto,W. Gnonto,,,2003-11-05,170,Right,Italy
+2693,Fiorentina,69378,David De Gea,G,43,3300000.0,2028-06-30,2026-11-28T17:30:48+00:00,fiorentina,Fiorentina,FIO,Italy,david-de-gea,D. De Gea,,,1990-11-07,192,Right,Spain
+2693,Fiorentina,139272,Luca Lezzerini,G,19,365000.0,2028-06-30,2026-11-28T17:30:48+00:00,fiorentina,Fiorentina,FIO,Italy,luca-lezzerini,L. Lezzerini,Luca,Lezzerini,1995-03-24,195,Right,Italy
+2693,Fiorentina,860306,Oliver Christensen,G,53,1400000.0,2028-06-30,2026-11-28T17:30:48+00:00,fiorentina,Fiorentina,FIO,Italy,oliver-christensen,O. Christensen,Oliver,Christensen,1999-03-22,190,Right,Denmark
+2693,Fiorentina,1444690,Arthur Atta,M,14,27000000.0,2031-06-30,2026-11-28T17:30:48+00:00,fiorentina,Fiorentina,FIO,Italy,atta-arthur,A. Atta,,,2003-01-14,189,Right,France
+2693,Fiorentina,2025664,Brando Mazzeo,M,72,410000.0,2028-06-30,2026-11-28T17:30:48+00:00,fiorentina,Fiorentina,FIO,Italy,brando-mazzeo,B. Mazzeo,,,2007-10-04,180,Right,Italy
+2693,Fiorentina,1114422,Cher Ndour,M,27,18900000.0,2029-06-30,2026-11-28T17:30:48+00:00,fiorentina,Fiorentina,FIO,Italy,cher-ndour,C. Ndour,Cher,Ndour,2004-07-27,190,Both,Italy
+2693,Fiorentina,1888002,Christ Inao Oulaï,M,42,26000000.0,2031-06-30,2026-11-28T17:30:48+00:00,fiorentina,Fiorentina,FIO,Italy,christ-inao-oulai,C. Oulaï,Christ Inao Oulaï,,2006-04-06,173,Right,Côte d'Ivoire
+2693,Fiorentina,928800,Marco Brescianini,M,4,8300000.0,2030-06-30,2026-11-28T17:30:48+00:00,fiorentina,Fiorentina,FIO,Italy,marco-brescianini,M. Brescianini,,,2000-01-20,188,Left,Italy
+2693,Fiorentina,901850,Nicolò Fagioli,M,44,14700000.0,2028-06-30,2026-11-28T17:30:48+00:00,fiorentina,Fiorentina,FIO,Italy,nicolo-fagioli,N. Fagioli,Nicolo,Fagioli,2001-02-12,178,Right,Italy
+2693,Fiorentina,895764,Pedro Gonçalves,M,28,27000000.0,2027-06-30,2026-11-28T17:30:48+00:00,fiorentina,Fiorentina,FIO,Italy,pedro-goncalves,P. Gonçalves,,,1998-06-28,173,Right,Portugal
+2801,Frosinone,876860,Aleksa Terzić,D,71,2600000.0,2029-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,aleksa-terzic,A. Terzić,Aleksa,Terzic,1999-08-17,184,Left,Serbia
+2801,Frosinone,1106257,Anthony Oyono,D,20,2200000.0,2029-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,anthony-oyono,A. Oyono,Anthony Oyono,,2001-04-12,179,Right,Gabon
+2801,Frosinone,1103548,Enzo Tchato Mbiayi,D,90,1600000.0,2030-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,enzo-tchato-mbiayi,E. T. Mbiayi,Enzo Tchato Mbiayi,,2002-11-23,180,Right,Cameroon
+2801,Frosinone,1394498,Gabriele Bracaglia,D,79,4099999.0,2029-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,bracaglia-gabriele,G. Bracaglia,Gabriele Bracaglia,,2003-07-19,185,Left,Italy
+2801,Frosinone,1425050,Gabriele Calvani,D,3,5500000.0,2027-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,gabriele-calvani,G. Calvani,Gabriele,Calvani,2004-01-12,184,Right,Italy
+2801,Frosinone,1001847,Giorgio Cittadini,D,2,1600000.0,2027-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,giorgio-cittadini,G. Cittadini,,,2002-04-18,184,Right,Italy
+2801,Frosinone,1009363,Ilario Monterisi,D,30,2700000.0,2027-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,ilario-monterisi,I. Monterisi,,,2001-12-19,190,Right,Italy
+2801,Frosinone,187423,Kevin Akpoguma,D,25,1400000.0,2028-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,kevin-akpoguma,K. Akpoguma,Kevin,Akpoguma,1995-04-19,192,Right,Nigeria
+2801,Frosinone,1393731,Omar Fayed,D,74,560000.0,2030-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,omar-fayed,O. Fayed,Omar Fayed,,2003-07-04,189,Right,Egypt
+2801,Frosinone,1118232,Wisdom Amey,D,5,865000.0,2027-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,wisdom-amey,W. Amey,Wisdom Amey,,2005-08-11,187,Right,Italy
+2801,Frosinone,869888,Alessio Zerbin,F,24,2200000.0,2029-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,alessio-zerbin,A. Zerbin,,,1999-03-03,182,Right,Italy
+2801,Frosinone,1121578,Antonio Raimondo,F,9,7200000.0,2027-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,antonio-raimondo,A. Raimondo,Antonio Raimondo,,2004-03-18,185,Left,Italy
+2801,Frosinone,970969,Daniel Bîrligea,F,11,4200000.0,2027-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,daniel-birligea,D. Bîrligea,,,2000-04-19,181,Right,Romania
+2801,Frosinone,1445228,Farès Ghedjemis,F,7,10900000.0,2030-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,fares-ghedjemis,F. Ghedjemis,,,2002-09-06,183,Left,Algeria
+2801,Frosinone,1140001,Giorgi Kvernadze,F,17,7800000.0,2028-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,kvernadze-giorgi,G. Kvernadze,Giorgi Kvernadze,,2003-02-07,183,Right,Georgia
+2801,Frosinone,1164381,Seydou Fini,F,40,3400000.0,2027-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,fini-seydou,S. Fini,Seydou,Fini,2006-06-02,178,Left,Italy
+2801,Frosinone,918481,Tomáš Bobček,F,89,10500000.0,2031-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,tomas-bobcek,T. Bobček,Tomas,Bobcek,2001-09-08,185,Right,Slovakia
+2801,Frosinone,1155425,Eldin Lolic,G,,53000.0,2027-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,eldin-lolic,E. Lolic,,,2004-05-15,194,Right,Bosnia & Herzegovina
+2801,Frosinone,1134623,Lorenzo Palmisani,G,22,5600000.0,2031-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,lorenzo-palmisani,L. Palmisani,Lorenzo Palmisani,,2004-06-12,196,Right,Italy
+2801,Frosinone,170885,Matteo Pisseri,G,12,155000.0,,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,matteo-pisseri,M. Pisseri,Matteo,Pisseri,1991-11-21,188,Right,Italy
+2801,Frosinone,1068715,Sebastiano Desplanches,G,91,1000000.0,2027-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,sebastiano-desplanches,S. Desplanches,,,2003-03-11,188,Left,Italy
+2801,Frosinone,1021104,Anouar El Azzouzi,M,34,1600000.0,2029-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,anouar-el-azzouzi,A. El Azzouzi,,,2001-05-29,181,Right,Morocco
+2801,Frosinone,915280,Ben Lhassine Kone,M,4,485000.0,2029-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,ben-lhassine-kone,B. L. Kone,,,2000-03-14,172,Left,Côte d'Ivoire
+2801,Frosinone,186719,Florian Grillitsch,M,27,2600000.0,2027-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,florian-grillitsch,F. Grillitsch,Florian,Grillitsch,1995-08-07,187,Right,Austria
+2801,Frosinone,595900,Francesco Gelli,M,96,520000.0,2027-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,francesco-gelli,F. Gelli,Francesco,Gelli,1996-10-15,173,Right,Italy
+2801,Frosinone,839487,Giacomo Calò,M,14,2300000.0,2029-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,giacomo-calo,G. Calò,Giacomo,Calo,1997-05-02,178,Right,Italy
+2801,Frosinone,1082407,Luis Hasa,M,70,4400000.0,2030-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,luis-hasa,L. Hasa,,,2004-01-06,172,Right,Albania
+2801,Frosinone,1493209,Matteo Cichella,M,16,4600000.0,,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,matteo-cichella,M. Cichella,Matteo,Cichella,2005-10-04,169,Right,Italy
+2801,Frosinone,970998,Patrizio Masini,M,73,4800000.0,2027-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,patrizio-masini,P. Masini,,,2001-01-27,182,Right,Italy
+2801,Frosinone,830127,Romano Schmid,M,10,16500000.0,2030-06-30,2026-11-28T17:30:51+00:00,frosinone,Frosinone,FRO,Italy,romano-schmid,R. Schmid,Romano,Schmid,2000-01-27,168,Right,Austria
+2713,Genoa,1068885,Alessandro Marcandalli,D,27,14800000.0,2029-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,alessandro-marcandalli,A. Marcandalli,,,2002-10-25,190,Right,Italy
+2713,Genoa,991577,Cody Drameh,D,16,4300000.0,,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,cody-drameh,C. Drameh,,,2001-12-08,175,Right,England
+2713,Genoa,1399888,David Puczka,D,31,3800000.0,2031-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,puczka-david,D. Puczka,David Puczka,,2005-01-26,183,Left,Austria
+2713,Genoa,889785,Johan Vásquez,D,22,13200000.0,2028-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,johan-vasquez,J. Vásquez,,,1998-10-22,185,Left,Mexico
+2713,Genoa,879746,Leo Østigård,D,5,14300000.0,2030-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,leo-ostigard,L. Østigård,,,1999-11-28,182,Right,Norway
+2713,Genoa,1913428,Lukas Klisys,D,14,94000.0,2027-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,lukas-klisys,L. Klisys,,,2007-01-04,195,Right,Lithuania
+2713,Genoa,1526308,Mamedi Doucoure,D,74,390000.0,,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,mamedi-doucoure,M. Doucouré,,,2007-01-19,180,Right,France
+2713,Genoa,2249092,Marcelo Vaz,D,85,410000.0,2029-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,marcelo-vaz,M. Vaz,Marcelo Vaz,,2007-07-31,183,Left,Guinea-Bissau
+2713,Genoa,1006089,Mario Mitaj,D,2,5800000.0,2027-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,mitaj-mario,M. Mitaj,,,2003-08-06,180,Left,Albania
+2713,Genoa,1404639,Sebastian Otoa,D,34,2700000.0,2028-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,sebastian-otoa,S. Otoa,Sebastian,Otoa,2004-05-13,198,Right,Denmark
+2713,Genoa,1103911,Elias Havel,F,17,2300000.0,2030-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,elias-havel,E. Havel,Elias,Havel,2003-04-16,184,Right,Austria
+2713,Genoa,1605324,Joi Xheto Nuredini,F,86,1100000.0,2029-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,joi-nuredini,J. Nuredini,Joi Nuredini,,2007-08-05,188,Right,Albania
+2713,Genoa,888219,Junior Messias,F,10,1100000.0,2027-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,junior-messias,J. Messias,Junior,Messias,1991-05-13,179,Left,Brazil
+2713,Genoa,930191,Lorenzo Colombo,F,29,10900000.0,2029-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,lorenzo-colombo,L. Colombo,Lorenzo,Colombo,2002-03-08,183,Left,Italy
+2713,Genoa,1618563,Lorenzo Venturino,F,76,4600000.0,2029-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,lorenzo-venturino,L. Venturino,,,2006-06-22,178,Right,Italy
+2713,Genoa,928047,Milutin Osmajić,F,18,3300000.0,2029-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,milutin-osmajic,M. Osmajić,Milutin,Osmajic,1999-07-25,186,Right,Montenegro
+2713,Genoa,2191860,Robinho Júnior,F,7,5500000.0,2027-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,robson-junior,Robinho Jr,,,2007-12-17,170,Both,Brazil
+2713,Genoa,45925,Stephan El Shaarawy,F,92,1900000.0,2027-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,stephan-el-shaarawy,S. El Shaarawy,,,1992-10-27,178,Right,Italy
+2713,Genoa,1093695,Vitinha,F,9,8400000.0,2028-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,vitinha,Vitinha,Vitor Manuel,Vitinha,2000-03-15,183,Right,Portugal
+2713,Genoa,595572,Daniele Sommariva,G,39,110000.0,,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,daniele-sommariva,D. Sommariva,Daniele,Sommariva,1997-07-18,186,Right,Italy
+2713,Genoa,985848,Franz Stolz,G,99,650000.0,2027-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,franz-stolz,F. Stolz,Franz,Stolz,2001-02-14,193,Right,Austria
+2713,Genoa,556696,Justin Bijlow,G,1,4099999.0,2029-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,justin-bijlow,J. Bijlow,Justin,Bijlow,1998-01-22,190,Right,Netherlands
+2713,Genoa,1974150,Rendijs Mihelsons,G,93,97000.0,2028-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,rendijs-mihelsons,R. Mihelsons,Rendijs Mihelsons,,2008-04-23,195,Right,Latvia
+2713,Genoa,1511706,Alexsandro Amorim,M,4,8800000.0,2030-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,amorim,Amorim,,,2005-05-18,177,Right,Brazil
+2713,Genoa,799054,Djibril Sow,M,97,7100000.0,2030-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,djibril-sow,D. Sow,Djibril,Sow,1997-02-06,184,Right,Switzerland
+2713,Genoa,1819079,Franz-Ethan Meichtry,M,11,5500000.0,2030-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,franz-ethan-meichtry,F. Meichtry,,,2005-07-08,186,Right,Switzerland
+2713,Genoa,892924,Hamed Junior Traorè,M,25,9400000.0,2027-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,hamed-junior-traore,H. J. Traorè,,,2000-02-16,177,Right,Côte d'Ivoire
+2713,Genoa,609206,Kingsley Ehizibue,M,3,1600000.0,2027-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,kingsley-ehizibue,K. Ehizibue,Kingsley,Ehizibue,1995-05-25,189,Right,Nigeria
+2713,Genoa,933203,Mikael Ellertsson,M,77,5600000.0,2029-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,mikael-ellertsson,M. Ellertsson,Mikael,Ellertsson,2002-03-11,182,Left,Iceland
+2713,Genoa,918440,Morten Frendrup,M,32,14400000.0,2028-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,morten-frendrup,M. Frendrup,Morten,Frendrup,2001-04-07,178,Right,Denmark
+2713,Genoa,1985772,Samuel Wiafe,M,71,2300000.0,2030-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,samuel-wiafe,S. Wiafe,Samuel Wiafe,,2008-06-22,181,Right,Italy
+2713,Genoa,184421,Stefano Sabelli,M,20,1300000.0,2028-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,stefano-sabelli,S. Sabelli,Stefano,Sabelli,1993-01-13,179,Right,Italy
+2713,Genoa,1012172,Tommaso Baldanzi,M,8,8000000.0,2027-06-30,2026-11-28T17:30:54+00:00,genoa,Genoa,GEN,Italy,tommaso-baldanzi,T. Baldanzi,Tommaso,Baldanzi,2003-03-23,170,Left,Italy
+2697,Inter,826188,Alessandro Bastoni,D,95,61000000.0,2028-06-30,2026-11-28T17:30:57+00:00,inter,Inter,INT,Italy,alessandro-bastoni,A. Bastoni,Alessandro,Bastoni,1999-04-13,190,Left,Italy
+2697,Inter,787505,Benjamin Pavard,D,28,12700000.0,2028-06-30,2026-11-28T17:30:57+00:00,inter,Inter,INT,Italy,benjamin-pavard,B. Pavard,Benjamin,Pavard,1996-03-28,186,Right,France
+2697,Inter,929199,Carlos Augusto,D,30,22000000.0,2028-06-30,2026-11-28T17:30:57+00:00,inter,Inter,INT,Italy,carlos-augusto,C. Augusto,,,1999-01-07,184,Left,Brazil
+2697,Inter,945798,Djed Spence,D,99,36000000.0,2031-06-30,2026-11-28T17:30:57+00:00,inter,Inter,INT,Italy,djed-spence,D. Spence,,,2000-08-09,184,Right,England
+2697,Inter,152077,John Stones,D,6,10900000.0,2028-06-30,2026-11-28T17:30:57+00:00,inter,Inter,INT,Italy,john-stones,J. Stones,John,Stones,1994-05-28,188,Right,England
+2697,Inter,383560,Manuel Akanji,D,25,15500000.0,2028-06-30,2026-11-28T17:30:57+00:00,inter,Inter,INT,Italy,manuel-akanji,M. Akanji,Manuel,Akanji,1995-07-19,187,Right,Switzerland
+2697,Inter,906275,Yann Bisseck,D,31,47000000.0,2031-06-30,2026-11-28T17:30:57+00:00,inter,Inter,INT,Italy,yann-bisseck,Y. Bisseck,Yann,Bisseck,2000-11-29,194,Right,Germany
+2697,Inter,1086223,Ange-Yoan Bonny,F,14,34000000.0,2030-06-30,2026-11-28T17:30:57+00:00,inter,Inter,INT,Italy,ange-bonny,A. Bonny,Ange,Bonny,2003-10-25,189,Right,Côte d'Ivoire
+2697,Inter,1156616,Francesco Pio Esposito,F,94,53000000.0,2032-06-30,2026-11-28T17:30:57+00:00,inter,Inter,INT,Italy,francesco-pio-esposito,F. P. Esposito,,,2005-06-28,189,Right,Italy
+2697,Inter,823984,Lautaro Martínez,F,10,80000000.0,2029-06-30,2026-11-28T17:30:57+00:00,inter,Inter,INT,Italy,lautaro-martinez,L. Martínez,Lautaro,Martinez,1997-08-22,175,Right,Argentina
+2697,Inter,791702,Marcus Thuram,F,9,52000000.0,2028-06-30,2026-11-28T17:30:57+00:00,inter,Inter,INT,Italy,marcus-thuram,M. Thuram,Marcus,Thuram,1997-08-06,192,Right,France
+2697,Inter,1822931,Matteo Lavelli,F,53,680000.0,2029-06-30,2026-11-28T17:30:57+00:00,inter,Inter,INT,Italy,matteo-lavelli,M. Lavelli,,,2006-12-08,185,Right,Italy
+2697,Inter,308182,Ivan Provedel,G,49,2800000.0,2029-06-30,2026-11-28T17:30:57+00:00,inter,Inter,INT,Italy,ivan-provedel,I. Provedel,Ivan,Provedel,1994-03-17,194,Right,Italy
+2697,Inter,845291,Josep Martínez,G,1,10500000.0,2029-06-30,2026-11-28T17:30:57+00:00,inter,Inter,INT,Italy,josep-martinez,J. Martínez,Josep,Martinez,1998-05-27,191,Right,Spain
+2697,Inter,301162,Raffaele Di Gennaro,G,12,325000.0,2027-06-30,2026-11-28T17:30:57+00:00,inter,Inter,INT,Italy,raffaele-di-gennaro,R. Di Gennaro,Raffaele,Di Gennaro,1993-10-03,188,Right,Italy
+2697,Inter,1153957,Aleksandar Stanković,M,5,31000000.0,2031-06-30,2026-11-28T17:30:57+00:00,inter,Inter,INT,Italy,aleksandar-stankovic,A. Stanković,,,2005-08-03,187,Right,Serbia
+2697,Inter,1048889,Andy Diouf,M,17,32000000.0,2030-06-30,2026-11-28T17:30:57+00:00,inter,Inter,INT,Italy,andy-diouf,A. Diouf,,,2003-05-17,187,Left,France
+2697,Inter,927353,Curtis Jones,M,21,33000000.0,2031-06-30,2026-11-28T17:30:57+00:00,inter,Inter,INT,Italy,curtis-jones,C. Jones,,,2001-01-30,185,Right,England
+2697,Inter,284361,Federico Dimarco,M,32,48000000.0,2028-06-30,2026-11-28T17:30:57+00:00,inter,Inter,INT,Italy,federico-dimarco,F. Dimarco,Federico,Dimarco,1997-11-10,174,Left,Italy
+2697,Inter,135700,Hakan Çalhanoğlu,M,20,16700000.0,2027-06-30,2026-11-28T17:30:57+00:00,inter,Inter,INT,Italy,hakan-calhanoglu,H. Çalhanoğlu,,,1994-02-08,178,Right,Türkiye
+2697,Inter,37151,Henrikh Mkhitaryan,M,22,2900000.0,2027-06-30,2026-11-28T17:30:57+00:00,inter,Inter,INT,Italy,henrikh-mkhitaryan,H. Mkhitaryan,,,1989-01-21,178,Both,Armenia
+2697,Inter,1464644,Leonardo Bovo,M,44,480000.0,2030-06-30,2026-11-28T17:30:57+00:00,inter,Inter,INT,Italy,leonardo-bovo,L. Bovo,Leonardo Bovo,,2005-05-07,187,Right,Italy
+2697,Inter,977679,Luís Henrique,M,11,22000000.0,2030-06-30,2026-11-28T17:30:57+00:00,inter,Inter,INT,Italy,luis-henrique,L. Henrique,,,2001-12-14,181,Right,Brazil
+2697,Inter,363856,Nicolò Barella,M,23,54000000.0,2029-06-30,2026-11-28T17:30:57+00:00,inter,Inter,INT,Italy,nicolo-barella,N. Barella,,,1997-02-07,175,Right,Italy
+2697,Inter,1091303,Petar Sučić,M,8,49000000.0,2030-06-30,2026-11-28T17:30:57+00:00,inter,Inter,INT,Italy,petar-sucic,P. Sučić,,,2003-10-25,184,Right,Croatia
+2697,Inter,138605,Piotr Zieliński,M,7,10300000.0,2028-06-30,2026-11-28T17:30:57+00:00,inter,Inter,INT,Italy,piotr-zielinski,P. Zieliński,,,1994-05-20,180,Right,Poland
+2687,Juventus,139273,Daniele Rugani,D,24,2100000.0,2028-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,daniele-rugani,D. Rugani,Daniele,Rugani,1994-07-29,188,Right,Italy
+2687,Juventus,1128063,Federico Gatti,D,4,9400000.0,2030-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,federico-gatti,F. Gatti,Federico Gatti,,1998-06-24,190,Right,Italy
+2687,Juventus,885197,Gleison Bremer,D,3,33000000.0,2029-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,bremer,Bremer,,,1997-03-18,188,Right,Brazil
+2687,Juventus,818481,Jhon Lucumí,D,26,23000000.0,2030-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,jhon-lucumi,J. Lucumí,,,1998-06-26,185,Left,Colombia
+2687,Juventus,988037,Juan Cabal,D,32,7200000.0,2029-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,juan-cabal,J. Cabal,,,2001-01-08,185,Left,Colombia
+2687,Juventus,865167,Lloyd Kelly,D,6,24000000.0,2029-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,lloyd-kelly,L. Kelly,Lloyd,Kelly,1998-10-06,191,Left,England
+2687,Juventus,965330,Pierre Kalulu,D,15,31000000.0,2029-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,pierre-kalulu,P. Kalulu,Pierre,Kalulu,2000-06-05,183,Right,France
+2687,Juventus,1397216,Stefano Turco,D,52,330000.0,2028-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,turco-stefano,S. Turco,,,2005-01-24,185,Right,Italy
+2687,Juventus,893008,Zeki Çelik,D,2,14500000.0,2029-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,zeki-celik,Z. Çelik,Zeki,Celik,1997-02-17,180,Right,Türkiye
+2687,Juventus,161325,Arkadiusz Milik,F,14,1600000.0,2027-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,arkadiusz-milik,A. Milik,Arkadiusz,Milik,1994-02-28,186,Left,Poland
+2687,Juventus,2139376,Arman Durmiši,F,47,1000000.0,2028-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,arman-durmisi,A. Durmiši,,,2008-06-25,190,Right,Albania
+2687,Juventus,887766,Edon Zhegrova,F,11,9500000.0,2030-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,edon-zhegrova,E. Zhegrova,Edon,Zhegrova,1999-03-31,181,Left,Kosovo
+2687,Juventus,979222,Francisco Conceição,F,7,28000000.0,2030-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,francisco-conceicao,F. Conceição,,,2002-12-13,166,Left,Portugal
+2687,Juventus,1613917,Jeff Ekhator,F,18,19200000.0,2031-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,jeff-ekhator,J. Ekhator,,,2006-11-11,188,Right,Italy
+2687,Juventus,367056,Jérémie Boga,F,13,7700000.0,2029-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,jeremie-boga,J. Boga,,,1997-01-03,172,Right,Côte d'Ivoire
+2687,Juventus,1149011,Kenan Yıldız,F,10,72000000.0,2030-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,yildiz-kenan,K. Yıldız,Kenan Yıldız,,2005-05-04,187,Both,Türkiye
+2687,Juventus,980623,Nick Woltemade,F,27,54000000.0,2027-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,nick-woltemade,N. Woltemade,Nick,Woltemade,2002-02-14,198,Right,Germany
+2687,Juventus,871706,Randal Kolo Muani,F,9,27000000.0,2031-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,randal-kolo-muani,R. Kolo Muani,Randal,Kolo Muani,1998-12-05,187,Right,France
+2687,Juventus,46420,Carlo Pinsoglio,G,23,195000.0,2027-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,carlo-pinsoglio,C. Pinsoglio,,,1990-03-16,194,Left,Italy
+2687,Juventus,553606,Guglielmo Vicario,G,25,11500000.0,2027-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,guglielmo-vicario,G. Vicario,Guglielmo,Vicario,1996-10-07,194,Right,Italy
+2687,Juventus,902080,Kamil Grabara,G,1,11600000.0,2027-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,kamil-grabara,K. Grabara,Kamil,Grabara,1999-01-08,195,Right,Poland
+2687,Juventus,84844,Neto,G,22,845000.0,2027-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,neto,Neto,,,1989-07-19,190,Right,Brazil
+2687,Juventus,917048,Andrea Cambiaso,M,20,15900000.0,2029-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,cambiaso-andrea,A. Cambiaso,,,2000-02-20,181,Both,Italy
+2687,Juventus,1587204,Antonio Merola,M,51,245000.0,2028-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,antonio-stefano-merola,A. S. Merola,Antonio,Stefano Merola,2007-01-05,187,Right,Italy
+2687,Juventus,867887,Douglas Luiz,M,12,19200000.0,2029-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,douglas-luiz,D. Luiz,,,1998-05-09,175,Right,Brazil
+2687,Juventus,1425366,Kerim Alajbegović,M,17,29000000.0,2031-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,kerim-alajbegovic,K. Alajbegović,,,2007-09-21,185,Both,Bosnia & Herzegovina
+2687,Juventus,904832,Khéphren Thuram,M,19,33000000.0,2029-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,khephren-thuram,K. Thuram,Kephren,Thuram,2001-03-26,191,Right,France
+2687,Juventus,363860,Manuel Locatelli,M,5,24000000.0,2030-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,manuel-locatelli,M. Locatelli,Manuel,Locatelli,1998-01-08,185,Right,Italy
+2687,Juventus,901325,Nicolás González,M,31,23000000.0,2030-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,nicolas-gonzalez,N. González,Nico,Gonzalez,1998-04-06,180,Left,Argentina
+2687,Juventus,1002711,Pape Matar Sarr,M,29,28000000.0,2027-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,pape-matar-sarr,P. Sarr,Pape Matar,Sarr,2002-09-14,185,Right,Senegal
+2687,Juventus,803033,Teun Koopmeiners,M,8,13200000.0,2029-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,teun-koopmeiners,T. Koopmeiners,Teun,Koopmeiners,1998-02-28,183,Left,Netherlands
+2687,Juventus,881931,Weston McKennie,M,22,31000000.0,2030-06-30,2026-11-28T17:31:00+00:00,juventus,Juventus,JUV,Italy,weston-mckennie,W. McKennie,Weston,McKennie,1998-08-28,180,Right,USA
+2699,Lazio,267619,Adam Marušić,D,77,2700000.0,2028-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,adam-marusic,A. Marušić,,,1992-10-17,185,Right,Montenegro
+2699,Lazio,797290,Alfonso Pedraza,D,23,2400000.0,2029-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,alfonso-pedraza,A. Pedraza,Alfonso,Pedraza,1996-04-09,184,Left,Spain
+2699,Lazio,830803,Danilho Doekhi,D,5,13900000.0,2029-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,danilho-doekhi,D. Doekhi,Danilho,Doekhi,1998-06-30,190,Right,Netherlands
+2699,Lazio,855663,Diogo Leite,D,2,11600000.0,2028-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,diogo-leite,D. Leite,Diogo,Leite,1999-01-23,188,Left,Portugal
+2699,Lazio,1470920,Filipe Bordon,D,76,730000.0,2028-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,filipe-bordon,F. Bordon,Filipe Bordon,,2005-06-24,193,Right,Brazil
+2699,Lazio,954836,Josip Šutalo,D,37,13100000.0,2027-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,josip-sutalo,J. Šutalo,,,2000-02-28,190,Right,Croatia
+2699,Lazio,826186,Luca Pellegrini,D,3,2900000.0,2027-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,luca-pellegrini,L. Pellegrini,Luca,Pellegrini,1999-03-07,178,Left,Italy
+2699,Lazio,273405,Manuel Lazzari,D,29,2200000.0,2027-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,manuel-lazzari,M. Lazzari,Manuel,Lazzari,1993-11-29,173,Right,Italy
+2699,Lazio,556960,Mohamed Fares,D,93,515000.0,2027-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,mohamed-fares,M. Fares,,,1996-02-15,183,Left,Algeria
+2699,Lazio,944973,Nuno Tavares,D,17,12600000.0,2029-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,nuno-tavares,N. Tavares,Nuno,Tavares,2000-01-26,185,Left,Portugal
+2699,Lazio,1160559,Oliver Provstgaard,D,25,21000000.0,2031-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,oliver-provstgaard,O. Provstgaard,Oliver Provstgaard,,2003-06-04,194,Left,Denmark
+2699,Lazio,2030204,Ricardo Bordon,D,33,205000.0,2027-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,ricardo-bordon,R. Bordon,,,2006-11-02,194,Right,Brazil
+2699,Lazio,1100354,Romano Floriani Mussolini,D,15,5200000.0,2031-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,romano-floriani-mussolini,R. F. Mussolini,Romano,Floriani,2003-01-27,188,Right,Italy
+2699,Lazio,804909,Albert Guðmundsson,F,80,10900000.0,2027-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,albert-gudmundsson,A. Guðmundsson,Albert,Gudmundsson,1997-06-15,178,Right,Iceland
+2699,Lazio,826198,Andrea Pinamonti,F,9,15500000.0,2031-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,andrea-pinamonti,A. Pinamonti,Andrea,Pinamonti,1999-05-19,185,Right,Italy
+2699,Lazio,1525567,Federico Serra,F,63,410000.0,,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,federico-serra,F. Serra,,,2006-01-03,184,Right,Italy
+2699,Lazio,976381,Gustav Isaksen,F,11,16399999.0,2028-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,gustav-isaksen,G. Isaksen,,,2001-04-19,181,Left,Denmark
+2699,Lazio,1017649,Matteo Cancellieri,F,22,7200000.0,2027-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,matteo-cancellieri,M. Cancellieri,,,2002-02-12,185,Left,Italy
+2699,Lazio,293581,Mattia Zaccagni,F,10,6800000.0,2029-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,mattia-zaccagni,M. Zaccagni,Mattia,Zaccagni,1995-06-16,176,Right,Italy
+2699,Lazio,1069244,Tijjani Noslin,F,14,7200000.0,2029-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,tijjani-noslin,T. Noslin,,,1999-07-07,177,Right,Netherlands
+2699,Lazio,984095,Alessio Furlanetto,G,55,365000.0,2028-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,alessio-furlanetto,A. Furlanetto,,,2002-02-07,191,Right,Italy
+2699,Lazio,913762,Christos Mandas,G,35,10300000.0,2029-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,christos-mandas,C. Mandas,Christos,Mandas,2001-09-17,189,Right,Greece
+2699,Lazio,1472205,Davide Renzetti,G,47,140000.0,2027-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,davide-renzetti,D. Renzetti,Davide,Renzetti,2006-06-09,194,Right,Italy
+2699,Lazio,1518983,Edoardo Motta,G,40,8300000.0,2030-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,edoardo-motta,E. Motta,Edoardo Motta,,2005-01-13,194,Right,Italy
+2699,Lazio,1466806,Adrian Przyborek,M,28,6200000.0,2030-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,przyborek-adrian,A. Przyborek,Adrian Przyborek,,2007-01-01,184,Right,Poland
+2699,Lazio,317301,Danilo Cataldi,M,32,3700000.0,2027-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,danilo-cataldi,D. Cataldi,Danilo,Cataldi,1994-08-06,180,Right,Italy
+2699,Lazio,835600,Davide Frattesi,M,16,20000000.0,2027-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,davide-frattesi,D. Frattesi,Davide,Frattesi,1999-09-22,178,Right,Italy
+2699,Lazio,910121,Fisayo Dele-Bashiru,M,7,6500000.0,2028-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,fisayo-dele-bashiru,F. Dele-Bashiru,Fisayo,Dele-Bashiru,2001-02-06,186,Right,Nigeria
+2699,Lazio,959806,Kenneth Taylor,M,24,26000000.0,2030-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,kenneth-taylor,K. Taylor,,,2002-05-16,182,Left,Netherlands
+2699,Lazio,1525556,Leonardo Di Tommaso,M,,145000.0,2027-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,leonardo-di-tommaso,L. D. Tommaso,,,2005-02-13,192,Left,Italy
+2699,Lazio,937324,Nicolò Rovella,M,6,25000000.0,2028-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,nicolo-rovella,N. Rovella,Nicolo,Rovella,2001-12-04,179,Both,Italy
+2699,Lazio,1389689,Reda Belahyane,M,21,7300000.0,2029-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,reda-belahyane,R. Belahyane,Reda Belahyane,,2004-06-01,173,Right,Morocco
+2699,Lazio,1547464,Valerio Farcomeni,M,71,92000.0,2030-06-30,2026-11-28T17:31:03+00:00,lazio,Lazio,LAZ,Italy,valerio-farcomeni,V. Farcomeni,,,2006-01-18,176,Right,Italy
+2689,Lecce,1397347,Ali Dembélé,D,2,1300000.0,2027-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,dembele-ali,A. Dembélé,,,2004-01-05,185,Right,France
+2689,Lecce,945616,Antonino Gallo,D,25,3200000.0,2029-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,antonino-gallo,A. Gallo,,,2000-01-05,183,Left,Italy
+2689,Lecce,981470,Corrie Ndaba,D,3,955000.0,2028-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,corrie-ndaba,C. Ndaba,Corrie,Ndaba,1999-12-25,188,Left,Ireland
+2689,Lecce,1002045,Danilo Veiga,D,17,2400000.0,2027-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,danilo-veiga,D. Veiga,,,2002-09-25,183,Right,Portugal
+2689,Lecce,1609269,Elijah Scott,D,31,375000.0,2027-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,elijah-scott,E. Scott,Elijah Scott,,2006-02-03,177,Right,USA
+2689,Lecce,1392819,Gaby Jean,D,18,1400000.0,2027-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,gaby-jean,G. Jean,Gaby Jean,,2000-02-19,191,Left,France
+2689,Lecce,1014287,Jamil Siebert,D,5,4300000.0,2028-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,jamil-siebert,J. Siebert,,,2002-04-02,193,Right,Germany
+2689,Lecce,1090374,Kialonda Gaspar,D,4,2900000.0,2027-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,kialonda-gaspar,K. Gaspar,Kialonda Gaspar,,1997-09-27,193,Right,Angola
+2689,Lecce,1393594,Sebastian Esposito,D,15,580000.0,,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,esposito-sebastian,S. Esposito,Sebastian Esposito,,2005-04-21,188,Right,Australia
+2689,Lecce,1651825,Tiago Gabriel,D,44,14600000.0,2030-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,tiago-gabriel,T. Gabriel,Tiago Gabriel,,2004-12-26,194,Right,Portugal
+2689,Lecce,1157829,Amar Fatah,F,7,855000.0,2029-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,amar-ahmed,A. Fatah,,,2004-02-19,180,Right,Sweden
+2689,Lecce,978327,Konan N'Dri,F,11,1500000.0,2027-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,ndri-konan,K. N’Dri,Konan,N’Dri,2000-10-27,174,Left,Niger
+2689,Lecce,1029748,Nikola Štulić,F,9,3200000.0,2029-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,nikola-stulic,N. Štulić,,,2001-09-08,188,Right,Serbia
+2689,Lecce,1417383,Paco Esteban,F,22,465000.0,2030-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,paco-esteban,P. Esteban,,,2006-05-02,185,Right,Spain
+2689,Lecce,877979,Willem Geubbels,F,69,5500000.0,2030-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,willem-geubbels,W. Geubbels,Willem,Geubbels,2001-08-16,185,Right,France
+2689,Lecce,1000347,Alexandru Borbei,G,32,145000.0,2028-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,alexandru-borbei,A. Borbei,,,2003-06-27,183,Right,Romania
+2689,Lecce,307036,Marco Bleve,G,1,325000.0,2028-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,marco-bleve,M. Bleve,Marco,Bleve,1995-10-18,184,Right,Italy
+2689,Lecce,1587294,Plamen Penev,G,33,140000.0,2027-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,plamen-penev,P. Penev,Plamen,Penev,2008-04-22,191,Left,Bulgaria
+2689,Lecce,256667,Wladimiro Falcone,G,30,3600000.0,2029-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,wladimiro-falcone,W. Falcone,Wladimiro,Falcone,1995-04-12,195,Right,Italy
+2689,Lecce,877371,Ivan Ilić,M,20,6800000.0,2027-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,ivan-ilic,I. Ilić,Ivan,Ilic,2001-03-17,185,Left,Serbia
+2689,Lecce,1065154,Joël Monteiro,M,99,3400000.0,2029-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,joel-monteiro,J. Monteiro,,,1999-08-05,192,Right,Switzerland
+2689,Lecce,804621,Lassana Coulibaly,M,29,2300000.0,2027-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,lassana-coulibaly,L. Coulibaly,Lassana,Coulibaly,1996-04-10,183,Right,Mali
+2689,Lecce,1402744,Marlon Ubani,M,,190000.0,2029-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,marlon-ubani,M. Ubani,Marlon Ubani,,2005-03-26,186,Right,Germany
+2689,Lecce,1142149,Medon Berisha,M,10,4900000.0,2028-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,medon-berisha,M. Berisha,Medon,Berisha,2003-10-21,186,Right,Albania
+2689,Lecce,1127590,Mohamed Kaba,M,77,2400000.0,2027-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,mohamed-kaba,M. Kaba,,,2001-10-27,185,Right,Guinea
+2689,Lecce,1149067,Niko Kovač,M,80,325000.0,2029-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,niko-kovac,N. Kovač,Niko Kovač,,2005-04-08,184,Both,Bosnia & Herzegovina
+2689,Lecce,1403088,Olaf Gorter,M,28,750000.0,2029-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,olaf-gorter,O. Gorter,Olaf Gorter,,2005-01-31,182,Right,Netherlands
+2689,Lecce,1019125,Omri Gandelman,M,16,2800000.0,2029-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,omri-gandelman,O. Gandelman,Omri Gandelman,,2000-05-16,188,Left,Israel
+2689,Lecce,1175854,Oumar Ngom,M,79,2700000.0,2029-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,oumar-ngom,O. Ngom,Oumar,Ngom,2004-03-09,184,Right,Mauritania
+2689,Lecce,1130662,Sadik Fofana,M,8,760000.0,2029-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,sadik-fofana,S. Fofana,,,2003-05-15,192,Right,Togo
+2689,Lecce,984998,Santiago Pierotti,M,50,4200000.0,2027-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,santiago-pierotti,S. Pierotti,Santiago,Pierotti,2001-04-03,189,Right,Argentina
+2689,Lecce,849274,Youssef Maleh,M,14,1600000.0,2027-06-30,2026-11-28T17:31:06+00:00,lecce,Lecce,LEC,Italy,youssef-maleh,Y. Maleh,Youssef,Maleh,1998-08-22,177,Left,Morocco
+2729,Monza,1397353,Adam Bakoune,D,24,2100000.0,2027-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,adam-bakoune,A. Bakoune,,,2006-02-06,195,Right,Morocco
+2729,Monza,970978,Andrea Carboni,D,44,2800000.0,2029-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,andrea-carboni,A. Carboni,,,2001-02-04,185,Left,Italy
+2729,Monza,1526933,Eddy Kouadio,D,60,6400000.0,2027-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,eddy-kouadio,E. Kouadio,Eddy Kouadio,,2006-05-07,191,Right,Italy
+2729,Monza,1499991,Jan Ziółkowski,D,4,11600000.0,2027-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,jan-ziolkowski,J. Ziółkowski,Jan Ziólkowski,,2005-06-05,194,Right,Poland
+2729,Monza,972567,Lorenzo Lucchesi,D,3,3200000.0,2030-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,lucchesi-lorenzo,L. Lucchesi,,,2003-05-09,190,Left,Italy
+2729,Monza,878496,Ricardo Mangas,D,7,1900000.0,2027-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,ricardo-mangas,R. Mangas,Ricardo,Mangas,1998-03-18,179,Left,Portugal
+2729,Monza,1126175,Saba Goglichidze,D,2,3400000.0,2027-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,saba-goglichidze,S. Goglichidze,,,2004-06-25,192,Right,Georgia
+2729,Monza,827640,Valentin Antov,D,6,1600000.0,2027-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,valentin-antov,V. Antov,Valentin,Antov,2000-11-09,185,Right,Bulgaria
+2729,Monza,1479355,Yvan Maye,D,5,1600000.0,2027-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,yvan-maye,Y. Maye,,,2006-03-21,190,Left,France
+2729,Monza,928122,Andrea Colpani,F,28,3800000.0,2028-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,colpani-andrea,A. Colpani,,,1999-05-11,186,Left,Italy
+2729,Monza,877037,Cyril Ngonge,F,16,6800000.0,2027-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,cyril-ngonge,C. Ngonge,Cyril,Ngonge,2000-05-26,179,Left,Belgium
+2729,Monza,838907,Dany Mota,F,47,3100000.0,2027-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,dany-mota,D. Mota,Dany,Mota,1998-05-02,180,Right,Portugal
+2729,Monza,1003011,Exequiel Zeballos,F,22,7200000.0,2030-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,exequiel-zeballos,E. Zeballos,Exequiel,Zeballos,2002-04-24,174,Right,Argentina
+2729,Monza,1146305,Gustavo Varela,F,9,5300000.0,2030-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,gustavo-varela,G. Varela,Gustavo,Varela,2005-01-30,184,Right,Portugal
+2729,Monza,1440673,Jay Robinson,F,46,8199999.0,2027-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,jay-robinson,J. Robinson,Jay Robinson,,2007-03-14,176,Right,England
+2729,Monza,317699,Keita Baldé,F,17,860000.0,2027-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,keita-balde,K. Baldé,,,1995-03-08,178,Right,Senegal
+2729,Monza,1153434,Omari Forson,F,11,2700000.0,2028-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,forson-omari,O. Forson,,,2004-07-20,179,Left,England
+2729,Monza,346676,Patrick Ciurria,F,26,1000000.0,2028-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,patrick-ciurria,P. Ciurria,Patrick,Ciurria,1995-02-09,178,Both,Italy
+2729,Monza,795044,Patrick Cutrone,F,10,3800000.0,2029-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,patrick-cutrone,P. Cutrone,Patrick,Cutrone,1998-01-03,183,Right,Italy
+2729,Monza,1405684,Aljaz Strajnar,G,43,220000.0,2029-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,aljaz-strajnar,A. Strajnar,Aljaz Strajnar,,2007-08-16,185,Right,Slovenia
+2729,Monza,861818,Demba Thiam,G,20,1900000.0,2028-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,demba-thiam,D. Thiam,Demba,Thiam,1998-03-09,202,Right,Senegal
+2729,Monza,1014583,Noel Törnqvist,G,1,1900000.0,2027-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,noel-tornqvist,N. Törnqvist,,,2002-02-01,195,Left,Sweden
+2729,Monza,1525367,Ebenezer Akinsanmiro,M,14,6700000.0,2027-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,ebenezer-akinsanmiro,E. Akinsanmiro,,,2004-11-25,184,Right,Nigeria
+2729,Monza,826326,Idrissa Touré,M,27,3900000.0,2028-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,idrissa-toure,I. Touré,Idrissa,Toure,1998-04-29,187,Right,Germany
+2729,Monza,1547260,Kevin Martins,M,70,390000.0,2028-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,kevin-martins,K. Martins,,,2005-01-31,180,Right,Italy
+2729,Monza,1424560,Leonardo Colombo,M,21,4200000.0,2029-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,colombo-leonardo,L. Colombo,Leonardo Colombo,,2005-06-04,175,Right,Italy
+2729,Monza,1596636,Manga Foe Ondoa,M,8,1400000.0,2030-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,foe-ondoa-manga,M. Foe Ondoa,Manga Foe Ondoa,,2005-12-12,183,Right,France
+2729,Monza,1992105,Mathis Mout,M,80,1900000.0,,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,mathis-mout,M. Mout,Mathis,Mout,2007-08-06,181,Left,Italy
+2729,Monza,350210,Matteo Pessina,M,32,4800000.0,2027-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,matteo-pessina,M. Pessina,Matteo,Pessina,1997-04-21,183,Left,Italy
+2729,Monza,869795,Michael Folorunsho,M,90,4600000.0,2027-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,michael-folorunsho,M. Folorunsho,,,1998-02-07,190,Right,Italy
+2729,Monza,856729,Samuele Birindelli,M,19,2400000.0,2028-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,samuele-birindelli,S. Birindelli,Samuele,Birindelli,1999-07-19,175,Right,Italy
+2729,Monza,1912462,Solomon Loubao,M,22,,2027-06-30,2026-11-28T17:31:09+00:00,monza,Monza,MON,Italy,solomon-loubao,S. Loubao,Solomon,Loubao,2005-12-03,181,Right,France
+2690,Parma,984527,Abdoulaye Ndiaye,D,3,5800000.0,2029-06-30,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,abdoulaye-ndiaye,A. Ndiaye,Abdoulaye,Ndiaye,2002-04-10,195,Left,Senegal
+2690,Parma,604232,Diego Carlos,D,34,3200000.0,2027-06-30,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,diego-carlos,D. Carlos,Diego,Carlos,1993-03-15,185,Right,Brazil
+2690,Parma,1584940,Dominik Drobnič,D,72,2000000.0,2030-06-30,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,dominik-drobnic,D. Drobnic ,Dominik Drobnic ,,2007-04-05,194,Left,Slovenia
+2690,Parma,928103,Enrico Delprato,D,15,6600000.0,2029-06-30,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,enrico-del-prato,E. Delprato,,,1999-11-10,183,Right,Italy
+2690,Parma,958517,Lautaro Valenti,D,5,2200000.0,2027-06-30,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,lautaro-valenti,L. Valenti,,,1999-01-14,188,Left,Argentina
+2690,Parma,1516324,Mariano Troilo,D,37,9100000.0,2030-06-30,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,mariano-troilo,M. Troilo,Mariano Troilo,,2003-06-22,194,Both,Argentina
+2690,Parma,1963449,Sascha Britschgi,D,27,9300000.0,2030-06-30,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,sascha-britschgi,S. Britschgi,,,2006-08-27,182,Right,Switzerland
+2690,Parma,1118606,David Romero,F,9,6800000.0,2031-06-30,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,romero-jose-david,D. Romero,,,2003-03-25,179,Right,Argentina
+2690,Parma,982615,El Bilal Touré,F,19,11700000.0,2027-06-30,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,el-bilal-toure,E. Touré,El Bilal,Toure,2001-10-03,185,Both,Mali
+2690,Parma,1092081,Matija Frigan,F,20,7600000.0,2030-06-30,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,matija-frigan,M. Frigan,Matija,Frigan,2003-02-11,184,Left,Croatia
+2690,Parma,1486729,Nesta Elphege,F,23,3700000.0,2030-06-30,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,elphege-nesta,N. Elphege,Nesta Elphege,,2001-01-09,196,Left,France
+2690,Parma,1542807,Ousmane Diallo,F,7,1600000.0,2031-06-30,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,ousmane-diallo,O. Diallo,Ousmane Diallo,,2007-06-12,181,Right,Spain
+2690,Parma,856065,Pontus Almqvist,F,11,1700000.0,2027-06-30,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,pontus-almqvist,P. Almqvist,Pontus,Almqvist,1999-07-10,183,Left,Sweden
+2690,Parma,1912962,Simone Lontani,F,76,5700000.0,2030-06-30,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,simone-lontani,S. Lontani,,,2008-01-18,181,Right,Italy
+2690,Parma,990411,Edoardo Corvi,G,40,3100000.0,2029-06-30,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,edoardo-corvi,E. Corvi,,,2001-03-23,183,Right,Italy
+2690,Parma,1100418,Giovanni Daffara,G,30,3600000.0,2031-06-30,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,daffara-giovanni,G. Daffara,,,2004-12-05,194,Right,Italy
+2690,Parma,865538,Simone Ghidotti,G,22,390000.0,,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,simone-ghidotti,S. Ghidotti,Simone,Ghidotti,2000-03-19,193,Right,Italy
+2690,Parma,1542692,Abdou-Salam Konate,M,47,1500000.0,2029-06-30,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,abdou-salam-konate,A. Konaté,Abdou-Salam Konaté,,2006-11-25,189,Right,Senegal
+2690,Parma,934384,Adrián Bernabé,M,10,14100000.0,2027-06-30,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,adrian-bernabe,A. Bernabé,Adrian,Bernabe,2001-05-26,170,Left,Spain
+2690,Parma,1459459,Benjamin Cremaschi,M,8,4300000.0,2031-06-30,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,cremaschi-benjamin,B. Cremaschi,Benjamin Cremaschi,,2005-03-02,180,Right,USA
+2690,Parma,1201388,Christian Ordoñez,M,32,7100000.0,2030-06-30,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,christian-ordonez,C. Ordoñez,Christian Ordoñez,,2004-06-24,177,Right,Argentina
+2690,Parma,891346,Emanuele Valeri,M,14,2900000.0,2028-06-30,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,emanuele-valeri,E. Valeri,,,1998-12-07,180,Left,Italy
+2690,Parma,1086199,Franco Carboni,M,29,1600000.0,2030-06-30,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,franco-carboni,F. Carboni,Franco,Carboni,2003-04-04,190,Left,Argentina
+2690,Parma,1067204,Giovanni Fabbian,M,80,9300000.0,2027-06-30,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,giovanni-fabbian,G. Fabbian,,,2003-01-14,186,Right,Italy
+2690,Parma,876259,Hans Nicolussi Caviglia,M,41,6200000.0,2030-06-30,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,hans-nicolussi-caviglia,H. Caviglia,Hans Nicolussi,Caviglia,2000-06-18,184,Right,Italy
+2690,Parma,1110136,Mandela Keita,M,16,18100000.0,2029-06-30,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,mandela-keita,M. Keita,Mandela Keita,,2002-05-10,180,Right,Belgium
+2690,Parma,794412,Vincent Sierro,M,4,2300000.0,2027-06-30,2026-11-28T17:31:12+00:00,parma,Parma,PAR,Italy,vincent-sierro,V. Sierro,Vincent,Sierro,1995-10-08,184,Right,Switzerland
+2714,SSC Napoli,870263,Alessandro Buongiorno,D,4,27000000.0,2029-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,alessandro-buongiorno,A. Buongiorno,Alessandro,Buongiorno,1999-06-06,191,Left,Italy
+2714,SSC Napoli,332155,Amir Rrahmani,D,13,10600000.0,2027-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,amir-rrahmani,A. Rrahmani,Amir,Rrahmani,1994-02-24,190,Both,Kosovo
+2714,SSC Napoli,904827,Benoît Badiashile,D,5,14500000.0,2027-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,benoit-badiashile,B. Badiashile,Benoit,Badiashile,2001-03-26,194,Left,France
+2714,SSC Napoli,2558778,Claudio Lieto,D,40,,,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,claudio-lieto,C. Lieto,Claudio ,Lieto,2008-01-20,186,Right,Italy
+2714,SSC Napoli,153257,Giovanni Di Lorenzo,D,22,6800000.0,2030-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,giovanni-di-lorenzo,G. Di Lorenzo,Giovanni,Di Lorenzo,1993-08-04,182,Right,Italy
+2714,SSC Napoli,1165371,Luca Marianucci,D,35,7500000.0,2032-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,marianucci-luca,L. Marianucci,,,2004-07-23,186,Right,Italy
+2714,SSC Napoli,805078,Mathías Olivera,D,17,14500000.0,2030-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,mathias-olivera,M. Olivera,Mathias,Olivera,1997-10-31,184,Left,Uruguay
+2714,SSC Napoli,984623,Rafa Marín,D,16,15500000.0,2029-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,rafa-marin,R. Marín,,,2002-05-19,190,Right,Spain
+2714,SSC Napoli,898815,Sam Beukema,D,31,19400000.0,2030-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,sam-beukema,S. Beukema,Sam,Beukema,1998-11-17,188,Right,Netherlands
+2714,SSC Napoli,1122835,Alisson Santos,F,27,29000000.0,2030-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,alisson-santos,A. Santos,Alisson Santos,,2002-09-27,177,Right,Brazil
+2714,SSC Napoli,1069560,Antonio Vergara,F,26,18200000.0,2031-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,antonio-vergara,A. Vergara,,,2003-01-16,182,Left,Italy
+2714,SSC Napoli,850993,David Neres,F,7,17500000.0,2028-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,david-neres,D. Neres,,,1997-03-03,175,Left,Brazil
+2714,SSC Napoli,1170773,Giovane,F,23,12600000.0,2031-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,giovane,Giovane,,,2003-11-24,184,Left,Brazil
+2714,SSC Napoli,962364,Lorenzo Lucca,F,20,22000000.0,2030-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,lorenzo-lucca,L. Lucca,,,2000-09-10,201,Right,Italy
+2714,SSC Napoli,2485657,Milton Pereyra,F,9,,2028-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,milton-pereyra,M. Pereyra,,,2008-05-13,176,Right,Argentina
+2714,SSC Napoli,875136,Noa Lang,F,70,22000000.0,2030-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,noa-lang,N. Lang,Noa,Lang,1999-06-17,173,Right,Netherlands
+2714,SSC Napoli,1086417,Rasmus Højlund,F,19,66000000.0,2031-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,rasmus-hojlund,R. Højlund,Rasmus,Hojlund,2003-02-04,191,Left,Denmark
+2714,SSC Napoli,592794,Alex Meret,G,1,7200000.0,2027-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,alex-meret,A. Meret,Alex,Meret,1997-03-22,190,Left,Italy
+2714,SSC Napoli,2220248,Claudio Pugliese,G,12,110000.0,,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,claudio-pugliese,C. Pugliese,Claudio Pugliese,,2008-04-15,185,Left,Italy
+2714,SSC Napoli,2272725,David Spinelli,G,41,,,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,david-spinelli,D. Spinelli,,,2008-04-27,188,Right,Italy
+2714,SSC Napoli,352728,Nikita Contini,G,14,390000.0,2031-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,nikita-contini,N. Contini,Nikita,Contini,1996-05-21,190,Right,Italy
+2714,SSC Napoli,356160,Vanja Milinković-Savić,G,32,13900000.0,2029-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,vanja-milinkovic-savic,V. Milinković-Savić,,,1997-02-20,202,Right,Serbia
+2714,SSC Napoli,2342738,Andrea Chiummariello,M,38,,,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,andrea-chiummariello,A. Chiummariello,,,2008-01-04,184,Right,Italy
+2714,SSC Napoli,907668,Billy Gilmour,M,6,18800000.0,2029-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,billy-gilmour,B. Gilmour,Billy,Gilmour,2001-06-11,169,Right,Scotland
+2714,SSC Napoli,1100544,Costantino Favasuli,M,2,8300000.0,2027-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,costantino-favasuli,C. Favasuli,,,2004-04-26,178,Right,Italy
+2714,SSC Napoli,787941,Frank Anguissa,M,99,14600000.0,2027-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,frank-anguissa,F. Anguissa,Frank,Anguissa,1995-11-16,184,Right,Cameroon
+2714,SSC Napoli,70996,Kevin De Bruyne,M,11,8300000.0,2027-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,kevin-de-bruyne,K. De Bruyne,,,1991-06-28,181,Right,Belgium
+2714,SSC Napoli,148899,Leonardo Spinazzola,M,37,3400000.0,2028-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,leonardo-spinazzola,L. Spinazzola,Leonardo,Spinazzola,1993-03-25,185,Right,Italy
+2714,SSC Napoli,235672,Matteo Politano,M,21,5300000.0,2028-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,matteo-politano,M. Politano,Matteo,Politano,1993-08-03,171,Left,Italy
+2714,SSC Napoli,879346,Scott McTominay,M,8,38000000.0,2028-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,scott-mctominay,S. McTominay,Scott,McTominay,1996-12-08,193,Right,Scotland
+2714,SSC Napoli,150383,Stanislav Lobotka,M,68,10300000.0,2027-06-30,2026-11-28T17:31:18+00:00,napoli,Napoli,NAP,Italy,stanislav-lobotka,S. Lobotka,Stanislav,Lobotka,1994-11-25,170,Both,Slovakia
+2793,Sassuolo,991677,Cas Odenthal,D,26,1200000.0,2027-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,cas-odenthal,C. Odenthal,Cas,Odenthal,2000-09-26,190,Right,Netherlands
+2793,Sassuolo,257091,Duje Ćaleta-Car,D,15,2900000.0,2028-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,duje-caleta-car,D. Ćaleta-Car,,,1996-09-17,192,Right,Croatia
+2793,Sassuolo,1069028,Edoardo Pieragnolo,D,70,1900000.0,2029-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,edoardo-pieragnolo,E. Pieragnolo,,,2003-01-03,184,Left,Italy
+2793,Sassuolo,892430,Fali Candé,D,5,2800000.0,2029-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,fali-cande,F. Candé,Fali,Cande,1998-01-24,184,Left,Guinea-Bissau
+2793,Sassuolo,1088899,Fedde Leysen,D,16,7500000.0,2027-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,fedde-leysen,F. Leysen,Fedde Leysen,,2003-07-09,191,Left,Belgium
+2793,Sassuolo,989186,Ignace Van der Brempt,D,20,4600000.0,2027-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,ignace-van-der-brempt,I. Van der Brempt,,,2002-04-01,187,Right,Belgium
+2793,Sassuolo,933641,Jay Idzes,D,21,14600000.0,2029-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,jay-idzes,J. Idzes,Jay,Idzes,2000-06-02,190,Right,Indonesia
+2793,Sassuolo,989276,Josh Doig,D,3,4400000.0,2028-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,josh-doig,J. Doig,,,2002-05-18,189,Left,Scotland
+2793,Sassuolo,886243,Sebastian Walukiewicz,D,6,4700000.0,,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,sebastian-walukiewicz,S. Walukiewicz,Sebastian,Walukiewicz,2000-04-05,188,Right,Poland
+2793,Sassuolo,1461516,Simone Cinquegrano,D,46,2300000.0,2032-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,simone-cinquegrano,S. Cinquegrano,,,2004-06-25,192,Right,Italy
+2793,Sassuolo,1000252,Yeferson Paz,D,17,425000.0,2027-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,yeferson-paz,Y. Paz,,,2002-06-13,176,Right,Colombia
+2793,Sassuolo,932643,Armand Laurienté,F,45,19900000.0,2029-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,armand-lauriente,A. Laurienté,Armand,Lauriente,1998-12-04,177,Right,France
+2793,Sassuolo,1155625,Cristian Volpato,F,7,9700000.0,2031-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,cristian-volpato,C. Volpato,Cristian,Volpato,2003-11-15,187,Left,Australia
+2793,Sassuolo,253367,Domenico Berardi,F,10,7600000.0,2029-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,domenico-berardi,D. Berardi,Domenico,Berardi,1994-08-01,185,Left,Italy
+2793,Sassuolo,983601,Kieron Bowie,F,9,8500000.0,2027-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,kieron-bowie,K. Bowie,,,2002-09-21,190,Left,Scotland
+2793,Sassuolo,1034241,Laurs Skjellerup,F,19,1200000.0,2029-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,laurs-skjellerup,L. Skjellerup,Laurs,Skjellerup,2002-08-12,192,Right,Denmark
+2793,Sassuolo,829581,Nicholas Pierini,F,77,1700000.0,2027-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,nicholas-pierini,N. Pierini,Nicholas,Pierini,1998-08-06,176,Right,Italy
+2793,Sassuolo,965008,Sebastiano Esposito,F,94,13700000.0,2027-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,sebastiano-esposito,S. Esposito,Sebastiano,Esposito,2002-07-02,186,Right,Italy
+2793,Sassuolo,918862,Alessandro Russo,G,,315000.0,2027-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,alessandro-russo,A. Russo,Alessandro,Russo,2001-03-31,196,Right,Italy
+2793,Sassuolo,888971,Arijanet Murić,G,49,6900000.0,,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,arijanet-muric,A. Murić,Arijanet,Muric,1998-11-07,198,Right,Kosovo
+2793,Sassuolo,832375,Giacomo Satalino,G,12,435000.0,2027-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,giacomo-satalino,G. Satalino,,,1999-05-20,188,Right,Italy
+2793,Sassuolo,893752,Stefano Turati,G,80,3100000.0,2031-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,stefano-turati,S. Turati,,,2001-09-05,188,Right,Italy
+2793,Sassuolo,928879,Andrea Ghion,M,8,830000.0,2029-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,andrea-ghion,A. Ghion,,,2000-02-23,180,Right,Italy
+2793,Sassuolo,1162611,Benjamín Domínguez,M,25,9400000.0,2027-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,benjamin-dominguez,B. Domínguez,Benjamín Domínguez,,2003-09-19,172,Right,Argentina
+2793,Sassuolo,882592,Daniel Boloca,M,11,3700000.0,2028-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,daniel-boloca,D. Boloca,Daniel,Boloca,1998-12-22,185,Right,Italy
+2793,Sassuolo,1823916,Darryl Bakola,M,50,15700000.0,2030-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,darryl-bakola,D. Bakola,Darryl Bakola,,2007-11-30,178,Right,France
+2793,Sassuolo,105905,Ibrahim Sulemana,M,55,5800000.0,2027-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,sulemana,I. Sulemana,Ibrahim,Sulemana,2003-05-22,180,Right,Ghana
+2793,Sassuolo,1134351,Ismael Koné,M,90,26000000.0,2030-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,ismael-kone,I. Koné,Ismael Koné,,2002-06-06,188,Right,Canada
+2793,Sassuolo,924973,Kristian Thorstvedt,M,42,10300000.0,2027-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,kristian-thorstvedt,K. Thorstvedt,Kristian,Thorstvedt,1999-03-13,187,Left,Norway
+2793,Sassuolo,1154898,Luca Lipani,M,35,7700000.0,2031-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,luca-lipani,L. Lipani,Luca Lipani,,2005-05-18,185,Right,Italy
+2793,Sassuolo,44241,Nemanja Matić,M,18,1500000.0,2027-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,nemanja-matic,N. Matić,,,1988-08-01,194,Left,Serbia
+2793,Sassuolo,1142692,Rafael Obrador,M,33,5200000.0,2027-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,rafael-obrador,R. Obrador,,,2004-02-24,181,Left,Spain
+2793,Sassuolo,1149288,Vasilije Adžić,M,17,16399999.0,2027-06-30,2026-11-28T17:31:15+00:00,sassuolo,Sassuolo,SAS,Italy,vasilije-adzic,V. Adžić,Vasilije,Adžić,2006-05-12,187,Right,Montenegro
+2696,Torino,840414,Ardian Ismajli,D,44,4700000.0,2027-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,ardian-ismajli,A. Ismajli,Ardian,Ismajli,1996-09-30,188,Right,Albania
+2696,Torino,122848,Cristiano Biraghi,D,3,860000.0,2027-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,cristiano-biraghi,C. Biraghi,Cristiano,Biraghi,1992-09-01,184,Left,Italy
+2696,Torino,814023,Eray Cömert,D,5,2700000.0,2028-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,eray-comert,E. Cömert,Eray,Comert,1998-02-04,183,Right,Switzerland
+2696,Torino,2220262,Manuel Carrascosa,D,63,,2027-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,manuel-carrascosa,M. Carrascosa,Manuel Carrascosa,,2008-08-24,193,Left,Spain
+2696,Torino,1020141,Nathan Patterson,D,2,5400000.0,2029-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,nathan-patterson,N. Patterson,Nathan,Patterson,2001-10-16,189,Right,Scotland
+2696,Torino,1526934,Niccolò Fortini,D,29,10900000.0,2027-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,niccolo-fortini,N. Fortini,Niccolò Fortini,,2006-02-13,185,Right,Italy
+2696,Torino,1210848,Pietro Comuzzo,D,15,18500000.0,2027-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,comuzzo-pietro,P. Comuzzo,Pietro Comuzzo,,2005-02-20,185,Right,Italy
+2696,Torino,67769,Ricardo Rodríguez,D,13,1500000.0,2027-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,ricardo-rodriguez,R. Rodríguez,,,1992-08-25,182,Left,Switzerland
+2696,Torino,1089453,Saúl Coco,D,23,7700000.0,2029-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,saul-coco,S. Coco,Saul,Coco,1999-02-09,188,Right,Equatorial Guinea
+2696,Torino,773409,Che Adams,F,19,4800000.0,2027-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,che-adams,C. Adams,Che,Adams,1996-07-13,175,Right,Scotland
+2696,Torino,38162,Duván Zapata,F,91,2600000.0,2028-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,duvan-zapata,D. Zapata,,,1991-04-01,189,Right,Colombia
+2696,Torino,341143,Giovanni Simeone,F,18,7200000.0,2028-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,giovanni-simeone,G. Simeone,Giovanni,Simeone,1995-07-05,179,Right,Argentina
+2696,Torino,839226,Pietro Pellegri,F,9,520000.0,2027-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,pietro-pellegri,P. Pellegri,Pietro,Pellegri,2001-03-17,188,Right,Italy
+2696,Torino,826026,Sandro Kulenović,F,17,3400000.0,2029-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,sandro-kulenovic,S. Kulenović,Sandro,Kulenovic,1999-12-04,191,Right,Croatia
+2696,Torino,856737,Zakaria Aboukhlal,F,7,5500000.0,2029-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,zakaria-aboukhlal,Z. Aboukhlal,Zakaria,Aboukhlal,2000-02-18,179,Both,Morocco
+2696,Torino,1471046,Diego Mascardi,G,26,1400000.0,2031-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,mascardi-diego,D. Mascardi,Diego Mascardi,,2006-09-26,198,Right,Italy
+2696,Torino,1084846,Franco Israel,G,81,2400000.0,2028-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,franco-israel,F. Israel,Franco,Israel,2000-04-22,189,Right,Uruguay
+2696,Torino,1519010,Lapo Siviero,G,76,460000.0,2029-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,siviero-lapo,L. Siviero,Lapo Siviero,,2006-11-23,195,Right,Italy
+2696,Torino,871290,Lucas Perri,G,20,9200000.0,2027-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,lucas-perri,L. Perri,,,1997-12-10,196,Right,Brazil
+2696,Torino,1868036,Alessio Cacciamani,M,77,12900000.0,2031-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,alessio-cacciamani,A. Cacciamani,Alessio Cacciamani,,2007-06-29,170,Right,Italy
+2696,Torino,1985762,Andrea Luongo,M,79,1000000.0,2029-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,andrea-luongo,A. Luongo,Andrea Luongo,,2008-02-16,178,Right,Italy
+2696,Torino,1016788,Cesare Casadei,M,22,15600000.0,2029-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,cesare-casadei,C. Casadei,,,2003-01-10,192,Right,Italy
+2696,Torino,861979,Daniel Bragança,M,21,6400000.0,2027-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,daniel-braganca,D. Bragança,Daniel,Bragança,1999-05-27,178,Left,Portugal
+2696,Torino,1142612,Emirhan İlkhan,M,6,6300000.0,2027-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,emirhan-ilkhan,E. İlkhan,,,2004-06-01,175,Right,Türkiye
+2696,Torino,965009,Gaetano Oristanio,M,11,4500000.0,2027-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,gaetano-oristanio,G. Oristanio,Gaetano,Oristanio,2002-09-28,174,Left,Italy
+2696,Torino,1030829,Gvidas Gineitis,M,66,7300000.0,2029-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,gineitis-gvidas,G. Gineitis,,,2004-04-15,191,Left,Lithuania
+2696,Torino,1001945,Kian Fitz-Jim,M,28,3200000.0,2029-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,kian-fitz-jim,K. Fitz-Jim,,,2003-07-05,173,Right,Netherlands
+2696,Torino,357596,Nikola Vlašić,M,10,10300000.0,2027-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,nikola-vlasic,N. Vlašić,,,1997-10-04,178,Right,Croatia
+2696,Torino,1103488,Rafik Belghali,M,45,8199999.0,2027-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,belghali-rafik,R. Belghali,,,2002-06-07,177,Right,Algeria
+2696,Torino,548178,Rolando Mandragora,M,8,7100000.0,2030-06-30,2026-11-28T17:31:21+00:00,torino,Torino,TOR,Italy,rolando-mandragora,R. Mandragora,Rolando,Mandragora,1997-06-29,183,Left,Italy
+2695,Udinese,58351,Christian Kabasele,D,27,805000.0,2027-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,christian-kabasele,C. Kabasele,,,1991-02-24,186,Right,Belgium
+2695,Udinese,66492,David Alaba,D,5,2700000.0,2027-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,david-alaba,D. Alaba,,,1992-06-24,180,Left,Austria
+2695,Udinese,848279,Enzo Ebosse,D,77,2700000.0,2027-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,enzo-ebosse,E. Ebosse,Enzo,Ebosse,1999-03-11,185,Left,Cameroon
+2695,Udinese,1127232,James Abankwah,D,14,7300000.0,2029-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,james-abankwah,J. Abankwah,,,2004-01-16,188,Right,Ireland
+2695,Udinese,1495719,Matteo Palma,D,16,8400000.0,2031-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,matteo-palma,M. Palma,Matteo,Palma,2008-03-13,194,Right,Italy
+2695,Udinese,798147,Mërgim Vojvoda,D,23,2700000.0,2028-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,mergim-vojvoda,M. Vojvoda,Mergim,Vojvoda,1995-02-01,187,Right,Kosovo
+2695,Udinese,1136399,Nicolò Bertola,D,13,7500000.0,2030-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,nicolo-bertola,N. Bertola,Nicolo,Bertola,2003-03-23,185,Right,Italy
+2695,Udinese,892979,Oumar Solet,D,28,18800000.0,2027-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,oumar-solet,O. Solet,Oumar,Solet,2000-02-07,192,Right,Côte d'Ivoire
+2695,Udinese,1910431,Giulio Vinciati,F,45,90000.0,2029-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,giulio-vinciati,G. Vinciati,Giulio Vinciati,,2007-08-29,180,Right,Italy
+2695,Udinese,1536811,Idrissa Gueye,F,7,8800000.0,2030-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,idrissa-gueye,I. Gueye,Idrissa Gueye,,2006-09-16,188,Right,Senegal
+2695,Udinese,830858,Keinan Davis,F,9,10300000.0,2031-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,keinan-davis,K. Davis,Keinan,Davis,1998-02-13,189,Left,England
+2695,Udinese,864898,Nicolò Zaniolo,F,10,14200000.0,2029-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,nicolo-zaniolo,N. Zaniolo,Nicolo,Zaniolo,1999-07-02,189,Left,Italy
+2695,Udinese,796455,Vakoun Issouf Bayo,F,15,2600000.0,2028-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,vakoun-issouf-bayo,V. Bayo,Vakoun Issouf,Bayo,1997-01-10,184,Right,Côte d'Ivoire
+2695,Udinese,886909,Bartosz Mrozek,G,41,1900000.0,2030-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,bartosz-mrozek,B. Mrozek,Bartosz,Mrozek,2000-02-23,191,Right,Poland
+2695,Udinese,2899,Daniele Padelli,G,93,165000.0,2027-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,daniele-padelli,D. Padelli,,,1985-10-25,191,Right,Italy
+2695,Udinese,891656,Maduka Okoye,G,40,10800000.0,2028-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,maduka-okoye,M. Okoye,Maduka,Okoye,1999-08-28,197,Right,Nigeria
+2695,Udinese,922928,Alessandro Zanoli,M,59,4900000.0,2029-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,alessandro-zanoli,A. Zanoli,Alessandro,Zanoli,2000-10-03,186,Right,Italy
+2695,Udinese,858191,Giorgi Chakvetadze,M,30,3300000.0,2030-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,giorgi-chakvetadze,G. Chakvetadze,Giorgi,Chakvetadze,1999-08-29,180,Right,Georgia
+2695,Udinese,351434,Hassane Kamara,M,11,3200000.0,2028-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,hassane-kamara,H. Kamara,Hassane,Kamara,1994-03-05,168,Left,Côte d'Ivoire
+2695,Udinese,825271,Jakub Piotrowski,M,24,4400000.0,2029-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,jakub-piotrowski,J. Piotrowski,Jakub,Piotrowski,1997-10-04,188,Right,Poland
+2695,Udinese,227894,Jesper Karlström,M,8,4099999.0,2028-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,jesper-karlstrom,J. Karlström,,,1995-06-21,179,Right,Sweden
+2695,Udinese,1476922,Juan Arizala,M,20,3800000.0,2030-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,juan-arizala,J. Arizala,Juan,Arizala,2005-10-10,183,Left,Colombia
+2695,Udinese,904887,Jürgen Ekkelenkamp,M,32,13400000.0,2029-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,jurgen-ekkelenkamp,J. Ekkelenkamp,Jurgen,Ekkelenkamp,2000-04-05,188,Right,Netherlands
+2695,Udinese,1427148,Lazar Jovanović,M,91,6500000.0,2031-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,lazar-jovanovic,L. Jovanović,Lazar Jovanovic,,2006-11-30,182,Right,Serbia
+2695,Udinese,1154894,Lennon Miller,M,38,9300000.0,2030-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,lennon-miller,L. Miller,Lennon Miller,,2006-08-25,182,Right,Scotland
+2695,Udinese,1009661,Oier Zarraga,M,6,1400000.0,2027-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,oier-zarraga,O. Zarraga,,,1999-01-04,175,Right,Spain
+2695,Udinese,575852,Sandi Lovrić,M,4,3400000.0,2027-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,sandi-lovric,S. Lovrić,Sandi,Lovric,1998-03-28,180,Right,Slovenia
+2695,Udinese,1391375,Unai Gómez,M,46,5200000.0,2031-06-30,2026-11-28T17:31:24+00:00,udinese,Udinese,UDI,Italy,unai-gomez,U. Gómez,,,2003-05-25,183,Left,Spain
+2688,Venezia,2144390,Ale Gomes,D,95,1500000.0,2031-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,ale-gomes,A. Gomes,Ale,Gomes,2008-02-14,187,Left,Spain
+2688,Venezia,976025,Armel Bella-Kotchap,D,17,6700000.0,2030-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,armel-bella-kotchap,A. Bella-Kotchap,Armel,Bella-Kotchap,2001-12-11,190,Right,Germany
+2688,Venezia,880742,Bartol Franjić,D,4,1100000.0,,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,bartol-franjic,B. Franjić,Bartol,Franjic,2000-01-14,188,Left,Croatia
+2688,Venezia,1388438,Joel Schingtienne,D,3,5400000.0,2031-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,schingtienne-joel,J. Schingtienne,Joel Schingtienne,,2002-08-14,188,Right,Belgium
+2688,Venezia,108484,Juan Jesus,D,15,970000.0,2027-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,juan-jesus,J. Jesus,Juan,Jesus,1991-06-10,185,Left,Brazil
+2688,Venezia,822485,Marin Šverko,D,33,1600000.0,2028-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,marin-sverko,M. Šverko,Marin,Sverko,1998-02-04,186,Left,Croatia
+2688,Venezia,1496360,Matias Moreno,D,2,5800000.0,2027-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,matias-moreno,M. Moreno,Matias Moreno,,2003-09-24,195,Right,Argentina
+2688,Venezia,1143667,Redouane Halhal,D,25,4800000.0,2030-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,redouane-halhal,R. Halhal,Redouane Halal,,2003-03-05,187,Right,Morocco
+2688,Venezia,1882599,Rufai Mohammed,D,16,320000.0,2027-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,rufai-mohammed,R. Mohammed,,,2006-03-15,185,Right,Ghana
+2688,Venezia,851282,Thierry Correia,D,14,2600000.0,2027-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,thierry-correia,T. Correia,Thierry,Correia,1999-03-09,176,Right,Portugal
+2688,Venezia,946381,Akor Adams,F,45,14600000.0,2030-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,akor-adams,A. Adams,Akor,Adams,2000-01-29,190,Right,Nigeria
+2688,Venezia,1124624,Albion Rrahmani,F,7,7200000.0,2029-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,albion-rrahmani,A. Rrahmani,,,2000-08-31,187,Both,Kosovo
+2688,Venezia,928921,Andrea Adorante,F,9,4099999.0,2028-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,andrea-adorante,A. Adorante,,,2000-02-05,182,Right,Italy
+2688,Venezia,879802,John Yeboah,F,10,5800000.0,2030-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,john-yeboah,J. Yeboah,John,Yeboah,2000-06-23,170,Left,Ecuador
+2688,Venezia,886171,Lion Lauberbach,F,29,2300000.0,2029-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,lion-lauberbach,L. Lauberbach,Lion,Lauberbach,1998-02-15,197,Both,Germany
+2688,Venezia,899301,Alessio Pozzi,G,28,430000.0,2030-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,alessio-pozzi,A. Pozzi,Alessio,Pozzi,2000-12-14,184,Right,Italy
+2688,Venezia,986355,Filip Stanković,G,1,7800000.0,2030-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,filip-stankovic,F. Stanković,,,2002-02-25,188,Right,Serbia
+2688,Venezia,977078,Filippo Neri,G,,73000.0,2027-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,filippo-neri,F. Neri,Filippo,Neri,2002-12-04,188,Right,Italy
+2688,Venezia,253391,Lorenzo Montipò,G,96,1200000.0,2028-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,lorenzo-montipo,L. Montipò,,,1996-01-01,191,Right,Italy
+2688,Venezia,125807,Matteo Grandi,G,23,55000.0,2028-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,matteo-grandi,M. Grandi,Matteo,Grandi,1992-10-12,190,Right,Italy
+2688,Venezia,232224,Alfred Duncan,M,32,775000.0,2027-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,alfred-duncan,A. Duncan,Alfred,Duncan,1993-03-10,178,Left,Ghana
+2688,Venezia,1394202,Antoine Hainaut,M,18,4300000.0,2028-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,antoine-hainaut,A. Hainaut,Antoine Hainaut,,2002-02-18,188,Right,France
+2688,Venezia,896180,Gianluca Busio,M,6,7300000.0,2028-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,gianluca-busio,G. Busio,Gianluca,Busio,2002-05-28,170,Right,USA
+2688,Venezia,857178,Kike Pérez,M,71,2300000.0,2027-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,kike-perez,K. Pérez,Kike,Perez,1997-02-14,184,Left,Spain
+2688,Venezia,1513549,Kornel Lisman,M,56,1700000.0,2030-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,kornel-lisman,K. Lisman,Kornel Lisman,,2006-02-20,186,Right,Poland
+2688,Venezia,1435035,Lamine Fanne,M,8,1600000.0,2030-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,lamine-dabo,L. Fanne,,,2004-01-30,185,Right,Spain
+2688,Venezia,2066755,Lorenzo Berardi,M,36,860000.0,2031-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,lorenzo-berardi,L. Berardi,,,2006-04-05,181,Left,Italy
+2688,Venezia,1137526,Matteo Dagasso,M,30,3700000.0,2030-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,dagasso-matteo,M. Dagasso,,,2004-04-01,185,Left,Italy
+2688,Venezia,377512,Pasquale Mazzocchi,M,70,1400000.0,2027-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,pasquale-mazzocchi,P. Mazzocchi,Pasquale,Mazzocchi,1995-07-27,183,Right,Italy
+2688,Venezia,1198069,Richie Sagrado,M,20,1400000.0,2028-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,richie-sagrado,R. Sagrado,Richie Sagrado,,2004-01-30,182,Right,Belgium
+2688,Venezia,250501,Ridgeciano Haps,M,5,650000.0,2028-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,ridgeciano-haps,R. Haps,Ridgeciano,Haps,1993-06-12,175,Left,Suriname
+2688,Venezia,909991,Simon Sohm,M,19,7800000.0,2027-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,simon-sohm,S. Sohm,Simon,Sohm,2001-04-11,188,Right,Switzerland
+2688,Venezia,965005,Simone Panada,M,55,775000.0,2030-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,simone-panada,S. Panada,,,2002-06-02,175,Right,Italy
+2688,Venezia,798002,Toma Bašić,M,26,3100000.0,2029-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,toma-basic,T. Bašić,Toma,Basic,1996-11-25,189,Left,Croatia
+2688,Venezia,1590761,Toni Fernández,M,77,5200000.0,2027-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,toni-fernandez,T. Fernández,,,2008-07-15,175,Left,Spain
+2688,Venezia,886628,Þórir Jóhann Helgason,M,21,1700000.0,2029-06-30,2026-11-28T17:31:27+00:00,venezia,Venezia,VEN,Italy,thorir-johann-helgason,Þ. Helgason,Thorir Johann,Helgason,2000-09-28,187,Right,Iceland

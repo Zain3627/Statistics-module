@@ -1,0 +1,749 @@
+team_source_id,team_name,player_source_id,player_name,player_position,jersey_number,market_value,contract_until,captured_at,team_slug,team_short_name,team_name_code,team_country,player_slug,player_short_name,player_first_name,player_last_name,player_date_of_birth,player_height_cm,player_preferred_foot,player_country
+276648,Abu Qir Fertilizers SC,1162137,Ahmed Awad,D,20,140000.0,2027-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,ahmed-awad,A. Awad,,,1995-06-07,181,Right,Egypt
+276648,Abu Qir Fertilizers SC,1155319,Ahmed Dahesh,D,27,160000.0,2027-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,ahmed-dahesh,A. Dahesh,Ahmed Dahesh,,1998-04-10,186,Left,Egypt
+276648,Abu Qir Fertilizers SC,2661152,Ahmed Fayez,D,5,,2028-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,ahmed-fayez,A. Fayez,Ahmed Fayez,,1997-02-02,,,Egypt
+276648,Abu Qir Fertilizers SC,2690384,Ayman El Gazar,D,24,91000.0,2027-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,ayman-el-gazar,A. E. Gazar,,,2004-01-10,,Right,Egypt
+276648,Abu Qir Fertilizers SC,1154929,Gaber Kamel,D,3,160000.0,2028-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,gaber-kamel,G. Kamel,,,1995-05-18,170,Left,Egypt
+276648,Abu Qir Fertilizers SC,2661154,Islam Ashraf,D,12,105000.0,2028-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,islam-ashraf,I. Ashraf,Islam Ashraf,,1999-06-25,,,Egypt
+276648,Abu Qir Fertilizers SC,1909812,Iyad Salah,D,,,2029-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,iyad-salah,I. Salah,Iyad Salah,,2005-06-24,,Right,Egypt
+276648,Abu Qir Fertilizers SC,2661156,Mohamed Alaa,D,6,145000.0,2028-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,mohamed-alaa,M. Alaa,Mohamed Alaa,,1999-11-29,,Right,Egypt
+276648,Abu Qir Fertilizers SC,918662,Mohamed Dabash,D,4,80000.0,2028-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,mohamed-dabash,M. Dabash,,,1992-04-26,180,Right,Egypt
+276648,Abu Qir Fertilizers SC,2690385,Abdelrahman El Desouki,F,,,2028-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,abdelrahman-el-desouki,A. E. Desouki,,,2000-10-01,,,Egypt
+276648,Abu Qir Fertilizers SC,2021248,Ali Hussein,F,29,91000.0,2027-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,ali-hussein,A. Hussein,,,1993-11-01,,Right,Egypt
+276648,Abu Qir Fertilizers SC,1545289,Favour Akem,F,23,110000.0,,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,favour-akem,F. Akem,Favour Akem,,2004-01-21,170,Right,Nigeria
+276648,Abu Qir Fertilizers SC,918522,Hesham Ramadan,F,,49000.0,2027-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,hesham-ramadan,H. Ramadan,,,1996-01-01,,,Egypt
+276648,Abu Qir Fertilizers SC,2690383,Khaled Rabiaa,F,33,,,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,khaled-rabiaa,K. Rabiaa,Khaled Rabiaa,,2005-01-01,,,Egypt
+276648,Abu Qir Fertilizers SC,918626,Mahmoud Abou-Gouda,F,9,69000.0,2028-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,mahmoud-abou-gouda,M. Abou-Gouda,,,1998-01-01,,Right,Egypt
+276648,Abu Qir Fertilizers SC,2661161,Mohamed Camara,F,38,95000.0,2028-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,mohamed-camara,M. Camara,Mohamed Camara,,2007-02-16,174,Right,Guinea
+276648,Abu Qir Fertilizers SC,2661160,Mohamed Magdy,F,10,,2028-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,mohamed-magdy,M. Magdy,Mohamed Magdy,,1997-05-15,,,Egypt
+276648,Abu Qir Fertilizers SC,1117799,Mostafa Shehata,F,11,69000.0,2027-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,mostafa-abdelrahim,M. Shehata,Mostafa,Shehata,2001-04-01,,Left,Egypt
+276648,Abu Qir Fertilizers SC,1930878,Prince Tweneboah,F,37,135000.0,,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,prince-tweneboah,P. Tweneboah,,,2006-06-09,,Right,Ghana
+276648,Abu Qir Fertilizers SC,841938,Mahmoud Genesh,G,1,97000.0,2027-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,mahmoud-genesh,M. Genesh,,,1987-05-25,188,Right,Egypt
+276648,Abu Qir Fertilizers SC,1497696,Mohamed Saeed Shika,G,25,97000.0,2028-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,mohamed-saeed-shika,M. Saeed,,,1993-02-03,190,Right,Egypt
+276648,Abu Qir Fertilizers SC,2661149,Sayed El Sawy,G,,,2028-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,sayed-el-sawy,S. E. Sawy,Sayed El Sawy,,1991-02-14,,Right,Egypt
+276648,Abu Qir Fertilizers SC,2705497,Abouda Abu Joudeh,M,,,,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,abouda-abu-joudeh,A. A. Joudeh,Abouda Abu Joudeh,,2001-06-26,,,Egypt
+276648,Abu Qir Fertilizers SC,1094702,Ahmed Khaled,M,22,47000.0,2027-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,ahmed-khaled,A. Khaled,,,1998-10-17,177,Right,Egypt
+276648,Abu Qir Fertilizers SC,1500373,Bashar Al Shobaki,M,17,,,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,bashar-al-shobaki,B. A. Shobaki,Bashar Al Shobaki,,2000-04-16,183,Right,Palestine
+276648,Abu Qir Fertilizers SC,918616,Emad Fathy,M,17,73000.0,2027-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,emad-fathy,E. Fathy,,,1993-01-06,186,Right,Egypt
+276648,Abu Qir Fertilizers SC,918617,Emad Hamdi,M,8,105000.0,2027-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,emad-hamdi,E. Hamdi,,,1993-01-14,185,Right,Egypt
+276648,Abu Qir Fertilizers SC,1183564,Glid Otanga,M,13,96000.0,,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,glid-otanga,G. Otanga,Glid Otanga,,2000-08-14,180,,Congo Republic
+276648,Abu Qir Fertilizers SC,2661163,Mohamed Ocha,M,7,92000.0,2028-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,mohamed-ocha,M. Ocha,Mohamed Ocha,,1998-04-25,,,Egypt
+276648,Abu Qir Fertilizers SC,2705495,Muhammad Abu Dahash,M,,,,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,muhammad-abu-dahash,M. A. Dahash,Muhammad Abu Dahash,,2006-01-01,,,Egypt
+276648,Abu Qir Fertilizers SC,2705494,Muhammad Osha,M,,,,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,muhammad-osha,M. Osha,Muhammad Osha,,2006-01-01,,,Egypt
+276648,Abu Qir Fertilizers SC,2661158,Omar Ibrahim,M,15,79000.0,2028-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,omar-ibrahim,O. Ibrahim,Omar Ibrahim,,1997-11-04,,Right,Egypt
+276648,Abu Qir Fertilizers SC,1949046,Quaison Kofi Gideon,M,26,52000.0,,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,quaison-kofi-gideon,Q. K. Gideon,,,2005-05-30,,,Ghana
+276648,Abu Qir Fertilizers SC,2661157,Ramez Milad,M,14,195000.0,2028-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,ramez-milad,R. Milad,Ramez Milad,,1998-06-14,,Right,Egypt
+276648,Abu Qir Fertilizers SC,1387491,Seif El Agouz,M,20,27000.0,2029-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,seif-el-agouz,S. E. Agouz,,,2001-11-03,,Right,Egypt
+276648,Abu Qir Fertilizers SC,1800239,Seif Shika,M,21,78000.0,2028-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,seif-shika,S. Shika,Seif Shika,,2001-06-24,,Right,Egypt
+276648,Abu Qir Fertilizers SC,2661148,Youssef Hamdi,M,30,160000.0,2028-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,youssef-hamdi,Y. Hamdi,Youssef Hamdi,,1999-11-17,,Right,Egypt
+276648,Abu Qir Fertilizers SC,2122962,Ziad Shakir,M,,,,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,ziad-shakir,Z. Shakir,,,2006-03-10,,Right,Egypt
+276648,Abu Qir Fertilizers SC,1001811,Zyad Farag,M,28,26000.0,2028-06-30,2026-11-28T17:47:25+00:00,abu-qair-semad,Abu Qir Fertilizers,AQS,Egypt,zyad-farag,Z. Farag,,,2002-02-08,,Right,Egypt
+6910,Al Ahly FC,964795,Achraf Dari,D,3,1000000.0,2028-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,achraf-dari,A. Dari,,,1999-05-06,190,Right,Morocco
+6910,Al Ahly FC,1014789,Ahmed Eid,D,4,155000.0,2029-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,ahmed-eid,A. Eid,,,2001-01-01,178,Right,Egypt
+6910,Al Ahly FC,1092709,Ahmed Nabil Koka,D,36,1100000.0,2029-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,koka-ahmed-nabil,A. Koka,Ahmed Nabil Koka,,2001-07-03,178,Left,Egypt
+6910,Al Ahly FC,1983090,Amr El Gazar,D,26,570000.0,2030-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,amr-el-gazar,A. E. Gazar,Amr El Gazar,,1999-09-20,181,Right,Egypt
+6910,Al Ahly FC,936330,Hady Reyad,D,5,770000.0,2030-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,hady-reyad,H. Reyad,,,1998-06-10,186,Right,Egypt
+6910,Al Ahly FC,2413108,Ibrahim Assiouty,D,,,,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,ibrahim-assiouty,I. Assiouty,Ibrahim Assiouty,,2005-07-13,180,Right,Egypt
+6910,Al Ahly FC,1049219,Karim El Debes,D,11,210000.0,2030-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,karim-eldbees,K. E. Debes,Karim,Mohamed,2003-06-03,169,Left,Egypt
+6910,Al Ahly FC,982240,Karim Fouad,D,28,195000.0,2028-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,karim-fouad,K. Fouad,,,1999-10-01,174,Right,Egypt
+6910,Al Ahly FC,826545,Mohamed Hany,D,30,1400000.0,2027-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,mohamed-hany,M. Hany,,,1996-01-25,180,Right,Egypt
+6910,Al Ahly FC,1982374,Tawfik Mohamed,D,24,470000.0,2031-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,tawfik-mohamed,T. Mohamed,Tawfik Mohamed,,2000-01-01,180,Left,Egypt
+6910,Al Ahly FC,333441,Yasser Ibrahim,D,6,245000.0,2027-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,yasser-ibrahim,Y. Ibrahim,,,1993-02-10,185,Right,Egypt
+6910,Al Ahly FC,1049129,Yassin Marei,D,2,570000.0,2030-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,yassin-marei,Y. Marei,,,2001-11-07,182,Left,Egypt
+6910,Al Ahly FC,919484,Youssef Belammari,D,20,1200000.0,2029-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,youssef-belammari,Y. Belammari,,,1998-09-20,183,Left,Morocco
+6910,Al Ahly FC,2200929,Aqtay Abdallah,F,27,410000.0,2031-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,aqtay-abdallah,A. Abdallah,Aqtay Abdallah,,2003-06-01,182,Right,Egypt
+6910,Al Ahly FC,2075967,Mahmoud Salah,F,42,620000.0,2031-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,mahmoud-salah,M. Salah,,,2007-09-22,176,Right,Egypt
+6910,Al Ahly FC,1515913,Mohamed Abdallah,F,38,140000.0,,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,mohamed-ali,M. Abdallah,Mohamed Ali,,2005-05-01,164,Left,Egypt
+6910,Al Ahly FC,1107592,Mounsef Bakrar,F,10,3100000.0,2029-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,monsef-bakrar,M. Bakrar,Mounsef,Bakrar,2001-01-13,183,Right,Algeria
+6910,Al Ahly FC,2443701,Omar Moawad,F,,48000.0,2030-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,omar-moawad,O. Moawad,,,2006-10-14,174,Left,Egypt
+6910,Al Ahly FC,1168800,Soufiane Benjdida,F,9,2300000.0,2029-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,soufiane-benjdida,S. Benjdida,Soufiane Benjdida,,2001-09-03,178,Right,Morocco
+6910,Al Ahly FC,1064939,Taher Mohamed,F,7,465000.0,2029-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,taher-mohamed,T. Mohamed,,,1997-03-07,186,Right,Egypt
+6910,Al Ahly FC,1094505,Hamza Alaa,G,33,80000.0,2029-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,hamza-alaa,H. Alaa,Hamza Alaa,,2001-03-01,185,Right,Egypt
+6910,Al Ahly FC,871735,Mohamed El-Shenawy,G,1,375000.0,2028-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,mohamed-el-shenawy,M. El-Shenawy,,,1988-12-18,191,Right,Egypt
+6910,Al Ahly FC,1048378,Mostafa Shobeir,G,31,2200000.0,2029-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,mostafa-shobeir,M. Shobeir,,,2000-03-17,185,Right,Egypt
+6910,Al Ahly FC,796467,Achraf Bencharki,M,17,2100000.0,2027-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,achraf-bencharki,A. Bencharki,,,1994-09-24,176,Right,Morocco
+6910,Al Ahly FC,1973176,Ahmed Reda,M,8,485000.0,2029-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,ahmed-hashem,A. Reda,Ahmed Hashem,,2000-02-19,185,Right,Egypt
+6910,Al Ahly FC,871736,Akram Tawfik,M,12,775000.0,2029-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,akram-tawfik,A. Tawfik,,,1997-10-08,183,Right,Egypt
+6910,Al Ahly FC,1870599,Ali Mahmoud,M,21,570000.0,2031-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,ali-mahmoud,A. Mahmoud,Ali Mahmoud,,2002-12-04,178,Left,Egypt
+6910,Al Ahly FC,1504964,Cristo,M,18,315000.0,2027-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,mohamed-dhaoui,Cristo,,,2003-05-14,175,Left,Tunisia
+6910,Al Ahly FC,967032,Emam Ashour,M,22,5300000.0,2030-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,emam-ashour,E. Ashour,,,1998-02-20,182,Right,Egypt
+6910,Al Ahly FC,918606,Hussein El Shahat,M,14,275000.0,2028-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,hussein-el-shahat,H. E. Shahat,,,1992-06-21,171,Right,Egypt
+6910,Al Ahly FC,1515912,Kabaka,M,88,340000.0,2028-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,ahmed-gomma,A. Gomaa,,,2005-04-22,180,Right,Egypt
+6910,Al Ahly FC,1013699,Marwan Attia,M,13,4400000.0,2030-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,attia-marwan,M. Attia,,,1998-08-12,176,Right,Egypt
+6910,Al Ahly FC,918914,Mohamed Magdy Afsha,M,19,645000.0,2027-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,mohamed-magdy-afsha,M. Magdy Afsha,,,1996-03-06,168,Right,Egypt
+6910,Al Ahly FC,1400635,Omar El Saaiy,M,15,480000.0,2029-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,omar-el-saaiy,O. M. E. Saeey,,,2003-01-01,179,Right,Egypt
+6910,Al Ahly FC,1004433,Reda Slim,M,12,960000.0,2027-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,slim-reda,R. Slim,,,1999-10-25,176,Right,Morocco
+6910,Al Ahly FC,547494,Zizo,M,25,3700000.0,2030-06-30,2026-11-28T17:47:28+00:00,al-ahly-fc,Al Ahly,AHL,Egypt,zizo,Zizo,,,1996-01-10,175,Right,Egypt
+35187,Al-Ittihad Alexandria,2683746,Abdo Hesham,D,,34000.0,2030-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,abdo-hesham,A. Hesham,Abdo Hesham,,1999-03-07,,Right,Egypt
+35187,Al-Ittihad Alexandria,2683747,Ahmed El Shazly,D,,62000.0,2029-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,ahmed-el-shazly,A. E. Shazly,Ahmed El Shazly,,2001-01-20,,Right,Egypt
+35187,Al-Ittihad Alexandria,1428026,Islam Abdallah,D,4,190000.0,2027-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,islam-abdallah,I. Abdallah,,,2001-02-11,,Right,Egypt
+35187,Al-Ittihad Alexandria,2683756,Khaled Mosaad,D,30,190000.0,2030-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,khaled-mosaad,K. Mosaad,Khaled Mosaad,,2000-10-19,,Left,Egypt
+35187,Al-Ittihad Alexandria,2705496,Khalid Gaber,D,,,,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,khalid-gaber,K. Gaber,Khalid Gaber,,2006-01-01,,,Egypt
+35187,Al-Ittihad Alexandria,2701913,Mazen Osama,D,20,,2030-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,mazen-osama,M. Osama,Mazen Osama,,2003-02-27,,Left,Egypt
+35187,Al-Ittihad Alexandria,1117788,Mido Mostafa,D,7,410000.0,2029-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,mido-mostafa,M. Mostafa,Mido Mostafa,,1993-11-30,182,Right,Egypt
+35187,Al-Ittihad Alexandria,2287035,Moamen Sherif,D,12,93000.0,2028-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,sherif-moamen,M. Sherif,Moamen,Sherif,2006-02-11,180,Left,Egypt
+35187,Al-Ittihad Alexandria,2287013,Moataz Mohamed,D,,93000.0,2028-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,moataz-mohamed,M. Mohamed,,,2005-03-20,182,Left,Egypt
+35187,Al-Ittihad Alexandria,1050783,Momen Awad,D,24,265000.0,2029-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,momen-awad,M. Awad,,,2001-05-05,,Right,Egypt
+35187,Al-Ittihad Alexandria,2051059,Momen Sherif,D,34,140000.0,2028-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,momen-sherif,M. Sherif,Momen Sherif,,2006-02-11,180,Left,Egypt
+35187,Al-Ittihad Alexandria,1096361,Mostafa Ibrahim,D,5,545000.0,2029-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,mostafa-ibrahim,M. Ibrahim,,,2000-04-20,183,Right,Egypt
+35187,Al-Ittihad Alexandria,1386879,Mostafa Moawad,D,47,215000.0,2029-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,mostafa-moawad,M. Moawad,,,1997-04-07,182,Right,Egypt
+35187,Al-Ittihad Alexandria,2410691,Anas Wael,F,70,,2031-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,anas-wael,A. Wael,,,2005-01-01,,Left,Egypt
+35187,Al-Ittihad Alexandria,885817,Hossam Hassan,F,10,215000.0,2028-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,hossam-hassan,H. Hassan,,,1993-09-02,188,Right,Egypt
+35187,Al-Ittihad Alexandria,1982379,Islam Samir,F,99,52000.0,2028-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,islam-samir,I. Samir,Islam Samir,,1999-01-01,175,Right,Egypt
+35187,Al-Ittihad Alexandria,823604,John Okoye Ebuka,F,18,265000.0,2027-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,john-okoye-ebuka,J. O. Ebuka,,,1996-11-12,178,Right,Nigeria
+35187,Al-Ittihad Alexandria,2230746,Joseph Arumala,F,80,240000.0,2029-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,joseph-arumala,J. Arumala,Joseph,Arumala,2004-08-11,180,Left,Nigeria
+35187,Al-Ittihad Alexandria,2701912,Mahmoud Gomaa,F,,,,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,mahmoud-gomaa,M. Gomaa,Mahmoud Gomaa,,,,,Egypt
+35187,Al-Ittihad Alexandria,2129151,Pascal Phiri,F,35,160000.0,2027-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,pascal-phiri,P. Phiri,Pascal Phiri,,2005-07-17,188,Left,Zambia
+35187,Al-Ittihad Alexandria,2616838,Trezeguet,F,,,,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,trezeguet,Trezeguet,Trezeguet,,2007-05-05,,Right,Egypt
+35187,Al-Ittihad Alexandria,918663,Ahmed El Arabi,G,16,49000.0,2029-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,ahmed-el-arabi,A. E. Arabi,,,1992-08-25,,Right,Egypt
+35187,Al-Ittihad Alexandria,2130912,Ahmed Menshawi,G,40,80000.0,,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,ahmed-menshawi,A. Menshawi,Ahmed Menshawi,,2005-01-01,183,Right,Egypt
+35187,Al-Ittihad Alexandria,1481130,Ali El Gabry,G,31,155000.0,2030-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,ali-el-gabry,A. E. Gabry,Ali El Gabry,,2001-02-14,,Right,Egypt
+35187,Al-Ittihad Alexandria,1102249,Sobhy Soliman,G,1,365000.0,2028-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,sobhy-soliman,S. Soliman,Sobhy,Soliman,1997-01-01,190,Right,Egypt
+35187,Al-Ittihad Alexandria,2338791,Ahmed Atef,M,37,140000.0,2030-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,ahmed-atef,A. Atef,Ahmed Atef,,2005-01-01,172,Right,Egypt
+35187,Al-Ittihad Alexandria,1427977,Ahmed Eid,M,33,52000.0,2027-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,ahmed-eid,A. Eid,,,1999-09-30,179,Right,Egypt
+35187,Al-Ittihad Alexandria,1201947,Ahmed El Sayed Ghabrib,M,19,51000.0,2030-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,ahmed-el-sayed-ghabrib,A. E. S. Ghabrib,,,1999-09-18,185,Right,Egypt
+35187,Al-Ittihad Alexandria,871737,Ahmed Hamdi,M,21,105000.0,2029-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,ahmed-hamdi,A. Hamdi,,,1998-02-10,178,Right,Egypt
+35187,Al-Ittihad Alexandria,2235651,Ahmed Nagy,M,77,23000.0,,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,ahmed-nagy,A. Nagy,Ahmed Nagy,,2005-01-01,186,Right,Egypt
+35187,Al-Ittihad Alexandria,1476887,Bibo Ahmed Hassan,M,,52000.0,2028-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,el-habib-ahmed-hassan,E. H. A. Hassan,,,2002-01-01,,Right,Egypt
+35187,Al-Ittihad Alexandria,1610691,Isaac Saviour,M,23,260000.0,2027-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,isaac-saviour,I. Saviour,,,2002-01-01,170,Both,Nigeria
+35187,Al-Ittihad Alexandria,1103343,Kenneth Semakula,M,44,290000.0,2029-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,kenneth-semakula,K. Semakula,,,2002-11-04,180,Right,Uganda
+35187,Al-Ittihad Alexandria,2215899,Mahmoud Ajeeb,M,,,,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,mahmoud-ajeeb,M. Ajeeb,Mahmoud Ajeeb,,2005-01-01,,,Egypt
+35187,Al-Ittihad Alexandria,1655258,Mahmoud Dunga,M,26,105000.0,2027-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,mahmoud-dunga,M. Dunga,Mahmoud Dunga,,1992-12-02,185,Right,Egypt
+35187,Al-Ittihad Alexandria,967093,Mahmoud Emad,M,25,440000.0,2027-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,mahmoud-emad,M. Emad,,,1996-05-01,180,Right,Egypt
+35187,Al-Ittihad Alexandria,934537,Mohamed Fakhry,M,14,310000.0,2030-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,mohamed-fakhry,M. Fakhry,,,1999-03-04,185,Right,Egypt
+35187,Al-Ittihad Alexandria,918603,Mohamed Toni,M,8,430000.0,2029-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,mohamed-toni,M. Toni,,,1996-09-10,178,Right,Egypt
+35187,Al-Ittihad Alexandria,1507933,Nour Alaa,M,22,155000.0,2027-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,nour-alaa,N. Alaa,Nour Alaa,,2003-01-01,170,Right,Egypt
+35187,Al-Ittihad Alexandria,2269777,Shannon Shorter,M,,,,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,shannon-shorter,S. Shorter,Shannon Shorter,,1989-08-01,,,Egypt
+35187,Al-Ittihad Alexandria,1525731,Youssry Wahid,M,11,180000.0,2027-06-30,2026-11-28T17:47:31+00:00,al-ittihad-alexandria,Al-Ittihad,ITT,Egypt,youssry-wahid,Y. Wahid,Youssry Wahid,,1998-03-28,180,Both,Egypt
+43560,Al-Masry,2327260,Abdel Wahab Nader,D,36,210000.0,2030-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,abdel-wahab-nader,A. W. Nader,Abdel Wahab Nader,,2005-01-01,,Right,Egypt
+43560,Al-Masry,873543,Amr Saadawy,D,13,375000.0,2028-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,amr-saadawy,A. Saadawy,,,1997-02-12,172,Left,Egypt
+43560,Al-Masry,918604,Baher El Mohamady,D,2,620000.0,2028-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,baher-el-mohamady,B. E. Mohamady,,,1996-11-01,184,Right,Egypt
+43560,Al-Masry,918727,Karim El Eraki,D,7,550000.0,2027-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,karim-el-eraki,K. E. Eraki,,,1997-11-29,172,Right,Egypt
+43560,Al-Masry,967127,Khaled Sobhi,D,5,465000.0,2028-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,khaled-sobhi,K. Sobhi,,,1995-05-04,185,Left,Egypt
+43560,Al-Masry,918578,Mohamed Hashem,D,29,205000.0,2027-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,mohamed-hashem,M. Hashem,,,1995-10-29,177,Right,Egypt
+43560,Al-Masry,1050729,Mohamed Shokry,D,3,485000.0,2029-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,mohamed-shokry,M. Shokry,,,1999-07-06,170,Left,Egypt
+43560,Al-Masry,1173530,Mostafa Mahmoud Al Aash,D,33,520000.0,2029-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,mostafa-el-aash,M. E. Aash,,,2000-10-11,182,Left,Egypt
+43560,Al-Masry,1980606,Ahmed Sharaf,F,37,55000.0,2030-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,ahmed-sharaf,A. Sharaf,Ahmed Sharaf,,2005-08-04,,Right,Egypt
+43560,Al-Masry,1000416,Ali Sulieman,F,21,850000.0,2030-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,ali-sulieman,A. Sulieman,,,2000-01-01,168,Right,Eritrea
+43560,Al-Masry,1996791,Hossam Hassan,F,,,,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,hossam-hassan,H. Hassan,Hossam Hassan,,2006-07-24,,Right,Egypt
+43560,Al-Masry,918640,Karim Bambo,F,10,230000.0,,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,karim-bambo,K. Bambo,,,1993-05-13,175,Right,Egypt
+43560,Al-Masry,895534,Mohamed El Shamy,F,11,215000.0,2028-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,mohamed-el-shamy,M. E. Shamy,,,1996-01-01,174,Right,Egypt
+43560,Al-Masry,1218753,Mounder Temine,F,25,410000.0,2028-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,mounder-temine,M. Temine,Mounder Temine,,2001-09-15,,Right,Algeria
+43560,Al-Masry,918920,Salah Mohsen,F,9,860000.0,2027-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,salah-mohsen,S. Mohsen,,,1998-09-01,184,Right,Egypt
+43560,Al-Masry,1831796,Ahmed Wahba,G,26,24000.0,2030-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,ahmed-wahba,A. Wahba,Ahmed Wahba,,2005-05-05,189,Right,Egypt
+43560,Al-Masry,918494,Essam Tharwat,G,1,73000.0,2027-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,essam-tharwat,E. Tharwat,,,1986-08-06,187,Right,Egypt
+43560,Al-Masry,886931,Mahmoud Hamdy,G,16,220000.0,2028-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,mahmoud-hamdy,M. Hamdy,,,1993-11-01,185,Right,Egypt
+43560,Al-Masry,1481183,Mohamed Seha,G,26,165000.0,2027-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,mohamed-seha,M. Seha,Mohamed Seha,,2001-05-01,194,Left,Egypt
+43560,Al-Masry,1008199,Mohamed Shehata,G,31,24000.0,,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,mohamed-shehata,M. Shehata,,,1999-10-01,,Right,Egypt
+43560,Al-Masry,1874639,Abdallah Ziani,M,27,560000.0,2030-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,abdallah-ziani,A. Ziani,Abdallah,Ziani,2003-05-16,167,Right,Morocco
+43560,Al-Masry,933892,Abderrahim Deghmoum,M,30,1100000.0,2029-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,abderrahim-deghmoum,A. Deghmoum,,,1998-12-02,178,Left,Algeria
+43560,Al-Masry,1428035,Ahmed El Armouty,M,15,140000.0,2028-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,ahmed-el-armouty,A. E. Armouty,,,1999-06-18,169,Right,Egypt
+43560,Al-Masry,1123400,Ameed Sawafta,M,18,220000.0,2029-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,ameed-sawafta,A. Sawafta,Ameed Sawafta,,2000-07-10,183,Right,Palestine
+43560,Al-Masry,918728,Hassan Ali,M,8,190000.0,2029-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,hassan-ali,H. Ali,,,1998-05-15,174,Left,Egypt
+43560,Al-Masry,935701,Hussein Faisal,M,32,160000.0,2027-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,hussein-faisal,H. Faisal,,,1999-03-04,184,Right,Egypt
+43560,Al-Masry,1541795,Kheir Eddine Toual,M,20,360000.0,2030-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,kheir-eddine-toual,K. Toual,Kheir Toual,,2001-08-04,170,,Algeria
+43560,Al-Masry,2293960,Mahmoud Ashraf,M,35,,,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,mahmoud-ashraf,M. Ashraf,Mahmoud Ashraf,,2005-01-01,178,Right,Egypt
+43560,Al-Masry,918621,Mahmoud Hamada,M,14,815000.0,2027-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,hamada-mahmoud,M. Hamada,,,1993-11-01,177,Right,Egypt
+43560,Al-Masry,967150,Mohamed Makhlouf,M,6,540000.0,2027-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,mohamed-makhlouf,M. Makhlouf,,,1998-01-01,,Right,Egypt
+43560,Al-Masry,1907921,Mostafa Abou El Khair,M,22,24000.0,2028-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,mostafa-abou-el-khair,M. A. E. Khair,Mostafa Abou El Khair,,2004-01-01,176,Right,Egypt
+43560,Al-Masry,802837,Moustafa Zeidan,M,24,190000.0,2029-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,moustafa-zeidan,M. Zeidan,,,1998-06-07,169,Left,Palestine
+43560,Al-Masry,1913411,Yassin El Mallah,M,4,210000.0,2030-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,yassin-el-mallah,Y. E. Mallah,Yassin El Mallah,,2004-01-01,180,Right,Egypt
+43560,Al-Masry,935680,Youssef El Gohary,M,17,52000.0,2027-06-30,2026-11-28T17:47:34+00:00,al-masry,Al-Masry,MAS,Egypt,youssef-el-gohary,Y. E. Gohary,,,1997-11-06,182,Right,Egypt
+42365,Arab Contractors FC,2214887,Hassan Hussein Shakoush,D,4,290000.0,2027-06-30,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,hassan-hussein,H. Hussein,Hassan Hussein,,1998-03-05,,Right,Egypt
+42365,Arab Contractors FC,866158,Joseph Ochaya,D,23,180000.0,,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,joseph-ochaya,J. Ochaya,,,1993-12-14,185,Left,Uganda
+42365,Arab Contractors FC,1545336,Kahraba,D,26,210000.0,2027-06-30,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,kahraba,Kahraba,Kahraba,,1998-12-09,180,Right,Egypt
+42365,Arab Contractors FC,1010882,Khaled Abdelfattah,D,27,140000.0,2027-06-30,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,abdelfattah-khaled,K. Abdullfatah,,,1999-01-22,175,Both,Egypt
+42365,Arab Contractors FC,1012479,Mohamed Ammar,D,5,245000.0,2029-06-30,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,mohamed-ammar,M. Ammar,,,1999-09-01,182,Right,Egypt
+42365,Arab Contractors FC,1161770,Mohamed Hamed,D,3,165000.0,2028-06-30,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,mohamed-hamed,M. Hamed,,,1993-10-30,190,Left,Egypt
+42365,Arab Contractors FC,1087504,Nader Hesham,D,24,160000.0,2028-06-30,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,nader-hesham,N. Hesham,,,1999-04-27,175,Left,Egypt
+42365,Arab Contractors FC,918743,Omar Kamal,D,29,265000.0,2028-06-30,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,omar-kamal,O. Kamal,,,1993-09-29,186,Right,Egypt
+42365,Arab Contractors FC,918513,Sherif Reda,D,21,340000.0,2029-06-30,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,sherif-reda,S. Reda,,,1997-01-01,185,Right,Egypt
+42365,Arab Contractors FC,2702785,Youssef Safina,D,,,2030-06-30,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,youssef-safina,Y. Safina,Youssef Safina,,2001-10-23,175,Right,Egypt
+42365,Arab Contractors FC,1122303,Anas Baniouwda,F,7,145000.0,2028-06-30,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,anas-baniouwda,A. Baniouwda,,,2001-09-06,185,Left,Palestine
+42365,Arab Contractors FC,1010564,Idrissa Thiam,F,92,580000.0,2028-06-30,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,idrissa-thiam,I. Thiam,,,2000-09-02,177,Right,Mauritania
+42365,Arab Contractors FC,2439881,Mohamed Refat,F,17,,,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,mohamed-refat,M. Refat,Mohamed Refat,,2006-02-07,186,Left,Egypt
+42365,Arab Contractors FC,1132012,Mohamed Salem,F,9,105000.0,2027-06-30,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,mohamed-salem,M. Salem,Mohamed Salem,,1994-01-01,180,Right,Egypt
+42365,Arab Contractors FC,1215417,Mohammed Sandouqa,F,15,93000.0,2028-06-30,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,sandouqa-mohammed,M. Sandouqa,Mohammed,Sandouqa,2003-04-05,168,Right,Palestine
+42365,Arab Contractors FC,1418781,Mostafa Sobhi,F,17,80000.0,2027-06-30,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,mostafa-sobhi,M. Sobhi,Mostafa Sobhi,,1998-02-26,177,Both,Egypt
+42365,Arab Contractors FC,1093856,Shady Hussein,F,99,165000.0,,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,shady-hussein,S. Hussein,Shady,Hussein,1993-05-01,185,Right,Egypt
+42365,Arab Contractors FC,918707,Shokry Naguib,F,10,205000.0,2027-06-30,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,shokry-naguib,S. Naguib,,,1994-05-01,180,Right,Egypt
+42365,Arab Contractors FC,2760421,Youssef Ahmed Ramadan,F,2,,,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,youssef-ahmed-ramadan,Y. A. Ramadan,Youssef Ahmed Ramadan,,2001-10-23,,,Egypt
+42365,Arab Contractors FC,105423,Mahmoud Abou El-Saoud,G,1,105000.0,,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,mahmoud-abou-el-saoud,M. A. El-Saoud,,,1987-11-30,190,Right,Egypt
+42365,Arab Contractors FC,1174307,Mahmoud El Hadary,G,16,105000.0,2027-06-30,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,mahmoud-el-hadary,M. E. Hadary,,,1995-01-01,184,Right,Egypt
+42365,Arab Contractors FC,1418779,Mohamed Fawzi,G,18,97000.0,2028-06-30,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,mohamed-fawzi,M. Fawzi,Mohamed Fawzi,,1997-01-01,190,Right,Egypt
+42365,Arab Contractors FC,1805551,Abdel Rahman Akmal,M,30,47000.0,,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,abdel-rahman-akmal,A. R. Akmal,Abdel Rahman Akmal,,2004-04-07,,Right,Egypt
+42365,Arab Contractors FC,1441642,Ahmed Mohamed Fouad,M,8,97000.0,2029-06-30,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,mohamed-ahmed-fouad,A. M. Fouad,,,1999-01-01,,Right,Egypt
+42365,Arab Contractors FC,2018142,Ahmed Ouled Behi,M,19,260000.0,2028-06-30,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,ahmed-ouled-behi,A. O. Behi,Ahmed Ouled Behi,,2000-08-19,177,Left,Tunisia
+42365,Arab Contractors FC,1424434,Dokou Dodo,M,6,185000.0,2028-06-30,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,dokou-dodo,D. Dodo,,,2004-05-04,177,Right,Benin
+42365,Arab Contractors FC,918601,Eslam Gaber,M,20,160000.0,2028-06-30,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,eslam-gaber,I. Gaber,,,1996-05-01,184,Left,Egypt
+42365,Arab Contractors FC,2080778,Ibrahim Adel,M,28,91000.0,2027-06-30,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,ibrahim-adel,I. Adel,Ibrahim Adel,,2006-01-01,,Right,Egypt
+42365,Arab Contractors FC,1097127,Joackiam Ojera,M,25,165000.0,,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,joackiam-ojera,J. Ojera,Joackiam,Ojera,1997-12-25,186,Right,Uganda
+42365,Arab Contractors FC,2825747,Karim Ali,M,70,,,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,karim-ali,K. Ali,,,2005-03-03,,Right,Egypt
+42365,Arab Contractors FC,2925468,Karim Ali Younes,M,70,,,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,karim-ali-younes,K. A. Younes,Karim Ali Younes,,2005-03-03,,,Egypt
+42365,Arab Contractors FC,871738,Mido Gaber,M,22,91000.0,2029-06-30,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,mido-gaber,M. Gaber,,,1992-09-22,184,Left,Egypt
+42365,Arab Contractors FC,1497719,Mohamed Abdelnasser,M,74,390000.0,2026-12-31,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,mohamed-abdelnasser,M. Abdelnasser,,,2006-09-09,178,Right,Egypt
+42365,Arab Contractors FC,967029,Mostafa Gamal,M,14,110000.0,,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,mostafa-gamal,M. Gamal,,,1990-07-25,,Right,Egypt
+42365,Arab Contractors FC,918620,Omar El Wahsh,M,12,330000.0,2027-06-30,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,omar-el-wahsh,O. E. Wahsh,,,1995-04-03,178,Right,Egypt
+42365,Arab Contractors FC,2702073,Youssef Abou-Hashima,M,,,,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,youssef-abou-hashima,Y. Abou-Hashima,Youssef Abou-Hashima,,2003-01-01,,,Egypt
+42365,Arab Contractors FC,2610798,Ali Tarek,,40,,,2026-11-28T17:47:37+00:00,al-mokawloon,Arab Contractors,MOK,Egypt,ali-tarek,A. Tarek,Ali Tarek,,,,,Egypt
+270807,Asyut Petroleum,2702507,Abdelrahman Medhat,D,30,97000.0,2027-06-30,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,abdelrahman-medhat,A. Medhat,Abdelrahman Medhat,,2002-09-05,,,Egypt
+270807,Asyut Petroleum,2702508,Abdelrahman Morgan,D,29,68000.0,2029-06-30,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,abdelrahman-morgan,A. Morgan,Abdelrahman Morgan,,2006-01-01,,Left,Egypt
+270807,Asyut Petroleum,1882670,Ahmed Magdy,D,6,82000.0,2029-06-30,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,ahmed-magdy,A. Magdy,Ahmed Magdy,,2005-03-26,187,Right,Egypt
+270807,Asyut Petroleum,2690526,Ahmed Magdy,D,,,,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,ahmed-magdy,A. Magdy,Ahmed Magdy,,2005-01-01,,,Egypt
+270807,Asyut Petroleum,2690527,Ahmed Refo,D,,,,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,ahmed-refo,A. Refo,Ahmed Refo,,1999-01-03,,,Egypt
+270807,Asyut Petroleum,2690528,Ahmed Shokry,D,20,145000.0,,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,ahmed-shokry,A. Shokry,Ahmed Shokry,,1994-09-30,,,Egypt
+270807,Asyut Petroleum,2702510,Ali Mahran,D,4,,,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,ali-mahran,A. Mahran,Ali Mahran,,1995-02-15,,Left,Egypt
+270807,Asyut Petroleum,2760443,Fares Ragab,D,33,,,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,fares-ragab,F. Ragab,Fares Ragab,,2005-01-01,,,
+270807,Asyut Petroleum,1531100,Islam Abdel Ghani,D,,,,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,islam-abdel-ghani,I. A. Ghani,Islam Abdel Ghani,,1991-06-06,,,Egypt
+270807,Asyut Petroleum,2690530,Khaled Abdelaal,D,34,,2027-06-30,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,khaled-abdelaal,K. Abdelaal,Khaled Abdelaal,,2003-01-20,,,Egypt
+270807,Asyut Petroleum,2702512,Mahmoud Alaa,D,5,160000.0,2029-06-30,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,mahmoud-alaa,M. Alaa,Mahmoud Alaa,,1997-02-14,185,Right,Egypt
+270807,Asyut Petroleum,2690531,Mahmoud Okal,D,24,140000.0,,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,mahmoud-okal,M. Okal,Mahmoud Okal,,1994-03-27,,Right,Egypt
+270807,Asyut Petroleum,1615327,Ziad Tarek,D,12,160000.0,2027-06-30,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,ziad-tarek,Z. Tarek,Ziad Tarek El Sayed,,2001-04-01,175,Left,Egypt
+270807,Asyut Petroleum,2690600,Ahmed Arabi,F,,,,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,ahmed-arabi,A. Arabi,Ahmed Arabi,,2002-02-07,,,Egypt
+270807,Asyut Petroleum,2462162,Ahmed Khaled,F,15,165000.0,2027-06-30,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,ahmed-khaled,A. Khaled,Ahmed Khaled,,2001-01-31,,Right,Egypt
+270807,Asyut Petroleum,2690603,Ahmed Younes,F,7,105000.0,,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,ahmed-younes,A. Younes,Ahmed Younes,,2002-02-25,178,Left,Egypt
+270807,Asyut Petroleum,2200930,Che Corines Bodne,F,35,93000.0,2027-06-30,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,che-corines-bodne,C. C. Bodne,Che Corines Bodne,,2002-06-10,,Right,Cameroon
+270807,Asyut Petroleum,2702513,Fathy Gamal,F,8,,2029-06-30,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,fathy-gamal,F. Gamal,Fathy Gamal,,1997-11-26,,Right,Egypt
+270807,Asyut Petroleum,1157441,Ismail Ashraf,F,13,97000.0,2029-06-30,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,ismail-ashraf,I. Ashraf,,,1999-04-27,,Right,Egypt
+270807,Asyut Petroleum,2178224,Joshua Egagy,F,38,97000.0,,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,joshua-egagy,J. Egagy,Joshua Egagy,,2005-08-13,185,Right,Nigeria
+270807,Asyut Petroleum,2725353,Mohamed Tayeb,F,,,,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,mohamed-tayeb,M. Tayeb,,,1999-05-23,,,Egypt
+270807,Asyut Petroleum,2012851,Mohammed Eid,F,9,105000.0,,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,mohammed-eid,M. Eid,,,1996-09-09,,,Egypt
+270807,Asyut Petroleum,2690620,Mostafa Sadafa,F,11,155000.0,,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,mostafa-sadafa,M. Sadafa,Mostafa Sadafa,,1998-05-20,180,Right,Egypt
+270807,Asyut Petroleum,1084185,Abdul Aziz Ahmed,G,25,,,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,abdul-aziz-ahmed,A. A. Ahmed,,,1999-12-29,181,Left,Egypt
+270807,Asyut Petroleum,2836903,Ahmed Gamal,G,23,,,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,ahmed-gamal,A. Gamal,Ahmed Gamal,,2005-01-01,,,Egypt
+270807,Asyut Petroleum,2690529,Amgad Youssef,G,1,205000.0,,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,amgad-youssef,A. Youssef,Amgad Youssef,,2000-01-12,184,Right,Egypt
+270807,Asyut Petroleum,1418775,Karim Emad,G,16,96000.0,2028-06-30,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,karim-emad,K. Emad,Karim Emad,,1997-04-26,187,Right,Egypt
+270807,Asyut Petroleum,2690597,Abdelrahman El Khamisi,M,26,145000.0,,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,abdelrahman-el-khamisi,A. E. Khamisi,Abdelrahman El Khamisi,,2000-02-01,,,Egypt
+270807,Asyut Petroleum,2690599,Abdo Keshkesh,M,18,91000.0,2028-06-30,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,abdo-keshkesh,A. Keshkesh,Abdo Keshkesh,,1999-11-15,,Right,Egypt
+270807,Asyut Petroleum,1187350,Ahmed Hamzawi,M,17,145000.0,,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,ahmed-hamzawi,A. Hamzawi,,,1996-01-01,,Right,Egypt
+270807,Asyut Petroleum,2702509,Alabi Salam,M,31,80000.0,2029-06-30,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,alabi-salam,A. Salam,Alabi Salam,,2003-01-29,183,Right,Nigeria
+270807,Asyut Petroleum,2690607,Bakr Fawzi,M,21,73000.0,,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,bakr-fawzi,B. Fawzi,Bakr Fawzi,,1999-02-13,,,Egypt
+270807,Asyut Petroleum,2690609,Ibrahim Abbas,M,19,96000.0,2027-06-30,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,ibrahim-abbas,I. Abbas,Ibrahim Abbas,,1999-01-18,,Right,Egypt
+270807,Asyut Petroleum,2702511,Karim Kamel,M,32,79000.0,2028-06-30,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,karim-kamel,K. Kamel,Karim Kamel,,2003-03-06,,Left,Egypt
+270807,Asyut Petroleum,2690617,Mohamed Hesha,M,22,160000.0,,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,mohamed-hesha,M. Hesha,Mohamed Hesha,,1999-05-23,,,Egypt
+270807,Asyut Petroleum,2036697,Youssef Hassan,M,,,,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,youssef-hassan,Y. Hassan,Youssef Hassan,,2005-02-25,184,Right,Egypt
+270807,Asyut Petroleum,2881744,Mahmoud Rashad,,,,,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,mahmoud-rashad,M. Rashad,Mahmoud Rashad,,,,,Egypt
+270807,Asyut Petroleum,2706696,Sayed El Gendy,,26,,,2026-11-28T17:47:40+00:00,asyut-petroleum,Asyut,ASY,Egypt,sayed-el-gendy,S. E. Gendy,Sayed El Gendy,,,,,Egypt
+134190,Canal SC,918850,Ali El Fil,D,3,71000.0,,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,ali-el-fil,A. El Fil,,,1990-11-11,,Right,Egypt
+134190,Canal SC,2925467,El Sayed Ahmed Sharkya,D,34,,,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,el-sayed-ahmed-sharkya,E. S. A. Sharkya,El Sayed Ahmed Sharkya,,,,,Egypt
+134190,Canal SC,2216010,Hassan El Shazly,D,98,160000.0,2029-06-30,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,hassan-el-shazly,H. E. Shazly,Hassan El Shazly,,1995-02-02,175,Right,Egypt
+134190,Canal SC,1504806,Ibrahim Samy,D,5,195000.0,2029-06-30,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,ibrahim-samy,I. Samy,Ibrahim Samy,,2002-02-17,180,Right,Egypt
+134190,Canal SC,2684184,Islam Halima,D,21,110000.0,2027-06-30,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,islam-halima,I. Halima,Islam Halima,,1999-09-23,,Left,Egypt
+134190,Canal SC,918645,Mahmoud Rizk,D,4,155000.0,2028-06-30,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,mahmoud-rizk,M. Rizk,,,1993-11-01,190,Right,Egypt
+134190,Canal SC,1996793,Mohab Samy,D,15,160000.0,2027-06-30,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,mohab-samy,M. Samy,Mohab Samy,,2005-01-01,180,Left,Egypt
+134190,Canal SC,1424790,Mohamed Diab,D,24,82000.0,2027-06-30,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,mohamed-diab,M. Diab,,,1994-11-06,183,Right,Egypt
+134190,Canal SC,967014,Mohamed El Shebini,D,19,96000.0,2027-06-30,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,mohamed-el-shebini,M. E. Shebini,,,1991-04-01,178,Right,Egypt
+134190,Canal SC,2695823,Mohamed Hany Treka,D,,,,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,mohamed-hany-treka,M. H. Treka,Mohamed Hany Treka,,1999-07-17,,,Egypt
+134190,Canal SC,1174091,Mohamed Hozian,D,13,46000.0,,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,mohamed-hozian,M. Hozian,,,1999-03-02,,Left,Egypt
+134190,Canal SC,2684188,Momen Mahdy,D,2,160000.0,2028-06-30,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,momen-mahdy,M. Mahdy,Momen Mahdy,,1999-08-02,,Right,Egypt
+134190,Canal SC,1083720,Ossama Fathy,D,30,155000.0,,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,ossama-fathy,O. Fathy,,,2000-01-15,,Right,Egypt
+134190,Canal SC,1983103,Hazem Abou Sena,F,9,145000.0,,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,hazem-abou-sena,H. A. Sena,Hazem Abou Sena,,2001-01-31,174,Right,Egypt
+134190,Canal SC,2729027,Hossam El Azm,F,,,,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,hossam-el-azm,H. E. Azm,Hossam El Azm,,1994-05-01,,,Egypt
+134190,Canal SC,967152,Hossam Greisha,F,7,130000.0,,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,hossam-greisha,H. Greisha,,,1997-01-01,175,Right,Egypt
+134190,Canal SC,2690615,Ibrahim El Sayed,F,,,,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,ibrahim-el-sayed,I. E. Sayed,Ibrahim El Sayed,,2005-01-01,,Right,
+134190,Canal SC,2684183,Ibrahim El Sayed,F,40,,,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,ibrahim-el-sayed,I. E. Sayed,Ibrahim El Sayed,,2005-01-01,,Right,Egypt
+134190,Canal SC,2764687,Mahmoud Hany,F,,,,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,mahmoud-hany,M. Hany,Mahmoud Hany,,2001-10-01,,,Iraq
+134190,Canal SC,1457059,Mawuli Wayo,F,18,245000.0,,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,mawuli-wayo,M. Wayo,Mawuli Wayo,,2003-02-15,176,Left,Ghana
+134190,Canal SC,2684186,Mody Shalata,F,10,210000.0,2028-06-30,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,mody-shalata,M. Shalata,Mody Shalata,,2001-10-01,173,Right,Egypt
+134190,Canal SC,159659,Mohamed Hamdy Zaki,F,11,97000.0,,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,mohamed-hamdy-zaki,M. Hamdy,,,1991-12-13,191,Right,Egypt
+134190,Canal SC,2690621,Osama El Nagar,F,,,,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,osama-el-nagar,O. E. Nagar,Osama El Nagar,,2000-01-15,,,Egypt
+134190,Canal SC,872620,Ramy Najjarine,F,80,370000.0,2028-06-30,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,ramy-najjarine,R. Najjarine,,,2000-04-23,176,Left,Lebanon
+134190,Canal SC,1019825,Rudolf Mensah,F,17,81000.0,,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,rudolf-mensah,R. Mensah,,,2001-05-20,173,,Ghana
+134190,Canal SC,2684181,Ahmed Castelo,G,77,,,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,ahmed-castelo,A. Castelo,Ahmed Castelo,,2002-02-10,,,Egypt
+134190,Canal SC,2690601,Ahmed Mohamed Soliman Castelo,G,77,,,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,ahmed-mohamed-soliman-castelo,A. M. S. Castelo,Ahmed Mohamed Soliman Castelo,,2002-02-10,,Right,Egypt
+134190,Canal SC,952443,Mohamed Shaaban,G,16,195000.0,2029-06-30,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,mohamed-shaaban,M. Shaaban,,,1994-10-01,192,Right,Egypt
+134190,Canal SC,873555,Mostafa Mahmoud,G,1,52000.0,,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,mostafa-mahmoud,M. Mahmoud,,,1997-07-07,,Right,Egypt
+134190,Canal SC,1507923,Ahmed Ali,M,27,110000.0,2028-06-30,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,ahmed-ali,A. Ali,Ahmed Ali,,2000-09-01,,Right,Egypt
+134190,Canal SC,1470479,Hafiz Ibrahim,M,20,230000.0,2028-06-30,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,hafiz-ibrahim,H. Ibrahim,Hafiz Ibrahim,,2002-05-10,,Right,Ghana
+134190,Canal SC,1973181,Mahmoud Hersha,M,8,160000.0,,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,mahmoud-abdel-moteleb,M. Hersha,Mahmoud,Hersha Behiry,1995-09-25,,Right,Egypt
+134190,Canal SC,918520,Mohamed Antar,M,22,80000.0,2028-06-30,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,mohamed-antar,M. Antar,,,1993-01-01,171,Right,Egypt
+134190,Canal SC,1531075,Mohamed El Kott,M,14,53000.0,2028-06-30,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,mohamed-el-kott,M. E. Kott,Mohamed El Kott,,1999-01-01,,Right,Egypt
+134190,Canal SC,2684187,Mohamed Emad,M,,,,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,mohamed-emad,M. Emad,Mohamed Emad,,,,,Egypt
+134190,Canal SC,587514,Mohamed Helal,M,66,390000.0,2029-06-30,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,mohamed-helal,M. Helal,,,1995-10-08,178,Right,Egypt
+134190,Canal SC,918602,Mohamed Sadek,M,33,145000.0,2027-06-30,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,mohamed-sadek,M. Sadek,Mohamed,Sadek,1997-07-06,184,Left,Egypt
+134190,Canal SC,1387037,Momen Rady,M,6,160000.0,2027-06-30,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,momen-rady,M. Rady,,,1995-10-17,,Right,Egypt
+134190,Canal SC,1497677,Mostafa Hamada,M,25,140000.0,,2026-11-28T17:47:43+00:00,alqana,Canal,ALQ,Egypt,mostafa-hamada,M. Hamada,,,2000-10-01,175,Right,Egypt
+371622,Cleopatra FC,1397236,Abdallah Magdy,D,8,73000.0,,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,abdallah-magdy,A. Magdy,,,1997-02-22,170,Right,Egypt
+371622,Cleopatra FC,873542,Ahmed Hany,D,2,365000.0,2027-06-30,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,ahmed-hany,A. H. H. I. Moussa,,,1997-05-19,170,Right,Egypt
+371622,Cleopatra FC,873556,Ahmed Ramadan,D,4,870000.0,,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,ahmed-ramadan,A. Ramadan,,,1997-03-23,184,Right,Egypt
+371622,Cleopatra FC,1425276,Arthur Justice,D,24,375000.0,2028-06-30,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,arthur-justice,A. Justice,,,1998-11-08,186,Both,Ghana
+371622,Cleopatra FC,2447715,Fathy Mohamed,D,3,52000.0,,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,fathy-mohamed,F. Mohamed,Fathy Mohamed,,2005-01-01,,Right,Egypt
+371622,Cleopatra FC,918823,Fawzi El Henawy,D,32,360000.0,2029-06-30,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,fawzi-el-henawy,F. E. Henawy,,,1998-09-29,170,Left,Egypt
+371622,Cleopatra FC,159655,Hussein Sayed,D,27,145000.0,2027-06-30,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,hussein-sayed,H. Sayed,,,1991-09-18,171,Left,Egypt
+371622,Cleopatra FC,1087522,Moaz Mosaad,D,31,155000.0,,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,moaz-mosaad,M. Mosaad,,,2003-04-25,,Left,Egypt
+371622,Cleopatra FC,1083289,Mohamed El-Maghrabi,D,66,78000.0,2028-06-30,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,mohamed-el-maghrabi,M. El-Maghrabi,,,2001-04-28,182,Left,Egypt
+371622,Cleopatra FC,918591,Ragab Nabil,D,5,270000.0,2027-06-30,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,ragab-nabil,R. Nabil,,,1993-10-18,180,Right,Egypt
+371622,Cleopatra FC,2475861,Ashour Shika,F,25,,2030-06-30,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,ashour-shika,A. Shika,Ashour,Shika,2002-11-10,190,Left,Egypt
+371622,Cleopatra FC,1541874,Ayman Moka,F,19,160000.0,2027-06-30,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,ayman-moka,A. Moka,Ayman Moka,,1996-01-18,,Right,Egypt
+371622,Cleopatra FC,2411910,Eissa Ali Maher,F,,,,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,eissa-ali-maher,E. A. Maher,Eissa Ali,Maher,2005-01-01,,Left,Egypt
+371622,Cleopatra FC,1122309,Khaled Alnabrisi,F,22,97000.0,2029-06-30,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,khaled-alnabrisi,K. Alnabrisi,Khaled Alnabrisi,,2003-03-27,180,Both,Palestine
+371622,Cleopatra FC,1386072,Marwan Osman,F,29,365000.0,,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,marwan-osman,M. Osman,,,2002-07-07,180,Right,Egypt
+371622,Cleopatra FC,2918192,Marwan Otaka,F,29,,,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,marwan-otaka,M. Otaka,,,2002-07-07,,,Egypt
+371622,Cleopatra FC,918738,Mohamed Shika,F,25,290000.0,,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,mohamed-shika,M. Shika,,,1997-01-01,186,Right,Egypt
+371622,Cleopatra FC,1035892,Nejc Gradišar,F,9,905000.0,2027-06-30,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,nejc-gradisar,N. Gradišar,Nejc,Gradisar,2002-08-06,187,Right,Slovenia
+371622,Cleopatra FC,2702783,Samir El Eraki,F,15,160000.0,2030-06-30,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,samir-el-eraki,S. E. Eraki,Samir El Eraki,,2001-09-27,,Right,Egypt
+371622,Cleopatra FC,1980828,Mohamed Alaa,G,23,1200000.0,2030-06-30,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,mohamed-alaa,M. Alaa,Mohamed Alaa,,1999-09-01,188,Right,Egypt
+371622,Cleopatra FC,244361,Mohamed Bassam,G,18,140000.0,2027-06-30,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,mohamed-bassam,M. Bassam,,,1990-12-25,191,Right,Egypt
+371622,Cleopatra FC,1163774,Mohamed Tarek,G,13,26000.0,,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,mohamed-tarek,M. Tarek,,,1999-01-01,186,Right,Egypt
+371622,Cleopatra FC,849574,Ahmed Belhadji,M,10,1600000.0,2027-06-30,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,ahmed-belhadji,Belhadji,,,1997-11-16,176,Both,Morocco
+371622,Cleopatra FC,1102389,Amr El-Solia,M,17,105000.0,,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,amr-el-solia,A. El-Solia,,,1990-04-01,185,Right,Egypt
+371622,Cleopatra FC,1469702,Amr Kalawa,M,28,260000.0,2027-06-30,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,amr-kalawa,A. Kalawa,,,1997-11-15,183,Right,Egypt
+371622,Cleopatra FC,2441553,Ezzat Mansour,M,,,,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,ezzat-mansour,E. Mansour,,,2006-01-01,,,Ecuador
+371622,Cleopatra FC,1798267,Hema Mohamed,M,14,160000.0,2028-06-30,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,hema-mohamed,H. Mohamed,Hema Mohamed,,2000-05-20,,Right,Egypt
+371622,Cleopatra FC,918486,Islam Issa,M,7,660000.0,,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,islam-issa,I. Issa,,,1996-02-01,166,Right,Egypt
+371622,Cleopatra FC,1424777,Karim Nedved,M,6,145000.0,2028-06-30,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,karim-nedved,K. Nedved,,,1997-08-07,183,Right,Egypt
+371622,Cleopatra FC,1639329,Mohamed Emad,M,30,340000.0,2029-06-30,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,mohamed-emad,M. Emad,,,2001-11-01,,Right,Egypt
+371622,Cleopatra FC,918773,Mohamed Reda,M,77,825000.0,2029-06-30,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,mohamed-reda,M. Reda,,,2000-11-10,178,Right,Egypt
+371622,Cleopatra FC,920019,Peter Gwargis,M,21,635000.0,2029-06-30,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,peter-gwargis,P. Gwargis,Peter,Gwargis,2000-09-04,181,Left,Iraq
+371622,Cleopatra FC,1154911,Sodiq Awujoola,M,11,2300000.0,2027-06-30,2026-11-28T17:47:46+00:00,ceramica-cleopatra,Cleopatra FC,CER,Egypt,sodiq-awujoola,S. Awujoola,,,2000-11-10,176,Both,Nigeria
+43565,El Gouna FC,1874529,Abdel Gawad Taalab,D,2,280000.0,2027-06-30,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,abdel-gawad-taalab,A. G. Taalab,Abdel,Gawad Taalab,2002-01-26,,Right,Egypt
+43565,El Gouna FC,1049049,Ahmed Belya,D,20,77000.0,2028-06-30,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,ahmed-belya,A. Belya,,,1999-03-28,,Right,Egypt
+43565,El Gouna FC,1546015,Ahmed Ghoneim,D,6,81000.0,,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,ahmed-ghoneim,A. Ghoneim,Ahmed Ghoneim,,1999-01-25,187,Right,Egypt
+43565,El Gouna FC,2705279,Ahmed Sherif,D,,,2027-06-30,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,ahmed-sherif,A. Sherif,Ahmed Sherif,,2006-09-26,,Right,Egypt
+43565,El Gouna FC,1501894,Alpha Turay,D,44,155000.0,2027-06-30,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,alpha-turay,A. Turay,Alpha,Turay,2005-05-26,186,Right,Sierra Leone
+43565,El Gouna FC,918719,Islam Abou-Salima,D,4,110000.0,,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,islam-abou-salima,I. Salima,,,1993-06-25,182,Right,Egypt
+43565,El Gouna FC,1900317,Khaled Ahmed,D,3,410000.0,2027-06-30,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,khaled-ahmed,K. Ahmed,Khaled Ahmed,,2003-08-05,,Left,Egypt
+43565,El Gouna FC,2443575,Marwan Essam,D,34,69000.0,,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,marwan-essam,M. Essam,,,2005-01-01,,Right,Egypt
+43565,El Gouna FC,2205138,Mostafa Metawea,D,28,245000.0,2027-06-30,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,mostafa-metawea,M. Metawea,Mostafa Metawea,,2003-10-22,185,Left,Egypt
+43565,El Gouna FC,1155327,Saber El Shimi,D,5,130000.0,2028-06-30,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,saber-el-shimi,S. E. Shimi,Saber El Shimi,,1993-01-30,,Right,Egypt
+43565,El Gouna FC,1970596,Youssef Afifi,D,21,77000.0,2027-06-30,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,youssef-afifi,Y. Afifi,Youssef Afifi,,2001-02-22,,Left,Egypt
+43565,El Gouna FC,1499388,Ahmed Gamal,F,70,135000.0,2027-06-30,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,ahmed-gamal,A. Gamal,Ahmed Gamal,,2002-01-01,,Right,Egypt
+43565,El Gouna FC,2038393,Ahmed Zaki,F,11,110000.0,2027-06-30,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,ahmed-zaki,A. Zaki,Ahmed Zaki,,2002-09-15,,Right,Egypt
+43565,El Gouna FC,1800238,Alaa Shaaban,F,30,80000.0,2029-06-30,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,alaa-shaaban,A. Shaaban,Alaa Shaaban,,2000-01-15,,Right,Egypt
+43565,El Gouna FC,243915,Marwan Mohsen,F,9,71000.0,2027-06-30,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,marwan-mohsen,M. Mohsen,,,1989-02-26,187,Right,Egypt
+43565,El Gouna FC,918776,Mohamed Hesham,F,19,54000.0,2028-06-30,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,mohamed-hesham,M. Hesham,,,1997-08-01,180,Right,Egypt
+43565,El Gouna FC,1426406,Salah Zayed,F,27,110000.0,2027-06-30,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,salah-zayed,S. Zayed,,,2000-12-07,,Right,Egypt
+43565,El Gouna FC,918584,Ahmed Masoud,G,1,54000.0,2027-06-30,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,ahmed-masoud,A. Masoud,,,1991-12-15,189,Right,Egypt
+43565,El Gouna FC,1980827,Badreldin Walid,G,99,24000.0,,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,badreldin-walid,B. Walid,Badreldin Walid,,2006-01-01,,Right,Egypt
+43565,El Gouna FC,1506740,Eslam Risha,G,16,135000.0,,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,eslam-risha,E. Risha,Eslam Risha,,1997-09-19,190,Right,Egypt
+43565,El Gouna FC,2205137,Ziad Askar,G,26,,2029-06-30,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,ziad-askar,Z. Askar,Ziad Askar,,2001-09-01,,Right,Egypt
+43565,El Gouna FC,1536262,Abdullah Al-Shorafa,M,,,,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,abdullah-al-shorafa,A. Al-Shorafa,Abdullah Al-Shorafa,,2001-02-02,179,Right,Palestine
+43565,El Gouna FC,918857,Ali El Zahdi,M,24,105000.0,,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,ali-el-zahdi,A. E. Zahbi,,,1996-05-01,,Right,Egypt
+43565,El Gouna FC,1085146,Belal El Sayed,M,7,91000.0,2027-06-30,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,belal-el-sayed,B. E. Sayed,,,2000-11-23,178,Right,Egypt
+43565,El Gouna FC,1881596,David Simukonda,M,33,96000.0,2027-06-30,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,david-simukonda,D. Simukonda,David Simukonda,,2005-08-10,173,Right,Zambia
+43565,El Gouna FC,1893224,Egbemba Michael,M,42,160000.0,,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,egbemba-michael,E. Michael,,,2005-10-19,,Right,Cameroon
+43565,El Gouna FC,2825739,Ismail Zazaa,M,32,,,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,ismail-zazaa,I. Zazaa,,,2007-01-01,,,Egypt
+43565,El Gouna FC,1545283,Mahmoud Hassouna,M,12,55000.0,2027-06-30,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,mahmoud-hassouna,M. Hassouna,Mahmoud Hassouna,,1994-08-30,177,Right,Egypt
+43565,El Gouna FC,1970594,Mohamed Reda,M,22,96000.0,,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,mohamed-reda,M. Reda,Mohamed Reda,,2002-08-18,182,Right,Egypt
+43565,El Gouna FC,918828,Nour El Sayed,M,14,27000.0,2027-06-30,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,nour-el-sayed,N. E. Sayed,,,1984-01-09,173,Right,Egypt
+43565,El Gouna FC,1214656,Ojo Tolulope,M,29,155000.0,2027-06-30,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,ojo-tolulope,O. Tolulope,Ojo Tolulope,,2003-06-01,185,Left,Nigeria
+43565,El Gouna FC,2221415,Omar El Gazar,M,13,145000.0,2027-06-30,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,omar-el-gazar,O. E. Gazar,Omar El Gazar,,2004-09-06,,Right,Egypt
+43565,El Gouna FC,1893023,Teukeu Tekoudjou Wilfried,M,90,110000.0,,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,teukeu-tekoudjou-wilfried,T. T. Wilfried,,,2005-09-05,,Right,Cameroon
+43565,El Gouna FC,2552273,Ziad El Shayat,M,74,23000.0,2027-06-30,2026-11-28T17:47:49+00:00,el-gouna-fc,El Gouna,GOU,Egypt,ziad-el-shayat,Z. E. Shayat,Ziad El Shayat,,2001-06-21,178,Right,Egypt
+43564,El-Sharkia Enppi FC,2709568,Ahmed Ibrahim,D,,,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,ahmed-ibrahim,A. Ibrahim,Ahmed Ibrahim,,1997-12-07,,,
+43564,El-Sharkia Enppi FC,1426405,Ahmed Kalosha,D,4,1400000.0,2028-06-30,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,ahmed-kalosha,A. Kalosha,,,1998-12-07,187,Right,Egypt
+43564,El-Sharkia Enppi FC,1163229,Ahmed Mahmoud,D,31,110000.0,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,ahmed-mahmoud,A. Mahmoud,Ahmed,Mahmoud,2003-01-01,188,Right,Egypt
+43564,El-Sharkia Enppi FC,935970,Ahmed Sebiha,D,5,265000.0,2027-06-30,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,ahmed-sebiha,A. Sebiha,,,1999-09-09,178,Right,Egypt
+43564,El-Sharkia Enppi FC,1507930,Hazem Temsah,D,32,105000.0,2029-06-30,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,hazem-ibrahim,H. Temsah,Hazem Temsah,,2001-01-01,,Right,Egypt
+43564,El-Sharkia Enppi FC,979064,Hesham Adel,D,8,49000.0,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,hesham-adel,H. Adel,,,1996-11-07,,Right,Egypt
+43564,El-Sharkia Enppi FC,1155371,Marwan Dawoud,D,3,330000.0,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,marwan-dawoud,M. Dawoud,,,1997-08-27,171,Left,Egypt
+43564,El-Sharkia Enppi FC,2640050,Mohamed Awsam,D,,,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,mohamed-awsam,M. Awsam,Mohamed Awsam,,2002-11-14,,,Egypt
+43564,El-Sharkia Enppi FC,2610369,Mohamed Basir,D,,,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,mohamed-basir,M. Basir,Mohamed,Basir,2002-06-09,,,Egypt
+43564,El-Sharkia Enppi FC,1393728,Mohamed Hamdi,D,47,330000.0,2027-06-30,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,mohamed-hamdi,M. Hamdi,Mohamed Hamdi,,2003-02-26,172,Left,Egypt
+43564,El-Sharkia Enppi FC,1012382,Mohamed Samir,D,20,210000.0,2028-06-30,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,mohamed-samir,M. Samir,,,2001-01-01,,Right,Egypt
+43564,El-Sharkia Enppi FC,2020196,Mohamed Samir,D,26,54000.0,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,mohamed-samir,M. Samir,Mohamed Samir,,2006-02-03,,Right,Egypt
+43564,El-Sharkia Enppi FC,2216047,Mohamed Sharkia,D,36,155000.0,2030-06-30,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,mohamed-sharkia,M. Sharkia,Mohamed Sharkia,,2007-01-01,,Right,Egypt
+43564,El-Sharkia Enppi FC,1400478,Mohanad Bakri,D,24,,2029-06-30,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,mohaned-farag,M. Farag,,,2002-06-15,,Right,Egypt
+43564,El-Sharkia Enppi FC,2216046,Mohaned Farag,D,,,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,mohaned-farag,M. Farag,Mohaned Farag,,2002-06-15,,,Egypt
+43564,El-Sharkia Enppi FC,1467052,Seif Elkhashab,D,5,165000.0,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,seif-elkhashab,S. Elkhashab,Seif Hassan,Elkhashab,1998-07-26,186,Left,Egypt
+43564,El-Sharkia Enppi FC,1907926,Youssef Abdel Hafiz,D,,49000.0,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,youssef-abdel-hafiz,Y. A. Hafiz,Youssef Abdel Hafiz,,2005-01-01,,Right,Egypt
+43564,El-Sharkia Enppi FC,2834921,Youssef Abdel Wahed,D,74,,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,youssef-abdel-wahed,Y. A. Wahed,Youssef Abdel Wahed,,2006-01-01,,,
+43564,El-Sharkia Enppi FC,2223871,Ahmed Ismail,F,21,185000.0,2029-06-30,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,ahmed-ismail,A. Ismail,Ahmed Ismail,,2002-06-27,,,Egypt
+43564,El-Sharkia Enppi FC,1913402,Ali Ehab,F,19,330000.0,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,ali-ehab,A. Ehab,Ali Ehab,,2006-01-01,177,Right,Egypt
+43564,El-Sharkia Enppi FC,2216048,Arafat Masoud,F,,,2028-06-30,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,arafat-masoud,A. Masoud,Arafat Masoud,,2007-07-03,178,Left,Tanzania
+43564,El-Sharkia Enppi FC,1008169,Hossam Ghanem,F,18,71000.0,2027-06-30,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,hossam-ghanem,H. Ghanem,,,1999-01-29,177,Right,Egypt
+43564,El-Sharkia Enppi FC,333439,Mahmoud Kahraba,F,10,215000.0,2027-06-30,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,kahraba,Kahraba,,,1994-04-13,182,Right,Egypt
+43564,El-Sharkia Enppi FC,1391655,Mohamed El Nahass,F,9,195000.0,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,mohamed-el-nahass,M. E. Nahass,Mohamed,El Nahass,2002-02-21,,Right,Egypt
+43564,El-Sharkia Enppi FC,1134770,Mostafa Fawzy,F,15,94000.0,2030-06-30,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,mostafa-fawzy,M. Fawzy,,,1999-10-05,188,Right,Egypt
+43564,El-Sharkia Enppi FC,1961581,Omar Ahmed,F,37,,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,omar-ahmed,O. Ahmed,Omar Ahmed,,2007-01-01,172,Left,Egypt
+43564,El-Sharkia Enppi FC,2130916,Omar Osama Hassan,F,27,,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,omar-osama-hassan,O. O. Hassan,Omar Osama Hassan,,2005-01-01,,Right,Egypt
+43564,El-Sharkia Enppi FC,2216045,Ousseynou Bodian,F,35,110000.0,2028-06-30,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,ousseynou-bodian,O. Bodian,Ousseynou Bodian,,2000-01-14,,Right,Senegal
+43564,El-Sharkia Enppi FC,1172638,Abdelrahman Samir,G,1,620000.0,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,abdelrahman-samir,A. Samir,,,2000-05-19,186,Right,Egypt
+43564,El-Sharkia Enppi FC,2709569,Body Samir,G,,,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,body-samir,B. Samir,Body Samir,,2000-07-23,,,Egypt
+43564,El-Sharkia Enppi FC,1179135,Ramadan Mostafa,G,29,110000.0,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,ramadan-mostafa,R. Mostafa,Ramadan Mostafa,,1999-01-01,,Right,Egypt
+43564,El-Sharkia Enppi FC,918815,Reda Sayed,G,16,79000.0,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,reda-sayed,R. Sayed,,,1992-03-10,182,Right,Egypt
+43564,El-Sharkia Enppi FC,918725,Ahmed El Agouz,M,22,155000.0,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,ahmed-el-agouz,A. E. Agouz,,,1993-05-04,,Right,Egypt
+43564,El-Sharkia Enppi FC,1871464,Ahmed Ismail Kofta,M,13,78000.0,2029-06-30,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,ahmed-abdella,A. Kofta,,,1996-06-22,,Right,Egypt
+43564,El-Sharkia Enppi FC,1393700,Ahmed Nader Hawash,M,7,145000.0,2027-06-30,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,ahmed-nader-hawash,A. N. Hawash,Ahmed Nader Hawash,,2003-03-14,176,Left,Egypt
+43564,El-Sharkia Enppi FC,1457979,Ahmed Shadad,M,20,54000.0,2030-06-30,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,ahmed-shadad,A. Shadad,,,2002-03-03,176,Right,Egypt
+43564,El-Sharkia Enppi FC,918461,Ammar Hamdy,M,17,80000.0,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,ammar-hamdy,A. Hamdy,,,1999-03-07,168,Right,Egypt
+43564,El-Sharkia Enppi FC,1170185,Emad Mayhoub,M,14,160000.0,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,emad-mayhoub,E. Mayhoub,Emad Mayhoub,,2001-01-12,175,Right,Egypt
+43564,El-Sharkia Enppi FC,2154578,Hamed Abdallah,M,28,240000.0,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,hamed-abdallah,H. Abdallah,Hamed Abdallah,,2005-09-25,181,Right,Egypt
+43564,El-Sharkia Enppi FC,1913408,Mohamed Emad,M,,27000.0,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,mohamed-emad,M. Emad,Mohamed Emad,,2005-02-21,,Right,Egypt
+43564,El-Sharkia Enppi FC,1191384,Mohamed Essam,M,30,215000.0,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,mohamed-essam,M. Essam,Mohamed Essam,,2005-04-01,,Right,Egypt
+43564,El-Sharkia Enppi FC,1507934,Mohamed Goldy,M,77,160000.0,2028-06-30,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,sayed-goldi,M. Goldy,Mohamed Goldy,,2002-09-06,176,Right,Egypt
+43564,El-Sharkia Enppi FC,2709571,Mohamed Hamdi,M,,,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,mohamed-hamdi,M. Hamdi,Mohamed Hamdi,,2003-04-04,,,Egypt
+43564,El-Sharkia Enppi FC,2679690,Mohamed Mettwaly,M,,,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,mohamed-mettwaly,M. Mettwaly,Mohamed Mettwaly,,2006-01-01,,,Türkiye
+43564,El-Sharkia Enppi FC,333463,Mohamed Sherif,M,11,265000.0,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,mohamed-sherif,M. Sherif,,,1999-05-26,175,Left,Egypt
+43564,El-Sharkia Enppi FC,2708713,Razak Labode,M,13,,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,razak-labode,R. Labode,Razak Labode,,2007-12-16,180,Right,Nigeria
+43564,El-Sharkia Enppi FC,2216044,Sayed Said,M,25,110000.0,2029-06-30,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,sayed-said,S. Said,Sayed Said,,2001-02-03,174,Right,Egypt
+43564,El-Sharkia Enppi FC,1431624,Suleiman Garba,M,39,55000.0,2029-06-30,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,suleiman-garba,S. Garba,Suleiman Garba,,2003-04-17,174,Both,Nigeria
+43564,El-Sharkia Enppi FC,1008108,Ziad Kamal,M,6,320000.0,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,ziad-kamal,Z. Kamal,,,2001-06-05,,Right,Egypt
+43564,El-Sharkia Enppi FC,2081958,Essam Mahmoud,,12,,,2026-11-28T17:47:52+00:00,enppi,El-Sharkia Enppi,ENP,Egypt,essam-mahmoud,E. Mahmoud,,,,170,,Egypt
+58319,Ghazl El Mahalla FC,1545479,Abdel Fattah Sheta,D,5,140000.0,2029-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,abdel-fattah-sheta,A. F. Sheta,Abdel Fattah Sheta,,2002-07-07,,Right,Egypt
+58319,Ghazl El Mahalla FC,1084410,Abdel Rahman Rashdan,D,66,160000.0,2029-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,abdel-rahman-rashdan,A. R. Rashdan,,,2003-06-01,189,Right,Egypt
+58319,Ghazl El Mahalla FC,2589891,Adel Alaa,D,,,2029-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,adel-alaa,A. Alaa,Adel ,Alaa,2009-09-09,,Right,Egypt
+58319,Ghazl El Mahalla FC,1117419,Ahmed El Aash,D,3,485000.0,2028-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,ahmed-el-aash,A. E. Aash,,,1998-01-01,182,Right,Egypt
+58319,Ghazl El Mahalla FC,918499,Ahmed Gamal,D,15,52000.0,2027-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,ahmed-gamal,A. Gamal,,,1994-01-03,,Both,Egypt
+58319,Ghazl El Mahalla FC,966969,Ahmed Shousha,D,4,215000.0,2028-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,ahmed-shousha,A. Shousha,,,1993-10-01,,Right,Egypt
+58319,Ghazl El Mahalla FC,918770,Bassam Walid,D,10,80000.0,,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,bassam-walid,B. Walid,,,1998-01-06,,Right,Egypt
+58319,Ghazl El Mahalla FC,1114479,Fares Nechat Djabri,D,23,325000.0,2029-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,fares-nechat-djabri,F. N. Djabri,Fares Nechat Djabri,,2001-05-24,173,Right,Algeria
+58319,Ghazl El Mahalla FC,2216082,Mostafa Medhat Oufa,D,13,54000.0,2029-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,mostafa-medhat-oufa,M. M. Oufa,Mostafa Medhat Oufa,,2004-09-19,,Left,Egypt
+58319,Ghazl El Mahalla FC,1390074,Yehia Zakaria,D,12,275000.0,2029-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,yehia-zakaria,Y. Zakaria,,,2001-12-20,,Left,Egypt
+58319,Ghazl El Mahalla FC,1094434,Abdo Yehia,F,63,190000.0,2030-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,abdo-yehia,A. Yehia,,,1999-03-06,178,Right,Egypt
+58319,Ghazl El Mahalla FC,2610688,Ahmed Salem El Velany,F,,,,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,ahmed-salem-el-velany,A. S. E. Velany,Ahmed Salem El Velany,,1999-07-21,,,Mauritania
+58319,Ghazl El Mahalla FC,1982376,Amr Gomaa,F,30,73000.0,2029-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,amr-amr-gomaa,A. A. Gomaa,Amr Gomaa,,1999-08-10,,Right,Egypt
+58319,Ghazl El Mahalla FC,1497640,Atef Al Hakim,F,81,45000.0,,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,atef-al-hakim,A. A. Hakim,Atef Al Hakim,,2005-01-01,,Right,Egypt
+58319,Ghazl El Mahalla FC,2676083,Atef Hassan Amin El Hakim,F,,,,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,atef-hassan-amin-el-hakim,A. H. A. E. Hakim,Atef Hassan Amin El Hakim,,2006-02-10,,,Egypt
+58319,Ghazl El Mahalla FC,2189441,Fares Wafi,F,,,,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,fares-wafi,F. Wafi,Fares Wafi,,2000-10-13,,,Egypt
+58319,Ghazl El Mahalla FC,1639727,Hazem Mohamed,F,99,105000.0,2027-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,hazem-mohamed,H. Mohamed,,,2003-03-08,191,Right,Egypt
+58319,Ghazl El Mahalla FC,2023472,Mohamed Salem Ekbad,F,11,49000.0,2028-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,mohamed-salem-ekbad,M. S. Ekbad,,,1998-02-19,177,,Mauritania
+58319,Ghazl El Mahalla FC,2683760,Mohammed Swaitti,F,,,,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,mohammed-swaitti,M. Swaitti,Mohammed Swaitti,,2001-02-11,,,Palestine
+58319,Ghazl El Mahalla FC,1386887,Ahmed Ali,G,1,55000.0,2028-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,ahmed-ali,A. Ali,,,1998-02-11,185,Right,Egypt
+58319,Ghazl El Mahalla FC,918637,Amer Mohamed,G,16,91000.0,2027-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,amer-mohamed,A. Mohamed,,,1987-02-14,183,Right,Egypt
+58319,Ghazl El Mahalla FC,918586,Mohamed Koko,G,25,53000.0,2028-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,mohamed-koko,M. Koko,,,1991-04-11,184,Right,Egypt
+58319,Ghazl El Mahalla FC,1011270,Abdel Rahman Emad,M,14,96000.0,2029-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,abdel-rahman-emad,A. Emad,,,1999-04-10,,Right,Egypt
+58319,Ghazl El Mahalla FC,1049030,Abdel Rahman Shika,M,17,410000.0,2029-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,abdel-rahman-shika,A. R. Shika,,,1999-09-01,178,Left,Egypt
+58319,Ghazl El Mahalla FC,1545338,Ahmed Etman,M,22,73000.0,2028-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,ahmed-osman,A. Etman,Ahmed,Etman,2003-02-15,,Left,Egypt
+58319,Ghazl El Mahalla FC,2419265,Ahmed Yasser,M,44,72000.0,,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,ahmed-yasser,A. Yasser,,,2007-01-01,,Right,Egypt
+58319,Ghazl El Mahalla FC,2217670,Kibou Saïdi,M,41,140000.0,2028-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,kibou-saidi,K. Saïdi,Kibou Saïdi,,2005-01-01,,Right,DR Congo
+58319,Ghazl El Mahalla FC,2038627,Mahmoud Magdy,M,37,96000.0,2030-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,mahmoud-magdy,M. Magdy,Mahmoud Magdy,,2006-02-06,,Right,Egypt
+58319,Ghazl El Mahalla FC,2217612,Moaz Abdel Salam,M,8,245000.0,2030-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,moaz-abdel-salam,M. A. Salam,Moaz Abdel Salam,,2006-01-23,,Right,Egypt
+58319,Ghazl El Mahalla FC,2200931,Mohamed Armoosha,M,19,77000.0,2029-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,mohamed-armoosha,M. Armoosha,Mohamed Armoosha,,2000-06-20,183,Both,Egypt
+58319,Ghazl El Mahalla FC,1545410,Mohamed Ashraf,M,7,140000.0,2027-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,mohamed-ashraf,M. Ashraf,Mohamed Ashraf,,1998-05-22,176,Both,Egypt
+58319,Ghazl El Mahalla FC,1983106,Mory Touré,M,20,340000.0,2027-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,mory-toure,M. Touré,Mory Touré,,2003-01-06,182,Right,Côte d'Ivoire
+58319,Ghazl El Mahalla FC,359416,Rached Arfaoui,M,9,260000.0,2027-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,rached-arfaoui,R. Arfaoui,,,1996-03-07,173,Right,Tunisia
+58319,Ghazl El Mahalla FC,1470552,Youssef El Azab,M,32,52000.0,2028-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,youssef-el-azab,Y. E. Azab,Youssef El Azab,,2003-07-08,,Right,Egypt
+58319,Ghazl El Mahalla FC,1048457,Youssef Hassan,M,6,24000.0,2028-06-30,2026-11-28T17:47:55+00:00,ghazl-el-mahalla,Ghazl El Mahalla,GHA,Egypt,youssef-hassan,Y. Hassan,,,1998-09-08,,Right,Egypt
+265830,Modern Sport FC,2123021,Adham Nabil,D,,,,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,adham-nabil,A. Nabil,,,2005-03-21,,Left,Egypt
+265830,Modern Sport FC,2018138,Ahmed Mazhoud,D,30,77000.0,2028-06-30,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,ahmed-mazhoud,A. Mazhoud,Ahmed Mazhoud,,1997-05-31,,Left,Tunisia
+265830,Modern Sport FC,918892,Ali Fawzi,D,77,360000.0,2027-06-30,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,ali-fawzi,A. Fawzi,,,1992-03-17,176,Right,Egypt
+265830,Modern Sport FC,1836911,Hamdi Marcelo,D,33,160000.0,2028-06-30,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,marcelo,H. Marcelo,Marcelo,,2003-01-09,190,Left,Egypt
+265830,Modern Sport FC,936351,Karim Yehia,D,2,185000.0,2028-06-30,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,karim-yehia,K. Yehia,,,1998-05-21,183,Right,Egypt
+265830,Modern Sport FC,918456,Khaled Reda,D,4,23000.0,2027-06-30,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,khaled-reda,K. Reda,,,1991-07-01,181,Right,Egypt
+265830,Modern Sport FC,2683757,Mahmoud El Halawani,D,20,270000.0,2029-06-30,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,mahmoud-el-halawani,M. E. Halawani,Mahmoud El Halawani,,1997-08-31,195,Left,Egypt
+265830,Modern Sport FC,1396094,Mohamed Ahmed Sharqieh,D,3,260000.0,,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,mohamed-ahmed-sharqieh,M. A. Sharqieh,,,2003-01-01,181,Right,Egypt
+265830,Modern Sport FC,2189498,Mohamed Yousri,D,37,,2029-06-30,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,mohamed-yousri,M. Yousri,Mohamed Yousri,,2004-06-26,,Right,Egypt
+265830,Modern Sport FC,2683761,Mostafa Gamal,D,,,2029-06-30,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,mostafa-gamal,M. Gamal,Mostafa Gamal,,2001-01-01,,Right,Egypt
+265830,Modern Sport FC,2590138,Omar Amin,D,26,,,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,omar-amin,O. Amin,Omar Amin,,2008-01-01,,Left,Egypt
+265830,Modern Sport FC,1981657,Tarek Mohamed,D,5,77000.0,2029-06-30,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,tarek-mohamed,T. Mohamed,Tarek Mohamed,,2000-06-01,,Right,Egypt
+265830,Modern Sport FC,1007532,Adem Redjem,F,7,71000.0,2028-06-30,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,adem-redjem,A. Redjem,,,1997-01-01,176,Right,Algeria
+265830,Modern Sport FC,1002359,Arnold Eba,F,38,140000.0,2027-06-30,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,arnold-eba,A. Eba,,,2003-06-07,177,,Cameroon
+265830,Modern Sport FC,2683749,El Zahi Abdelnabi,F,97,,,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,el-zahi-abdelnabi,E. Z. Abdelnabi,El Zahi Abdelnabi,,2005-02-09,,,Egypt
+265830,Modern Sport FC,1930726,Ismail Ayodele,F,19,52000.0,,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,ismail-ayodele,I. Ayodele,Ismail,Ayodele,2003-12-16,,,Nigeria
+265830,Modern Sport FC,2012748,Kamel Kaboria,F,98,97000.0,,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,kamel-kaboria,K. Kaboria,,,1998-03-15,172,Left,Egypt
+265830,Modern Sport FC,1424776,Mahmoud Mamdouh,F,9,330000.0,2029-06-30,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,mahmoud-mamdouh,M. Mamdouh,,,2002-02-11,182,Right,Egypt
+265830,Modern Sport FC,1544543,Michael Ephson,F,29,93000.0,,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,michael-ephson,M. Ephson,Michael,Ephson,2004-05-03,180,Right,Ghana
+265830,Modern Sport FC,1981648,Mohammed Mossad,F,19,140000.0,2029-06-30,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,mohammed-mossad,M. Mossad,Mohammed Mossad,,2001-09-14,,Right,Egypt
+265830,Modern Sport FC,2683763,Seif Oufa,F,74,,2030-06-30,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,seif-oufa,S. Oufa,Seif Oufa,,2003-11-21,,Right,Egypt
+265830,Modern Sport FC,2338037,Selim Soliman,F,70,24000.0,,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,selim-soliman,S. Soliman,Selim Soliman,,2005-01-01,,,Egypt
+265830,Modern Sport FC,2683764,Tito,F,90,145000.0,2030-06-30,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,tito,Tito,Tito,,2004-05-25,180,Left,Egypt
+265830,Modern Sport FC,1387029,Walid Mostafa,F,11,220000.0,,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,walid-mostafa,W. Mostafa,,,1999-12-22,175,Left,Egypt
+265830,Modern Sport FC,2683742,Youssef Ali,F,37,46000.0,,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,youssef-ali,Y. Ali,Youssef Ali,,1999-03-27,,,Egypt
+265830,Modern Sport FC,918524,Mahmoud El Zanfaly,G,18,97000.0,2028-06-30,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,mahmoud-el-zanfaly,M. E. Zanfly,,,1992-04-28,190,Right,Egypt
+265830,Modern Sport FC,1470551,Mostafa Makhlouf,G,99,205000.0,,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,mostafa-makhlouf,M. Makhlouf,Mostafa Makhlouf,,2003-01-01,190,Right,Egypt
+265830,Modern Sport FC,2683762,Sayed Sobhy,G,,,2030-06-30,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,sayed-sobhy,S. Sobhy,Sayed Sobhy,,2001-01-09,,Right,Egypt
+265830,Modern Sport FC,873558,Ahmed Mostafa,M,14,155000.0,,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,ahmed-mostafa,A. Mostafa,,,1997-10-21,173,Right,Egypt
+265830,Modern Sport FC,918907,Ahmed Youssef,M,12,270000.0,2028-06-30,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,ahmed-youssef,A. Youssef,,,1999-05-02,186,Right,Egypt
+265830,Modern Sport FC,1114433,Ali Zaazaa,M,22,135000.0,2027-06-30,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,ali-zaazaa,A. Zaazaa,,,2001-06-23,174,Right,Egypt
+265830,Modern Sport FC,1117697,El Limby,M,88,96000.0,,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,el-limby,E. Limby,El Limby,,1999-01-01,175,Right,Egypt
+265830,Modern Sport FC,967020,Ghanam Mohamed,M,27,675000.0,2028-06-30,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,ghanam-mohamed,G. Mohamed,,,1997-03-12,183,Right,Egypt
+265830,Modern Sport FC,2548939,Mohamed Bashiri,M,97,,,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,mohamed-bashiri,M. Bashiri,Mohamed Bashiri,,2006-01-01,,,
+265830,Modern Sport FC,1981647,Mohamed Sabry,M,8,220000.0,2028-06-30,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,mohamed-sabry,M. Sabry,Mohamed Sabry,,2000-02-19,,Right,Egypt
+265830,Modern Sport FC,2597110,Omar Amin,M,,,,2026-11-28T17:47:58+00:00,modern-future-fc,Modern Sport,FUT,Egypt,omar-amin,O. Amin,Omar Amin,,2006-01-01,,,Egypt
+266626,National Bank of Egypt,1095831,Ahmed Meteb,D,12,535000.0,2028-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,ahmed-meteb,A. Meteb,,,1996-10-01,170,Left,Egypt
+266626,National Bank of Egypt,1093997,Amir Medhat,D,20,26000.0,,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,amir-medhat,A. Medhat,,,1991-07-07,,Right,Egypt
+266626,National Bank of Egypt,2759255,Assem Salah,D,,,,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,assem-salah,A. Salah,Assem Salah,,1986-10-15,,,Egypt
+266626,National Bank of Egypt,2008836,Dao Cyrille,D,33,210000.0,2028-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,daw-serial,D. Cyrille,,,2005-11-10,179,Right,Burkina Faso
+266626,National Bank of Egypt,1048453,Hatem Mohamed,D,28,46000.0,2029-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,hatem-mohamed,H. Mohamed,,,2001-10-26,174,Left,Egypt
+266626,National Bank of Egypt,1103659,Hisham Salah,D,7,92000.0,2028-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,hisham-salah,H. Salah,Hisham,Saleh,1997-06-10,184,Right,Egypt
+266626,National Bank of Egypt,1982520,Khaled Shefo,D,13,140000.0,2028-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,khaled-shefo,K. Shefo,Khaled Shefo,,2001-01-01,,Right,Egypt
+266626,National Bank of Egypt,934538,Mahmoud El-Gazzar,D,6,775000.0,2028-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,mahmoud-el-gazzar,M. El-Gazzar,,,1998-02-11,,Right,Egypt
+266626,National Bank of Egypt,1065550,Mohamed Nasr,D,2,290000.0,2029-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,mohamed-nasr,M. Nasr,,,1999-03-06,185,Right,Egypt
+266626,National Bank of Egypt,934782,Mostafa Dowidar,D,24,310000.0,2028-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,mostafa-dowidar,M. Dowidar,,,1999-02-07,170,Right,Egypt
+266626,National Bank of Egypt,1190336,Ahmed Amin Oufa,F,23,195000.0,2028-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,ahmed-amin-oufa,A. A. Oufa,,,1996-10-06,187,Right,Egypt
+266626,National Bank of Egypt,918500,Ahmed Yasser Rayan,F,29,730000.0,2027-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,ahmed-yasser-rayan,A. Y. Rayan,,,1998-01-24,185,Right,Egypt
+266626,National Bank of Egypt,1831802,Karim Hamed,F,18,48000.0,2029-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,karim-hamed,K. Hamed,Karim Hamed,,2005-09-17,178,Right,Egypt
+266626,National Bank of Egypt,2683759,Mohamed Reda,F,70,105000.0,2029-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,mohamed-reda,M. Reda,Mohamed Reda,,2006-01-01,174,Right,Egypt
+266626,National Bank of Egypt,1048067,Osama Faisal,F,9,775000.0,2030-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,osama-faisal,O. Faisal,,,2001-01-01,185,Right,Egypt
+266626,National Bank of Egypt,899903,Yaw Annor,F,,390000.0,,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,yaw-annor,Y. Annor,Yaw,Annor,1997-12-03,179,Right,Togo
+266626,National Bank of Egypt,918886,Abdel Aziz El Balouti,G,27,155000.0,2027-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,abdel-aziz-el-balouti,A. E. Balouti,,,1995-12-14,187,Right,Egypt
+266626,National Bank of Egypt,1106047,Ahmed Sobhi,G,1,95000.0,,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,ahmed-sobhi,A. Sobhi,,,1994-09-26,187,Right,Egypt
+266626,National Bank of Egypt,1156347,Ahmed Tarek Soliman,G,31,24000.0,2029-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,ahmed-tarek-soliman,A. T. Soliman,,,2000-04-08,192,Right,Egypt
+266626,National Bank of Egypt,2441688,Adel Saif,M,,,,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,adel-saif,A. Saif,,,2005-01-01,,,Egypt
+266626,National Bank of Egypt,888900,Ahmed Madbouli,M,21,155000.0,2027-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,ahmed-madbouli,A. Madbouli,,,1994-11-20,168,Right,Egypt
+266626,National Bank of Egypt,1169229,Ali Hamdy,M,14,765000.0,2029-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,ali-hamdy,A. Hamdy,,,1999-04-19,186,Right,Egypt
+266626,National Bank of Egypt,1914171,Alpha Boubacar Keita,M,23,78000.0,2028-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,alfa-boubakr-keita,A. B. Keita,,,2003-10-16,,Left,Guinea
+266626,National Bank of Egypt,964866,Anderson Ceará,M,22,810000.0,2029-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,anderson-ceara,A. Ceará,,,1999-05-21,176,Left,Brazil
+266626,National Bank of Egypt,2701966,Boluwatife Adesanya,M,,,2029-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,boluwatife-adesanya,B. Adesanya,Boluwatife Adesanya,,2007-07-17,170,Left,Nigeria
+266626,National Bank of Egypt,1155325,Mody Naser,M,17,320000.0,2029-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,mody-naser,M. Naser,Mody Naser,,2001-09-07,170,Right,Egypt
+266626,National Bank of Egypt,1983104,Mohamed Ashraf,M,25,240000.0,2029-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,mohamed-ashraf,M. Ashraf,Mohamed Ashraf,,2000-12-20,,Right,Egypt
+266626,National Bank of Egypt,2169588,Mohamed Gamal,M,77,,2029-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,mohamed-gamal,M. Gamal,Mohamed Gamal,,1999-12-01,,Right,Egypt
+266626,National Bank of Egypt,1093721,Mostafa Shalaby,M,11,290000.0,2027-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,mostafa-shalaby,M. Shalaby,,,1994-09-01,186,Right,Egypt
+266626,National Bank of Egypt,1094531,Rashad Metwaly,M,8,440000.0,2029-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,rashad-metwaly,R. Metwaly,Rashad Metwaly,,2001-01-24,,Both,Egypt
+266626,National Bank of Egypt,1655384,Salah Abd Etouab Bouchama,M,19,185000.0,2029-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,salah-abd-etouab-bouchama,S. A. E. Bouchama,,,2001-10-22,170,Both,Algeria
+266626,National Bank of Egypt,1201543,Sayed Abdallah,M,10,93000.0,2028-06-30,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,sayed-abdallah,S. Abdallah,,,2000-01-12,180,Right,Egypt
+266626,National Bank of Egypt,2611020,Youssef Salah,,35,,,2026-11-28T17:48:01+00:00,national-bank-of-egypt,National Bank,NBE,Egypt,youssef-salah,Y. Salah,Youssef Salah,,,,,
+175002,Pyramids FC,918592,Ahmed Samy,D,4,370000.0,2027-06-30,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,ahmed-samy,A. Samy,,,1992-03-31,184,Right,Egypt
+175002,Pyramids FC,1393705,Eiad El Askalany,D,34,325000.0,2027-06-30,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,eiad-el-askalany,E. E. Askalany,Eiad El Askalany,,2004-12-24,180,Left,Egypt
+175002,Pyramids FC,577736,Karim Hafez,D,29,725000.0,2027-06-30,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,karim-hafez,K. Hafez,,,1996-03-12,175,Left,Egypt
+175002,Pyramids FC,1134341,Khaled Awad,D,24,560000.0,2031-06-30,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,khaled-awad,K. Awad,,,2003-06-10,175,Right,Egypt
+175002,Pyramids FC,873546,Mahmoud Marei,D,3,1500000.0,2027-06-30,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,mahmoud-marei,M. Marei,,,1998-04-24,185,Right,Egypt
+175002,Pyramids FC,919642,Mohamed Chibi,D,15,1000000.0,2028-06-30,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,chibi-mohamed,M. Chibi,,,1993-01-21,179,Right,Morocco
+175002,Pyramids FC,918723,Mohamed Hamdi,D,21,1100000.0,2027-06-30,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,mohamed-hamdi,M. Hamdi,,,1995-03-15,174,Left,Egypt
+175002,Pyramids FC,873544,Osama Galal,D,6,380000.0,,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,osama-galal,O. Galal,,,1997-09-17,184,Right,Egypt
+175002,Pyramids FC,1177807,Ahmed Nadhir Benbouali,F,13,2400000.0,2030-06-30,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,ahmed-nadhir-benbouali,A. N. Benbouali,Ahmed Nadhir Benbouali,,2000-04-17,190,Left,Algeria
+175002,Pyramids FC,2081386,Ali Hamouda,F,,,,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,ali-hamouda,A. Hamouda,,,2005-01-01,,Right,Egypt
+175002,Pyramids FC,78930,Dodo El Gabas,F,26,24000.0,2027-06-30,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,dodo-el-gabas,D. E. Gabas,,,1988-01-01,178,Right,Egypt
+175002,Pyramids FC,2702163,Mesho,F,,,,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,mesho,Mesho,Mesho,,2005-01-01,,Right,Egypt
+175002,Pyramids FC,1937497,Odeh Fakhoury,F,25,450000.0,2029-06-30,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,odeh-al-fakhouri,O. A. Fakhouri,Odeh Al Fakhouri,,2005-11-20,180,Right,Jordan
+175002,Pyramids FC,2419466,Youssef Misho,F,39,,,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,youssef-misho,Y. Misho,,,2005-01-01,,Right,Egypt
+175002,Pyramids FC,2589869,Ziad Saoudi,F,,,,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,ziad-saoudi,Z. Saoudi,Ziad ,Saoudi,2009-05-24,177,Right,Egypt
+175002,Pyramids FC,2702164,Ziad Saudi,F,,,,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,ziad-saudi,Z. Saudi,Ziad Saudi,,2008-05-25,,,Egypt
+175002,Pyramids FC,841931,Ahmed El-Shenawy,G,1,290000.0,2029-06-30,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,el-shenawy-ahmed,A. El-Shenawy,,,1991-05-14,188,Right,Egypt
+175002,Pyramids FC,1907920,Hazem Gamal,G,31,,2031-06-30,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,hazem-gamal,H. Gamal,Hazem Gamal,,2005-01-09,189,Right,Egypt
+175002,Pyramids FC,966973,Mahmoud Gad,G,28,380000.0,2030-06-30,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,mahmoud-gad,M. Gad,,,1998-10-11,191,Right,Egypt
+175002,Pyramids FC,2123018,Ziyad Haithem,G,16,52000.0,,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,ziyad-haithem,Z. Haithem,,,2006-01-01,,Right,Egypt
+175002,Pyramids FC,918634,Abdel Rahman Magdi,M,20,320000.0,2028-06-30,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,abdel-rahman-magdi,A. R. Magdi,,,1997-09-13,184,Left,Egypt
+175002,Pyramids FC,1000226,Ahmed  Abdelkader,M,9,465000.0,2030-06-30,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,ahmed-abdelkader,A. Abdelkader,,,1999-05-22,180,Right,Egypt
+175002,Pyramids FC,1173879,Ahmed Atef,M,23,2100000.0,,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,ahmed-atef,A. Atef,,,2002-12-19,165,Right,Egypt
+175002,Pyramids FC,1424742,Ahmed Fawzi,M,35,245000.0,,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,ahmed-fawzi,A. Fawzi,,,2002-05-23,182,Right,Egypt
+175002,Pyramids FC,841934,Ahmed Tawfik,M,12,73000.0,2027-06-30,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,ahmed-tawfik,A. Tawfik,,,1991-10-01,175,Right,Egypt
+175002,Pyramids FC,848867,Ewerton,M,32,1600000.0,2029-06-30,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,ewerton,Ewerton,,,1996-12-28,175,Right,Brazil
+175002,Pyramids FC,2801822,Hamed Hamdan,M,,,,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,hamed-hamdan,H. Hamdan,Hamed Hamdan,,2000-10-03,,Right,Palestine
+175002,Pyramids FC,1067989,Hamed Hemdan,M,5,1300000.0,2029-06-30,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,hamed-hemdan,H. Hemdan,,,2000-03-01,178,Left,Palestine
+175002,Pyramids FC,2428148,Hamza Abdel Mohamed Ali,M,36,,,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,hamza-abdel-mohamed-ali,H. A. M. Ali,Hamza Abdel Mohamed Ali,,2005-01-01,,,Egypt
+175002,Pyramids FC,2881746,Hamza Muhammad Al-Fahd,M,,,,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,hamza-muhammad-al-fahd,H. M. Al-Fahd,,,,,,Egypt
+175002,Pyramids FC,2123025,Hassan Tarek,M,,,,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,hassan-tarek,H. Tarek,,,2005-01-01,178,Right,Egypt
+175002,Pyramids FC,1101624,Mahmoud Saber,M,8,1700000.0,2029-06-30,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,mahmoud-saber,M. Saber,,,2001-07-30,184,Right,Egypt
+175002,Pyramids FC,1425274,Mahmoud Zalaka,M,17,1600000.0,2028-06-30,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,mahmoud-zalaka,M. Zalaka,,,1999-09-12,184,Right,Egypt
+175002,Pyramids FC,918506,Mohanad Lasheen,M,14,3200000.0,2027-06-30,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,mohanad-lasheen,M. Lasheen,,,1996-05-29,186,Right,Egypt
+175002,Pyramids FC,841943,Mostafa Fathy,M,11,670000.0,2027-06-30,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,mostafa-fathy,M. Fathi,,,1994-05-12,169,Left,Egypt
+175002,Pyramids FC,1418782,Mostafa Ziko,M,30,2400000.0,2029-06-30,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,mostafa-ziko,M. Ziko,Mostafa Ziko,,1997-04-27,182,Right,Egypt
+175002,Pyramids FC,873548,Nasser Maher,M,22,1900000.0,2030-06-30,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,nasser-maher,N. Maher,,,1997-02-08,172,Right,Egypt
+175002,Pyramids FC,804375,Walid El Karti,M,18,770000.0,2028-06-30,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,walid-el-karti,W. El Karti,,,1994-07-23,184,Right,Morocco
+175002,Pyramids FC,889363,Youssef Obama,M,7,335000.0,2027-06-30,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,youssef-obama,Y. Obama,,,1995-05-26,178,Right,Egypt
+175002,Pyramids FC,2881749,Eid,,,,,2026-11-28T17:48:07+00:00,pyramids-fc,Pyramids,PYR,Egypt,eid,Eid,,,,,,
+43563,Smouha,2178221,Abdallah Farouk,D,,,,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,abdallah-farouk,A. Farouk,Abdallah Farouk,,,,,Egypt
+43563,Smouha,2178222,Abdallah Imam,D,,,,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,abdallah-imam,A. Imam,Abdallah Imam,,,,,Egypt
+43563,Smouha,918908,Abdel Rahman Amer,D,6,97000.0,,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,abdel-rahman-amer,A. Amer,,,1992-05-01,181,Left,Egypt
+43563,Smouha,2917175,Abdel Rasoul Ahmed,D,4,,,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,abdel-rasoul-ahmed,A. R. Ahmed,,,,,,Egypt
+43563,Smouha,1048456,Abdelghani Mohamed,D,21,110000.0,2029-06-30,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,abdelghani-mohamed,A. Mohamed,,,2002-02-02,185,Left,Egypt
+43563,Smouha,943786,Ahmed Abdelrasoul,D,4,210000.0,2028-06-30,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,ahmed-abdelrasoul,A. Abdulrasol,,,1995-12-14,180,Right,Egypt
+43563,Smouha,1048658,Ali Gamal,D,30,375000.0,2028-06-30,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,ali-gamal,A. Gamal,,,1999-01-26,187,Right,Egypt
+43563,Smouha,1160516,Clement Niyigena,D,13,,,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,clement-niyigena,C. Niyigena,,,2001-02-17,,,Rwanda
+43563,Smouha,1136093,Hesham Hafez,D,2,230000.0,2027-06-30,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,hesham-hafez,H. Hafez,,,2001-05-14,165,Right,Egypt
+43563,Smouha,966961,Mohamed Desouki,D,3,195000.0,2028-06-30,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,mohamed-desouki,M. Desouki,,,1997-12-18,183,Left,Egypt
+43563,Smouha,934781,Mohamed Ragab,D,24,365000.0,2028-06-30,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,mohamed-ragab,M. Ragab,,,1999-04-13,,Right,Egypt
+43563,Smouha,2703525,Omar Mohsen,D,,,2030-06-30,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,omar-mohsen,O. Mohsen,Omar Mohsen,,2005-12-14,,,Egypt
+43563,Smouha,2703523,Ahmed Saleh,F,88,37000.0,2029-06-30,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,ahmed-saleh,A. Saleh,Ahmed Saleh,,2004-12-10,,,Egypt
+43563,Smouha,2494414,Emmanuel Nweke,F,45,69000.0,,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,emmanuel-nweke,E. Nweke,Emmanuel Nweke,,2007-01-01,,Right,Nigeria
+43563,Smouha,967136,Fady Farid,F,23,260000.0,2028-06-30,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,fady-farid,F. Farid,,,1997-08-12,186,Right,Egypt
+43563,Smouha,1475196,Gabriel Chukwudi,F,29,310000.0,2028-06-30,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,gabriel-chukwudi,G. Chukwudi,,,2003-06-10,175,Right,Nigeria
+43563,Smouha,1912640,Hady Amer,F,,,,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,hady-amer,H. Amer,Hady Amer,,2005-01-01,,,Egypt
+43563,Smouha,2200955,Mohamed Farouk,F,11,145000.0,2029-06-30,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,mohamed-farouk,M. Farouk,Mohamed Farouk,,1998-11-25,,Right,Egypt
+43563,Smouha,1169214,Mohamed Saeed,F,14,120000.0,,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,mohamed-saeed,M. Saeed,,,2002-09-06,,Right,Egypt
+43563,Smouha,1533733,Pape Badji,F,20,325000.0,2028-06-30,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,pape-badji,P. Badji,Pape Badji,,1999-06-07,183,Right,Senegal
+43563,Smouha,1094001,Ahmed Mayhoub,G,28,585000.0,2028-06-30,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,ahmed-mayhoub,A. Mayhoub,,,1996-04-03,191,Right,Egypt
+43563,Smouha,1010884,Hussein Taimor,G,1,27000.0,,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,hussein-taimor,H. Taimor,,,2000-01-16,191,Right,Egypt
+43563,Smouha,2703524,Mohamed Haidar,G,,,2030-06-30,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,mohamed-haidar,M. Haidar,Mohamed Haidar,,2004-08-05,,Right,Egypt
+43563,Smouha,2703522,Ahmad Ehab,M,,,,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,ahmad-ehab,A. Ehab,Ahmad Ehab,,2005-12-06,,Right,Egypt
+43563,Smouha,1480543,Ahmed Ali Amin,M,99,24000.0,,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,ahmed-ali-amin,A. A. Amin,,,2004-01-01,,Right,Egypt
+43563,Smouha,1095270,Ahmed El Nadry,M,17,110000.0,2028-06-30,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,ahmed-el-nadry,A. E. Nadry,,,1999-06-05,177,Right,Egypt
+43563,Smouha,967008,Amr El Sisi,M,7,145000.0,2028-06-30,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,amr-el-sisi,A. E. Sisi,,,1994-05-18,174,Right,Egypt
+43563,Smouha,1094435,Hesham Balaha,M,27,71000.0,,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,hesham-balaha,H. Balaha,,,1996-06-21,170,Right,Egypt
+43563,Smouha,918831,Khaled El Ghandour,M,10,210000.0,2027-06-30,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,khaled-el-ghandour,K. E. Ghandour,,,1991-05-15,166,Right,Egypt
+43563,Smouha,1173769,Marwan Hamdi,M,9,140000.0,2028-06-30,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,marwan-hamdi,M. Hamdi,,,2001-10-01,186,Left,Egypt
+43563,Smouha,1133047,Mohamed Abdelsamia,M,22,94000.0,2029-06-30,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,mohamed-abdelsamia,M. Abdelsamia,,,2000-03-10,171,Left,Egypt
+43563,Smouha,967019,Mohamed Adel,M,19,365000.0,2027-06-30,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,mohamed-adel,M. Adel,,,1995-09-29,179,Right,Egypt
+43563,Smouha,2014374,Mohamed Kone,M,66,46000.0,,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,mohamed-kone,M. Kone,Mohamed Kone,,2006-01-01,,,Côte d'Ivoire
+43563,Smouha,1471551,Samadou Attidjikou,M,15,440000.0,2027-06-30,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,samadou-attidjikou,S. Attidjikou,,,2004-02-02,190,Right,Benin
+43563,Smouha,918911,Samir Fekri,M,8,290000.0,2028-06-30,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,samir-fekri,S. Fekri,,,1995-05-01,172,Right,Egypt
+43563,Smouha,2574772,Hazem Saeed,,38,,,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,hazem-saeed,H. Saeed,Hazem Saeed,,,,,
+43563,Smouha,2040885,Mohamed Abdelnaby,,28,,,2026-11-28T17:48:10+00:00,smouha,Smouha,SMO,Egypt,mohamed-abdelnaby,M. Abdelnaby,Mohamed Abdelnaby,,,,,
+43567,Suez Petrojet FC,918625,Ahmed Bahbah,D,15,135000.0,,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,ahmed-bahbah,A. Bahbah,,,1993-05-12,183,Right,Egypt
+43567,Suez Petrojet FC,999361,Ahmed Yassin,D,29,82000.0,2027-06-30,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,ahmed-yassin,A. Yasin,,,1997-08-07,180,Right,Egypt
+43567,Suez Petrojet FC,1418768,Barakat Haggag,D,25,260000.0,,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,barakat-haggag,B. Haggag,Barakat Haggag,,1997-10-01,,Right,Egypt
+43567,Suez Petrojet FC,1470549,Islam Abdallah,D,3,145000.0,2027-06-30,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,islam-abdallah,I. Abdallah,Islam Abdallah,,2003-04-18,,Left,Egypt
+43567,Suez Petrojet FC,918693,Karim El Deeb,D,7,265000.0,,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,karim-el-deeb,K. E. Deeb,,,1990-06-10,184,Left,Egypt
+43567,Suez Petrojet FC,918582,Mahmoud Shedid Kenawi,D,4,92000.0,2027-06-30,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,mahmoud-shedid-kenawi,M. S. Kenawi,,,1991-04-01,,Right,Egypt
+43567,Suez Petrojet FC,2703454,Omar Diyaa,D,22,155000.0,,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,omar-diyaa,O. Diyaa,Omar Diyaa,,2001-08-08,,Right,Egypt
+43567,Suez Petrojet FC,2706697,Youssef Abdel-Tawab,D,40,140000.0,2029-06-30,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,youssef-abdel-tawab,Y. Abdel-Tawab,Youssef Abdel-Tawab,,2007-01-01,,Left,Egypt
+43567,Suez Petrojet FC,1180809,Abubakar Liday,F,21,240000.0,2028-06-30,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,abubakar-liday,A. Liday,,,2002-11-22,,Right,Nigeria
+43567,Suez Petrojet FC,2265884,Adel Ali,F,38,26000.0,,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,adel-ali,A. Ali,Adel Ali,,2005-01-01,178,Right,Egypt
+43567,Suez Petrojet FC,2265885,Ahmed Helmy,F,36,23000.0,,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,ahmed-helmy,A. Helmy,Ahmed Helmy,,2005-01-01,,Right,Egypt
+43567,Suez Petrojet FC,1801096,Freddy Kouablan,F,13,135000.0,2027-06-30,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,freddy-kouablan,F. Kouablan,Freddy,Kouablan,1998-07-18,190,Right,Côte d'Ivoire
+43567,Suez Petrojet FC,1131661,Godwin Okwara,F,30,205000.0,2027-06-30,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,godwin-okwara,G. Okwara,,,1997-09-01,190,Right,Nigeria
+43567,Suez Petrojet FC,2077441,Hossam Adel,F,,,,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,hossam-adel,H. Adel,,,2006-01-01,,Right,Egypt
+43567,Suez Petrojet FC,976090,Kgaogelo Sekgota,F,27,77000.0,2028-06-30,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,kgaogelo-sekgota,K. Sekgota,,,1997-06-22,170,Left,South Africa
+43567,Suez Petrojet FC,1945824,Samir Mohamed,F,10,73000.0,2029-06-30,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,samir-mohamed,S. Mohamed,Samir Mohamed,,2003-09-04,187,Right,Egypt
+43567,Suez Petrojet FC,1013794,Abdel Kafi Ragab,G,16,73000.0,2027-06-30,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,abdel-kafi-ragab,A. K. Ragab,,,1995-05-01,186,Right,Egypt
+43567,Suez Petrojet FC,1393729,Mohamed Khalifa,G,77,77000.0,2027-06-30,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,mohamed-khalifa,M. Khalifa,Mohamed Khalifa,,2003-03-31,185,Right,Egypt
+43567,Suez Petrojet FC,846264,Omar Salah,G,1,495000.0,2027-06-30,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,omar-salah,O. Salah,,,1998-01-10,187,Right,Egypt
+43567,Suez Petrojet FC,2703450,Abdel Hadi Rashed,M,,,,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,abdel-hadi-rashed,A. H. Rashed,Abdel Hadi Rashed,,2005-06-06,179,Left,Palestine
+43567,Suez Petrojet FC,1649510,Abdelrahman Ramadan,M,12,73000.0,2030-06-30,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,abdelrahman-ramadan,A. Ramadan,,,2000-06-18,,,Egypt
+43567,Suez Petrojet FC,1880505,Abdulhadi Rashid,M,,27000.0,,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,abdulhadi-rashid,A. Rashid,Abdulhadi Rashid,,2005-06-06,179,Left,Palestine
+43567,Suez Petrojet FC,1446133,Adham Hamed,M,17,570000.0,2027-06-30,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,adham-hamed,A. Hamed,,,2000-06-20,185,Right,Egypt
+43567,Suez Petrojet FC,1544695,Amadou Bah,M,2,140000.0,,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,amadou-bah,A. Bah,Amadou Bah,,2003-10-02,160,Right,Guinea
+43567,Suez Petrojet FC,1116340,Badr Mousa,M,9,315000.0,2027-06-30,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,badr-moussa,B. Mousa,,,1999-04-11,176,Right,Palestine
+43567,Suez Petrojet FC,2853746,Gamal Fawzi,M,66,,,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,gamal-fawzi,G. Fawzi,Gamal Fawzi,,2005-01-01,,,Egypt
+43567,Suez Petrojet FC,2683806,Kamed Ramadan,M,,,,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,kamed-ramadan,K. Ramadan,Kamed Ramadan,,1997-03-23,,,Egypt
+43567,Suez Petrojet FC,1983652,Mohamed Ibrahim Dodo,M,11,190000.0,2027-06-30,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,mohamed-ibrahim-dodo,M. I. Dodo,Mohamed,Ibrahim Dodo,2003-01-01,,Left,Egypt
+43567,Suez Petrojet FC,1546071,Mohamed Okasha,M,8,310000.0,,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,mohamed-okasha,M. Okasha,Mohamed Okasha,,1998-02-02,178,Right,Egypt
+43567,Suez Petrojet FC,918659,Mostafa El Gamal,M,14,215000.0,2027-06-30,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,mostafa-el-gamal,M. E. Gamal,,,1997-03-31,175,Right,Egypt
+43567,Suez Petrojet FC,942095,Mostafa El-Badry,M,19,340000.0,2028-06-30,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,mostafa-el-badry,M. El-Badry,,,1997-07-02,185,Right,Egypt
+43567,Suez Petrojet FC,2725462,Ahmed El Beblawy,,32,,,2026-11-28T17:48:04+00:00,petrojet,Suez Petrojet,PET,Egypt,ahmed-el-beblawy,A. E. Beblawy,Ahmed El Beblawy,,,,,
+43561,Tala'ea El-Gaish,943788,Ahmed Abdel Rahman Zola,D,8,140000.0,,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,ahmed-abdel-rahman-zola,A. A. Zola,,,1995-07-07,161,Right,Egypt
+43561,Tala'ea El-Gaish,918593,Ahmed Alaa Eldin,D,27,260000.0,,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,ahmed-alaa-eldin,A. A. Eldin,,,1994-01-01,185,Right,Egypt
+43561,Tala'ea El-Gaish,126404,Amro Tarek,D,3,80000.0,2028-06-30,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,amro-tarek,A. Tarek,,,1992-05-17,189,Left,Egypt
+43561,Tala'ea El-Gaish,1063551,Hamed Khaled El Gabry,D,19,140000.0,2027-06-30,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,hamed-khaled-el-gabry,H. K. E. Gabry,Hamed Khaled,El Gabry,1999-05-14,177,Left,Egypt
+43561,Tala'ea El-Gaish,2428085,Hossam Awadallah,D,34,,,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,hossam-awadallah,H. Awadallah,Hossam,Awadallah,2005-05-03,,,Egypt
+43561,Tala'ea El-Gaish,1069340,Khaled Stouhi,D,6,23000.0,,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,khaled-stouhi,K. Stouhi,,,1989-05-01,185,Right,Egypt
+43561,Tala'ea El-Gaish,1001808,Mahmoud Shabana,D,15,205000.0,2028-06-30,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,mahmoud-shabana,M. Shabana,,,1995-04-06,185,Right,Egypt
+43561,Tala'ea El-Gaish,1393727,Moamen Mahmoud,D,2,73000.0,,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,moamen-mahmoud,M. Mahmoud,Moamen Mahmoud,,2003-06-26,,Right,Egypt
+43561,Tala'ea El-Gaish,1094429,Mohamed Camacho,D,4,260000.0,,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,mohamed-camacho,M. Camacho,,,1993-06-15,184,Right,Egypt
+43561,Tala'ea El-Gaish,1564475,Zaghloul Mohamed,D,24,77000.0,2030-06-30,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,zaghloul-mohamed,Z. Mohamed,Zaghloul Mohamed,,2001-01-01,,Right,Egypt
+43561,Tala'ea El-Gaish,2610236,Ali El Gharhy,F,,,,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,ali-el-gharhy,A. E. Gharhy,Ali El Gharhy,,2006-01-01,,,Egypt
+43561,Tala'ea El-Gaish,2021390,Arnaud Komlavi,F,13,77000.0,,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,arnaud-komlavi,A. Komlavi,Arnaud,Komlavi,2001-02-10,173,Right,Togo
+43561,Tala'ea El-Gaish,1910644,Ayman Amir,F,33,,2029-06-30,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,ayman-amir,A. Amir,Ayman Amir,,2006-01-01,,Right,Egypt
+43561,Tala'ea El-Gaish,1135886,Fares Hatem,F,9,145000.0,,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,fares-hatem,F. Hatem,,,2003-01-01,,Right,Egypt
+43561,Tala'ea El-Gaish,1099571,Ismail Ouro-Agoro,F,28,210000.0,2027-06-30,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,ismail-ouro-agoro,I. Ouro-Agoro,Ismail Ouro-Agoro,,1996-02-20,182,Left,Togo
+43561,Tala'ea El-Gaish,918885,Emad El-Sayed,G,18,52000.0,,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,emad-el-sayed,E. El-Sayed,,,1986-04-06,190,Right,Egypt
+43561,Tala'ea El-Gaish,918572,Mohamed Magdi Abdel Fattah,G,77,53000.0,,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,mohamed-magdi-abdel-fattah,M. Magdi,,,1995-01-01,183,Right,Egypt
+43561,Tala'ea El-Gaish,918525,Omar Radwan,G,1,155000.0,,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,omar-radwan,O. Radwan,,,1997-07-31,192,Right,Egypt
+43561,Tala'ea El-Gaish,2217194,Ahmed Tarek,M,25,105000.0,2028-06-30,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,ahmed-tarek,A. Tarek,Ahmed Tarek,,2002-01-01,170,Right,Egypt
+43561,Tala'ea El-Gaish,2130913,Ahmed Wahid,M,14,105000.0,,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,ahmed-wahid,A. Wahid,Ahmed Wahid,,2005-01-01,175,Right,Egypt
+43561,Tala'ea El-Gaish,2756391,Hamed Khaled,M,,,,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,hamed-khaled,H. Khaled,Hamed Khaled,,2001-01-31,,,Egypt
+43561,Tala'ea El-Gaish,1401278,Houssem Eddine Souissi,M,5,430000.0,2028-06-30,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,houssem-eddine-souissi,H. E. Souissi,,,1997-10-20,182,Right,Tunisia
+43561,Tala'ea El-Gaish,891698,Islam Mohareb,M,12,110000.0,,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,islam-mohareb,I. Mohareb,,,1992-01-01,173,Left,Egypt
+43561,Tala'ea El-Gaish,918754,Karim Tarek,M,11,94000.0,,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,karim-tarek,K. Tarek,,,1992-01-23,173,Both,Egypt
+43561,Tala'ea El-Gaish,1982381,Khaled Abo Ziada,M,21,94000.0,2027-06-30,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,khaled-abo-ziada,K. A. Ziada,Khaled Abo Ziada,,1999-01-01,185,Left,Egypt
+43561,Tala'ea El-Gaish,2874258,Khaled Ramadan,M,,,,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,khaled-ramadan,K. Ramadan,Khaled Ramadan,,,,,Egypt
+43561,Tala'ea El-Gaish,1497740,Mahmoud Abdel Aziz,M,20,24000.0,2029-06-30,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,mahmoud-abdel-aziz,M. A. Aziz,Mahmoud Abdel Aziz,,2002-05-01,,Right,Egypt
+43561,Tala'ea El-Gaish,1656749,Mohamed Atef,M,30,310000.0,2027-06-30,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,mohamed-atef,M. Atef,Mohamed Atef,,2002-08-23,178,Left,Egypt
+43561,Tala'ea El-Gaish,1585511,Mohamed Hany,M,10,97000.0,,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,mohamed-hany,M. Hany,Mohamed Hany,,2002-01-01,,Right,Egypt
+43561,Tala'ea El-Gaish,2331376,Mohamed Yasser,M,31,,,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,mohamed-yasser,M. Yasser,Mohamed Yasser,,2007-09-10,,Right,Egypt
+43561,Tala'ea El-Gaish,1174068,Mostafa Khawaga,M,22,94000.0,,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,mostafa-khawaga,M. Khawaga,,,1993-10-13,178,Right,Egypt
+43561,Tala'ea El-Gaish,966962,Ragab Omran,M,7,77000.0,,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,ragab-omran,R. Omran,,,1994-02-01,182,Right,Egypt
+43561,Tala'ea El-Gaish,1845153,Walid Benbella,M,17,27000.0,,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,walid-benbella,W. Benbella,,,2001-04-18,174,Right,France
+43561,Tala'ea El-Gaish,2477302,Yehia Mostafa,M,32,160000.0,2029-06-30,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,yehia-mostafa,Y. Mostafa,Yehia Mostafa,,2003-03-01,,,Egypt
+43561,Tala'ea El-Gaish,2883732,Mostafa Mahmoud,,,,,2026-11-28T17:48:13+00:00,talaea-el-gaish,El-Gaish,GAI,Egypt,mostafa-mahmoud,M. Mahmoud,,,,,,
+43568,Wadi Degla,1831795,Ahmed Abdin,D,40,46000.0,2029-06-30,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,ahmed-abdin,A. Abdin,Ahmed Abdin,,2006-01-10,182,Right,Egypt
+43568,Wadi Degla,967004,Ahmed Ayman,D,23,215000.0,2028-06-30,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,ahmed-ayman,A. Ayman,,,1994-07-01,,Right,Egypt
+43568,Wadi Degla,1097452,Ahmed Dahroug,D,5,165000.0,,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,ahmed-dahroug,A. Dahroug,,,1996-01-01,,Left,Egypt
+43568,Wadi Degla,1465772,Ahmed Reda,D,21,145000.0,,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,ahmed-reda,A. Reda,,,2003-05-15,178,Left,Egypt
+43568,Wadi Degla,1155324,Kamal Aboul-Fetouh,D,6,265000.0,2027-06-30,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,kamal-aboul-fetouh,K. Aboul-Fetouh,Kamal Aboul-Fetouh,,1997-05-01,186,Left,Egypt
+43568,Wadi Degla,2421253,Mahmoud Adel,D,19,135000.0,,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,mahmoud-adel,M. Adel,,,2004-09-27,,Right,Egypt
+43568,Wadi Degla,1172637,Omar Adly,D,3,195000.0,,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,omar-adly,O. Adly,,,1996-11-02,178,Right,Egypt
+43568,Wadi Degla,1085148,Ragab El Safi,D,24,270000.0,2028-06-30,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,ragab-el-safi,R. E. Safi,,,1999-04-20,185,Right,Egypt
+43568,Wadi Degla,919020,Seif Teka,D,28,140000.0,,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,seif-teka,S. Teka,,,1991-04-20,182,Right,Tunisia
+43568,Wadi Degla,2213960,Shady Maher,D,2,315000.0,,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,shady-maher,S. Maher,Shady Maher,,1997-01-02,,Right,Egypt
+43568,Wadi Degla,2701501,Yehia Mostafa,D,15,,,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,yehia-mostafa,Y. Mostafa,Yehia Mostafa,,2005-07-17,,,Egypt
+43568,Wadi Degla,1982375,Ahmed Farouk,F,32,270000.0,2029-06-30,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,ahmed-farouk,A. Farouk,Ahmed Farouk,,2001-10-10,,Right,Egypt
+43568,Wadi Degla,2180637,Ahmed Ghoneim,F,,,,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,ahmed-ghoneim,A. Ghoneim,Ahmed Ghoneim,,1990-05-20,,,Egypt
+43568,Wadi Degla,2213954,Ahmed Refaat,F,27,73000.0,2028-06-30,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,ahmed-refaat,A. Refaat,Ahmed Refaat,,2000-01-04,170,Both,Egypt
+43568,Wadi Degla,797428,Franck Boli,F,9,620000.0,,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,boli-franck,F. Boli,,,1993-12-07,180,Right,Côte d'Ivoire
+43568,Wadi Degla,1980359,Mohamed Juhayna,F,20,145000.0,,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,mohamed-juhayna,M. Juhayna,Mohamed,Juhayna,2000-04-20,,Right,Egypt
+43568,Wadi Degla,2701499,Mohamed Soliman,F,,,,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,mohamed-soliman,M. Soliman,Mohamed Soliman,,2004-01-10,,Left,Egypt
+43568,Wadi Degla,2213961,Youssef Oya,F,7,190000.0,,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,youssef-oya,Y. Oya,Youssef Oya,,2000-07-01,,Left,Egypt
+43568,Wadi Degla,2213962,Zizo,F,22,310000.0,,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,zizo,Zizo,Zizo,,2002-07-29,,Right,Egypt
+43568,Wadi Degla,2184231,Abdel Rahman Abdel Aziz,G,99,,,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,abdel-rahman-abdel-aziz,A. R. A. Aziz,Abdel Rahman Abdel Aziz,,,,,Egypt
+43568,Wadi Degla,1087519,Abdelrahman Abdul Aziz,G,56,23000.0,,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,abdelrahman-abdul-aziz,A. A. Aziz,,,1982-03-03,,Right,Egypt
+43568,Wadi Degla,918657,Amr Hossam,G,1,135000.0,2028-06-30,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,amr-hossam,A. Hossam,,,1991-08-29,183,Right,Egypt
+43568,Wadi Degla,2701498,Mohamed Greisha,G,18,,,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,mohamed-greisha,M. Greisha,Mohamed Greisha,,2006-07-03,,,Egypt
+43568,Wadi Degla,2080349,Mohamed Grisha,G,,,,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,ramadan,M. Grisha,,,2007-06-30,182,Right,Egypt
+43568,Wadi Degla,2412129,Ziad Seyam,G,13,79000.0,,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,ziad-mohamed,Z. Mohamed,,,2003-05-16,,Right,Egypt
+43568,Wadi Degla,2701497,Adam El Mallah,M,,,,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,adam-el-mallah,A. E. Mallah,Adam El Mallah,,2007-06-13,,,Egypt
+43568,Wadi Degla,918704,Ahmed El Shimi,M,44,97000.0,2028-06-30,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,ahmed-el-shimi,A. E. Shimi,,,1995-01-02,182,Right,Egypt
+43568,Wadi Degla,2213955,Ahmed Scholes,M,8,310000.0,2027-06-30,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,ahmed-scholes,A. Scholes,Ahmed Scholes,,1997-12-12,,Right,Egypt
+43568,Wadi Degla,967010,Halimo,M,20,110000.0,2028-06-30,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,halimo,Halimo,,,1995-01-01,173,Right,Egypt
+43568,Wadi Degla,2412131,Hamza Hassan,M,17,365000.0,,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,hamza-hassan,H. Hassan,,,2005-06-23,,Right,Egypt
+43568,Wadi Degla,2180638,Hossam El Rayally,M,,,,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,hossam-el-rayally,H. E. Rayally,Hossam El Rayally,,2001-03-12,,,Egypt
+43568,Wadi Degla,2184233,Ibrahim El Bahnasi,M,25,155000.0,2029-06-30,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,ibrahim-el-bahnasi,I. E. Bahnasi,Ibrahim El Bahnasi,,2002-05-20,188,Right,Egypt
+43568,Wadi Degla,918830,Islam Adel,M,4,140000.0,,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,islam-adel,I. Adel,,,1994-08-12,,Right,Egypt
+43568,Wadi Degla,2213957,Mahmoud Diasty,M,10,390000.0,,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,mahmoud-diasty,M. Diasty,Mahmoud Diasty,,2000-04-08,,Both,Egypt
+43568,Wadi Degla,893740,Mees Kaandorp,M,34,340000.0,2027-06-30,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,mees-kaandorp,M. Kaandorp,,,1998-06-08,174,Right,Netherlands
+43568,Wadi Degla,918781,Mohamed Abdel Aati,M,14,275000.0,,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,mohamed-abdel-aati,M. Abdelaati,,,1995-09-05,165,Left,Egypt
+43568,Wadi Degla,2213958,Mohamed Abdelrahim,M,11,205000.0,2027-06-30,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,mohamed-abdelrahim,M. Abdelrahim,Mohamed Abdelrahim,,1999-02-16,,Left,Egypt
+43568,Wadi Degla,2414349,Mohamed Barakat,M,42,,,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,mohamed-barakat,M. Barakat,,,2008-02-13,,Right,Egypt
+43568,Wadi Degla,918615,Mohamed Fathi,M,30,145000.0,2028-06-30,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,mohamed-fathi,M. Fathi,,,1994-02-02,178,Right,Egypt
+43568,Wadi Degla,2180639,Mohamed Talaat,M,,,,2026-11-28T17:48:16+00:00,wadi-degla,Wadi Degla,DEG,Egypt,mohamed-talaat,M. Talaat,Mohamed Talaat,,,,,Egypt
+373168,ZED FC,918553,Abdallah Bakri,D,3,160000.0,2027-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,abdallah-bakri,A. Bakri,,,1994-07-01,187,Right,Egypt
+373168,ZED FC,2138808,Abdallah Bostangy,D,32,23000.0,2028-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,abdullah-fouad-abdullah-boustenji,A. Bostangy,Abdullah Fouad Abdullah,Bostangy,2005-04-04,180,Right,Egypt
+373168,ZED FC,1393698,Abdo Gouda,D,24,440000.0,2027-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,abdo-gouda,A. Gouda,Abdo Gouda,,2003-02-05,,Right,Egypt
+373168,ZED FC,1094153,Ahmed Castelo,D,4,335000.0,2029-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,ahmed-castelo,A. Castelo,Ahmed,Castelo,1999-01-01,,Right,Egypt
+373168,ZED FC,1395129,Ahmed Sayed Abdelnaby,D,8,110000.0,2028-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,ahmed-sayed-abdelnaby,A. Sayed,,,2002-04-20,167,Right,Egypt
+373168,ZED FC,2165164,Ahmed Seif,D,,,,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,ahmed-seif,A. Seif,Ahmed Seif,,2005-01-01,,Right,Egypt
+373168,ZED FC,1082505,Ahmed Tarek,D,5,680000.0,,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,ahmed-tarek,A. Tarek,,,2001-01-01,,Right,Egypt
+373168,ZED FC,2080738,Amara Keita,D,13,54000.0,2028-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,amara-keita,A. Keita,Amara Keita,,2005-08-08,178,Left,Sierra Leone
+373168,ZED FC,2411412,Awad,D,,,,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,awad,Awad,,,,,Right,Egypt
+373168,ZED FC,2834922,Marwan Hegy,D,40,,,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,marwan-hegy,M. Hegy,Marwan Hegy,,2005-01-01,,,Egypt
+373168,ZED FC,2823184,Marzouk Mohamed Marwan,D,40,,,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,marzouk-mohamed-marwan,M. M. Marwan,,,,,,
+373168,ZED FC,1094522,Mohamed Ashraf,D,21,105000.0,2029-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,ashraf-mohamed,M. Ashraf,Mohamed Ashraf,,2001-10-21,,Left,Egypt
+373168,ZED FC,2217603,Mohamed Hussein,D,2,225000.0,2029-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,mohamed-hussein,M. Hussein,Mohamed Hussein,,2004-01-26,,Right,Egypt
+373168,ZED FC,1172259,Mohamed Rabia,D,26,440000.0,2028-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,mohamed-rabia,M. Rabia,,,1996-05-05,179,Left,Egypt
+373168,ZED FC,2701641,Moussa Mohamed,D,34,,,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,moussa-mohamed,M. Mohamed,Moussa Mohamed,,2004-03-03,,,Egypt
+373168,ZED FC,1386884,Sameh Ibrahim,D,15,90000.0,2027-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,sameh-ibrahim,S. Ibrahim,,,1997-12-06,166,Right,Egypt
+373168,ZED FC,1480544,Tarek Alaa,D,23,310000.0,2029-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,tariq-alaa,T. Alaa,,,2002-01-05,178,Right,Egypt
+373168,ZED FC,1500453,Wajdi Nabhan,D,73,330000.0,2029-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,wajdi-nabhan,W. Nabhan,Wajdi Nabhan,,2001-07-27,186,Left,Palestine
+373168,ZED FC,1440621,Abdelrahman El Banouby,F,11,245000.0,2027-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,abdelrahman-el-banouby,A. E. Banouby,,,2000-05-15,180,Both,Egypt
+373168,ZED FC,1109002,Ahmed Atef,F,9,260000.0,2028-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,ahmed-atef,A. Atef,,,1998-03-21,180,Right,Egypt
+373168,ZED FC,1832632,Omar Khedr,F,35,155000.0,2027-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,omar-khedr,O. Khedr,Omar,Khedr,2006-05-25,175,Right,Egypt
+373168,ZED FC,1393732,Rafaat Khalil,F,7,325000.0,2029-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,rafaat-khalil,R. Khalil,Rafaat Khalil,,2004-02-03,181,Left,Egypt
+373168,ZED FC,1179130,Rasheed Ahmed,F,20,260000.0,2027-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,rasheed-ahmed,R. Ahmed,,,2000-08-01,178,Right,Nigeria
+373168,ZED FC,1937532,Sulahmana Mamadu Bah,F,22,93000.0,2028-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,sulahmana-mamadu-bah,S. Mamadu Bah,Sulahmana,Mamadu Bah,2001-05-28,183,,Liberia
+373168,ZED FC,1831794,Abdelmonem Tamer,G,36,26000.0,,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,abdelmonem-tamer,A. Tamer,Abdelmonem Tamer,,2006-08-03,184,Right,Egypt
+373168,ZED FC,1119721,Ahmed Nader El Sayed,G,33,27000.0,2029-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,ahmed-nader-el-sayed,A. N. E. Sayed,,,2003-06-16,187,Right,Egypt
+373168,ZED FC,918884,Ali Lotfi,G,1,140000.0,2027-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,ali-lotfi,A. Lotfi,,,1989-10-14,187,Right,Egypt
+373168,ZED FC,1531077,Mohamed Mazzika,G,16,96000.0,,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,mohamed-mazzika,M. Mazzika,Mohamed Mazzika,,1994-05-21,186,Right,Egypt
+373168,ZED FC,1013779,Ahmed Adel,M,14,210000.0,2027-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,ahmed-adel,A. Adel,,,1997-09-25,175,Right,Egypt
+373168,ZED FC,1001881,Ahmed El-Saghiri,M,18,580000.0,2027-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,el-saghiri-ahmed,A. El-Saghiri,,,1998-06-10,171,Right,Egypt
+373168,ZED FC,1173509,Hamdy Alaa,M,20,96000.0,2027-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,hamdy-alaa,H. Alaa,,,2000-10-01,175,Right,Egypt
+373168,ZED FC,1531104,Maata Magassa,M,37,860000.0,2027-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,maata-magassa,M. Magassa,Maata Magassa,,2004-01-01,175,Right,Mauritania
+373168,ZED FC,1182642,Maged Hany,M,15,77000.0,2027-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,maged-hany,M. Hany,Maged Abdel Rahman,,2003-04-01,,Right,Egypt
+373168,ZED FC,1117716,Mahmoud Bolbol Nabil,M,22,77000.0,2027-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,mahmoud-bolbol-nabil,M. Bolbol Nabil,Mahmoud Bolbol,,1998-01-12,178,Right,Egypt
+373168,ZED FC,1508227,Mahmoud Ouka,M,74,270000.0,2029-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,mahmoud-ooka,M. Ouka,Mahmoud Ooka,,2003-01-05,181,Right,Egypt
+373168,ZED FC,1408483,Marwane Hajij,M,72,180000.0,,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,marwane-hajij,M. Hajij,Marwane,Hajij,2001-11-02,176,Right,France
+373168,ZED FC,1879257,Mohamed Ezz,M,19,160000.0,,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,mohamed-ezz,M. Ezz,Mohamed Ezz,,2003-03-18,,Right,Egypt
+373168,ZED FC,159669,Mohamed Ibrahim,M,33,97000.0,2029-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,mohamed-ibrahim,M. Ibrahim,,,1992-03-01,178,Right,Egypt
+373168,ZED FC,1096228,Mostafa Saad,M,10,515000.0,2027-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,mostafa-saad,M. Saad,,,2001-08-22,168,Left,Egypt
+373168,ZED FC,1169780,Walid Farag,M,30,70000.0,2029-06-30,2026-11-28T17:48:22+00:00,zed-fc,ZED FC,ZED,Egypt,walid-farag,W. Farag,,,2001-04-06,180,Right,Egypt
+42368,Zamalek SC,880622,Ahmed Fatouh,D,13,1000000.0,2027-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,ahmed-fatouh,A. Aboul-Fetouh,,,1998-03-22,178,Left,Egypt
+42368,Zamalek SC,1137572,Ahmed Hossam,D,5,160000.0,2029-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,ahmed-hossam,A. Hossam,,,2001-10-27,184,Left,Egypt
+42368,Zamalek SC,2425783,Ahmed Khodari,D,97,110000.0,2030-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,ahmed-khodari,A. Khodari,Ahmed,Khodari,2005-01-01,181,Left,Egypt
+42368,Zamalek SC,2452235,El Sayed Osama,D,43,105000.0,2030-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,el-sayed-abdel-moneim,E. S. Osama,El Sayed Osama,,2006-03-21,183,Right,Egypt
+42368,Zamalek SC,1424605,Mahmoud Bentayg,D,3,1200000.0,2028-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,bentayg-mahmoud,M. Bentayg,,,1999-10-30,181,Left,Morocco
+42368,Zamalek SC,333459,Mahmoud Hamdi,D,28,660000.0,2028-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,mahmoud-hamdi,M. Hamdi,,,1995-06-01,185,Right,Egypt
+42368,Zamalek SC,2425814,Mohamed Farag,D,30,,,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,mohamed-farag,M. Farag,Mohamed,Farag,2008-01-01,170,Right,Egypt
+42368,Zamalek SC,1899004,Mohamed Ibrahim,D,52,260000.0,2029-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,mohamed-ibrahim-hassan,M. I. Hassan,Mohamed Ibrahim Hassan,,2005-01-01,177,Right,Egypt
+42368,Zamalek SC,2886907,Mohamed Ibrahim Hassan,D,,,,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,mohamed-ibrahim-hassan,M. I. Hassan,Mohamed Ibrahim Hassan,,2005-08-13,,,Egypt
+42368,Zamalek SC,1012578,Mohamed Ismail,D,24,1600000.0,2030-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,mohamed-ismail,M. Ismail,,,1999-09-01,180,Right,Egypt
+42368,Zamalek SC,1008303,Mostafa El Zenary,D,20,310000.0,2027-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,mostafa-el-zenary,M. E. Zenary,,,1999-04-09,180,Right,Egypt
+42368,Zamalek SC,159677,Omar Gaber,D,4,110000.0,2027-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,omar-gaber,O. Gaber,,,1992-01-30,174,Right,Egypt
+42368,Zamalek SC,2589893,Adham Hasseib,F,,,,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,adham-hasseib,A. Hasseib,Adham Hasseib,Hasib,2009-08-01,189,Right,Egypt
+42368,Zamalek SC,1393699,Ahmed Esho,F,11,215000.0,2030-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,ahmed-esho,A. Esho,Ahmed Esho,,2003-03-03,173,Left,Egypt
+42368,Zamalek SC,1410411,Ahmed Jafeli,F,21,78000.0,2028-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,ahmed-jafeli,A. Jafeli,Ahmed Jafeli,,2003-10-02,179,Left,Tunisia
+42368,Zamalek SC,1048765,Ahmed Sherif,F,31,235000.0,2030-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,ahmed-sherif,A. Sherif,,,2003-02-08,185,Both,Egypt
+42368,Zamalek SC,967149,Amr Nasser,F,90,205000.0,2030-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,amr-nasser,A. Nasser,,,1999-03-08,182,Right,Egypt
+42368,Zamalek SC,929957,Chico Banza,F,32,760000.0,2029-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,banza-chico,C. Banza,,,1998-12-17,177,Right,Angola
+42368,Zamalek SC,1048454,Hossam Ashraf,F,7,270000.0,2029-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,hossam-ashraf,H. Ashraf,,,2001-06-20,180,Right,Egypt
+42368,Zamalek SC,2189450,Karim Abdel Hak,F,,,,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,karim-abdel-hak,K. A. Hak,Karim Abdel Hak,,2001-12-02,176,Right,Egypt
+42368,Zamalek SC,2922896,Moaz Ibrahim,F,88,,,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,moaz-ibrahim,M. Ibrahim,Moaz Ibrahim,,2007-01-01,,Right,Egypt
+42368,Zamalek SC,918622,Naser Mansi,F,9,970000.0,2027-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,naser-mansi,N. Mansi,,,1997-11-16,180,Right,Egypt
+42368,Zamalek SC,920458,Oday Dabbagh,F,27,2000000.0,2029-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,oday-dabbagh,O. Dabbagh,,,1998-12-03,182,Left,Palestine
+42368,Zamalek SC,918547,Mahdi Soliman,G,37,155000.0,2027-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,mahdi-soliman,M. Soliman,,,1987-06-08,189,Right,Egypt
+42368,Zamalek SC,1876721,Mahmoud El-Shenawy,G,46,23000.0,2029-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,mahmoud-el-shenawy,M. El-Shenawy,Mahmoud El-Shenawy,,2004-08-29,193,Right,Egypt
+42368,Zamalek SC,560158,Mohamed Awad,G,22,96000.0,2027-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,mohamed-awad,M. Awad,,,1992-07-06,184,Right,Egypt
+42368,Zamalek SC,159681,Mohamed Sobhi,G,16,240000.0,2028-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,mohamed-sobhi,M. S. Ghazi,,,1999-07-15,185,Right,Egypt
+42368,Zamalek SC,1840872,Omar Abdel Aziz,G,,,,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,omar-abdel-aziz,O. A. Aziz,Omar Abdel Aziz,,2008-04-11,188,Right,Egypt
+42368,Zamalek SC,198472,Abdallah El-Said,M,19,77000.0,2027-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,abdallah-el-said,A. El-Said,,,1985-07-13,176,Right,Egypt
+42368,Zamalek SC,1106666,Adam Kaied,M,18,205000.0,2029-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,adam-kaied,A. Kaied,,,2002-03-02,177,Right,Palestine
+42368,Zamalek SC,2452232,Ahmed Ahmed,M,20,,,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,ahmed-ahmed,A. Ahmed,Ahmed Ahmed,,,,Right,Egypt
+42368,Zamalek SC,932729,Ahmed Rabia,M,12,375000.0,2030-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,ahmed-rabia,A. Rabia,,,2001-01-15,185,Right,Egypt
+42368,Zamalek SC,2410690,Ahmed Safwat,M,,,2028-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,ahmed-safwat,A. Safwat,,,2009-03-23,186,Right,Egypt
+42368,Zamalek SC,1094513,Mahmoud Gehad,M,6,105000.0,2029-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,mahmoud-gehad,M. Gehad,Mahmoud Gehad,,2001-08-20,185,Right,Egypt
+42368,Zamalek SC,1876606,Mohamed El Sayed,M,39,450000.0,2029-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,mohamed-el-sayed,M. E. Sayed,Mohamed El Sayed,,2006-05-20,181,Right,Egypt
+42368,Zamalek SC,1011207,Mohamed Shehata,M,17,2000000.0,2029-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,mohamed-shehata,M. Shehata,,,2001-02-08,180,Right,Egypt
+42368,Zamalek SC,1961586,Mohammed Hamad,M,55,90000.0,2029-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,mohamed-shehata,M. Shehata,Mohamed Hamad,,2008-04-05,180,Right,Egypt
+42368,Zamalek SC,935698,Seif Farouk Gaafar,M,,70000.0,2027-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,seif-farouk-gaafar,S. F. Gaafar,,,1999-12-05,178,Right,Egypt
+42368,Zamalek SC,2410688,Youssef Wael,M,44,53000.0,2027-06-30,2026-11-28T17:48:19+00:00,zamalek-sc,Zamalek,ZAM,Egypt,youssef-wael,Y. Wael,,,2005-01-01,180,Right,Egypt

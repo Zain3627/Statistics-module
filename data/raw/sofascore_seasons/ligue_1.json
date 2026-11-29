@@ -1,0 +1,484 @@
+[
+ {
+  "name": "Ligue 1 26/27",
+  "year": "26/27",
+  "editor": false,
+  "seasonCoverageInfo": {},
+  "id": 96127
+ },
+ {
+  "name": "Ligue 1 25/26",
+  "year": "25/26",
+  "editor": false,
+  "id": 77356
+ },
+ {
+  "name": "Ligue 1 24/25",
+  "year": "24/25",
+  "editor": false,
+  "id": 61736
+ },
+ {
+  "name": "Ligue 1 23/24",
+  "year": "23/24",
+  "editor": false,
+  "id": 52571
+ },
+ {
+  "name": "Ligue 1 22/23",
+  "year": "22/23",
+  "editor": false,
+  "seasonCoverageInfo": {},
+  "id": 42273
+ },
+ {
+  "name": "Ligue 1 21/22",
+  "year": "21/22",
+  "editor": false,
+  "id": 37167
+ },
+ {
+  "name": "Ligue 1 20/21",
+  "year": "20/21",
+  "editor": false,
+  "id": 28222
+ },
+ {
+  "name": "Ligue 1 19/20",
+  "year": "19/20",
+  "editor": false,
+  "id": 23872
+ },
+ {
+  "name": "Ligue 1 18/19",
+  "year": "18/19",
+  "editor": false,
+  "id": 17279
+ },
+ {
+  "name": "Ligue 1 17/18",
+  "year": "17/18",
+  "editor": false,
+  "id": 13384
+ },
+ {
+  "name": "Ligue 1 16/17",
+  "year": "16/17",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 11648
+ },
+ {
+  "name": "Ligue 1 15/16",
+  "year": "15/16",
+  "editor": false,
+  "id": 10373
+ },
+ {
+  "name": "Ligue 1 14/15",
+  "year": "14/15",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 8122
+ },
+ {
+  "name": "Ligue 1 13/14",
+  "year": "13/14",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 6271
+ },
+ {
+  "name": "Ligue 1 12/13",
+  "year": "12/13",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 4616
+ },
+ {
+  "name": "Ligue 1 11/12",
+  "year": "11/12",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 3380
+ },
+ {
+  "name": "Ligue 1 10/11",
+  "year": "10/11",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 2719
+ },
+ {
+  "name": "Ligue 1 09/10",
+  "year": "09/10",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 2120
+ },
+ {
+  "name": "Ligue 1 08/09",
+  "year": "08/09",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 1542
+ },
+ {
+  "name": "Ligue 1 07/08",
+  "year": "07/08",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 534
+ },
+ {
+  "name": "Ligue 1 06/07",
+  "year": "06/07",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 56
+ },
+ {
+  "name": "Ligue 1 05/06",
+  "year": "05/06",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 57
+ },
+ {
+  "name": "Ligue 1 04/05",
+  "year": "04/05",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 58
+ },
+ {
+  "name": "Ligue 1 03/04",
+  "year": "03/04",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 59
+ },
+ {
+  "name": "Ligue 1 02/03",
+  "year": "02/03",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 60
+ },
+ {
+  "name": "Division 1 01/02",
+  "year": "01/02",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 61
+ },
+ {
+  "name": "Division 1 00/01",
+  "year": "00/01",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 62
+ },
+ {
+  "name": "Division 1 99/00",
+  "year": "99/00",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 63
+ },
+ {
+  "name": "Division 1 98/99",
+  "year": "98/99",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 64
+ },
+ {
+  "name": "Division 1 97/98",
+  "year": "97/98",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 65
+ },
+ {
+  "name": "Division 1 96/97",
+  "year": "96/97",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 84777
+ },
+ {
+  "name": "Division 1 95/96",
+  "year": "95/96",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 84781
+ },
+ {
+  "name": "Division 1 94/95",
+  "year": "94/95",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 84782
+ },
+ {
+  "name": "Division 1 93/94",
+  "year": "93/94",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 84783
+ },
+ {
+  "name": "Division 1 92/93",
+  "year": "92/93",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 84785
+ },
+ {
+  "name": "Division 1 91/92",
+  "year": "91/92",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 89781
+ },
+ {
+  "name": "Division 1 90/91",
+  "year": "90/91",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 89782
+ },
+ {
+  "name": "Division 1 89/90",
+  "year": "89/90",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 91678
+ },
+ {
+  "name": "Division 1 88/89",
+  "year": "88/89",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 91680
+ },
+ {
+  "name": "Division 1 87/88",
+  "year": "87/88",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 91682
+ },
+ {
+  "name": "Division 1 86/87",
+  "year": "86/87",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 91699
+ },
+ {
+  "name": "Division 1 85/86",
+  "year": "85/86",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 91706
+ },
+ {
+  "name": "Division 1 84/85",
+  "year": "84/85",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 91708
+ },
+ {
+  "name": "Division 1 83/84",
+  "year": "83/84",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 91709
+ },
+ {
+  "name": "Division 1 82/83",
+  "year": "82/83",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 91711
+ },
+ {
+  "name": "Division 1 81/82",
+  "year": "81/82",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 91716
+ },
+ {
+  "name": "Division 1 80/81",
+  "year": "80/81",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 91718
+ },
+ {
+  "name": "Division 1 79/80",
+  "year": "79/80",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 91720
+ },
+ {
+  "name": "Division 1 78/79",
+  "year": "78/79",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 91722
+ },
+ {
+  "name": "Division 1 77/78",
+  "year": "77/78",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 91727
+ },
+ {
+  "name": "Division 1 76/77",
+  "year": "76/77",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 91729
+ },
+ {
+  "name": "Division 1 75/76",
+  "year": "75/76",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 91730
+ },
+ {
+  "name": "Division 1 74/75",
+  "year": "74/75",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 91735
+ },
+ {
+  "name": "Division 1 73/74",
+  "year": "73/74",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 91736
+ },
+ {
+  "name": "Division 1 72/73",
+  "year": "72/73",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 91739
+ },
+ {
+  "name": "Division 1 71/72",
+  "year": "71/72",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 91741
+ },
+ {
+  "name": "Division 1 70/71",
+  "year": "70/71",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 1
+  },
+  "id": 91744
+ }
+]

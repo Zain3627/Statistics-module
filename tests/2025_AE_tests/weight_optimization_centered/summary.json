@@ -1,0 +1,1972 @@
+{
+  "source": "final_similarity_search_centered.csv",
+  "goals": {
+    "cos_player": "max",
+    "cos_team": "max",
+    "cos_league": "max",
+    "club_red": "min",
+    "league_red": "min"
+  },
+  "settings": {
+    "population": 40,
+    "generations": 60,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "mutation_sigma": 0.05,
+    "mutation_rate": 0.3333333333333333,
+    "grid_step": 0.02,
+    "limit": 10,
+    "fit_query_splits": [
+      "train",
+      "validation"
+    ],
+    "check_query_splits": [
+      "test"
+    ],
+    "candidates": "all splits, same position, query's own club excluded",
+    "scope": "per-position"
+  },
+  "designs": {
+    "3obj": {
+      "goals": [
+        "cos_player",
+        "cos_team",
+        "cos_league"
+      ],
+      "positions": {
+        "D": {
+          "chosen": {
+            "shared": {
+              "weights": {
+                "player": 0.4248,
+                "team": 0.3629,
+                "league": 0.2123
+              },
+              "fit": {
+                "cos_player": 0.5965535564176593,
+                "cos_team": 0.5823554293711961,
+                "cos_league": 0.8869515381278202,
+                "club_red": 0.3848765432098766,
+                "league_red": 0.7900205761316873
+              },
+              "test": {
+                "cos_player": 0.6015567254240907,
+                "cos_team": 0.5678570395292833,
+                "cos_league": 0.8934179076292647,
+                "club_red": 0.3798165137614678,
+                "league_red": 0.7972477064220184
+              }
+            },
+            "stretched": {
+              "weights": {
+                "player": 0.4248,
+                "team": 0.3629,
+                "league": 0.2123
+              },
+              "fit": {
+                "cos_player": 0.5965535564176593,
+                "cos_team": 0.5823554293711961,
+                "cos_league": 0.8869515381278202,
+                "club_red": 0.3848765432098766,
+                "league_red": 0.7900205761316873
+              },
+              "test": {
+                "cos_player": 0.6015567254240907,
+                "cos_team": 0.5678570395292833,
+                "cos_league": 0.8934179076292647,
+                "club_red": 0.3798165137614678,
+                "league_red": 0.7972477064220184
+              }
+            }
+          },
+          "seed_picks": [
+            {
+              "seed": 0,
+              "weights": {
+                "player": 0.3979,
+                "team": 0.3007,
+                "league": 0.3015
+              }
+            },
+            {
+              "seed": 1,
+              "weights": {
+                "player": 0.2855,
+                "team": 0.4364,
+                "league": 0.2781
+              }
+            },
+            {
+              "seed": 2,
+              "weights": {
+                "player": 0.4707,
+                "team": 0.3437,
+                "league": 0.1856
+              }
+            },
+            {
+              "seed": 3,
+              "weights": {
+                "player": 0.4066,
+                "team": 0.3388,
+                "league": 0.2546
+              }
+            },
+            {
+              "seed": 4,
+              "weights": {
+                "player": 0.4248,
+                "team": 0.3629,
+                "league": 0.2123
+              }
+            }
+          ],
+          "grid_check": {
+            "shared": {
+              "grid_weights": {
+                "player": 0.38,
+                "team": 0.4,
+                "league": 0.22
+              },
+              "l1_difference": 0.0896
+            },
+            "stretched": {
+              "grid_weights": {
+                "player": 0.38,
+                "team": 0.42,
+                "league": 0.2
+              },
+              "l1_difference": 0.1143
+            },
+            "grid_front_size": 1304
+          },
+          "front_size": 185,
+          "front_file": "front_3obj_D.csv"
+        },
+        "F": {
+          "chosen": {
+            "shared": {
+              "weights": {
+                "player": 0.404,
+                "team": 0.3723,
+                "league": 0.2237
+              },
+              "fit": {
+                "cos_player": 0.5360314214670334,
+                "cos_team": 0.5571403059409097,
+                "cos_league": 0.8525727177512795,
+                "club_red": 0.31810035842293904,
+                "league_red": 0.760752688172043
+              },
+              "test": {
+                "cos_player": 0.5496294997332077,
+                "cos_team": 0.5495893036465972,
+                "cos_league": 0.8748648188707809,
+                "club_red": 0.3290322580645161,
+                "league_red": 0.7693548387096775
+              }
+            },
+            "stretched": {
+              "weights": {
+                "player": 0.4134,
+                "team": 0.4027,
+                "league": 0.1839
+              },
+              "fit": {
+                "cos_player": 0.5456524710701053,
+                "cos_team": 0.5826276247412147,
+                "cos_league": 0.7846661447050003,
+                "club_red": 0.2989247311827957,
+                "league_red": 0.7220430107526882
+              },
+              "test": {
+                "cos_player": 0.5590440504823722,
+                "cos_team": 0.5738568336432499,
+                "cos_league": 0.8086698121721706,
+                "club_red": 0.317741935483871,
+                "league_red": 0.7290322580645162
+              }
+            }
+          },
+          "seed_picks": [
+            {
+              "seed": 0,
+              "weights": {
+                "player": 0.4096,
+                "team": 0.3317,
+                "league": 0.2587
+              }
+            },
+            {
+              "seed": 1,
+              "weights": {
+                "player": 0.5006,
+                "team": 0.2845,
+                "league": 0.2149
+              }
+            },
+            {
+              "seed": 2,
+              "weights": {
+                "player": 0.4481,
+                "team": 0.2984,
+                "league": 0.2535
+              }
+            },
+            {
+              "seed": 3,
+              "weights": {
+                "player": 0.404,
+                "team": 0.3723,
+                "league": 0.2237
+              }
+            },
+            {
+              "seed": 4,
+              "weights": {
+                "player": 0.4134,
+                "team": 0.4027,
+                "league": 0.1839
+              }
+            }
+          ],
+          "grid_check": {
+            "shared": {
+              "grid_weights": {
+                "player": 0.38,
+                "team": 0.38,
+                "league": 0.24
+              },
+              "l1_difference": 0.0479
+            },
+            "stretched": {
+              "grid_weights": {
+                "player": 0.4,
+                "team": 0.4,
+                "league": 0.2
+              },
+              "l1_difference": 0.0321
+            },
+            "grid_front_size": 1306
+          },
+          "front_size": 187,
+          "front_file": "front_3obj_F.csv"
+        },
+        "G": {
+          "chosen": {
+            "shared": {
+              "weights": {
+                "player": 0.3177,
+                "team": 0.3894,
+                "league": 0.2929
+              },
+              "fit": {
+                "cos_player": 0.4965083775728748,
+                "cos_team": 0.4739645827424843,
+                "cos_league": 0.8490878234576122,
+                "club_red": 0.17783251231527095,
+                "league_red": 0.760591133004926
+              },
+              "test": {
+                "cos_player": 0.5007449111455808,
+                "cos_team": 0.5018988763083421,
+                "cos_league": 0.8792997634281283,
+                "club_red": 0.16521739130434784,
+                "league_red": 0.7695652173913041
+              }
+            },
+            "stretched": {
+              "weights": {
+                "player": 0.4186,
+                "team": 0.3786,
+                "league": 0.2028
+              },
+              "fit": {
+                "cos_player": 0.5642520858749077,
+                "cos_team": 0.48966116736149257,
+                "cos_league": 0.7207320828229336,
+                "club_red": 0.1448275862068966,
+                "league_red": 0.687192118226601
+              },
+              "test": {
+                "cos_player": 0.5812641511873706,
+                "cos_team": 0.5080003251584814,
+                "cos_league": 0.7443239656479462,
+                "club_red": 0.12608695652173915,
+                "league_red": 0.6869565217391305
+              }
+            }
+          },
+          "seed_picks": [
+            {
+              "seed": 0,
+              "weights": {
+                "player": 0.3687,
+                "team": 0.33,
+                "league": 0.3013
+              }
+            },
+            {
+              "seed": 1,
+              "weights": {
+                "player": 0.2523,
+                "team": 0.4716,
+                "league": 0.2762
+              }
+            },
+            {
+              "seed": 2,
+              "weights": {
+                "player": 0.3177,
+                "team": 0.3894,
+                "league": 0.2929
+              }
+            },
+            {
+              "seed": 3,
+              "weights": {
+                "player": 0.2804,
+                "team": 0.3237,
+                "league": 0.3959
+              }
+            },
+            {
+              "seed": 4,
+              "weights": {
+                "player": 0.4025,
+                "team": 0.3036,
+                "league": 0.2939
+              }
+            }
+          ],
+          "grid_check": {
+            "shared": {
+              "grid_weights": {
+                "player": 0.36,
+                "team": 0.36,
+                "league": 0.28
+              },
+              "l1_difference": 0.0846
+            },
+            "stretched": {
+              "grid_weights": {
+                "player": 0.4,
+                "team": 0.4,
+                "league": 0.2
+              },
+              "l1_difference": 0.0429
+            },
+            "grid_front_size": 1325
+          },
+          "front_size": 191,
+          "front_file": "front_3obj_G.csv"
+        },
+        "M": {
+          "chosen": {
+            "shared": {
+              "weights": {
+                "player": 0.3836,
+                "team": 0.3892,
+                "league": 0.2272
+              },
+              "fit": {
+                "cos_player": 0.5251856470922919,
+                "cos_team": 0.6038486348263753,
+                "cos_league": 0.920827942153599,
+                "club_red": 0.41773308957952465,
+                "league_red": 0.8220292504570383
+              },
+              "test": {
+                "cos_player": 0.5152431561741367,
+                "cos_team": 0.5825324070883235,
+                "cos_league": 0.9116535145529836,
+                "club_red": 0.41229508196721315,
+                "league_red": 0.8090163934426231
+              }
+            },
+            "stretched": {
+              "weights": {
+                "player": 0.4478,
+                "team": 0.3797,
+                "league": 0.1725
+              },
+              "fit": {
+                "cos_player": 0.558515750322239,
+                "cos_team": 0.6037106034111923,
+                "cos_league": 0.8510476897067988,
+                "club_red": 0.35383912248628885,
+                "league_red": 0.7724862888482633
+              },
+              "test": {
+                "cos_player": 0.5508986858437296,
+                "cos_team": 0.5864521256677585,
+                "cos_league": 0.8295300506208031,
+                "club_red": 0.3459016393442624,
+                "league_red": 0.7590163934426231
+              }
+            }
+          },
+          "seed_picks": [
+            {
+              "seed": 0,
+              "weights": {
+                "player": 0.3499,
+                "team": 0.4095,
+                "league": 0.2406
+              }
+            },
+            {
+              "seed": 1,
+              "weights": {
+                "player": 0.4116,
+                "team": 0.3603,
+                "league": 0.2281
+              }
+            },
+            {
+              "seed": 2,
+              "weights": {
+                "player": 0.3836,
+                "team": 0.3892,
+                "league": 0.2272
+              }
+            },
+            {
+              "seed": 3,
+              "weights": {
+                "player": 0.5198,
+                "team": 0.2638,
+                "league": 0.2164
+              }
+            },
+            {
+              "seed": 4,
+              "weights": {
+                "player": 0.3546,
+                "team": 0.4545,
+                "league": 0.1909
+              }
+            }
+          ],
+          "grid_check": {
+            "shared": {
+              "grid_weights": {
+                "player": 0.4,
+                "team": 0.38,
+                "league": 0.22
+              },
+              "l1_difference": 0.0328
+            },
+            "stretched": {
+              "grid_weights": {
+                "player": 0.42,
+                "team": 0.4,
+                "league": 0.18
+              },
+              "l1_difference": 0.0556
+            },
+            "grid_front_size": 1302
+          },
+          "front_size": 186,
+          "front_file": "front_3obj_M.csv"
+        }
+      }
+    },
+    "4obj": {
+      "goals": [
+        "cos_player",
+        "cos_team",
+        "cos_league",
+        "club_red"
+      ],
+      "positions": {
+        "D": {
+          "chosen": {
+            "shared": {
+              "weights": {
+                "player": 0.5624,
+                "team": 0.2497,
+                "league": 0.1878
+              },
+              "fit": {
+                "cos_player": 0.6454194431948196,
+                "cos_team": 0.5146409955793138,
+                "cos_league": 0.8685380524055029,
+                "club_red": 0.2772633744855967,
+                "league_red": 0.7709876543209876
+              },
+              "test": {
+                "cos_player": 0.647278171271906,
+                "cos_team": 0.5043622863402061,
+                "cos_league": 0.8759418474698285,
+                "club_red": 0.28623853211009176,
+                "league_red": 0.7788990825688072
+              }
+            },
+            "stretched": {
+              "weights": {
+                "player": 0.5784,
+                "team": 0.2786,
+                "league": 0.1431
+              },
+              "fit": {
+                "cos_player": 0.6537996627742985,
+                "cos_team": 0.5455844989169577,
+                "cos_league": 0.7896385998844548,
+                "club_red": 0.26028806584362135,
+                "league_red": 0.7251028806584362
+              },
+              "test": {
+                "cos_player": 0.6587073782305105,
+                "cos_team": 0.5379975436007552,
+                "cos_league": 0.7820872072164619,
+                "club_red": 0.2577981651376147,
+                "league_red": 0.7238532110091742
+              }
+            }
+          },
+          "seed_picks": [
+            {
+              "seed": 0,
+              "weights": {
+                "player": 0.5935,
+                "team": 0.2209,
+                "league": 0.1856
+              }
+            },
+            {
+              "seed": 1,
+              "weights": {
+                "player": 0.5993,
+                "team": 0.2227,
+                "league": 0.178
+              }
+            },
+            {
+              "seed": 2,
+              "weights": {
+                "player": 0.5624,
+                "team": 0.2497,
+                "league": 0.1878
+              }
+            },
+            {
+              "seed": 3,
+              "weights": {
+                "player": 0.6569,
+                "team": 0.1771,
+                "league": 0.1661
+              }
+            },
+            {
+              "seed": 4,
+              "weights": {
+                "player": 0.5873,
+                "team": 0.2248,
+                "league": 0.1879
+              }
+            }
+          ],
+          "grid_check": {
+            "shared": {
+              "grid_weights": {
+                "player": 0.58,
+                "team": 0.24,
+                "league": 0.18
+              },
+              "l1_difference": 0.0351
+            },
+            "stretched": {
+              "grid_weights": {
+                "player": 0.54,
+                "team": 0.3,
+                "league": 0.16
+              },
+              "l1_difference": 0.0767
+            },
+            "grid_front_size": 1304
+          },
+          "front_size": 187,
+          "front_file": "front_4obj_D.csv"
+        },
+        "F": {
+          "chosen": {
+            "shared": {
+              "weights": {
+                "player": 0.5392,
+                "team": 0.2616,
+                "league": 0.1992
+              },
+              "fit": {
+                "cos_player": 0.5972969292819927,
+                "cos_team": 0.48566779628425816,
+                "cos_league": 0.8229667092596705,
+                "club_red": 0.21594982078853048,
+                "league_red": 0.7353046594982078
+              },
+              "test": {
+                "cos_player": 0.6052434166592936,
+                "cos_team": 0.48600505540718236,
+                "cos_league": 0.8443930029929165,
+                "club_red": 0.23387096774193544,
+                "league_red": 0.738709677419355
+              }
+            },
+            "stretched": {
+              "weights": {
+                "player": 0.5218,
+                "team": 0.3191,
+                "league": 0.1591
+              },
+              "fit": {
+                "cos_player": 0.5949154979215541,
+                "cos_team": 0.5378006565344718,
+                "cos_league": 0.7452683367349181,
+                "club_red": 0.22007168458781365,
+                "league_red": 0.6919354838709678
+              },
+              "test": {
+                "cos_player": 0.6043140997569407,
+                "cos_team": 0.533629047047467,
+                "cos_league": 0.7691817141468487,
+                "club_red": 0.2435483870967742,
+                "league_red": 0.696774193548387
+              }
+            }
+          },
+          "seed_picks": [
+            {
+              "seed": 0,
+              "weights": {
+                "player": 0.5128,
+                "team": 0.2993,
+                "league": 0.1879
+              }
+            },
+            {
+              "seed": 1,
+              "weights": {
+                "player": 0.5825,
+                "team": 0.2196,
+                "league": 0.1979
+              }
+            },
+            {
+              "seed": 2,
+              "weights": {
+                "player": 0.5405,
+                "team": 0.2152,
+                "league": 0.2443
+              }
+            },
+            {
+              "seed": 3,
+              "weights": {
+                "player": 0.5218,
+                "team": 0.3191,
+                "league": 0.1591
+              }
+            },
+            {
+              "seed": 4,
+              "weights": {
+                "player": 0.5392,
+                "team": 0.2616,
+                "league": 0.1992
+              }
+            }
+          ],
+          "grid_check": {
+            "shared": {
+              "grid_weights": {
+                "player": 0.54,
+                "team": 0.26,
+                "league": 0.2
+              },
+              "l1_difference": 0.0032
+            },
+            "stretched": {
+              "grid_weights": {
+                "player": 0.5,
+                "team": 0.32,
+                "league": 0.18
+              },
+              "l1_difference": 0.0436
+            },
+            "grid_front_size": 1306
+          },
+          "front_size": 186,
+          "front_file": "front_4obj_F.csv"
+        },
+        "G": {
+          "chosen": {
+            "shared": {
+              "weights": {
+                "player": 0.4912,
+                "team": 0.2829,
+                "league": 0.226
+              },
+              "fit": {
+                "cos_player": 0.5928355585462575,
+                "cos_team": 0.4193790626211787,
+                "cos_league": 0.7684695622787393,
+                "club_red": 0.12857142857142856,
+                "league_red": 0.7177339901477832
+              },
+              "test": {
+                "cos_player": 0.6063039197384016,
+                "cos_team": 0.4428614059291051,
+                "cos_league": 0.792421037800934,
+                "club_red": 0.10000000000000003,
+                "league_red": 0.7
+              }
+            },
+            "stretched": {
+              "weights": {
+                "player": 0.4907,
+                "team": 0.3094,
+                "league": 0.1999
+              },
+              "fit": {
+                "cos_player": 0.5987526529514474,
+                "cos_team": 0.44364484971262436,
+                "cos_league": 0.7209920856973221,
+                "club_red": 0.1310344827586207,
+                "league_red": 0.6881773399014778
+              },
+              "test": {
+                "cos_player": 0.6110017923719209,
+                "cos_team": 0.461480496231588,
+                "cos_league": 0.7576087685706823,
+                "club_red": 0.10000000000000003,
+                "league_red": 0.6913043478260869
+              }
+            }
+          },
+          "seed_picks": [
+            {
+              "seed": 0,
+              "weights": {
+                "player": 0.4912,
+                "team": 0.2829,
+                "league": 0.226
+              }
+            },
+            {
+              "seed": 1,
+              "weights": {
+                "player": 0.4907,
+                "team": 0.3094,
+                "league": 0.1999
+              }
+            },
+            {
+              "seed": 2,
+              "weights": {
+                "player": 0.546,
+                "team": 0.1594,
+                "league": 0.2946
+              }
+            },
+            {
+              "seed": 3,
+              "weights": {
+                "player": 0.5753,
+                "team": 0.158,
+                "league": 0.2667
+              }
+            },
+            {
+              "seed": 4,
+              "weights": {
+                "player": 0.4887,
+                "team": 0.2777,
+                "league": 0.2336
+              }
+            }
+          ],
+          "grid_check": {
+            "shared": {
+              "grid_weights": {
+                "player": 0.5,
+                "team": 0.26,
+                "league": 0.24
+              },
+              "l1_difference": 0.0458
+            },
+            "stretched": {
+              "grid_weights": {
+                "player": 0.5,
+                "team": 0.3,
+                "league": 0.2
+              },
+              "l1_difference": 0.0188
+            },
+            "grid_front_size": 1326
+          },
+          "front_size": 178,
+          "front_file": "front_4obj_G.csv"
+        },
+        "M": {
+          "chosen": {
+            "shared": {
+              "weights": {
+                "player": 0.5462,
+                "team": 0.298,
+                "league": 0.1558
+              },
+              "fit": {
+                "cos_player": 0.5985832393428199,
+                "cos_team": 0.5580238643829252,
+                "cos_league": 0.8239462446592496,
+                "club_red": 0.2755941499085923,
+                "league_red": 0.7487202925045704
+              },
+              "test": {
+                "cos_player": 0.5910770748238094,
+                "cos_team": 0.5381007864715371,
+                "cos_league": 0.8080607004555278,
+                "club_red": 0.26393442622950825,
+                "league_red": 0.7401639344262295
+              }
+            },
+            "stretched": {
+              "weights": {
+                "player": 0.5462,
+                "team": 0.298,
+                "league": 0.1558
+              },
+              "fit": {
+                "cos_player": 0.5985832393428199,
+                "cos_team": 0.5580238643829252,
+                "cos_league": 0.8239462446592496,
+                "club_red": 0.2755941499085923,
+                "league_red": 0.7487202925045704
+              },
+              "test": {
+                "cos_player": 0.5910770748238094,
+                "cos_team": 0.5381007864715371,
+                "cos_league": 0.8080607004555278,
+                "club_red": 0.26393442622950825,
+                "league_red": 0.7401639344262295
+              }
+            }
+          },
+          "seed_picks": [
+            {
+              "seed": 0,
+              "weights": {
+                "player": 0.5462,
+                "team": 0.298,
+                "league": 0.1558
+              }
+            },
+            {
+              "seed": 1,
+              "weights": {
+                "player": 0.5295,
+                "team": 0.3312,
+                "league": 0.1392
+              }
+            },
+            {
+              "seed": 2,
+              "weights": {
+                "player": 0.5239,
+                "team": 0.3038,
+                "league": 0.1723
+              }
+            },
+            {
+              "seed": 3,
+              "weights": {
+                "player": 0.5033,
+                "team": 0.3317,
+                "league": 0.1649
+              }
+            },
+            {
+              "seed": 4,
+              "weights": {
+                "player": 0.5063,
+                "team": 0.3454,
+                "league": 0.1484
+              }
+            }
+          ],
+          "grid_check": {
+            "shared": {
+              "grid_weights": {
+                "player": 0.58,
+                "team": 0.26,
+                "league": 0.16
+              },
+              "l1_difference": 0.0759
+            },
+            "stretched": {
+              "grid_weights": {
+                "player": 0.54,
+                "team": 0.3,
+                "league": 0.16
+              },
+              "l1_difference": 0.0125
+            },
+            "grid_front_size": 1303
+          },
+          "front_size": 182,
+          "front_file": "front_4obj_M.csv"
+        }
+      }
+    },
+    "5obj": {
+      "goals": [
+        "cos_player",
+        "cos_team",
+        "cos_league",
+        "club_red",
+        "league_red"
+      ],
+      "positions": {
+        "D": {
+          "chosen": {
+            "shared": {
+              "weights": {
+                "player": 0.6106,
+                "team": 0.2935,
+                "league": 0.0959
+              },
+              "fit": {
+                "cos_player": 0.6670936820790969,
+                "cos_team": 0.564162099744704,
+                "cos_league": 0.6778466983395532,
+                "club_red": 0.23045267489711935,
+                "league_red": 0.6703703703703703
+              },
+              "test": {
+                "cos_player": 0.672597251777802,
+                "cos_team": 0.5612343860080962,
+                "cos_league": 0.6575221742922013,
+                "club_red": 0.23486238532110096,
+                "league_red": 0.6697247706422017
+              }
+            },
+            "stretched": {
+              "weights": {
+                "player": 0.6106,
+                "team": 0.2935,
+                "league": 0.0959
+              },
+              "fit": {
+                "cos_player": 0.6670936820790969,
+                "cos_team": 0.564162099744704,
+                "cos_league": 0.6778466983395532,
+                "club_red": 0.23045267489711935,
+                "league_red": 0.6703703703703703
+              },
+              "test": {
+                "cos_player": 0.672597251777802,
+                "cos_team": 0.5612343860080962,
+                "cos_league": 0.6575221742922013,
+                "club_red": 0.23486238532110096,
+                "league_red": 0.6697247706422017
+              }
+            }
+          },
+          "seed_picks": [
+            {
+              "seed": 0,
+              "weights": {
+                "player": 0.5727,
+                "team": 0.3909,
+                "league": 0.0364
+              }
+            },
+            {
+              "seed": 1,
+              "weights": {
+                "player": 0.6106,
+                "team": 0.2935,
+                "league": 0.0959
+              }
+            },
+            {
+              "seed": 2,
+              "weights": {
+                "player": 0.7549,
+                "team": 0.1509,
+                "league": 0.0942
+              }
+            },
+            {
+              "seed": 3,
+              "weights": {
+                "player": 0.5961,
+                "team": 0.2851,
+                "league": 0.1187
+              }
+            },
+            {
+              "seed": 4,
+              "weights": {
+                "player": 0.5241,
+                "team": 0.3512,
+                "league": 0.1247
+              }
+            }
+          ],
+          "grid_check": {
+            "shared": {
+              "grid_weights": {
+                "player": 0.64,
+                "team": 0.26,
+                "league": 0.1
+              },
+              "l1_difference": 0.067
+            },
+            "stretched": {
+              "grid_weights": {
+                "player": 0.6,
+                "team": 0.3,
+                "league": 0.1
+              },
+              "l1_difference": 0.0212
+            },
+            "grid_front_size": 1304
+          },
+          "front_size": 184,
+          "front_file": "front_5obj_D.csv"
+        },
+        "F": {
+          "chosen": {
+            "shared": {
+              "weights": {
+                "player": 0.5638,
+                "team": 0.33,
+                "league": 0.1062
+              },
+              "fit": {
+                "cos_player": 0.6164092107832859,
+                "cos_team": 0.5540620985034499,
+                "cos_league": 0.6166569978252427,
+                "club_red": 0.18996415770609318,
+                "league_red": 0.6288530465949821
+              },
+              "test": {
+                "cos_player": 0.6252108962305131,
+                "cos_team": 0.5500199512308163,
+                "cos_league": 0.6406651453685857,
+                "club_red": 0.21451612903225808,
+                "league_red": 0.6241935483870968
+              }
+            },
+            "stretched": {
+              "weights": {
+                "player": 0.5638,
+                "team": 0.33,
+                "league": 0.1062
+              },
+              "fit": {
+                "cos_player": 0.6164092107832859,
+                "cos_team": 0.5540620985034499,
+                "cos_league": 0.6166569978252427,
+                "club_red": 0.18996415770609318,
+                "league_red": 0.6288530465949821
+              },
+              "test": {
+                "cos_player": 0.6252108962305131,
+                "cos_team": 0.5500199512308163,
+                "cos_league": 0.6406651453685857,
+                "club_red": 0.21451612903225808,
+                "league_red": 0.6241935483870968
+              }
+            }
+          },
+          "seed_picks": [
+            {
+              "seed": 0,
+              "weights": {
+                "player": 0.6404,
+                "team": 0.1841,
+                "league": 0.1755
+              }
+            },
+            {
+              "seed": 1,
+              "weights": {
+                "player": 0.5638,
+                "team": 0.33,
+                "league": 0.1062
+              }
+            },
+            {
+              "seed": 2,
+              "weights": {
+                "player": 0.7049,
+                "team": 0.1932,
+                "league": 0.1019
+              }
+            },
+            {
+              "seed": 3,
+              "weights": {
+                "player": 0.4656,
+                "team": 0.3982,
+                "league": 0.1362
+              }
+            },
+            {
+              "seed": 4,
+              "weights": {
+                "player": 0.6286,
+                "team": 0.2842,
+                "league": 0.0872
+              }
+            }
+          ],
+          "grid_check": {
+            "shared": {
+              "grid_weights": {
+                "player": 0.6,
+                "team": 0.28,
+                "league": 0.12
+              },
+              "l1_difference": 0.0999
+            },
+            "stretched": {
+              "grid_weights": {
+                "player": 0.58,
+                "team": 0.3,
+                "league": 0.12
+              },
+              "l1_difference": 0.0599
+            },
+            "grid_front_size": 1306
+          },
+          "front_size": 188,
+          "front_file": "front_5obj_F.csv"
+        },
+        "G": {
+          "chosen": {
+            "shared": {
+              "weights": {
+                "player": 0.6328,
+                "team": 0.22,
+                "league": 0.1472
+              },
+              "fit": {
+                "cos_player": 0.6595333800967691,
+                "cos_team": 0.3872351927158315,
+                "cos_league": 0.610498109738815,
+                "club_red": 0.09901477832512316,
+                "league_red": 0.6320197044334976
+              },
+              "test": {
+                "cos_player": 0.6649160763491755,
+                "cos_team": 0.4128112845517614,
+                "cos_league": 0.6555967155358066,
+                "club_red": 0.08695652173913043,
+                "league_red": 0.6521739130434782
+              }
+            },
+            "stretched": {
+              "weights": {
+                "player": 0.5452,
+                "team": 0.3418,
+                "league": 0.113
+              },
+              "fit": {
+                "cos_player": 0.6355690170171225,
+                "cos_team": 0.4821674690539421,
+                "cos_league": 0.5160907029371543,
+                "club_red": 0.11330049261083744,
+                "league_red": 0.5945812807881773
+              },
+              "test": {
+                "cos_player": 0.6380595444013243,
+                "cos_team": 0.49812224160717883,
+                "cos_league": 0.5933695581620154,
+                "club_red": 0.09565217391304348,
+                "league_red": 0.6043478260869565
+              }
+            }
+          },
+          "seed_picks": [
+            {
+              "seed": 0,
+              "weights": {
+                "player": 0.6056,
+                "team": 0.2258,
+                "league": 0.1687
+              }
+            },
+            {
+              "seed": 1,
+              "weights": {
+                "player": 0.6328,
+                "team": 0.22,
+                "league": 0.1472
+              }
+            },
+            {
+              "seed": 2,
+              "weights": {
+                "player": 0.5395,
+                "team": 0.3346,
+                "league": 0.1259
+              }
+            },
+            {
+              "seed": 3,
+              "weights": {
+                "player": 0.6836,
+                "team": 0.1933,
+                "league": 0.1231
+              }
+            },
+            {
+              "seed": 4,
+              "weights": {
+                "player": 0.532,
+                "team": 0.3129,
+                "league": 0.1551
+              }
+            }
+          ],
+          "grid_check": {
+            "shared": {
+              "grid_weights": {
+                "player": 0.6,
+                "team": 0.26,
+                "league": 0.14
+              },
+              "l1_difference": 0.0799
+            },
+            "stretched": {
+              "grid_weights": {
+                "player": 0.5,
+                "team": 0.36,
+                "league": 0.14
+              },
+              "l1_difference": 0.0905
+            },
+            "grid_front_size": 1326
+          },
+          "front_size": 179,
+          "front_file": "front_5obj_G.csv"
+        },
+        "M": {
+          "chosen": {
+            "shared": {
+              "weights": {
+                "player": 0.6613,
+                "team": 0.2418,
+                "league": 0.0968
+              },
+              "fit": {
+                "cos_player": 0.6430270053350947,
+                "cos_team": 0.5246589572918988,
+                "cos_league": 0.6799610640492693,
+                "club_red": 0.1843692870201097,
+                "league_red": 0.6635283363802559
+              },
+              "test": {
+                "cos_player": 0.6421188795908552,
+                "cos_team": 0.5037818587077858,
+                "cos_league": 0.6318955590383561,
+                "club_red": 0.17540983606557378,
+                "league_red": 0.6483606557377048
+              }
+            },
+            "stretched": {
+              "weights": {
+                "player": 0.5699,
+                "team": 0.3236,
+                "league": 0.1065
+              },
+              "fit": {
+                "cos_player": 0.6130653500611429,
+                "cos_team": 0.5794866703467386,
+                "cos_league": 0.7101885012816638,
+                "club_red": 0.2450639853747715,
+                "league_red": 0.6878427787934186
+              },
+              "test": {
+                "cos_player": 0.6071138080759126,
+                "cos_team": 0.5653757834363324,
+                "cos_league": 0.6735653304449115,
+                "club_red": 0.2319672131147541,
+                "league_red": 0.671311475409836
+              }
+            }
+          },
+          "seed_picks": [
+            {
+              "seed": 0,
+              "weights": {
+                "player": 0.6685,
+                "team": 0.2454,
+                "league": 0.0862
+              }
+            },
+            {
+              "seed": 1,
+              "weights": {
+                "player": 0.6603,
+                "team": 0.2406,
+                "league": 0.0992
+              }
+            },
+            {
+              "seed": 2,
+              "weights": {
+                "player": 0.6802,
+                "team": 0.2479,
+                "league": 0.0718
+              }
+            },
+            {
+              "seed": 3,
+              "weights": {
+                "player": 0.6613,
+                "team": 0.2418,
+                "league": 0.0968
+              }
+            },
+            {
+              "seed": 4,
+              "weights": {
+                "player": 0.6882,
+                "team": 0.2225,
+                "league": 0.0893
+              }
+            }
+          ],
+          "grid_check": {
+            "shared": {
+              "grid_weights": {
+                "player": 0.66,
+                "team": 0.24,
+                "league": 0.1
+              },
+              "l1_difference": 0.0063
+            },
+            "stretched": {
+              "grid_weights": {
+                "player": 0.6,
+                "team": 0.32,
+                "league": 0.08
+              },
+              "l1_difference": 0.0601
+            },
+            "grid_front_size": 1303
+          },
+          "front_size": 184,
+          "front_file": "front_5obj_M.csv"
+        }
+      }
+    }
+  },
+  "baselines": {
+    "D": {
+      "equal": {
+        "weights": {
+          "player": 0.3333333333333333,
+          "team": 0.3333333333333333,
+          "league": 0.3333333333333333
+        },
+        "fit": {
+          "cos_player": 0.5563353291663656,
+          "cos_team": 0.5587059223452638,
+          "cos_league": 0.9772796477233309,
+          "club_red": 0.4668724279835391,
+          "league_red": 0.869650205761317
+        },
+        "test": {
+          "cos_player": 0.55965563043858,
+          "cos_team": 0.5484623140091538,
+          "cos_league": 0.9809046156909488,
+          "club_red": 0.46422018348623856,
+          "league_red": 0.8752293577981656
+        }
+      },
+      "w0_player_only": {
+        "weights": {
+          "player": 1.0,
+          "team": 0.0,
+          "league": 0.0
+        },
+        "fit": {
+          "cos_player": 0.7483753277165164,
+          "cos_team": 0.17410218920532491,
+          "cos_league": 0.24364146154695823,
+          "club_red": 0.06635802469135803,
+          "league_red": 0.5053497942386832
+        },
+        "test": {
+          "cos_player": 0.759093313233568,
+          "cos_team": 0.15889525003838054,
+          "cos_league": 0.19927726891746214,
+          "club_red": 0.06146788990825688,
+          "league_red": 0.48990825688073397
+        }
+      },
+      "w1_equal": {
+        "weights": {
+          "player": 0.3333333333333333,
+          "team": 0.3333333333333333,
+          "league": 0.3333333333333333
+        },
+        "fit": {
+          "cos_player": 0.5563353291663656,
+          "cos_team": 0.5587059223452638,
+          "cos_league": 0.9772796477233309,
+          "club_red": 0.4668724279835391,
+          "league_red": 0.869650205761317
+        },
+        "test": {
+          "cos_player": 0.55965563043858,
+          "cos_team": 0.5484623140091538,
+          "cos_league": 0.9809046156909488,
+          "club_red": 0.46422018348623856,
+          "league_red": 0.8752293577981656
+        }
+      },
+      "w2_player_priority": {
+        "weights": {
+          "player": 0.6,
+          "team": 0.25,
+          "league": 0.15
+        },
+        "fit": {
+          "cos_player": 0.6601805718132743,
+          "cos_team": 0.5226509152910646,
+          "cos_league": 0.8053381623179027,
+          "club_red": 0.24516460905349796,
+          "league_red": 0.7313786008230453
+        },
+        "test": {
+          "cos_player": 0.6639597725020636,
+          "cos_team": 0.5166715650101525,
+          "cos_league": 0.7997765943339659,
+          "club_red": 0.2412844036697248,
+          "league_red": 0.7330275229357799
+        }
+      },
+      "w3_team_priority": {
+        "weights": {
+          "player": 0.25,
+          "team": 0.6,
+          "league": 0.15
+        },
+        "fit": {
+          "cos_player": 0.513463228490591,
+          "cos_team": 0.6863353513334514,
+          "cos_league": 0.7670960138042154,
+          "club_red": 0.5375514403292181,
+          "league_red": 0.7650205761316874
+        },
+        "test": {
+          "cos_player": 0.5180422125628257,
+          "cos_team": 0.6805739156970191,
+          "cos_league": 0.7465851074443498,
+          "club_red": 0.5211009174311927,
+          "league_red": 0.7522935779816514
+        }
+      },
+      "w4_league_priority": {
+        "weights": {
+          "player": 0.25,
+          "team": 0.15,
+          "league": 0.6
+        },
+        "fit": {
+          "cos_player": 0.58377190840741,
+          "cos_team": 0.4909568026451319,
+          "cos_league": 0.999960607848295,
+          "club_red": 0.4009259259259259,
+          "league_red": 0.899897119341564
+        },
+        "test": {
+          "cos_player": 0.5868804448173134,
+          "cos_team": 0.484746143243643,
+          "cos_league": 1.0,
+          "club_red": 0.3908256880733945,
+          "league_red": 0.9000000000000005
+        }
+      },
+      "w5_league_light": {
+        "weights": {
+          "player": 0.55,
+          "team": 0.4,
+          "league": 0.05
+        },
+        "fit": {
+          "cos_player": 0.6483332578583386,
+          "cos_team": 0.6241191216664717,
+          "cos_league": 0.5436246840283274,
+          "club_red": 0.27222222222222225,
+          "league_red": 0.63559670781893
+        },
+        "test": {
+          "cos_player": 0.653989314253724,
+          "cos_team": 0.622932060992499,
+          "cos_league": 0.5115351832104386,
+          "club_red": 0.26422018348623855,
+          "league_red": 0.6376146788990825
+        }
+      }
+    },
+    "F": {
+      "equal": {
+        "weights": {
+          "player": 0.3333333333333333,
+          "team": 0.3333333333333333,
+          "league": 0.3333333333333333
+        },
+        "fit": {
+          "cos_player": 0.49310869837404475,
+          "cos_team": 0.520287533052072,
+          "cos_league": 0.9599267864686614,
+          "club_red": 0.3865591397849462,
+          "league_red": 0.8464157706093192
+        },
+        "test": {
+          "cos_player": 0.5113566566251159,
+          "cos_team": 0.5169144365425793,
+          "cos_league": 0.9693298906808899,
+          "club_red": 0.38387096774193546,
+          "league_red": 0.8548387096774192
+        }
+      },
+      "w0_player_only": {
+        "weights": {
+          "player": 1.0,
+          "team": 0.0,
+          "league": 0.0
+        },
+        "fit": {
+          "cos_player": 0.7177382437986285,
+          "cos_team": 0.16590239590464032,
+          "cos_league": 0.1753769910523808,
+          "club_red": 0.040501792114695345,
+          "league_red": 0.46612903225806457
+        },
+        "test": {
+          "cos_player": 0.7192491530410705,
+          "cos_team": 0.20281595654967297,
+          "cos_league": 0.17856690145788653,
+          "club_red": 0.04677419354838711,
+          "league_red": 0.47419354838709676
+        }
+      },
+      "w1_equal": {
+        "weights": {
+          "player": 0.3333333333333333,
+          "team": 0.3333333333333333,
+          "league": 0.3333333333333333
+        },
+        "fit": {
+          "cos_player": 0.49310869837404475,
+          "cos_team": 0.520287533052072,
+          "cos_league": 0.9599267864686614,
+          "club_red": 0.3865591397849462,
+          "league_red": 0.8464157706093192
+        },
+        "test": {
+          "cos_player": 0.5113566566251159,
+          "cos_team": 0.5169144365425793,
+          "cos_league": 0.9693298906808899,
+          "club_red": 0.38387096774193546,
+          "league_red": 0.8548387096774192
+        }
+      },
+      "w2_player_priority": {
+        "weights": {
+          "player": 0.6,
+          "team": 0.25,
+          "league": 0.15
+        },
+        "fit": {
+          "cos_player": 0.6246201405174844,
+          "cos_team": 0.4868881097341708,
+          "cos_league": 0.7310598233861575,
+          "club_red": 0.17688172043010753,
+          "league_red": 0.6806451612903225
+        },
+        "test": {
+          "cos_player": 0.6297948127792727,
+          "cos_team": 0.48999867508384576,
+          "cos_league": 0.7578152228567389,
+          "club_red": 0.19999999999999998,
+          "league_red": 0.6854838709677419
+        }
+      },
+      "w3_team_priority": {
+        "weights": {
+          "player": 0.25,
+          "team": 0.6,
+          "league": 0.15
+        },
+        "fit": {
+          "cos_player": 0.45483636454156245,
+          "cos_team": 0.66828248815137,
+          "cos_league": 0.7079768057351792,
+          "club_red": 0.43315412186379926,
+          "league_red": 0.7094982078853046
+        },
+        "test": {
+          "cos_player": 0.4765703579061665,
+          "cos_team": 0.6601951778896393,
+          "cos_league": 0.7216716133959351,
+          "club_red": 0.44516129032258067,
+          "league_red": 0.7112903225806453
+        }
+      },
+      "w4_league_priority": {
+        "weights": {
+          "player": 0.25,
+          "team": 0.15,
+          "league": 0.6
+        },
+        "fit": {
+          "cos_player": 0.5167120971280826,
+          "cos_team": 0.4319126920730271,
+          "cos_league": 1.0,
+          "club_red": 0.34946236559139787,
+          "league_red": 0.9000000000000002
+        },
+        "test": {
+          "cos_player": 0.5355559752653203,
+          "cos_team": 0.4433257472404699,
+          "cos_league": 1.0,
+          "club_red": 0.3483870967741935,
+          "league_red": 0.8999999999999999
+        }
+      },
+      "w5_league_light": {
+        "weights": {
+          "player": 0.55,
+          "team": 0.4,
+          "league": 0.05
+        },
+        "fit": {
+          "cos_player": 0.6129731926466188,
+          "cos_team": 0.5960456613591442,
+          "cos_league": 0.44710440026082127,
+          "club_red": 0.18673835125448027,
+          "league_red": 0.5722222222222222
+        },
+        "test": {
+          "cos_player": 0.6254226527627438,
+          "cos_team": 0.5928123809277049,
+          "cos_league": 0.4381398096740727,
+          "club_red": 0.21129032258064515,
+          "league_red": 0.5516129032258065
+        }
+      }
+    },
+    "G": {
+      "equal": {
+        "weights": {
+          "player": 0.3333333333333333,
+          "team": 0.3333333333333333,
+          "league": 0.3333333333333333
+        },
+        "fit": {
+          "cos_player": 0.5035487876694622,
+          "cos_team": 0.43714711891683367,
+          "cos_league": 0.8835501738663377,
+          "club_red": 0.16798029556650246,
+          "league_red": 0.7802955665024631
+        },
+        "test": {
+          "cos_player": 0.5103444969443524,
+          "cos_team": 0.4642021785065046,
+          "cos_league": 0.9127481095816778,
+          "club_red": 0.16521739130434782,
+          "league_red": 0.791304347826087
+        }
+      },
+      "w0_player_only": {
+        "weights": {
+          "player": 1.0,
+          "team": 0.0,
+          "league": 0.0
+        },
+        "fit": {
+          "cos_player": 0.7390981616938642,
+          "cos_team": 0.1734629937710259,
+          "cos_league": 0.11198333202324477,
+          "club_red": 0.04334975369458127,
+          "league_red": 0.5054187192118227
+        },
+        "test": {
+          "cos_player": 0.7309724097666533,
+          "cos_team": 0.22360942424578673,
+          "cos_league": 0.24700442358203556,
+          "club_red": 0.06086956521739132,
+          "league_red": 0.5260869565217391
+        }
+      },
+      "w1_equal": {
+        "weights": {
+          "player": 0.3333333333333333,
+          "team": 0.3333333333333333,
+          "league": 0.3333333333333333
+        },
+        "fit": {
+          "cos_player": 0.5035487876694622,
+          "cos_team": 0.43714711891683367,
+          "cos_league": 0.8835501738663377,
+          "club_red": 0.16798029556650246,
+          "league_red": 0.7802955665024631
+        },
+        "test": {
+          "cos_player": 0.5103444969443524,
+          "cos_team": 0.4642021785065046,
+          "cos_league": 0.9127481095816778,
+          "club_red": 0.16521739130434782,
+          "league_red": 0.791304347826087
+        }
+      },
+      "w2_player_priority": {
+        "weights": {
+          "player": 0.6,
+          "team": 0.25,
+          "league": 0.15
+        },
+        "fit": {
+          "cos_player": 0.6479921555798042,
+          "cos_team": 0.41214314373815086,
+          "cos_league": 0.6187940480380223,
+          "club_red": 0.10689655172413795,
+          "league_red": 0.6354679802955665
+        },
+        "test": {
+          "cos_player": 0.6530957613302314,
+          "cos_team": 0.43947641741099724,
+          "cos_league": 0.6620802826531555,
+          "club_red": 0.08695652173913043,
+          "league_red": 0.6608695652173912
+        }
+      },
+      "w3_team_priority": {
+        "weights": {
+          "player": 0.25,
+          "team": 0.6,
+          "league": 0.15
+        },
+        "fit": {
+          "cos_player": 0.45857069411938967,
+          "cos_team": 0.599356882989847,
+          "cos_league": 0.6132425030720938,
+          "club_red": 0.1955665024630542,
+          "league_red": 0.6330049261083743
+        },
+        "test": {
+          "cos_player": 0.4668773401548843,
+          "cos_team": 0.6347223744444225,
+          "cos_league": 0.6295352781596391,
+          "club_red": 0.18695652173913044,
+          "league_red": 0.6434782608695652
+        }
+      },
+      "w4_league_priority": {
+        "weights": {
+          "player": 0.25,
+          "team": 0.15,
+          "league": 0.6
+        },
+        "fit": {
+          "cos_player": 0.45644117825632463,
+          "cos_team": 0.299002199682976,
+          "cos_league": 0.9954968033165768,
+          "club_red": 0.17783251231527095,
+          "league_red": 0.8886699507389165
+        },
+        "test": {
+          "cos_player": 0.4991643056111491,
+          "cos_team": 0.3304829424905145,
+          "cos_league": 0.9979195532591446,
+          "club_red": 0.14782608695652177,
+          "league_red": 0.8913043478260868
+        }
+      },
+      "w5_league_light": {
+        "weights": {
+          "player": 0.55,
+          "team": 0.4,
+          "league": 0.05
+        },
+        "fit": {
+          "cos_player": 0.6435979451672197,
+          "cos_team": 0.5111032218673482,
+          "cos_league": 0.3283054485072937,
+          "club_red": 0.10295566502463054,
+          "league_red": 0.5369458128078818
+        },
+        "test": {
+          "cos_player": 0.6340433954868627,
+          "cos_team": 0.5455250971991082,
+          "cos_league": 0.4120857166207355,
+          "club_red": 0.10869565217391307,
+          "league_red": 0.5434782608695652
+        }
+      }
+    },
+    "M": {
+      "equal": {
+        "weights": {
+          "player": 0.3333333333333333,
+          "team": 0.3333333333333333,
+          "league": 0.3333333333333333
+        },
+        "fit": {
+          "cos_player": 0.5089119043954183,
+          "cos_team": 0.5755808744083883,
+          "cos_league": 0.9810683911662869,
+          "club_red": 0.4519195612431445,
+          "league_red": 0.8725776965265084
+        },
+        "test": {
+          "cos_player": 0.4988574714896071,
+          "cos_team": 0.5509344077145215,
+          "cos_league": 0.9779431210326978,
+          "club_red": 0.45245901639344266,
+          "league_red": 0.8737704918032791
+        }
+      },
+      "w0_player_only": {
+        "weights": {
+          "player": 1.0,
+          "team": 0.0,
+          "league": 0.0
+        },
+        "fit": {
+          "cos_player": 0.7114598649320698,
+          "cos_team": 0.18232258801587672,
+          "cos_league": 0.21868567073247797,
+          "club_red": 0.06151736745886655,
+          "league_red": 0.4922303473491773
+        },
+        "test": {
+          "cos_player": 0.7129465844298972,
+          "cos_team": 0.16760827480074872,
+          "cos_league": 0.20914628859533027,
+          "club_red": 0.054098360655737705,
+          "league_red": 0.5032786885245901
+        }
+      },
+      "w1_equal": {
+        "weights": {
+          "player": 0.3333333333333333,
+          "team": 0.3333333333333333,
+          "league": 0.3333333333333333
+        },
+        "fit": {
+          "cos_player": 0.5089119043954183,
+          "cos_team": 0.5755808744083883,
+          "cos_league": 0.9810683911662869,
+          "club_red": 0.4519195612431445,
+          "league_red": 0.8725776965265084
+        },
+        "test": {
+          "cos_player": 0.4988574714896071,
+          "cos_team": 0.5509344077145215,
+          "cos_league": 0.9779431210326978,
+          "club_red": 0.45245901639344266,
+          "league_red": 0.8737704918032791
+        }
+      },
+      "w2_player_priority": {
+        "weights": {
+          "player": 0.6,
+          "team": 0.25,
+          "league": 0.15
+        },
+        "fit": {
+          "cos_player": 0.616798752403292,
+          "cos_team": 0.525509783357773,
+          "cos_league": 0.8138142309159252,
+          "club_red": 0.2376599634369287,
+          "league_red": 0.7372943327239488
+        },
+        "test": {
+          "cos_player": 0.6110802154071996,
+          "cos_team": 0.5031471087065807,
+          "cos_league": 0.7961519104321716,
+          "club_red": 0.22295081967213118,
+          "league_red": 0.7295081967213116
+        }
+      },
+      "w3_team_priority": {
+        "weights": {
+          "player": 0.25,
+          "team": 0.6,
+          "league": 0.15
+        },
+        "fit": {
+          "cos_player": 0.4418872493488293,
+          "cos_team": 0.7006043374729113,
+          "cos_league": 0.8089565734932339,
+          "club_red": 0.5648080438756856,
+          "league_red": 0.7872943327239488
+        },
+        "test": {
+          "cos_player": 0.42850480255008616,
+          "cos_team": 0.6915942611997244,
+          "cos_league": 0.7739680317306861,
+          "club_red": 0.5745901639344262,
+          "league_red": 0.7729508196721312
+        }
+      },
+      "w4_league_priority": {
+        "weights": {
+          "player": 0.25,
+          "team": 0.15,
+          "league": 0.6
+        },
+        "fit": {
+          "cos_player": 0.5413652474264434,
+          "cos_team": 0.5066775872328462,
+          "cos_league": 1.0,
+          "club_red": 0.38628884826325416,
+          "league_red": 0.9000000000000001
+        },
+        "test": {
+          "cos_player": 0.5339123822931872,
+          "cos_team": 0.4736475273151882,
+          "cos_league": 1.0,
+          "club_red": 0.3819672131147541,
+          "league_red": 0.9000000000000004
+        }
+      },
+      "w5_league_light": {
+        "weights": {
+          "player": 0.55,
+          "team": 0.4,
+          "league": 0.05
+        },
+        "fit": {
+          "cos_player": 0.6072387374365461,
+          "cos_team": 0.6225500416774234,
+          "cos_league": 0.5543946762220215,
+          "club_red": 0.2549360146252285,
+          "league_red": 0.636837294332724
+        },
+        "test": {
+          "cos_player": 0.6000272810703419,
+          "cos_team": 0.6118019955714623,
+          "cos_league": 0.5108185303412744,
+          "club_red": 0.24590163934426232,
+          "league_red": 0.6172131147540983
+        }
+      }
+    }
+  }
+}

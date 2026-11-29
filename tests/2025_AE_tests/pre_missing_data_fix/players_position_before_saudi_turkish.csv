@@ -1,0 +1,966 @@
+player_id,player_name,player_position,source_url,notes
+791,James Milner,M,https://www.sofascore.com/football/player/james-milner/791,"sofascore player API 2026-11-21; detailed: MC,DR"
+3041,Raúl Albiol,D,https://www.sofascore.com/football/player/raul-albiol/3041,sofascore player API 2026-11-21; detailed: DC
+3577,Dante,D,https://www.sofascore.com/football/player/dante/3577,"sofascore player API 2026-11-21; detailed: DC,DL"
+17651,Santi Cazorla,M,https://www.sofascore.com/football/player/santi-cazorla/17651,"sofascore player API 2026-11-21; detailed: AM,MC,DM"
+19352,Matteo Darmian,D,https://www.sofascore.com/football/player/matteo-darmian/19352,"sofascore player API 2026-11-21; detailed: MR,DR,DC"
+21555,César Azpilicueta,D,https://www.sofascore.com/football/player/cesar-azpilicueta/21555,"sofascore player API 2026-11-21; detailed: DR,DC"
+21949,Óscar Trejo,M,https://www.sofascore.com/football/player/oscar-trejo/21949,sofascore player API 2026-11-21; detailed: AM
+27028,Ashley Barnes,M,https://www.sofascore.com/football/player/ashley-barnes/27028,"sofascore player API 2026-11-21; detailed: ST,AM"
+32048,Cristhian Stuani,F,https://www.sofascore.com/football/player/cristhian-stuani/32048,sofascore player API 2026-11-21; detailed: ST
+34120,Alexis Sánchez,F,https://www.sofascore.com/football/player/alexis-sanchez/34120,sofascore player API 2026-11-21; detailed: ST
+35428,Pedro,F,https://www.sofascore.com/football/player/pedro/35428,"sofascore player API 2026-11-21; detailed: LW,RW"
+35532,Salomón Rondón,F,https://www.sofascore.com/football/player/salomon-rondon/35532,sofascore player API 2026-11-21; detailed: ST
+39182,Dani Parejo,M,https://www.sofascore.com/football/player/dani-parejo/39182,sofascore player API 2026-11-21; detailed: MC
+40672,Francis Coquelin,M,https://www.sofascore.com/football/player/francis-coquelin/40672,sofascore player API 2026-11-21; detailed: MC
+40973,Karl-Johan Johnsson,G,https://www.sofascore.com/football/player/karl-johan-johnsson/40973,sofascore player API 2026-11-21; detailed: GK
+41605,Timothée Kolodziejczak,D,https://www.sofascore.com/football/player/timothee-kolodziejczak/41605,sofascore player API 2026-11-21; detailed: DC
+41789,Robert Lewandowski,F,https://www.sofascore.com/football/player/robert-lewandowski/41789,sofascore player API 2026-11-21; detailed: ST
+43215,Nathaniel Clyne,M,https://www.sofascore.com/football/player/nathaniel-clyne/43215,sofascore player API 2026-11-21; detailed: DR
+43970,Marco Silvestri,G,https://www.sofascore.com/football/player/marco-silvestri/43970,sofascore player API 2026-11-21; detailed: GK
+44614,Kyle Walker,D,https://www.sofascore.com/football/player/kyle-walker/44614,sofascore player API 2026-11-21; detailed: DR
+44864,Daley Blind,D,https://www.sofascore.com/football/player/daley-blind/44864,"sofascore player API 2026-11-21; detailed: DC,DL"
+45512,Youssef El Arabi,F,https://www.sofascore.com/football/player/youssef-el-arabi/45512,sofascore player API 2026-11-21; detailed: ST
+45923,Ciro Immobile,F,https://www.sofascore.com/football/player/ciro-immobile/45923,sofascore player API 2026-11-21; detailed: ST
+47743,Juan Cuadrado,M,https://www.sofascore.com/football/player/juan-cuadrado/47743,"sofascore player API 2026-11-21; detailed: MR,DR"
+49639,Nicolas Höfler,M,https://www.sofascore.com/football/player/nicolas-hofler/49639,"sofascore player API 2026-11-21; detailed: MC,DM"
+50539,Adrián,G,https://www.sofascore.com/football/player/adrian/50539,sofascore player API 2026-11-21; detailed: GK
+57627,Karol Mets,D,https://www.sofascore.com/football/player/karol-mets/57627,"sofascore player API 2026-11-21; detailed: DC,DL"
+66492,David Alaba,D,https://www.sofascore.com/football/player/david-alaba/66492,sofascore player API 2026-11-21; detailed: DC
+69256,Kieran Trippier,D,https://www.sofascore.com/football/player/kieran-trippier/69256,sofascore player API 2026-11-21; detailed: DR
+72998,Rémy Cabella,M,https://www.sofascore.com/football/player/remy-cabella/72998,"sofascore player API 2026-11-21; detailed: LW,AM"
+76132,Milan Đurić,F,https://www.sofascore.com/football/player/milan-uric/76132,sofascore player API 2026-11-21; detailed: ST
+76632,Séamus Coleman,M,https://www.sofascore.com/football/player/seamus-coleman/76632,"sofascore player API 2026-11-21; detailed: DR,MR"
+78781,Florian Kainz,M,https://www.sofascore.com/football/player/florian-kainz/78781,"sofascore player API 2026-11-21; detailed: AM,MC,LW"
+79645,Mattia Perin,G,https://www.sofascore.com/football/player/mattia-perin/79645,sofascore player API 2026-11-21; detailed: GK
+84251,Kevin Kampl,M,https://www.sofascore.com/football/player/kevin-kampl/84251,"sofascore player API 2026-11-21; detailed: MC,DM"
+85859,Antoine Griezmann,F,https://www.sofascore.com/football/player/antoine-griezmann/85859,sofascore player API 2026-11-21; detailed: ST
+88625,Marc-André ter Stegen,G,https://www.sofascore.com/football/player/marc-andre-ter-stegen/88625,sofascore player API 2026-11-21; detailed: GK
+91046,Stefan de Vrij,D,https://www.sofascore.com/football/player/stefan-de-vrij/91046,sofascore player API 2026-11-21; detailed: DC
+94233,Danijel Miškić,M,https://www.sofascore.com/football/player/danijel-miskic/94233,"sofascore player API 2026-11-21; detailed: MC,DM,AM"
+96531,Alphonse Aréola,G,https://www.sofascore.com/football/player/alphonse-areola/96531,sofascore player API 2026-11-21; detailed: GK
+96542,Maxime Dupé,G,https://www.sofascore.com/football/player/maxime-dupe/96542,sofascore player API 2026-11-21; detailed: GK
+98059,Nicola Leali,G,https://www.sofascore.com/football/player/nicola-leali/98059,sofascore player API 2026-11-21; detailed: GK
+98427,Sam Johnstone,G,https://www.sofascore.com/football/player/sam-johnstone/98427,sofascore player API 2026-11-21; detailed: GK
+105734,Christian Eriksen,M,https://www.sofascore.com/football/player/christian-eriksen/105734,"sofascore player API 2026-11-21; detailed: MC,DM,AM"
+105951,Benjamin Stambouli,M,https://www.sofascore.com/football/player/benjamin-stambouli/105951,"sofascore player API 2026-11-21; detailed: MC,DM"
+108673,Nicolae Stanciu,M,https://www.sofascore.com/football/player/nicolae-stanciu/108673,"sofascore player API 2026-11-21; detailed: AM,MC"
+110783,Sergi Darder,M,https://www.sofascore.com/football/player/sergi-darder/110783,"sofascore player API 2026-11-21; detailed: MC,AM"
+111802,Paul Pogba,M,https://www.sofascore.com/football/player/paul-pogba/111802,"sofascore player API 2026-11-21; detailed: MC,DM"
+111969,Leonardo Bittencourt,M,https://www.sofascore.com/football/player/leonardo-bittencourt/111969,"sofascore player API 2026-11-21; detailed: MC,DM"
+115665,Cédric Bakambu,F,https://www.sofascore.com/football/player/cedric-bakambu/115665,sofascore player API 2026-11-21; detailed: ST
+116666,Antonio Caracciolo,D,https://www.sofascore.com/football/player/antonio-caracciolo/116666,sofascore player API 2026-11-21; detailed: DC
+121180,Abdoulaye Bamba,D,https://www.sofascore.com/football/player/abdoulaye-bamba/121180,"sofascore player API 2026-11-21; detailed: DC,DR"
+122951,Casemiro,M,https://www.sofascore.com/football/player/casemiro/122951,"sofascore player API 2026-11-21; detailed: MC,DM"
+123228,Rachid Ghezzal,M,https://www.sofascore.com/football/player/rachid-ghezzal/123228,sofascore player API 2026-11-21; detailed: RW
+123976,Sergi Roberto,M,https://www.sofascore.com/football/player/sergi-roberto/123976,"sofascore player API 2026-11-21; detailed: MC,DR,DM"
+125407,Álvaro Morata,F,https://www.sofascore.com/football/player/alvaro-morata/125407,sofascore player API 2026-11-21; detailed: ST
+126816,Francesco Acerbi,D,https://www.sofascore.com/football/player/francesco-acerbi/126816,sofascore player API 2026-11-21; detailed: DC
+128285,Maxime Colin,D,https://www.sofascore.com/football/player/maxime-colin/128285,sofascore player API 2026-11-21; detailed: DR
+128637,Allan Nyom,D,https://www.sofascore.com/football/player/allan-nyom/128637,"sofascore player API 2026-11-21; detailed: DR,DC"
+132704,Leonardo Pavoletti,F,https://www.sofascore.com/football/player/leonardo-pavoletti/132704,sofascore player API 2026-11-21; detailed: ST
+135116,David López,D,https://www.sofascore.com/football/player/david-lopez/135116,sofascore player API 2026-11-21; detailed: DC
+136322,Elseid Hysaj,D,https://www.sofascore.com/football/player/elseid-hysaj/136322,"sofascore player API 2026-11-21; detailed: DL,DR"
+136922,Dominique Heintz,D,https://www.sofascore.com/football/player/dominique-heintz/136922,"sofascore player API 2026-11-21; detailed: DC,DL"
+138572,Dani Carvajal,D,https://www.sofascore.com/football/player/dani-carvajal/138572,sofascore player API 2026-11-21; detailed: DR
+139235,Adrien Tameze,D,https://www.sofascore.com/football/player/adrien-tameze/139235,"sofascore player API 2026-11-21; detailed: MC,DM,DC,DR"
+139410,Federico Ceccherini,D,https://www.sofascore.com/football/player/federico-ceccherini/139410,"sofascore player API 2026-11-21; detailed: DC,DL,DR"
+143047,Matt Doherty,D,https://www.sofascore.com/football/player/matt-doherty/143047,"sofascore player API 2026-11-21; detailed: DR,DC,MR"
+146852,Abdón Prats,F,https://www.sofascore.com/football/player/abdon-prats/146852,sofascore player API 2026-11-21; detailed: ST
+147289,Maximilian Arnold,M,https://www.sofascore.com/football/player/maximilian-arnold/147289,"sofascore player API 2026-11-21; detailed: MC,DM"
+148256,Jonas Meffert,M,https://www.sofascore.com/football/player/jonas-meffert/148256,"sofascore player API 2026-11-21; detailed: MC,DM"
+149728,Budu Zivzivadze,F,https://www.sofascore.com/football/player/budu-zivzivadze/149728,sofascore player API 2026-11-21; detailed: ST
+149732,Abdoulaye Touré,M,https://www.sofascore.com/football/player/abdoulaye-toure/149732,"sofascore player API 2026-11-21; detailed: MC,DM"
+150396,Emil Krafth,D,https://www.sofascore.com/football/player/emil-krafth/150396,"sofascore player API 2026-11-21; detailed: DR,DC"
+150611,Nícolas,G,https://www.sofascore.com/football/player/nicolas/150611,sofascore player API 2026-11-21; detailed: GK
+151581,Leart Paqarada,D,https://www.sofascore.com/football/player/leart-paqarada/151581,"sofascore player API 2026-11-21; detailed: DL,ML"
+151900,Uroš Radaković,D,https://www.sofascore.com/football/player/uros-radakovic/151900,sofascore player API 2026-11-21; detailed: DC
+153218,Thomas Delaine,M,https://www.sofascore.com/football/player/thomas-delaine/153218,"sofascore player API 2026-11-21; detailed: ML,DL"
+153444,Jamaal Lascelles,D,https://www.sofascore.com/football/player/jamaal-lascelles/153444,sofascore player API 2026-11-21; detailed: DC
+156019,Hernani,M,https://www.sofascore.com/football/player/hernani/156019,"sofascore player API 2026-11-21; detailed: MC,DM,AM"
+156236,Patrik Carlgren,G,https://www.sofascore.com/football/player/patrik-carlgren/156236,sofascore player API 2026-11-21; detailed: GK
+158037,Matteo Bianchetti,D,https://www.sofascore.com/football/player/matteo-bianchetti/158037,"sofascore player API 2026-11-21; detailed: DC,DL"
+158233,Bouna Sarr,D,https://www.sofascore.com/football/player/bouna-sarr/158233,"sofascore player API 2026-11-21; detailed: DR,RW"
+158615,Matías Vecino,M,https://www.sofascore.com/football/player/matias-vecino/158615,"sofascore player API 2026-11-21; detailed: MC,DM"
+159645,Mahmoud Alaa,D,https://www.sofascore.com/football/player/mahmoud-alaa/159645,sofascore player API 2026-11-21; detailed: DC
+161717,James Ward-Prowse,M,https://www.sofascore.com/football/player/james-ward-prowse/161717,"sofascore player API 2026-11-21; detailed: MC,DM,AM"
+164343,Paulo Gazzaniga,G,https://www.sofascore.com/football/player/paulo-gazzaniga/164343,sofascore player API 2026-11-21; detailed: GK
+164511,Jean Daniel Akpa-Akpro,M,https://www.sofascore.com/football/player/jean-akpa/164511,sofascore player API 2026-11-21; detailed: MC
+168861,Marnon Busch,D,https://www.sofascore.com/football/player/marnon-busch/168861,sofascore player API 2026-11-21; detailed: DR
+168937,Niklas Süle,D,https://www.sofascore.com/football/player/niklas-sule/168937,"sofascore player API 2026-11-21; detailed: DC,DR"
+168987,Robert Glatzel,F,https://www.sofascore.com/football/player/robert-glatzel/168987,sofascore player API 2026-11-21; detailed: ST
+169255,Yannick Gerhardt,M,https://www.sofascore.com/football/player/yannick-gerhardt/169255,"sofascore player API 2026-11-21; detailed: MC,DM"
+170129,Florent Hanin,D,https://www.sofascore.com/football/player/florent-hanin/170129,sofascore player API 2026-11-21; detailed: DL
+171927,Maximilian Philipp,F,https://www.sofascore.com/football/player/maximilian-philipp/171927,"sofascore player API 2026-11-21; detailed: AM,ST"
+173827,Jamie Vardy,F,https://www.sofascore.com/football/player/jamie-vardy/173827,sofascore player API 2026-11-21; detailed: ST
+181581,Jackson Irvine,M,https://www.sofascore.com/football/player/jackson-irvine/181581,"sofascore player API 2026-11-21; detailed: MC,DM"
+186845,Alberto Grassi,M,https://www.sofascore.com/football/player/alberto-grassi/186845,"sofascore player API 2026-11-21; detailed: MC,DM"
+190405,Leander Dendoncker,M,https://www.sofascore.com/football/player/leander-dendoncker/190405,"sofascore player API 2026-11-21; detailed: MC,DM"
+192442,Raúl Jiménez,F,https://www.sofascore.com/football/player/raul-jimenez/192442,sofascore player API 2026-11-21; detailed: ST
+204286,Nouha Dicko,F,https://www.sofascore.com/football/player/nouha-dicko/204286,sofascore player API 2026-11-21; detailed: ST
+208988,Pablo Marí,D,https://www.sofascore.com/football/player/pablo-mari/208988,sofascore player API 2026-11-21; detailed: DC
+209768,Pierrick Capelle,M,https://www.sofascore.com/football/player/pierrick-capelle/209768,"sofascore player API 2026-11-21; detailed: MC,DM"
+215246,Franco Vázquez,M,https://www.sofascore.com/football/player/franco-vazquez/215246,"sofascore player API 2026-11-21; detailed: ST,MC"
+218160,Bertrand Traoré,F,https://www.sofascore.com/football/player/bertrand-traore/218160,sofascore player API 2026-11-21; detailed: RW
+218616,Portu,F,https://www.sofascore.com/football/player/portu/218616,sofascore player API 2026-11-21; detailed: RW
+219572,Joël Veltman,D,https://www.sofascore.com/football/player/joel-veltman/219572,sofascore player API 2026-11-21; detailed: DR
+220223,Andrea Belotti,F,https://www.sofascore.com/football/player/andrea-belotti/220223,sofascore player API 2026-11-21; detailed: ST
+226978,Julian Brandt,F,https://www.sofascore.com/football/player/julian-brandt/226978,"sofascore player API 2026-11-21; detailed: AM,MC"
+227862,Wesley Saïd,F,https://www.sofascore.com/football/player/wesley-said/227862,"sofascore player API 2026-11-21; detailed: ST,AM"
+227864,Alessio Romagnoli,D,https://www.sofascore.com/football/player/alessio-romagnoli/227864,sofascore player API 2026-11-21; detailed: DC
+227946,Angus Gunn,G,https://www.sofascore.com/football/player/angus-gunn/227946,sofascore player API 2026-11-21; detailed: GK
+229740,Alberto Moreno,D,https://www.sofascore.com/football/player/alberto-moreno/229740,sofascore player API 2026-11-21; detailed: DL
+232306,Timo Werner,M,https://www.sofascore.com/football/player/timo-werner/232306,"sofascore player API 2026-11-21; detailed: ST,LW"
+233826,Valentino Lazaro,M,https://www.sofascore.com/football/player/valentino-lazaro/233826,"sofascore player API 2026-11-21; detailed: ML,MR"
+235460,André Gomes,M,https://www.sofascore.com/football/player/andre-gomes/235460,"sofascore player API 2026-11-21; detailed: MC,DM"
+235538,Younes Namli,F,https://www.sofascore.com/football/player/younes-namli/235538,sofascore player API 2026-11-21; detailed: RW
+244359,Saad Samir,D,https://www.sofascore.com/football/player/saad-samir/244359,sofascore player API 2026-11-21; detailed: DC
+246999,Raphaël Guerreiro,M,https://www.sofascore.com/football/player/raphael-guerreiro/246999,sofascore player API 2026-11-21; detailed: DL
+252343,Adam Dźwigała,D,https://www.sofascore.com/football/player/adam-dzwigaa/252343,"sofascore player API 2026-11-21; detailed: DC,DR"
+252669,José Sá,G,https://www.sofascore.com/football/player/jose-sa/252669,sofascore player API 2026-11-21; detailed: GK
+253369,Simone Perilli,G,https://www.sofascore.com/football/player/simone-perilli/253369,sofascore player API 2026-11-21; detailed: GK
+253469,Hauke Wahl,D,https://www.sofascore.com/football/player/hauke-wahl/253469,"sofascore player API 2026-11-21; detailed: DC,DR"
+254297,Ihlas Bebou,F,https://www.sofascore.com/football/player/ihlas-bebou/254297,sofascore player API 2026-11-21; detailed: ST
+254429,Patrick Mainka,D,https://www.sofascore.com/football/player/patrick-mainka/254429,sofascore player API 2026-11-21; detailed: DC
+254713,Sam Byram,D,https://www.sofascore.com/football/player/sam-byram/254713,"sofascore player API 2026-11-21; detailed: DL,DR"
+257205,Sofiane Boufal,F,https://www.sofascore.com/football/player/sofiane-boufal/257205,"sofascore player API 2026-11-21; detailed: LW,ST"
+259281,Alberto Paleari,G,https://www.sofascore.com/football/player/alberto-paleari/259281,sofascore player API 2026-11-21; detailed: GK
+259803,Haris Tabaković,F,https://www.sofascore.com/football/player/haris-tabakovic/259803,sofascore player API 2026-11-21; detailed: ST
+259995,Adam Masina,D,https://www.sofascore.com/football/player/adam-masina/259995,"sofascore player API 2026-11-21; detailed: DC,DL,DR"
+280439,Maxwel Cornet,F,https://www.sofascore.com/football/player/maxwel-cornet/280439,"sofascore player API 2026-11-21; detailed: ML,DL"
+280991,Morten Thorsby,M,https://www.sofascore.com/football/player/morten-thorsby/280991,"sofascore player API 2026-11-21; detailed: MC,AM"
+281277,Thilo Kehrer,D,https://www.sofascore.com/football/player/thilo-kehrer/281277,"sofascore player API 2026-11-21; detailed: DC,DR"
+284349,Simone Scuffet,G,https://www.sofascore.com/football/player/simone-scuffet/284349,sofascore player API 2026-11-21; detailed: GK
+284363,Federico Bonazzoli,F,https://www.sofascore.com/football/player/federico-bonazzoli/284363,sofascore player API 2026-11-21; detailed: ST
+284367,Arturo Calabresi,D,https://www.sofascore.com/football/player/arturo-calabresi/284367,"sofascore player API 2026-11-21; detailed: DR,DC"
+287643,Oleksandr Zinchenko,D,https://www.sofascore.com/football/player/oleksandr-zinchenko/287643,sofascore player API 2026-11-21; detailed: DL
+292665,Glen Kamara,M,https://www.sofascore.com/football/player/glen-kamara/292665,"sofascore player API 2026-11-21; detailed: MC,DM"
+293127,Denis Vavro,D,https://www.sofascore.com/football/player/denis-vavro/293127,sofascore player API 2026-11-21; detailed: DC
+294593,Álex Moreno,D,https://www.sofascore.com/football/player/alex-moreno/294593,sofascore player API 2026-11-21; detailed: DL
+295351,Ahmed Adel,G,https://www.sofascore.com/football/player/ahmed-adel/295351,sofascore player API 2026-11-21; detailed: GK
+300412,Giorgi Kvilitaia,F,https://www.sofascore.com/football/player/giorgi-kvilitaia/300412,sofascore player API 2026-11-21; detailed: ST
+300522,Martin Valjent,D,https://www.sofascore.com/football/player/martin-valjent/300522,sofascore player API 2026-11-21; detailed: DC
+301288,Solly March,M,https://www.sofascore.com/football/player/solly-march/301288,"sofascore player API 2026-11-21; detailed: RW,ML,MR"
+309156,Caleb Ekuban,F,https://www.sofascore.com/football/player/caleb-ekuban/309156,"sofascore player API 2026-11-21; detailed: ST,RW"
+309546,Takuma Asano,F,https://www.sofascore.com/football/player/takuma-asano/309546,"sofascore player API 2026-11-21; detailed: RW,ST"
+311676,Jonas Föhrenbach,D,https://www.sofascore.com/football/player/jonas-fohrenbach/311676,sofascore player API 2026-11-21; detailed: DL
+315916,Renzo Saravia,D,https://www.sofascore.com/football/player/renzo-saravia/315916,"sofascore player API 2026-11-21; detailed: DR,DC"
+318645,Jari Vandeputte,M,https://www.sofascore.com/football/player/jari-vandeputte/318645,"sofascore player API 2026-11-21; detailed: MC,ML"
+319735,Viktor Tsygankov,M,https://www.sofascore.com/football/player/viktor-tsygankov/319735,sofascore player API 2026-11-21; detailed: RW
+326343,Jean-Philippe Gbamin,D,https://www.sofascore.com/football/player/jean-philippe-gbamin/326343,"sofascore player API 2026-11-21; detailed: MC,DC,DM"
+326471,Gerard Gumbau,M,https://www.sofascore.com/football/player/gerard-gumbau/326471,"sofascore player API 2026-11-21; detailed: MC,DM"
+328145,Adnan Januzaj,M,https://www.sofascore.com/football/player/adnan-januzaj/328145,sofascore player API 2026-11-21; detailed: RW
+331493,Emeka Eze,M,https://www.sofascore.com/football/player/emeka-eze/331493,"sofascore player API 2026-11-21; detailed: MC,DM"
+333261,Antonio Sanabria,F,https://www.sofascore.com/football/player/antonio-sanabria/333261,sofascore player API 2026-11-21; detailed: ST
+333341,Mabululu,F,https://www.sofascore.com/football/player/mabululu/333341,sofascore player API 2026-11-21; detailed: ST
+333451,Ahmed Samir,M,https://www.sofascore.com/football/player/ahmed-samir/333451,"sofascore player API 2026-11-21; detailed: RW,AM"
+339909,Guillermo Maripán,D,https://www.sofascore.com/football/player/guillermo-maripan/339909,sofascore player API 2026-11-21; detailed: DC
+341589,Mahmoud Dahoud,M,https://www.sofascore.com/football/player/mahmoud-dahoud/341589,"sofascore player API 2026-11-21; detailed: MC,DM"
+344129,José Luis Morales,F,https://www.sofascore.com/football/player/jose-luis-morales/344129,"sofascore player API 2026-11-21; detailed: ST,LW"
+344751,Baptiste Santamaria,M,manual research,manual research imported 2026-11-21
+345333,David Costas,D,manual research,manual research imported 2026-11-21
+346948,Stefano Moreo,F,manual research,manual research imported 2026-11-21
+347010,Allan Saint-Maximin,M,manual research,manual research imported 2026-11-21
+349526,Dani Rodríguez,M,manual research,manual research imported 2026-11-21
+352296,Breel Embolo,F,manual research,manual research imported 2026-11-21
+352562,Pascal Stenzel,D,manual research,manual research imported 2026-11-21
+352736,Sebastiano Luperto,D,manual research,manual research imported 2026-11-21
+353154,Javier Muñoz,M,manual research,manual research imported 2026-11-21
+354878,Dimitrios Giannoulis,D,manual research,manual research imported 2026-11-21
+356032,Filippo Romagna,D,manual research,manual research imported 2026-11-21
+356352,Hans Hateboer,D,manual research,manual research imported 2026-11-21
+357598,Josip Brekalo,M,manual research,manual research imported 2026-11-21
+357752,Aurélio Buta,D,manual research,manual research imported 2026-11-21
+359272,Sofyan Amrabat,M,manual research,manual research imported 2026-11-21
+359742,Mikel Vesga,M,manual research,manual research imported 2026-11-21
+361326,Patrick Roberts,M,manual research,manual research imported 2026-11-21
+361352,Adam Armstrong,F,manual research,manual research imported 2026-11-21
+361696,Wout Faes,D,manual research,manual research imported 2026-11-21
+361790,Donny van de Beek,M,manual research,manual research imported 2026-11-21
+363774,Mihailo Ristić,D,manual research,manual research imported 2026-11-21
+364988,Amr Gamal,F,manual research,manual research imported 2026-11-21
+366142,Reda Salah,M,manual research,manual research imported 2026-11-21
+368922,Aarón Escandell,G,manual research,manual research imported 2026-11-21
+369866,Luca Mazzitelli,M,manual research,manual research imported 2026-11-21
+372430,Frédéric Guilbert,D,manual research,manual research imported 2026-11-21
+385888,Mauro Arambarri,M,manual research,manual research imported 2026-11-21
+542038,Eric Smith,D,manual research,manual research imported 2026-11-21
+542634,Pacha,D,manual research,manual research imported 2026-11-21
+548848,Pau López,G,manual research,manual research imported 2026-11-21
+551254,Louay Wael,D,manual research,manual research imported 2026-11-21
+552036,Josh Laurent,M,manual research,manual research imported 2026-11-21
+552874,Fejiri Okenabirhie,F,manual research,manual research imported 2026-11-21
+552884,Jarrod Bowen,M,manual research,manual research imported 2026-11-21
+560756,Dani Calvo,D,manual research,manual research imported 2026-11-21
+575952,Mathias Honsak,M,manual research,manual research imported 2026-11-21
+576276,Domingos Duarte,D,manual research,manual research imported 2026-11-21
+591750,Joan Jordán,M,manual research,manual research imported 2026-11-21
+597876,Lucas Ahijado,D,manual research,manual research imported 2026-11-21
+602164,Jairo Izquierdo,M,manual research,manual research imported 2026-11-21
+606346,Eric Bailly,D,manual research,manual research imported 2026-11-21
+758664,Charles Pickel,M,manual research,manual research imported 2026-11-21
+758666,Borja Sánchez,M,manual research,manual research imported 2026-11-21
+785468,Aritz Elustondo,D,manual research,manual research imported 2026-11-21
+785871,Eric Traoré,M,manual research,manual research imported 2026-11-21
+785883,Saidou Simporé,M,manual research,manual research imported 2026-11-21
+786175,Federico Baschirotto,D,manual research,manual research imported 2026-11-21
+788170,Fodé Ballo-Touré,D,manual research,manual research imported 2026-11-21
+789381,Chimy Ávila,F,manual research,manual research imported 2026-11-21
+791566,Grigoris Kastanos,M,manual research,manual research imported 2026-11-21
+792122,Josh Cullen,M,manual research,manual research imported 2026-11-21
+792318,Kjetil Haug,G,manual research,manual research imported 2026-11-21
+794294,Andreas Hanche Olsen,D,manual research,manual research imported 2026-11-21
+794949,Iñaki Peña,G,manual research,manual research imported 2026-11-21
+794995,Niklas Dorsch,M,manual research,manual research imported 2026-11-21
+795066,Marcus Edwards,M,manual research,manual research imported 2026-11-21
+795445,Issahaku Yakubu,D,manual research,manual research imported 2026-11-21
+796206,Kristijan Jakić,M,manual research,manual research imported 2026-11-21
+796320,Joseph Aidoo,D,manual research,manual research imported 2026-11-21
+796987,Mattias Svanberg,M,manual research,manual research imported 2026-11-21
+797596,Marius Marin,M,manual research,manual research imported 2026-11-21
+798926,Cedric Zesiger,D,manual research,manual research imported 2026-11-21
+798936,Benedikt Gimber,D,manual research,manual research imported 2026-11-21
+799041,Tomáš Souček,M,manual research,manual research imported 2026-11-21
+800400,Sirlord Conteh,M,manual research,manual research imported 2026-11-21
+800408,Suat Serdar,M,manual research,manual research imported 2026-11-21
+801837,Íñigo Lekue,D,manual research,manual research imported 2026-11-21
+802034,Fabien Centonze,D,manual research,manual research imported 2026-11-21
+802143,Kelvin Amian,D,manual research,manual research imported 2026-11-21
+804430,Ali Gabr,D,manual research,manual research imported 2026-11-21
+805096,Francisco Sierralta,D,manual research,manual research imported 2026-11-21
+806244,Ibrahim Blati Tourè,M,manual research,manual research imported 2026-11-21
+807116,Antonio Raíllo,D,manual research,manual research imported 2026-11-21
+809219,Mads Pedersen,D,manual research,manual research imported 2026-11-21
+809276,Jacob Bruun Larsen,M,manual research,manual research imported 2026-11-21
+812946,Christian Kouamé,F,manual research,manual research imported 2026-11-21
+813574,Unai Elgezabal,D,manual research,manual research imported 2026-11-21
+814360,Juan Cruz,D,manual research,manual research imported 2026-11-21
+814589,Giuseppe Pezzella,D,manual research,manual research imported 2026-11-21
+816810,Mathieu Cafaro,M,manual research,manual research imported 2026-11-21
+819691,Abdallah Hassan,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+822110,Deiver Machado,D,manual research,manual research imported 2026-11-21
+822379,Santiago Colombatto,M,manual research,manual research imported 2026-11-21
+823085,Kyle Walker-Peters,D,manual research,manual research imported 2026-11-21
+825740,Alex Král,M,manual research,manual research imported 2026-11-21
+825754,Rafa Mir,F,manual research,manual research imported 2026-11-21
+825839,Tyrell Malacia,D,manual research,manual research imported 2026-11-21
+825901,Joel Asoro,F,manual research,manual research imported 2026-11-21
+826004,Manu Morlanes,M,manual research,manual research imported 2026-11-21
+826013,Abel Ruíz,F,manual research,manual research imported 2026-11-21
+826069,Jonas Wind,F,manual research,manual research imported 2026-11-21
+826183,Mike Trésor,M,manual research,manual research imported 2026-11-21
+826492,Julien López,M,manual research,manual research imported 2026-11-21
+827192,Guilherme Ramos,D,manual research,manual research imported 2026-11-21
+828239,Toni Lato,D,manual research,manual research imported 2026-11-21
+829022,Konstantinos Mavropanos,D,manual research,manual research imported 2026-11-21
+829093,Ibrahima Sissoko,M,manual research,manual research imported 2026-11-21
+829570,Jack Harrison,M,manual research,manual research imported 2026-11-21
+831246,Igor Silva,D,manual research,manual research imported 2026-11-21
+831290,David Okereke,F,manual research,manual research imported 2026-11-21
+831400,Mathias Pereira Lage,M,manual research,manual research imported 2026-11-21
+831510,Veljko Birmančević,M,manual research,manual research imported 2026-11-21
+834244,Mathias Rasmussen,M,manual research,manual research imported 2026-11-21
+835484,Fran Beltrán,M,manual research,manual research imported 2026-11-21
+836706,Arne Maier,M,manual research,manual research imported 2026-11-21
+837080,Antoine Bernede,M,manual research,manual research imported 2026-11-21
+838399,Joe Worrall,D,manual research,manual research imported 2026-11-21
+839410,Aaron Ramsdale,G,manual research,manual research imported 2026-11-21
+839925,Michele Collocolo,M,manual research,manual research imported 2026-11-21
+839981,Lucas Paquetá,M,manual research,manual research imported 2026-11-21
+841004,Joseph Jonathan Ngwem,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+841940,Mohamed Abou Gabal,G,manual research,manual research imported 2026-11-21
+841985,Emir Sahiti,M,manual research,manual research imported 2026-11-21
+842188,Elvis Rexhbeçaj,M,manual research,manual research imported 2026-11-21
+842364,Joakim Mæhle,D,manual research,manual research imported 2026-11-21
+842480,Kouassi Kouadja,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+842513,Igor Júlio,D,manual research,manual research imported 2026-11-21
+842869,Maxim Leitsch,D,manual research,manual research imported 2026-11-21
+842922,Stefan Schimmer,F,manual research,manual research imported 2026-11-21
+844096,Jhon Arias,M,manual research,manual research imported 2026-11-21
+844480,Pol Lirola,D,manual research,manual research imported 2026-11-21
+844752,Nacho Vidal,D,manual research,manual research imported 2026-11-21
+844842,Yves Bissouma,M,manual research,manual research imported 2026-11-21
+845025,Ovie Ejaria,M,manual research,manual research imported 2026-11-21
+845170,Caio Henrique,D,manual research,manual research imported 2026-11-21
+845273,Jean-Ricner Bellegarde,M,manual research,manual research imported 2026-11-21
+845385,Brais Méndez,M,manual research,manual research imported 2026-11-21
+845486,Tanguy Ndombélé,M,manual research,manual research imported 2026-11-21
+845742,Adrian Beck,M,manual research,manual research imported 2026-11-21
+846147,Abdul Mumin,D,manual research,manual research imported 2026-11-21
+846148,Victor Nelsson,D,manual research,manual research imported 2026-11-21
+846308,Santiago Bueno,D,manual research,manual research imported 2026-11-21
+849114,Radosław Majecki,G,manual research,manual research imported 2026-11-21
+850823,Joël Piroe,F,manual research,manual research imported 2026-11-21
+850952,Federico Ravaglia,G,manual research,manual research imported 2026-11-21
+850971,Manuel De Luca,F,manual research,manual research imported 2026-11-21
+851100,Jadon Sancho,M,manual research,manual research imported 2026-11-21
+851222,Mehdi Léris,M,manual research,manual research imported 2026-11-21
+855808,Samuel Essende,F,manual research,manual research imported 2026-11-21
+855837,Diego Pampín,D,manual research,manual research imported 2026-11-21
+856250,Ladislav Krejčí,D,manual research,manual research imported 2026-11-21
+856638,Mitchel Bakker,D,manual research,manual research imported 2026-11-21
+856640,Mads Hermansen,G,manual research,manual research imported 2026-11-21
+857229,Oier Luengo,D,manual research,manual research imported 2026-11-21
+857471,Pierre-Yves Hamel,F,manual research,manual research imported 2026-11-21
+861850,Martijn Kaars,F,manual research,manual research imported 2026-11-21
+862223,Manor Solomon,F,manual research,manual research imported 2026-11-21
+867299,Hervé Koffi,G,manual research,manual research imported 2026-11-21
+867575,Koffi Kouao,D,manual research,manual research imported 2026-11-21
+868958,Moatasem Al-Musrati,M,manual research,manual research imported 2026-11-21
+869275,Dennis Johnsen,M,manual research,manual research imported 2026-11-21
+869931,Yvan Neyou,M,manual research,manual research imported 2026-11-21
+871621,Oladapo Afolayan,M,manual research,manual research imported 2026-11-21
+873347,Lars Ritzka,D,manual research,manual research imported 2026-11-21
+873534,Krépin Diatta,D,manual research,manual research imported 2026-11-21
+874812,Martin Frese,D,manual research,manual research imported 2026-11-21
+875360,Hjalmar Ekdal,D,manual research,manual research imported 2026-11-21
+877013,Valentín Castellanos,F,manual research,manual research imported 2026-11-21
+877201,Gabriel Strefezza,M,manual research,manual research imported 2026-11-21
+879543,Mateu Morey,D,manual research,manual research imported 2026-11-21
+879566,Mohamed Ounajem,M,manual research,manual research imported 2026-11-21
+882475,Alberto Reina,M,manual research,manual research imported 2026-11-21
+885664,Luka Ilić,M,manual research,manual research imported 2026-11-21
+885682,Winful Cobbinah,M,manual research,manual research imported 2026-11-21
+885818,Ahmed Yehia,G,manual research,manual research imported 2026-11-21
+885892,James Sands,M,manual research,manual research imported 2026-11-21
+886286,Nicolas Cozza,D,manual research,manual research imported 2026-11-21
+887275,Matteo Tramoni,M,manual research,manual research imported 2026-11-21
+887500,Danel Sinani,M,manual research,manual research imported 2026-11-21
+888854,Connor Metcalfe,M,manual research,manual research imported 2026-11-21
+890329,Ignatius Ganago,F,manual research,manual research imported 2026-11-21
+891505,Goduine Koyalipou,F,manual research,manual research imported 2026-11-21
+891508,Grégoire Coudert,G,manual research,manual research imported 2026-11-21
+891651,Keven Schlotterbeck,D,manual research,manual research imported 2026-11-21
+894474,Max Kilman,D,manual research,manual research imported 2026-11-21
+894733,Marshall Munetsi,M,manual research,manual research imported 2026-11-21
+895592,Martín Payero,M,manual research,manual research imported 2026-11-21
+895868,Nahuel Estévez,M,manual research,manual research imported 2026-11-21
+895951,Fagrie Lakay,F,manual research,manual research imported 2026-11-21
+896578,Mohamed Ashraf Roqa,M,manual research,manual research imported 2026-11-21
+897594,Domagoj Bradarić,D,manual research,manual research imported 2026-11-21
+901907,Lyle Foster,F,manual research,manual research imported 2026-11-21
+902653,Hesham Mohamed,M,manual research,manual research imported 2026-11-21
+902657,Jessy Deminguet,M,manual research,manual research imported 2026-11-21
+905639,Kwasi Sibo,M,manual research,manual research imported 2026-11-21
+906963,Andrias Edmundsson,D,manual research,manual research imported 2026-11-21
+907530,Jusuf Gazibegović,D,manual research,manual research imported 2026-11-21
+908714,Arnau Tenas,G,manual research,manual research imported 2026-11-21
+909966,Largie Ramazani,M,manual research,manual research imported 2026-11-21
+910026,Bryan Gil,M,manual research,manual research imported 2026-11-21
+911350,Lameck Banda,M,manual research,manual research imported 2026-11-21
+911355,Simone Canestrelli,D,manual research,manual research imported 2026-11-21
+914691,Tariq Lamptey,D,manual research,manual research imported 2026-11-21
+915812,Abdou Harroui,M,manual research,manual research imported 2026-11-21
+916176,Cameron Puertas,M,manual research,manual research imported 2026-11-21
+917485,Walid Cheddira,F,manual research,manual research imported 2026-11-21
+918437,Mikkel Kaufmann,F,manual research,manual research imported 2026-11-21
+918459,Momen Atef,D,manual research,manual research imported 2026-11-21
+918495,Ahmed Daador,G,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+918505,Nabil Donga,M,manual research,manual research imported 2026-11-21
+918581,Amir Abed,M,manual research,manual research imported 2026-11-21
+918611,Karim Mamdouh Khaled,M,manual research,manual research imported 2026-11-21
+918628,Marwan Hamdy,F,manual research,manual research imported 2026-11-21
+918630,Islam Abdelnaim,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+918682,Ibrahim El Kadi,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+918694,Omar El Said,F,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+918721,Ahmed Ayman Mansour,D,manual research,manual research imported 2026-11-21
+918753,Mohamed Grendo,F,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+918766,Abdel Rahman Youssef,D,manual research,manual research imported 2026-11-21
+918774,Mohamed Mahmoud,M,manual research,manual research imported 2026-11-21
+918775,Ahmed Said,D,manual research,manual research imported 2026-11-21
+918778,Mohamed Hassan,M,manual research,manual research imported 2026-11-21
+918784,Mohamed Sherif,F,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+918814,El-Hani Soliman,G,manual research,manual research imported 2026-11-21
+918825,Mahmoud Shaaban,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+918826,Mohamed Youssef Camacho,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+918874,Ahmed Elsheikh,M,manual research,manual research imported 2026-11-21
+918996,Seifeddine Jaziri,F,manual research,manual research imported 2026-11-21
+918998,Mohamed Gaber,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+919049,Rafik Kabou,M,manual research,manual research imported 2026-11-21
+920022,Omar Haktab Traore,D,manual research,manual research imported 2026-11-21
+920525,Moritz Jenz,D,manual research,manual research imported 2026-11-21
+920680,Gabriel Osho,D,manual research,manual research imported 2026-11-21
+921789,Rasmus Kristensen,D,manual research,manual research imported 2026-11-21
+925790,Taichi Hara,F,manual research,manual research imported 2026-11-21
+927304,Gabriele Zappa,D,manual research,manual research imported 2026-11-21
+927954,Mohamed Abdelghani,D,manual research,manual research imported 2026-11-21
+928814,Alessandro Di Pardo,D,manual research,manual research imported 2026-11-21
+929073,Yahya Boussakou,D,manual research,manual research imported 2026-11-21
+930231,Christopher Wooh,D,manual research,manual research imported 2026-11-21
+930813,Tuomas Ollila,D,manual research,manual research imported 2026-11-21
+933707,Jan Schöppner,M,manual research,manual research imported 2026-11-21
+933833,Christian Conteh,M,manual research,manual research imported 2026-11-21
+934351,Miguel Rubio,D,manual research,manual research imported 2026-11-21
+934784,Abdallah Ahmed Hafez,M,manual research,manual research imported 2026-11-21
+935681,Mohamed Metwally Canaria,M,manual research,manual research imported 2026-11-21
+935695,Mahmoud El-Badry,D,manual research,manual research imported 2026-11-21
+936848,Theo Bair,F,manual research,manual research imported 2026-11-21
+940236,Thomas Keller,D,manual research,manual research imported 2026-11-21
+941464,Federico Gattoni,D,manual research,manual research imported 2026-11-21
+942834,Cheick Tidiane Sabaly,M,manual research,manual research imported 2026-11-21
+942836,Haissem Hassan,M,manual research,manual research imported 2026-11-21
+942937,Hong Hyun-seok,M,manual research,manual research imported 2026-11-21
+944629,Nicolas Fonseca,M,manual research,manual research imported 2026-11-21
+944660,Thiago Almada,M,manual research,manual research imported 2026-11-21
+945768,Bojan Miovski,F,manual research,manual research imported 2026-11-21
+947929,Jesper Lindstrøm,M,manual research,manual research imported 2026-11-21
+949722,Antonio Sánchez,M,manual research,manual research imported 2026-11-21
+949780,Luca Moro,F,manual research,manual research imported 2026-11-21
+957921,Oliver Sørensen,M,manual research,manual research imported 2026-11-21
+959003,Filip Stojilković,F,manual research,manual research imported 2026-11-21
+962029,Lucas Beltrán,F,manual research,manual research imported 2026-11-21
+963043,Kristoffer Lund,D,manual research,manual research imported 2026-11-21
+963299,Johann Lepenant,M,manual research,manual research imported 2026-11-21
+964106,Dan Neil,M,manual research,manual research imported 2026-11-21
+964119,Jordan Zemura,D,manual research,manual research imported 2026-11-21
+964154,Tomáš Suslov,M,manual research,manual research imported 2026-11-21
+966802,Unai Vencedor,M,manual research,manual research imported 2026-11-21
+966836,Álex Sola,M,manual research,manual research imported 2026-11-21
+966891,Mohamed Ali Ben Romdhane,M,manual research,manual research imported 2026-11-21
+966967,Omar Fathi Saviola,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+966985,Amr Saleh,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+967007,Mohab Yasser,F,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+967146,Mohamed Magli,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+970778,Gabriele Piccinini,M,manual research,manual research imported 2026-11-21
+971481,Arkadiusz Pyrka,D,manual research,manual research imported 2026-11-21
+971563,Serge Aka,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+973418,Toti Gomes,D,manual research,manual research imported 2026-11-21
+974713,Luis Vázquez,F,manual research,manual research imported 2026-11-21
+975300,Godson Kyeremeh,M,manual research,manual research imported 2026-11-21
+976104,Federico Viñas,F,manual research,manual research imported 2026-11-21
+976374,Vladyslav Vanat,F,manual research,manual research imported 2026-11-21
+978301,Jean Onana,M,manual research,manual research imported 2026-11-21
+979210,Tomás Esteves,D,manual research,manual research imported 2026-11-21
+979290,Vinícius Souza,M,manual research,manual research imported 2026-11-21
+980406,Étienne Youte Kinkoue,D,manual research,manual research imported 2026-11-21
+980649,Myles Peart-Harris,M,manual research,manual research imported 2026-11-21
+981562,Diant Ramaj,G,manual research,manual research imported 2026-11-21
+982613,Boubacar Traoré,M,manual research,manual research imported 2026-11-21
+983816,Jeremy Sarmiento,M,manual research,manual research imported 2026-11-21
+985086,Morato,D,manual research,manual research imported 2026-11-21
+985199,Giorgi Abuashvili,M,manual research,manual research imported 2026-11-21
+985262,Moussa Diarra,D,manual research,manual research imported 2026-11-21
+985726,Victor Parada,D,manual research,manual research imported 2026-11-21
+987734,Tolu Arokodare,F,manual research,manual research imported 2026-11-21
+988252,Tim Siersleben,D,manual research,manual research imported 2026-11-21
+988476,Philip Otele,F,manual research,manual research imported 2026-11-21
+989371,Aster Vranckx,M,manual research,manual research imported 2026-11-21
+989894,Woyo Coulibaly,D,manual research,manual research imported 2026-11-21
+990550,Zeki Amdouni,F,manual research,manual research imported 2026-11-21
+990743,Morgan Guilavogui,F,manual research,manual research imported 2026-11-21
+991421,Azzedine Ounahi,M,manual research,manual research imported 2026-11-21
+993389,Tommaso Barbieri,D,manual research,manual research imported 2026-11-21
+994529,Ricky-Jade Jones,F,manual research,manual research imported 2026-11-21
+995316,Kilian Fischer,D,manual research,manual research imported 2026-11-21
+995671,Reda Khadra,M,manual research,manual research imported 2026-11-21
+996820,Kristjan Asllani,M,manual research,manual research imported 2026-11-21
+996903,Lucas Bergström,G,manual research,manual research imported 2026-11-21
+996910,Bashir Humphreys,D,manual research,manual research imported 2026-11-21
+996919,Samuel Iling Junior,M,manual research,manual research imported 2026-11-21
+996985,Armando Broja,F,manual research,manual research imported 2026-11-21
+997583,Malthe Højholt,M,manual research,manual research imported 2026-11-21
+998241,Darlin Yongwa,D,manual research,manual research imported 2026-11-21
+998772,Dane Scarlett,F,manual research,manual research imported 2026-11-21
+998830,Daniel Oyegoke,D,manual research,manual research imported 2026-11-21
+999338,Abdelrahman El Dah,F,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1000150,Zito Luvumbo,M,manual research,manual research imported 2026-11-21
+1000442,Yassine Kechta,M,manual research,manual research imported 2026-11-21
+1001858,Soumaila Coulibaly,D,manual research,manual research imported 2026-11-21
+1001997,Răzvan Sava,G,manual research,manual research imported 2026-11-21
+1002347,Alejandro Francés,D,manual research,manual research imported 2026-11-21
+1002428,Filippo Rinaldi,G,manual research,manual research imported 2026-11-21
+1002461,Joel Chima Fujita,M,manual research,manual research imported 2026-11-21
+1002564,Mikayil Faye,D,manual research,manual research imported 2026-11-21
+1004550,Jonathan Fischer,G,manual research,manual research imported 2026-11-21
+1004790,Jacob Ondrejka,M,manual research,manual research imported 2026-11-21
+1005725,Tawanda Chirewa,M,manual research,manual research imported 2026-11-21
+1005834,Armindo Sieb,F,manual research,manual research imported 2026-11-21
+1006073,Rodrigo Gomes,M,manual research,manual research imported 2026-11-21
+1007556,Fiston Mayele,F,manual research,manual research imported 2026-11-21
+1008037,Ilyas Chaira,M,manual research,manual research imported 2026-11-21
+1008245,Oscar Fraulo,M,manual research,manual research imported 2026-11-21
+1008456,Oliver Sonne,D,manual research,manual research imported 2026-11-21
+1009268,Mattia Viti,D,manual research,manual research imported 2026-11-21
+1009352,Mohamed Bayoumi,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1009386,Hannibal Mejbri,M,manual research,manual research imported 2026-11-21
+1010656,Carlos Álvarez,M,manual research,manual research imported 2026-11-21
+1010891,Mourad El Ghezouani,F,manual research,manual research imported 2026-11-21
+1012165,Gioele Zacchi,G,manual research,manual research imported 2026-11-21
+1013041,Nicolò Cavuoti,M,manual research,manual research imported 2026-11-21
+1013239,Edoardo Iannoni,M,manual research,manual research imported 2026-11-21
+1013928,Hugo Bueno,D,manual research,manual research imported 2026-11-21
+1014246,Karim El Tayeb,F,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1014651,Balthazar Pierret,M,manual research,manual research imported 2026-11-21
+1014835,Yerson Mosquera,D,manual research,manual research imported 2026-11-21
+1014987,Dennis Cirkin,D,manual research,manual research imported 2026-11-21
+1015164,Isaac Schmidt,D,manual research,manual research imported 2026-11-21
+1016810,Kevin Paredes,M,manual research,manual research imported 2026-11-21
+1017982,Ramez Medhat Wassef,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1018179,Daniel Mosquera,F,manual research,manual research imported 2026-11-21
+1018539,Kingsley Eduwo,F,manual research,manual research imported 2026-11-21
+1018547,Thiago Borbas,F,manual research,manual research imported 2026-11-21
+1019011,Isak Hansen Aarøen,M,manual research,manual research imported 2026-11-21
+1021075,William Bøving,M,manual research,manual research imported 2026-11-21
+1022204,Amin Sarr,F,manual research,manual research imported 2026-11-21
+1025895,Hyeok-kyu Kwon,M,manual research,manual research imported 2026-11-21
+1030200,Tjaš Begić,M,manual research,manual research imported 2026-11-21
+1031322,Peter Zilu Mutumosi,M,manual research,manual research imported 2026-11-21
+1035695,Fodé Doucouré,D,manual research,manual research imported 2026-11-21
+1035752,Giorgi Gocholeishvili,D,manual research,manual research imported 2026-11-21
+1035986,Josué Casimir,M,manual research,manual research imported 2026-11-21
+1035996,André,M,manual research,manual research imported 2026-11-21
+1046028,Mayckel Lahdo,M,manual research,manual research imported 2026-11-21
+1046796,Calebe Gonçalves,M,manual research,manual research imported 2026-11-21
+1048366,Waren Kamanzi,D,manual research,manual research imported 2026-11-21
+1048764,Mohamed Adham El Negely,F,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1049528,Yassine Benhattab,M,manual research,manual research imported 2026-11-21
+1063119,Youssef Osama Nabih,F,manual research,manual research imported 2026-11-21
+1063327,Hossam Abdelmaguid,D,manual research,manual research imported 2026-11-21
+1064105,Arnaud Randrianantenaina,F,manual research,manual research imported 2026-11-21
+1064323,Alieu Jatta,M,manual research,manual research imported 2026-11-21
+1064630,Fin Stevens,D,manual research,manual research imported 2026-11-21
+1064842,Denis Huseinbašić,M,manual research,manual research imported 2026-11-21
+1065051,Fabio Moreno Fell,F,manual research,manual research imported 2026-11-21
+1066042,Julian Niehues,M,manual research,manual research imported 2026-11-21
+1067595,Azmi Ghouma,D,manual research,manual research imported 2026-11-21
+1068286,Rui Modesto,D,manual research,manual research imported 2026-11-21
+1069252,Lasse Riess,G,manual research,manual research imported 2026-11-21
+1069703,Carlos Domínguez,D,manual research,manual research imported 2026-11-21
+1082981,Pablo Torre,M,manual research,manual research imported 2026-11-21
+1083359,Frank Feller,G,manual research,manual research imported 2026-11-21
+1083410,Umut Tohumcu,M,manual research,manual research imported 2026-11-21
+1084311,Justin Devenny,M,manual research,manual research imported 2026-11-21
+1084399,Carlos Vicente,M,manual research,manual research imported 2026-11-21
+1086128,Álex Forés,F,manual research,manual research imported 2026-11-21
+1086346,Iker Benito,M,manual research,manual research imported 2026-11-21
+1087043,Julián Malatini,D,manual research,manual research imported 2026-11-21
+1087402,Ashraf Magdy,M,manual research,manual research imported 2026-11-21
+1087476,Abu Kamara,M,manual research,manual research imported 2026-11-21
+1087520,Hussein Emad,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1087521,Mohamed Hamdy,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1088897,Jenson Seelt,D,manual research,manual research imported 2026-11-21
+1090458,David Datro Fofana,F,manual research,manual research imported 2026-11-21
+1090681,Ramón Martínez,D,manual research,manual research imported 2026-11-21
+1092769,Yáser Asprilla,M,manual research,manual research imported 2026-11-21
+1093861,Hassan Yassin,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1094000,Mohamed Gamal,D,manual research,manual research imported 2026-11-21
+1094438,Amr Shaaban,G,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1094758,John Donald,M,manual research,manual research imported 2026-11-21
+1095732,Oussama Zemraoui,M,manual research,manual research imported 2026-11-21
+1095836,Théo De Percin,G,manual research,manual research imported 2026-11-21
+1096210,Jackson Tchatchoua,D,manual research,manual research imported 2026-11-21
+1096558,Zeyad Tarek,M,manual research,manual research imported 2026-11-21
+1097453,Luca Kerber,M,manual research,manual research imported 2026-11-21
+1099175,Jon Karrikaburu,F,manual research,manual research imported 2026-11-21
+1099344,Antoniu Roca,M,manual research,manual research imported 2026-11-21
+1100964,Aleksa Purić,D,manual research,manual research imported 2026-11-21
+1101174,Pablo Felipe,F,manual research,manual research imported 2026-11-21
+1102503,Ahmadou Bamba Dieng,F,manual research,manual research imported 2026-11-21
+1102528,William Mikelbrencis,D,manual research,manual research imported 2026-11-21
+1103141,Sambou Soumano,F,manual research,manual research imported 2026-11-21
+1106573,Jhon Solís,M,manual research,manual research imported 2026-11-21
+1107439,Ali Youssef,D,manual research,manual research imported 2026-11-21
+1110138,Álvaro Leiva,F,manual research,manual research imported 2026-11-21
+1110842,Simon Adingra,M,manual research,manual research imported 2026-11-21
+1112796,Andreas Hountondji,F,manual research,manual research imported 2026-11-21
+1113488,Ismael Gharbi,M,manual research,manual research imported 2026-11-21
+1117748,Mostafa Shakshak,M,manual research,manual research imported 2026-11-21
+1117808,Naser Naser,M,manual research,manual research imported 2026-11-21
+1120777,Mazen Adel,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1122588,Lander Pinillos,M,manual research,manual research imported 2026-11-21
+1122806,Arthur Chaves,D,manual research,manual research imported 2026-11-21
+1125024,Tomoya Ando,D,manual research,manual research imported 2026-11-21
+1125214,Alex Murphy,D,manual research,manual research imported 2026-11-21
+1125917,Felipe Loyola,M,manual research,manual research imported 2026-11-21
+1126588,Lasso Coulibaly,M,manual research,manual research imported 2026-11-21
+1127313,Tom Louchet,M,manual research,manual research imported 2026-11-21
+1127788,Aaron Zehnter,D,manual research,manual research imported 2026-11-21
+1128638,Muhammed Damar,M,manual research,manual research imported 2026-11-21
+1128801,Max Weiss,G,manual research,manual research imported 2026-11-21
+1129751,Julien Le Cardinal,D,manual research,manual research imported 2026-11-21
+1130111,Marius Broholm,M,manual research,manual research imported 2026-11-21
+1130946,Elias Saad,M,manual research,manual research imported 2026-11-21
+1130950,Grant-Leon Ranos,F,manual research,manual research imported 2026-11-21
+1131581,Carlos Martín,F,manual research,manual research imported 2026-11-21
+1133236,Tobias Slotsager,D,manual research,manual research imported 2026-11-21
+1133715,Mathias Løvik,D,manual research,manual research imported 2026-11-21
+1134525,Ben Bobzien,M,manual research,manual research imported 2026-11-21
+1135605,Axel Camblan,M,manual research,manual research imported 2026-11-21
+1135853,Mohamed Ihab,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1135887,Daouda Guindo,D,manual research,manual research imported 2026-11-21
+1136702,Mikel Goti,M,manual research,manual research imported 2026-11-21
+1136896,Lucas Pires,D,manual research,manual research imported 2026-11-21
+1137900,Louis Oppie,D,manual research,manual research imported 2026-11-21
+1138150,Nikolas Veratschnig,D,manual research,manual research imported 2026-11-21
+1138856,Adam Buksa,F,manual research,manual research imported 2026-11-21
+1140815,Salah Moussadak,D,manual research,manual research imported 2026-11-21
+1142182,Tyler Fredricson,D,manual research,manual research imported 2026-11-21
+1142573,Jaydon Banel,M,manual research,manual research imported 2026-11-21
+1142591,Javier Boñar,D,manual research,manual research imported 2026-11-21
+1142689,David Jiménez,D,manual research,manual research imported 2026-11-21
+1144143,Kota Takai,D,manual research,manual research imported 2026-11-21
+1145644,Manu Serrano,D,manual research,manual research imported 2026-11-21
+1146091,Damion Downs,F,manual research,manual research imported 2026-11-21
+1149127,Arthur Vermeeren,M,manual research,manual research imported 2026-11-21
+1149293,Vincent Burlet,D,manual research,manual research imported 2026-11-21
+1150115,Ibrahim Aldawoud,D,manual research,manual research imported 2026-11-21
+1150952,Oliver Scarles,D,manual research,manual research imported 2026-11-21
+1151851,Dawda Camara,F,manual research,manual research imported 2026-11-21
+1152386,Rafiu Durosinmi,F,manual research,manual research imported 2026-11-21
+1152477,Ioan Vermesan,F,manual research,manual research imported 2026-11-21
+1152923,Kosta Nedeljković,D,manual research,manual research imported 2026-11-21
+1152943,Rosen Bozhinov,D,manual research,manual research imported 2026-11-21
+1153083,Valentín Carboni,M,manual research,manual research imported 2026-11-21
+1153193,Dachi Lordkipanidze,M,manual research,manual research imported 2026-11-21
+1153265,Badredine Bouanani,M,manual research,manual research imported 2026-11-21
+1154491,Jovan Milošević,F,manual research,manual research imported 2026-11-21
+1154647,Lucas Michal,F,manual research,manual research imported 2026-11-21
+1154981,Ahmed El Bahrawy,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1155226,Saël Kumbedi,D,manual research,manual research imported 2026-11-21
+1155571,Iker Bravo,F,manual research,manual research imported 2026-11-21
+1157382,Alex Sala,M,manual research,manual research imported 2026-11-21
+1160250,Tay Abed,M,manual research,manual research imported 2026-11-21
+1162309,Javi Llabrés,M,manual research,manual research imported 2026-11-21
+1163083,Giuseppe Ambrosino,F,manual research,manual research imported 2026-11-21
+1167066,Tom Watson,M,manual research,manual research imported 2026-11-21
+1167704,Rubén Iranzo,D,manual research,manual research imported 2026-11-21
+1167936,Islam El Mizzayn,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1168513,Max Alleyne,D,manual research,manual research imported 2026-11-21
+1169436,Frank Magri,F,manual research,manual research imported 2026-11-21
+1170523,Lohann Doucet,M,manual research,manual research imported 2026-11-21
+1170532,Jacques Ekomié,D,manual research,manual research imported 2026-11-21
+1170560,Soungoutou Magassa,M,manual research,manual research imported 2026-11-21
+1170694,Ugo Raghouber,M,manual research,manual research imported 2026-11-21
+1171626,Dani Pérez,M,manual research,manual research imported 2026-11-21
+1172378,Benjamin Bernard Boateng,F,manual research,manual research imported 2026-11-21
+1174457,Samuele Angori,D,manual research,manual research imported 2026-11-21
+1177565,Damián Pizarro,F,manual research,manual research imported 2026-11-21
+1180808,Ahmed Hakam,D,manual research,manual research imported 2026-11-21
+1180811,Aliou Ndiay,F,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1183625,Giovanni Bonfanti,D,manual research,manual research imported 2026-11-21
+1184248,Henrik Wendel Meister,F,manual research,manual research imported 2026-11-21
+1185603,Kaden Rodney,M,manual research,manual research imported 2026-11-21
+1186009,Ali El Malawany,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1200442,Terry Yegbe,D,manual research,manual research imported 2026-11-21
+1210995,Isak Vural,M,manual research,manual research imported 2026-11-21
+1211005,Yellu Santiago,M,manual research,manual research imported 2026-11-21
+1211632,Wesley,M,manual research,manual research imported 2026-11-21
+1212165,George Earthy,M,manual research,manual research imported 2026-11-21
+1215062,Luka Topalović,M,manual research,manual research imported 2026-11-21
+1216080,Damián Rodríguez,M,manual research,manual research imported 2026-11-21
+1218056,Jonas Adjei Adjetey,D,manual research,manual research imported 2026-11-21
+1386065,Mario Sauer,M,manual research,manual research imported 2026-11-21
+1386639,Ibrahim Salah,M,manual research,manual research imported 2026-11-21
+1386651,Leo Scienza,M,manual research,manual research imported 2026-11-21
+1389741,Mohamed Nadim,G,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1389956,Marwan Magdy,M,manual research,manual research imported 2026-11-21
+1390490,Zach Abbott,D,manual research,manual research imported 2026-11-21
+1392691,Dilson,M,manual research,manual research imported 2026-11-21
+1392812,Joseph N'Duquidi,M,manual research,manual research imported 2026-11-21
+1393726,Mahmoud Morsi,M,manual research,manual research imported 2026-11-21
+1394099,Callum Marshall,F,manual research,manual research imported 2026-11-21
+1394735,Morgan Bokele Mputu,F,manual research,manual research imported 2026-11-21
+1395678,Qobolwakhe Sibande,M,manual research,manual research imported 2026-11-21
+1397739,Dominic Vavassori,F,manual research,manual research imported 2026-11-21
+1397882,Yanis Zouaoui,D,manual research,manual research imported 2026-11-21
+1397934,Urie-Michel Mboula,D,manual research,manual research imported 2026-11-21
+1398511,Adama Boiro,D,manual research,manual research imported 2026-11-21
+1398518,Álex Sancris,M,manual research,manual research imported 2026-11-21
+1398521,Damián Cáceres,M,manual research,manual research imported 2026-11-21
+1400633,Abdallah El Saeed,M,manual research,manual research imported 2026-11-21
+1400636,Hassan Saber,F,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1400637,Mohamed Zidan,D,manual research,manual research imported 2026-11-21
+1400697,Ali Yasser,M,manual research,manual research imported 2026-11-21
+1402787,Shumaira Mheuka,F,manual research,manual research imported 2026-11-21
+1402936,Carlos Ballestero,D,manual research,manual research imported 2026-11-21
+1403130,James Rowswell,M,manual research,manual research imported 2026-11-21
+1403190,Callum Olusesi,M,manual research,manual research imported 2026-11-21
+1403196,Hilan Hamzaoui Slimani,D,manual research,manual research imported 2026-11-21
+1403204,Gael Lafont,M,manual research,manual research imported 2026-11-21
+1405912,Dehmaine Tabibou,M,manual research,manual research imported 2026-11-21
+1405926,Mathieu Acapandié,D,manual research,manual research imported 2026-11-21
+1405998,Louis Leroux,M,manual research,manual research imported 2026-11-21
+1406007,Bahereba Guirassy,M,manual research,manual research imported 2026-11-21
+1406898,Abdi Ineza,F,manual research,manual research imported 2026-11-21
+1410178,Jamaldeen Jimoh,M,manual research,manual research imported 2026-11-21
+1410414,Aziz Abid,F,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1415436,Sékou Doucouré,D,manual research,manual research imported 2026-11-21
+1416579,Matteo Cocchi,D,manual research,manual research imported 2026-11-21
+1418620,Almugera Kabar,D,manual research,manual research imported 2026-11-21
+1418624,Bence Dárdai,M,manual research,manual research imported 2026-11-21
+1418777,Mahmoud Talaat,M,manual research,manual research imported 2026-11-21
+1423452,Daniel Mikołajewski,F,manual research,manual research imported 2026-11-21
+1424353,Francesco Folino,D,manual research,manual research imported 2026-11-21
+1425060,Eder Garcia,M,manual research,manual research imported 2026-11-21
+1425280,Samuel Amadi,F,manual research,manual research imported 2026-11-21
+1426222,Fode Sylla,M,manual research,manual research imported 2026-11-21
+1429059,Hugo Solozábal,M,manual research,manual research imported 2026-11-21
+1430667,Urko Izeta,F,manual research,manual research imported 2026-11-21
+1430809,Diego Morcillo,M,manual research,manual research imported 2026-11-21
+1435226,Nils Zätterström,D,manual research,manual research imported 2026-11-21
+1438837,Romain Esse,M,manual research,manual research imported 2026-11-21
+1440627,Yannick Eduardo,F,manual research,manual research imported 2026-11-21
+1445189,Tom Edozie,M,manual research,manual research imported 2026-11-21
+1457334,Stephen Amankona,F,manual research,manual research imported 2026-11-21
+1459764,Lorran,M,manual research,manual research imported 2026-11-21
+1462064,Mahmoud Daabasa,F,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1463503,Malick Mbaye,F,manual research,manual research imported 2026-11-21
+1463509,Pape Sy,G,manual research,manual research imported 2026-11-21
+1464025,Kendry Páez,M,manual research,manual research imported 2026-11-21
+1464187,Agustín Albarracín,F,manual research,manual research imported 2026-11-21
+1464642,Jeremy Arevalo,F,manual research,manual research imported 2026-11-21
+1464652,Álvaro Cortés,D,manual research,manual research imported 2026-11-21
+1466117,Lluc Castell,F,manual research,manual research imported 2026-11-21
+1466128,Dani Díaz,M,manual research,manual research imported 2026-11-21
+1467990,Divine Mukasa,M,manual research,manual research imported 2026-11-21
+1469007,Rio Cardines,D,manual research,manual research imported 2026-11-21
+1469998,Othniël Raterink,D,manual research,manual research imported 2026-11-21
+1470008,Charles Herrmann,M,manual research,manual research imported 2026-11-21
+1470028,Babacar Ndiaye,D,manual research,manual research imported 2026-11-21
+1470032,Ibou Sane,F,manual research,manual research imported 2026-11-21
+1470477,Alhassan Benny,M,manual research,manual research imported 2026-11-21
+1471054,Muhammed Sawaneh,M,manual research,manual research imported 2026-11-21
+1471239,Isaac,F,manual research,manual research imported 2026-11-21
+1471393,Léonce Roméo Namgbema,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1471579,Charles Ekpenyong,M,manual research,manual research imported 2026-11-21
+1474846,Junior Ajayi,F,manual research,manual research imported 2026-11-21
+1475115,Ieltsin Camões,F,manual research,manual research imported 2026-11-21
+1475455,El Sayed Abou Amenah,M,manual research,manual research imported 2026-11-21
+1481370,Aiman Dardari,M,manual research,manual research imported 2026-11-21
+1482433,Alejo Sarco,F,manual research,manual research imported 2026-11-21
+1482457,Felipe Chávez,M,manual research,manual research imported 2026-11-21
+1482463,Juan Arango,F,manual research,manual research imported 2026-11-21
+1484342,Abdallah Mohamed Hassan,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1484974,Justin-Noel Kalumba,M,manual research,manual research imported 2026-11-21
+1492676,Rabby Nzingoula,M,manual research,manual research imported 2026-11-21
+1493480,Dan Sinaté,D,manual research,manual research imported 2026-11-21
+1494096,Francesco Coppola,D,manual research,manual research imported 2026-11-21
+1497573,Abdallah Gamal,G,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1497575,Abdelrahman Body,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1499696,Kento Shiogai,F,manual research,manual research imported 2026-11-21
+1506932,Marius Courcoul,M,manual research,manual research imported 2026-11-21
+1507925,Ziad Mohamed,M,manual research,manual research imported 2026-11-21
+1511675,Sean Neave,F,manual research,manual research imported 2026-11-21
+1512333,Ange Lago,M,manual research,manual research imported 2026-11-21
+1512417,Mohamed Wagdi,M,manual research,manual research imported 2026-11-21
+1512536,Youssef Hamdy,M,manual research,manual research imported 2026-11-21
+1512548,Mohamed El Bahery,M,manual research,manual research imported 2026-11-21
+1513466,Ousmane Touré,D,manual research,manual research imported 2026-11-21
+1513605,Mathys Silistrie,G,manual research,manual research imported 2026-11-21
+1513896,David López,D,manual research,manual research imported 2026-11-21
+1515554,Adrian Liso,M,manual research,manual research imported 2026-11-21
+1516047,Amady Camara,F,manual research,manual research imported 2026-11-21
+1520814,Alejandro Mestanza,M,manual research,manual research imported 2026-11-21
+1521250,Jan Urbich,F,manual research,manual research imported 2026-11-21
+1521733,Vladyslav Krapyvtsov,G,manual research,manual research imported 2026-11-21
+1523623,Mohamadou Kanté,M,manual research,manual research imported 2026-11-21
+1524396,Renato Marin,G,manual research,manual research imported 2026-11-21
+1525285,Abdel Hamid Maali,M,manual research,manual research imported 2026-11-21
+1525326,Youssef Oubaba,F,manual research,manual research imported 2026-11-21
+1525361,Mateus Lusuardi,D,manual research,manual research imported 2026-11-21
+1526575,Arkaitz Mariezkurrena,F,manual research,manual research imported 2026-11-21
+1526628,Fer López,M,manual research,manual research imported 2026-11-21
+1526932,Riccardo Braschi,F,manual research,manual research imported 2026-11-21
+1533731,Mohamed Yassine Abouzra,D,manual research,manual research imported 2026-11-21
+1535581,Lander Astiazaran,M,manual research,manual research imported 2026-11-21
+1540053,Emmanuel Ihezuo,M,manual research,manual research imported 2026-11-21
+1540062,Bekale Aubame,F,manual research,manual research imported 2026-11-21
+1542759,Ivan Corralejo,M,manual research,manual research imported 2026-11-21
+1545061,Ibai Aguirre,M,manual research,manual research imported 2026-11-21
+1545190,Bendito Mantato,F,manual research,manual research imported 2026-11-21
+1545295,Abdo Semana,F,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1545404,Karim Ashraf,F,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1545475,Mohamed El Deghemy,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1546072,Nader Farag,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1546404,Daniel Yáñez,F,manual research,manual research imported 2026-11-21
+1548439,Marco Esteban,D,manual research,manual research imported 2026-11-21
+1550822,Asier Hierro,F,manual research,manual research imported 2026-11-21
+1562126,Bahmed Deuff,M,manual research,manual research imported 2026-11-21
+1563578,Taufik Seidu,M,manual research,manual research imported 2026-11-21
+1565348,Joe Knight,M,manual research,manual research imported 2026-11-21
+1568506,Dmytro Bogdanov,F,manual research,manual research imported 2026-11-21
+1568511,Jan Bürger,D,manual research,manual research imported 2026-11-21
+1579234,Mohamed Mahmoud,M,manual research,manual research imported 2026-11-21
+1584884,Deniz Ofli,D,manual research,manual research imported 2026-11-21
+1586020,Romelle Donovan,M,manual research,manual research imported 2026-11-21
+1587016,Abdallah Mohamed,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1587055,Ikenna Cooper,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1587196,Jofre Torrents ,D,manual research,manual research imported 2026-11-21
+1587199,Pablo Agudín,M,manual research,manual research imported 2026-11-21
+1596105,Patrice Čović,M,manual research,manual research imported 2026-11-21
+1597191,Alpha Touré,M,manual research,manual research imported 2026-11-21
+1597197,Hamidou Makalou,M,manual research,manual research imported 2026-11-21
+1597270,Pedro Lima,D,manual research,manual research imported 2026-11-21
+1605225,Aboubaka Soumahoro,D,manual research,manual research imported 2026-11-21
+1606631,Ibrahim Yayiya Kante,M,manual research,manual research imported 2026-11-21
+1610637,Sunday Williams,F,manual research,manual research imported 2026-11-21
+1614687,Diego Aguado,D,manual research,manual research imported 2026-11-21
+1617806,Amr El Saeed,M,manual research,manual research imported 2026-11-21
+1618552,Simone Lottici Tessadri,M,manual research,manual research imported 2026-11-21
+1627806,Harry Howell,M,manual research,manual research imported 2026-11-21
+1630975,Manu Fernández,D,manual research,manual research imported 2026-11-21
+1636517,Mazen Yasser,M,manual research,manual research imported 2026-11-21
+1643836,Filippo Carbone,M,manual research,manual research imported 2026-11-21
+1643838,Jacopo Grossi,M,manual research,manual research imported 2026-11-21
+1649741,Adham Alaa,M,manual research,manual research imported 2026-11-21
+1649919,Kareem Tunde,M,manual research,manual research imported 2026-11-21
+1652590,Ezra Mayers,D,manual research,manual research imported 2026-11-21
+1657024,Iñaki Rupérez,D,manual research,manual research imported 2026-11-21
+1798266,Abdel Karim Mostafa,D,manual research,manual research imported 2026-11-21
+1801097,Amr Khaled,M,manual research,manual research imported 2026-11-21
+1801193,Matías Pérez,D,manual research,manual research imported 2026-11-21
+1802592,Bashar Ashraf,M,manual research,manual research imported 2026-11-21
+1819178,Louis Buffon,F,manual research,manual research imported 2026-11-21
+1822931,Matteo Lavelli,F,manual research,manual research imported 2026-11-21
+1823080,Mohamed Benoit-Dao,M,manual research,manual research imported 2026-11-21
+1823913,Cenny Neumann,D,manual research,manual research imported 2026-11-21
+1831525,Branimir Mlačić,D,manual research,manual research imported 2026-11-21
+1832286,Jano Monserrate,M,manual research,manual research imported 2026-11-21
+1838644,Christian Frangella,M,manual research,manual research imported 2026-11-21
+1842137,Erawan Garnier,M,manual research,manual research imported 2026-11-21
+1860172,Lass Kourouma,M,manual research,manual research imported 2026-11-21
+1861678,Enzo Molebe,F,manual research,manual research imported 2026-11-21
+1863206,Pau Cabanes,F,manual research,manual research imported 2026-11-21
+1879743,Mohamed Khatary,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1884150,Mathis Saka,M,manual research,manual research imported 2026-11-21
+1884404,Jimmy Mwanga,F,manual research,manual research imported 2026-11-21
+1885441,Omar El Kot,F,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1888501,Abdoulie Ceesay,F,manual research,manual research imported 2026-11-21
+1895197,Jorge Montes,M,manual research,manual research imported 2026-11-21
+1895833,Noam Obougou,F,manual research,manual research imported 2026-11-21
+1895964,Ismael Bekhoucha,D,manual research,manual research imported 2026-11-21
+1899647,Mateus Mané,M,manual research,manual research imported 2026-11-21
+1899712,Bradley Burrowes,M,manual research,manual research imported 2026-11-21
+1900452,Marwan Mahmoud,M,manual research,manual research imported 2026-11-21
+1905699,Jan Salas,M,manual research,manual research imported 2026-11-21
+1909440,Moses Gyabaah Twum,F,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1910444,Tommaso Macchioni,D,manual research,manual research imported 2026-11-21
+1910643,Christ-Owen Kouassi,D,manual research,manual research imported 2026-11-21
+1910817,Ibrahim Abdel Hakeem,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1912634,Abdelrahman Katkot,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1913038,Jun'ai Byfield,M,manual research,manual research imported 2026-11-21
+1913400,Ahmed Shabaan,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1913404,Mahmoud Farahat,F,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1913406,Mohamed Osam,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1913410,Seif El Deen Rafik,F,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1914270,Mostafa Ahmed Tawfiek,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1914318,Marc Domenech,F,manual research,manual research imported 2026-11-21
+1917769,Ibrahim Abdel Aal,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1922473,Daniel Denoon,D,manual research,manual research imported 2026-11-21
+1922996,Serigne Diop,M,manual research,manual research imported 2026-11-21
+1928232,Ismaël Guerti,M,manual research,manual research imported 2026-11-21
+1928235,Cléo Mélières,D,manual research,manual research imported 2026-11-21
+1928462,Solomon Alade,M,manual research,manual research imported 2026-11-21
+1936801,Dimitri Lucea,D,manual research,manual research imported 2026-11-21
+1937851,Mathis Jangeal,M,manual research,manual research imported 2026-11-21
+1939137,Tomás Marqués,M,manual research,manual research imported 2026-11-21
+1945133,Fallou Cham,M,manual research,manual research imported 2026-11-21
+1952393,Pierre Mounguengue,F,manual research,manual research imported 2026-11-21
+1961581,Omar Ahmed,F,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1961583,Nour Ashraf,M,manual research,manual research imported 2026-11-21
+1961592,Karim Gomaa,M,manual research,manual research imported 2026-11-21
+1961644,Abdoulaye Camara,M,manual research,manual research imported 2026-11-21
+1966890,Hugo López,M,manual research,manual research imported 2026-11-21
+1974226,Yvan Zaddy,M,manual research,manual research imported 2026-11-21
+1980360,Youssef Atef,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1982305,Mohamed Mostafa,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1983087,Abdelrahim Amoory,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+1994978,Cassiano Kiala,D,manual research,manual research imported 2026-11-21
+1994983,Erblin Osmani,M,manual research,manual research imported 2026-11-21
+1997618,Ibrahim El Nagaawy,M,manual research,manual research imported 2026-11-21
+1998104,Ugo Lamare El Kadmiri,M,manual research,manual research imported 2026-11-21
+2001709,Teo Fernandes,M,manual research,manual research imported 2026-11-21
+2007717,Joel Drakes-Thomas,M,manual research,manual research imported 2026-11-21
+2017474,Bernard Nguene,F,manual research,manual research imported 2026-11-21
+2019776,Damilola Emmanuel,F,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2020419,Seif Emam,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2035092,Mohamed Samy,D,manual research,manual research imported 2026-11-21
+2076689,Believe Munongo,M,manual research,manual research imported 2026-11-21
+2077096,Lucas Rosier,M,manual research,manual research imported 2026-11-21
+2114948,Pharell Hensel,M,manual research,manual research imported 2026-11-21
+2115056,Omar Falah,D,manual research,manual research imported 2026-11-21
+2122458,Mamadu Sillah,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2122976,Abdoulaye Diabate,F,manual research,manual research imported 2026-11-21
+2122980,Reda,M,manual research,manual research imported 2026-11-21
+2127677,Abdul Rahman Mahrous,G,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2142283,Lanroy Machine,F,manual research,manual research imported 2026-11-21
+2150703,Adham Seha,G,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2158647,Alessandro Cardinali,M,manual research,manual research imported 2026-11-21
+2165166,Omar Yasser,D,manual research,manual research imported 2026-11-21
+2168291,Brad-Hamilton Mantsounga,D,manual research,manual research imported 2026-11-21
+2189165,Yannik Wagner,M,manual research,manual research imported 2026-11-21
+2189493,Mohamed Sayed,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2192753,Adam Kölle,D,manual research,manual research imported 2026-11-21
+2193204,Tylel Tati,D,manual research,manual research imported 2026-11-21
+2195107,Mahmoud Agib,M,manual research,manual research imported 2026-11-21
+2195736,Nathan Mbala,F,manual research,manual research imported 2026-11-21
+2197599,Youssoupha Niang,F,manual research,manual research imported 2026-11-21
+2198226,Georges Gomis,M,manual research,manual research imported 2026-11-21
+2199322,Andrea Le Borgne,M,manual research,manual research imported 2026-11-21
+2200235,Adel Abdelrahman,M,manual research,manual research imported 2026-11-21
+2200928,Rahim Shomari Mkinyangi,D,manual research,manual research imported 2026-11-21
+2200951,Mostafa  Koshary,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2200952,Farag Shawky,G,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2200953,Ibrahim Awad,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2205136,Hesham Wael,M,manual research,manual research imported 2026-11-21
+2205650,Cheveyo Mul-Balentien,F,manual research,manual research imported 2026-11-21
+2213956,Amr Shaaban,G,manual research,manual research imported 2026-11-21
+2214787,Ghaith Al Madadha,M,manual research,manual research imported 2026-11-21
+2214886,Benjamin Okoronkwo,M,manual research,manual research imported 2026-11-21
+2214933,Ahmed Ayman,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2214937,Hassan Mansour,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2215915,Ali Id Hammou,D,manual research,manual research imported 2026-11-21
+2216007,Alex Sanchez,M,manual research,manual research imported 2026-11-21
+2216008,Abdallah Maradona,F,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2216009,Essam El Fayoumi,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2216011,Jordan Nkengafack,D,manual research,manual research imported 2026-11-21
+2216013,Mohamed Hagras,G,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2216014,Mohamed Medhat,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2216411,Ahmed El Tayeeb,M,manual research,manual research imported 2026-11-21
+2216569,Anwar Abdelsalam,F,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2216572,Mohamed Samir,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2217437,Abdel Rahman Ibrahim,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2217694,Momen Khaled,F,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2222372,Ahmed Nayel,F,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2222374,Mohamed Hassan,D,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2228514,Kalu Onyemaechi,M,manual research,manual research imported 2026-11-21
+2236502,Maycon Cardozo,M,manual research,manual research imported 2026-11-21
+2238907,Miguel Cubo,M,manual research,manual research imported 2026-11-21
+2245371,Fynn Schenten,F,manual research,manual research imported 2026-11-21
+2246841,Latif Ouedraogo,M,manual research,manual research imported 2026-11-21
+2255188,Tobias Weigel,M,manual research,manual research imported 2026-11-21
+2263877,Jerome Abbey,M,manual research,manual research imported 2026-11-21
+2265896,Sekou Sonko,F,manual research,manual research imported 2026-11-21
+2266256,Martin Bley,M,manual research,manual research imported 2026-11-21
+2269442,Luis Orejuela,D,manual research,manual research imported 2026-11-21
+2272884,Youssef Galal,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2280422,Adham Karim,M,manual research,manual research imported 2026-11-21
+2282845,Javier Olaizola,D,manual research,manual research imported 2026-11-21
+2284001,Brando Bettazzi,M,manual research,manual research imported 2026-11-21
+2331370,Hossam Reda,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2369216,Shawky Al Danin,M,manual research,manual research imported 2026-11-21
+2369898,Adil Hamdani,M,manual research,manual research imported 2026-11-21
+2409356,Mamoudou Cissokho,M,manual research,manual research imported 2026-11-21
+2411511,Mohamed Awad,G,manual research,manual research imported 2026-11-21
+2418022,Jean-Baptiste Bosey,M,manual research,manual research imported 2026-11-21
+2424204,Ahmed Kamel,F,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2428084,Mohamed Abdelmoniem,M,manual research,manual research imported 2026-11-21
+2430329,Daniel Semedo,M,manual research,manual research imported 2026-11-21
+2440052,Youssef Galal,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2449536,Youssef Fawzi,M,manual research,manual research imported 2026-11-21
+2483679,Karim Adel,M,manual research,manual research imported 2026-11-21
+2509490,Jahyann Pandore,M,manual research,manual research imported 2026-11-21
+2552301,Mathew Ojor,M,manual research,manual research imported 2026-11-21
+2555292,Mohanad Abdelaati,M,manual research,manual research imported 2026-11-21
+2574772,Hazem Saeed,M,manual research,manual research imported 2026-11-21
+2588613,Miguel Calatayud,M,manual research,manual research imported 2026-11-21
+2599182,Abdul Rahman Abdel Fattah,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2606267,Mohamed Raafat,M,data/processed/2025/player_prepared.csv,player_prepared metadata 2026-11-21
+2610798,Ali Tarek,G,manual research,manual research imported 2026-11-21
+2610799,Mohamed Walid,M,manual research,manual research imported 2026-11-21
+2610804,Youssef Ashraf,D,manual research,manual research imported 2026-11-21
+2610805,Ahmed Talaat,M,manual research,manual research imported 2026-11-21
+2610808,Ahmed Ali,M,manual research,manual research imported 2026-11-21
+2610837,Youssef Galal,M,manual research,manual research imported 2026-11-21
+2611010,Segun Oloruntoba,D,manual research,manual research imported 2026-11-21
+2616826,Omar Tharwat,M,manual research,manual research imported 2026-11-21

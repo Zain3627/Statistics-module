@@ -1,0 +1,4678 @@
+{
+  "loss": "group-balanced reconstruction + alpha*variance + beta*covariance (VICReg terms)",
+  "calibration": {
+    "grid": {
+      "alpha": [
+        0.01,
+        0.03,
+        0.1,
+        0.3
+      ],
+      "beta": [
+        0.001,
+        0.01,
+        0.04
+      ]
+    },
+    "tolerance": 1.1,
+    "rule": "strongest pair (largest alpha, then beta) with validation plain reconstruction <= 1.10 x the alpha=beta=0 reference",
+    "player_runs": [
+      {
+        "alpha": 0.0,
+        "beta": 0.0,
+        "run": "calib_ae3_a0_b0",
+        "validation_plain_loss": 0.03001361857449205,
+        "test_plain_loss": 0.029798024423113172,
+        "best_epoch": 99,
+        "test_variance_penalty": 0.33209893107414246,
+        "test_covariance_penalty": 0.1930789053440094,
+        "spread": {
+          "D": {
+            "random_pair_cosine": 0.8668718096223057,
+            "mean_vector_norm": 0.9311256426699248,
+            "effective_rank": 11.234434282918686,
+            "dimensions": 16
+          },
+          "F": {
+            "random_pair_cosine": 0.8875831135130631,
+            "mean_vector_norm": 0.9422125190561252,
+            "effective_rank": 11.912539552933591,
+            "dimensions": 16
+          },
+          "M": {
+            "random_pair_cosine": 0.8348451760070563,
+            "mean_vector_norm": 0.9137729445098844,
+            "effective_rank": 11.881320146214644,
+            "dimensions": 16
+          }
+        },
+        "ratio_to_reference": 1.0,
+        "passes_rule": true,
+        "chosen": false
+      },
+      {
+        "alpha": 0.01,
+        "beta": 0.001,
+        "run": "calib_ae3_a0p01_b0p001",
+        "validation_plain_loss": 0.030494950068574934,
+        "test_plain_loss": 0.029774165402525914,
+        "best_epoch": 95,
+        "test_variance_penalty": 0.004388563334941864,
+        "test_covariance_penalty": 0.17202450335025787,
+        "spread": {
+          "D": {
+            "random_pair_cosine": 0.7208263995075755,
+            "mean_vector_norm": 0.8491670356614869,
+            "effective_rank": 13.257791845733541,
+            "dimensions": 16
+          },
+          "F": {
+            "random_pair_cosine": 0.7376435060067761,
+            "mean_vector_norm": 0.8591080616746435,
+            "effective_rank": 13.22673208067173,
+            "dimensions": 16
+          },
+          "M": {
+            "random_pair_cosine": 0.6895166115267108,
+            "mean_vector_norm": 0.8305251009218111,
+            "effective_rank": 14.06733046925113,
+            "dimensions": 16
+          }
+        },
+        "ratio_to_reference": 1.016037103053344,
+        "passes_rule": true,
+        "chosen": false
+      },
+      {
+        "alpha": 0.01,
+        "beta": 0.01,
+        "run": "calib_ae3_a0p01_b0p01",
+        "validation_plain_loss": 0.031138506187526175,
+        "test_plain_loss": 0.030635524905576132,
+        "best_epoch": 100,
+        "test_variance_penalty": 0.07352295517921448,
+        "test_covariance_penalty": 0.04085245355963707,
+        "spread": {
+          "D": {
+            "random_pair_cosine": 0.7421440440549539,
+            "mean_vector_norm": 0.8616162595411045,
+            "effective_rank": 13.938667864918042,
+            "dimensions": 16
+          },
+          "F": {
+            "random_pair_cosine": 0.7295856151240107,
+            "mean_vector_norm": 0.8544131128188941,
+            "effective_rank": 13.712052604315945,
+            "dimensions": 16
+          },
+          "M": {
+            "random_pair_cosine": 0.6768804358092579,
+            "mean_vector_norm": 0.8228889105679321,
+            "effective_rank": 14.659698188400789,
+            "dimensions": 16
+          }
+        },
+        "ratio_to_reference": 1.0374792399737545,
+        "passes_rule": true,
+        "chosen": false
+      },
+      {
+        "alpha": 0.01,
+        "beta": 0.04,
+        "run": "calib_ae3_a0p01_b0p04",
+        "validation_plain_loss": 0.03164226876312605,
+        "test_plain_loss": 0.030918906051028924,
+        "best_epoch": 96,
+        "test_variance_penalty": 0.3652518391609192,
+        "test_covariance_penalty": 0.008822184056043625,
+        "spread": {
+          "D": {
+            "random_pair_cosine": 0.74551864226471,
+            "mean_vector_norm": 0.8635705270415039,
+            "effective_rank": 13.830562998061705,
+            "dimensions": 16
+          },
+          "F": {
+            "random_pair_cosine": 0.728635357567038,
+            "mean_vector_norm": 0.8538577413615812,
+            "effective_rank": 13.705320371432379,
+            "dimensions": 16
+          },
+          "M": {
+            "random_pair_cosine": 0.6782411495439576,
+            "mean_vector_norm": 0.823714607045943,
+            "effective_rank": 14.570402140475311,
+            "dimensions": 16
+          }
+        },
+        "ratio_to_reference": 1.0542637064768376,
+        "passes_rule": true,
+        "chosen": false
+      },
+      {
+        "alpha": 0.03,
+        "beta": 0.001,
+        "run": "calib_ae3_a0p03_b0p001",
+        "validation_plain_loss": 0.030579142557338884,
+        "test_plain_loss": 0.030271706828735274,
+        "best_epoch": 95,
+        "test_variance_penalty": 0.0,
+        "test_covariance_penalty": 0.2603703439235687,
+        "spread": {
+          "D": {
+            "random_pair_cosine": 0.737212096065449,
+            "mean_vector_norm": 0.8587521138882382,
+            "effective_rank": 13.138663094570841,
+            "dimensions": 16
+          },
+          "F": {
+            "random_pair_cosine": 0.7517829140411774,
+            "mean_vector_norm": 0.8672849959361374,
+            "effective_rank": 13.189047505622483,
+            "dimensions": 16
+          },
+          "M": {
+            "random_pair_cosine": 0.7060303405964723,
+            "mean_vector_norm": 0.8403999595194467,
+            "effective_rank": 13.917159130341524,
+            "dimensions": 16
+          }
+        },
+        "ratio_to_reference": 1.018842245943895,
+        "passes_rule": true,
+        "chosen": false
+      },
+      {
+        "alpha": 0.03,
+        "beta": 0.01,
+        "run": "calib_ae3_a0p03_b0p01",
+        "validation_plain_loss": 0.030685905212955677,
+        "test_plain_loss": 0.02989944565005647,
+        "best_epoch": 99,
+        "test_variance_penalty": 0.012988593429327011,
+        "test_covariance_penalty": 0.06782332062721252,
+        "spread": {
+          "D": {
+            "random_pair_cosine": 0.7157066369709771,
+            "mean_vector_norm": 0.8461498851004715,
+            "effective_rank": 13.944404745665214,
+            "dimensions": 16
+          },
+          "F": {
+            "random_pair_cosine": 0.7144530921408235,
+            "mean_vector_norm": 0.845525665884395,
+            "effective_rank": 13.748550844656373,
+            "dimensions": 16
+          },
+          "M": {
+            "random_pair_cosine": 0.6576083467366389,
+            "mean_vector_norm": 0.8111041356188284,
+            "effective_rank": 14.680805354956181,
+            "dimensions": 16
+          }
+        },
+        "ratio_to_reference": 1.0223993863583976,
+        "passes_rule": true,
+        "chosen": false
+      },
+      {
+        "alpha": 0.03,
+        "beta": 0.04,
+        "run": "calib_ae3_a0p03_b0p04",
+        "validation_plain_loss": 0.032487254279967036,
+        "test_plain_loss": 0.03156412244632234,
+        "best_epoch": 96,
+        "test_variance_penalty": 0.11185707151889801,
+        "test_covariance_penalty": 0.03732674941420555,
+        "spread": {
+          "D": {
+            "random_pair_cosine": 0.7070572088631014,
+            "mean_vector_norm": 0.8410280621169001,
+            "effective_rank": 13.931230629895987,
+            "dimensions": 16
+          },
+          "F": {
+            "random_pair_cosine": 0.7002538638116836,
+            "mean_vector_norm": 0.8371005467231849,
+            "effective_rank": 13.590260019053387,
+            "dimensions": 16
+          },
+          "M": {
+            "random_pair_cosine": 0.6463378201162467,
+            "mean_vector_norm": 0.8041322408214001,
+            "effective_rank": 14.558047372162903,
+            "dimensions": 16
+          }
+        },
+        "ratio_to_reference": 1.082417110064072,
+        "passes_rule": true,
+        "chosen": false
+      },
+      {
+        "alpha": 0.1,
+        "beta": 0.001,
+        "run": "calib_ae3_a0p1_b0p001",
+        "validation_plain_loss": 0.031819839387321545,
+        "test_plain_loss": 0.030947532087019367,
+        "best_epoch": 100,
+        "test_variance_penalty": 0.0,
+        "test_covariance_penalty": 0.423531711101532,
+        "spread": {
+          "D": {
+            "random_pair_cosine": 0.7013703042644381,
+            "mean_vector_norm": 0.8376434548496939,
+            "effective_rank": 12.118023134871644,
+            "dimensions": 16
+          },
+          "F": {
+            "random_pair_cosine": 0.7231951712303702,
+            "mean_vector_norm": 0.8506712823625163,
+            "effective_rank": 12.363076896236667,
+            "dimensions": 16
+          },
+          "M": {
+            "random_pair_cosine": 0.6534597078331316,
+            "mean_vector_norm": 0.8085447987755933,
+            "effective_rank": 13.14701552232109,
+            "dimensions": 16
+          }
+        },
+        "ratio_to_reference": 1.0601800415483578,
+        "passes_rule": true,
+        "chosen": false
+      },
+      {
+        "alpha": 0.1,
+        "beta": 0.01,
+        "run": "calib_ae3_a0p1_b0p01",
+        "validation_plain_loss": 0.030888725464204,
+        "test_plain_loss": 0.030100804350757612,
+        "best_epoch": 99,
+        "test_variance_penalty": 0.0,
+        "test_covariance_penalty": 0.0987461656332016,
+        "spread": {
+          "D": {
+            "random_pair_cosine": 0.7059200609376296,
+            "mean_vector_norm": 0.8403523697157355,
+            "effective_rank": 13.865083151321988,
+            "dimensions": 16
+          },
+          "F": {
+            "random_pair_cosine": 0.7082334459095638,
+            "mean_vector_norm": 0.8418456135929573,
+            "effective_rank": 13.510289787399568,
+            "dimensions": 16
+          },
+          "M": {
+            "random_pair_cosine": 0.6490961267523851,
+            "mean_vector_norm": 0.805844091011042,
+            "effective_rank": 14.641309255771462,
+            "dimensions": 16
+          }
+        },
+        "ratio_to_reference": 1.0291569937673455,
+        "passes_rule": true,
+        "chosen": false
+      },
+      {
+        "alpha": 0.1,
+        "beta": 0.04,
+        "run": "calib_ae3_a0p1_b0p04",
+        "validation_plain_loss": 0.03233533023989102,
+        "test_plain_loss": 0.031663152309079706,
+        "best_epoch": 89,
+        "test_variance_penalty": 0.012466780841350555,
+        "test_covariance_penalty": 0.05021481588482857,
+        "spread": {
+          "D": {
+            "random_pair_cosine": 0.7056318621443363,
+            "mean_vector_norm": 0.8401810359067521,
+            "effective_rank": 13.801210407941177,
+            "dimensions": 16
+          },
+          "F": {
+            "random_pair_cosine": 0.7283047863332376,
+            "mean_vector_norm": 0.8536644565737559,
+            "effective_rank": 13.202658380062674,
+            "dimensions": 16
+          },
+          "M": {
+            "random_pair_cosine": 0.6727632490444688,
+            "mean_vector_norm": 0.8203854936635017,
+            "effective_rank": 14.495035630977268,
+            "dimensions": 16
+          }
+        },
+        "ratio_to_reference": 1.0773552732282718,
+        "passes_rule": true,
+        "chosen": true
+      },
+      {
+        "alpha": 0.3,
+        "beta": 0.001,
+        "run": "calib_ae3_a0p3_b0p001",
+        "validation_plain_loss": 0.0339725413189002,
+        "test_plain_loss": 0.03326321962283895,
+        "best_epoch": 100,
+        "test_variance_penalty": 0.0,
+        "test_covariance_penalty": 1.024970531463623,
+        "spread": {
+          "D": {
+            "random_pair_cosine": 0.7177412474104361,
+            "mean_vector_norm": 0.8473501969927473,
+            "effective_rank": 10.401789616345885,
+            "dimensions": 16
+          },
+          "F": {
+            "random_pair_cosine": 0.7438942955845463,
+            "mean_vector_norm": 0.8627325015854695,
+            "effective_rank": 10.787741861643218,
+            "dimensions": 16
+          },
+          "M": {
+            "random_pair_cosine": 0.6771893290805219,
+            "mean_vector_norm": 0.8230764231720178,
+            "effective_rank": 11.554059920910152,
+            "dimensions": 16
+          }
+        },
+        "ratio_to_reference": 1.1319042132351465,
+        "passes_rule": false,
+        "chosen": false
+      },
+      {
+        "alpha": 0.3,
+        "beta": 0.01,
+        "run": "calib_ae3_a0p3_b0p01",
+        "validation_plain_loss": 0.03744479094051591,
+        "test_plain_loss": 0.03662825437429893,
+        "best_epoch": 100,
+        "test_variance_penalty": 0.0,
+        "test_covariance_penalty": 0.30344358086586,
+        "spread": {
+          "D": {
+            "random_pair_cosine": 0.6909962641615065,
+            "mean_vector_norm": 0.8314337700954988,
+            "effective_rank": 11.756139277333123,
+            "dimensions": 16
+          },
+          "F": {
+            "random_pair_cosine": 0.7278979353009063,
+            "mean_vector_norm": 0.8534265109574325,
+            "effective_rank": 11.430491069895623,
+            "dimensions": 16
+          },
+          "M": {
+            "random_pair_cosine": 0.6567979097661402,
+            "mean_vector_norm": 0.810604804037153,
+            "effective_rank": 12.799348854733909,
+            "dimensions": 16
+          }
+        },
+        "ratio_to_reference": 1.247593349918142,
+        "passes_rule": false,
+        "chosen": false
+      },
+      {
+        "alpha": 0.3,
+        "beta": 0.04,
+        "run": "calib_ae3_a0p3_b0p04",
+        "validation_plain_loss": 0.037022607552991124,
+        "test_plain_loss": 0.03624602593582012,
+        "best_epoch": 100,
+        "test_variance_penalty": 0.0,
+        "test_covariance_penalty": 0.08406808972358704,
+        "spread": {
+          "D": {
+            "random_pair_cosine": 0.7113985601987479,
+            "mean_vector_norm": 0.8436027125113981,
+            "effective_rank": 12.379552711673258,
+            "dimensions": 16
+          },
+          "F": {
+            "random_pair_cosine": 0.7215896409787178,
+            "mean_vector_norm": 0.8497285978178681,
+            "effective_rank": 11.659858582467194,
+            "dimensions": 16
+          },
+          "M": {
+            "random_pair_cosine": 0.6778255108342118,
+            "mean_vector_norm": 0.8234624806025768,
+            "effective_rank": 13.996830284662865,
+            "dimensions": 16
+          }
+        },
+        "ratio_to_reference": 1.2335269558085165,
+        "passes_rule": false,
+        "chosen": false
+      }
+    ],
+    "team_runs": [
+      {
+        "alpha": 0.0,
+        "beta": 0.0,
+        "run": "calib_t4_a0_b0",
+        "validation_plain_loss": 0.025065415384996473,
+        "test_plain_loss": 0.025006451494433386,
+        "best_epoch": 97,
+        "test_variance_penalty": 0.09796387702226639,
+        "test_covariance_penalty": 6.512938499450684,
+        "spread": {
+          "team": {
+            "random_pair_cosine": 0.7619259076685366,
+            "mean_vector_norm": 0.8731064755370559,
+            "effective_rank": 4.622597501936267,
+            "dimensions": 16
+          },
+          "league": {
+            "random_pair_cosine": 0.7770141465976899,
+            "mean_vector_norm": 0.8854278368560794,
+            "effective_rank": 2.72817019352144,
+            "dimensions": 16
+          }
+        },
+        "ratio_to_reference": 1.0,
+        "passes_rule": true,
+        "chosen": false
+      },
+      {
+        "alpha": 0.01,
+        "beta": 0.001,
+        "run": "calib_t4_a0p01_b0p001",
+        "validation_plain_loss": 0.02416177720040001,
+        "test_plain_loss": 0.023921004301475507,
+        "best_epoch": 97,
+        "test_variance_penalty": 0.04917526990175247,
+        "test_covariance_penalty": 0.8054966330528259,
+        "spread": {
+          "team": {
+            "random_pair_cosine": 0.8508738410121367,
+            "mean_vector_norm": 0.9225603022049107,
+            "effective_rank": 9.542319247745578,
+            "dimensions": 16
+          },
+          "league": {
+            "random_pair_cosine": 0.9016891841314225,
+            "mean_vector_norm": 0.9511894643819213,
+            "effective_rank": 5.991113152260385,
+            "dimensions": 16
+          }
+        },
+        "ratio_to_reference": 0.9639488047288713,
+        "passes_rule": true,
+        "chosen": false
+      },
+      {
+        "alpha": 0.01,
+        "beta": 0.01,
+        "run": "calib_t4_a0p01_b0p01",
+        "validation_plain_loss": 0.024396024796242477,
+        "test_plain_loss": 0.022990793232233672,
+        "best_epoch": 100,
+        "test_variance_penalty": 0.349946528673172,
+        "test_covariance_penalty": 0.08737897872924805,
+        "spread": {
+          "team": {
+            "random_pair_cosine": 0.8546721005056273,
+            "mean_vector_norm": 0.9246131971777096,
+            "effective_rank": 11.282781152941453,
+            "dimensions": 16
+          },
+          "league": {
+            "random_pair_cosine": 0.915739791316353,
+            "mean_vector_norm": 0.9583177567003619,
+            "effective_rank": 6.972048172002227,
+            "dimensions": 16
+          }
+        },
+        "ratio_to_reference": 0.9732942551131757,
+        "passes_rule": true,
+        "chosen": false
+      },
+      {
+        "alpha": 0.01,
+        "beta": 0.04,
+        "run": "calib_t4_a0p01_b0p04",
+        "validation_plain_loss": 0.026209465957609108,
+        "test_plain_loss": 0.023965743267051157,
+        "best_epoch": 100,
+        "test_variance_penalty": 0.5570238828659058,
+        "test_covariance_penalty": 0.01579802855849266,
+        "spread": {
+          "team": {
+            "random_pair_cosine": 0.8274251200696933,
+            "mean_vector_norm": 0.9097840981046695,
+            "effective_rank": 10.67762274793254,
+            "dimensions": 16
+          },
+          "league": {
+            "random_pair_cosine": 0.8991241618352108,
+            "mean_vector_norm": 0.9498823779119161,
+            "effective_rank": 7.16112938630281,
+            "dimensions": 16
+          }
+        },
+        "ratio_to_reference": 1.0456425937907032,
+        "passes_rule": true,
+        "chosen": false
+      },
+      {
+        "alpha": 0.03,
+        "beta": 0.001,
+        "run": "calib_t4_a0p03_b0p001",
+        "validation_plain_loss": 0.02638399503062045,
+        "test_plain_loss": 0.024930374287095432,
+        "best_epoch": 97,
+        "test_variance_penalty": 0.01107858121395111,
+        "test_covariance_penalty": 1.279077172279358,
+        "spread": {
+          "team": {
+            "random_pair_cosine": 0.7741764359719939,
+            "mean_vector_norm": 0.8800826260808523,
+            "effective_rank": 8.882766263979619,
+            "dimensions": 16
+          },
+          "league": {
+            "random_pair_cosine": 0.8524470153714662,
+            "mean_vector_norm": 0.9257742952685923,
+            "effective_rank": 5.983741357747956,
+            "dimensions": 16
+          }
+        },
+        "ratio_to_reference": 1.05260553736577,
+        "passes_rule": true,
+        "chosen": false
+      },
+      {
+        "alpha": 0.03,
+        "beta": 0.01,
+        "run": "calib_t4_a0p03_b0p01",
+        "validation_plain_loss": 0.025319118285055828,
+        "test_plain_loss": 0.02412591208567541,
+        "best_epoch": 100,
+        "test_variance_penalty": 0.13645495474338531,
+        "test_covariance_penalty": 0.3185848295688629,
+        "spread": {
+          "team": {
+            "random_pair_cosine": 0.8284830510779567,
+            "mean_vector_norm": 0.9103643817316688,
+            "effective_rank": 11.324104311928965,
+            "dimensions": 16
+          },
+          "league": {
+            "random_pair_cosine": 0.8987817727724613,
+            "mean_vector_norm": 0.9497077668962053,
+            "effective_rank": 7.548387406058008,
+            "dimensions": 16
+          }
+        },
+        "ratio_to_reference": 1.0101216315852963,
+        "passes_rule": true,
+        "chosen": false
+      },
+      {
+        "alpha": 0.03,
+        "beta": 0.04,
+        "run": "calib_t4_a0p03_b0p04",
+        "validation_plain_loss": 0.025269204590289397,
+        "test_plain_loss": 0.023261672679566213,
+        "best_epoch": 100,
+        "test_variance_penalty": 0.36273428797721863,
+        "test_covariance_penalty": 0.05120992287993431,
+        "spread": {
+          "team": {
+            "random_pair_cosine": 0.8026558129284527,
+            "mean_vector_norm": 0.896090548299002,
+            "effective_rank": 12.12270626723598,
+            "dimensions": 16
+          },
+          "league": {
+            "random_pair_cosine": 0.8876104464394406,
+            "mean_vector_norm": 0.9439929128811884,
+            "effective_rank": 7.659216616817155,
+            "dimensions": 16
+          }
+        },
+        "ratio_to_reference": 1.0081302943582937,
+        "passes_rule": true,
+        "chosen": true
+      },
+      {
+        "alpha": 0.1,
+        "beta": 0.001,
+        "run": "calib_t4_a0p1_b0p001",
+        "validation_plain_loss": 0.029627210142984556,
+        "test_plain_loss": 0.02767394376941275,
+        "best_epoch": 99,
+        "test_variance_penalty": 5.535781383514404e-06,
+        "test_covariance_penalty": 2.3668100833892822,
+        "spread": {
+          "team": {
+            "random_pair_cosine": 0.5767495038212469,
+            "mean_vector_norm": 0.7598954464906402,
+            "effective_rank": 6.955218606895018,
+            "dimensions": 16
+          },
+          "league": {
+            "random_pair_cosine": 0.6466023360579477,
+            "mean_vector_norm": 0.8109537673893087,
+            "effective_rank": 4.972733673918946,
+            "dimensions": 16
+          }
+        },
+        "ratio_to_reference": 1.181995577887716,
+        "passes_rule": false,
+        "chosen": false
+      },
+      {
+        "alpha": 0.1,
+        "beta": 0.01,
+        "run": "calib_t4_a0p1_b0p01",
+        "validation_plain_loss": 0.029754609658357616,
+        "test_plain_loss": 0.027389818255515036,
+        "best_epoch": 100,
+        "test_variance_penalty": 0.023884709924459457,
+        "test_covariance_penalty": 0.7643358707427979,
+        "spread": {
+          "team": {
+            "random_pair_cosine": 0.7283633230232517,
+            "mean_vector_norm": 0.8537020404111748,
+            "effective_rank": 10.200684915555312,
+            "dimensions": 16
+          },
+          "league": {
+            "random_pair_cosine": 0.8096923558326189,
+            "mean_vector_norm": 0.9031276042791192,
+            "effective_rank": 6.798292256056908,
+            "dimensions": 16
+          }
+        },
+        "ratio_to_reference": 1.1870782590807563,
+        "passes_rule": false,
+        "chosen": false
+      },
+      {
+        "alpha": 0.1,
+        "beta": 0.04,
+        "run": "calib_t4_a0p1_b0p04",
+        "validation_plain_loss": 0.029736073502371438,
+        "test_plain_loss": 0.02777630181758426,
+        "best_epoch": 100,
+        "test_variance_penalty": 0.15176770091056824,
+        "test_covariance_penalty": 0.23487304151058197,
+        "spread": {
+          "team": {
+            "random_pair_cosine": 0.766501827164519,
+            "mean_vector_norm": 0.8757187677150216,
+            "effective_rank": 12.316409598677703,
+            "dimensions": 16
+          },
+          "league": {
+            "random_pair_cosine": 0.8435713885134313,
+            "mean_vector_norm": 0.9211187667236707,
+            "effective_rank": 8.211655059661783,
+            "dimensions": 16
+          }
+        },
+        "ratio_to_reference": 1.1863387478577636,
+        "passes_rule": false,
+        "chosen": false
+      },
+      {
+        "alpha": 0.3,
+        "beta": 0.001,
+        "run": "calib_t4_a0p3_b0p001",
+        "validation_plain_loss": 0.03474020544504154,
+        "test_plain_loss": 0.03265189280431667,
+        "best_epoch": 99,
+        "test_variance_penalty": 0.0,
+        "test_covariance_penalty": 5.438633441925049,
+        "spread": {
+          "team": {
+            "random_pair_cosine": 0.39684077767295,
+            "mean_vector_norm": 0.6307347556221379,
+            "effective_rank": 4.736852338711166,
+            "dimensions": 16
+          },
+          "league": {
+            "random_pair_cosine": 0.4143514390162012,
+            "mean_vector_norm": 0.6577636026808621,
+            "effective_rank": 3.892531085451926,
+            "dimensions": 16
+          }
+        },
+        "ratio_to_reference": 1.3859816369066102,
+        "passes_rule": false,
+        "chosen": false
+      },
+      {
+        "alpha": 0.3,
+        "beta": 0.01,
+        "run": "calib_t4_a0p3_b0p01",
+        "validation_plain_loss": 0.03629675163916625,
+        "test_plain_loss": 0.03431772671794142,
+        "best_epoch": 98,
+        "test_variance_penalty": 0.017366882413625717,
+        "test_covariance_penalty": 1.8549323081970215,
+        "spread": {
+          "team": {
+            "random_pair_cosine": 0.48510874667259535,
+            "mean_vector_norm": 0.6971011922589737,
+            "effective_rank": 6.32657813190944,
+            "dimensions": 16
+          },
+          "league": {
+            "random_pair_cosine": 0.528807224205685,
+            "mean_vector_norm": 0.7372462265850893,
+            "effective_rank": 4.651066591418747,
+            "dimensions": 16
+          }
+        },
+        "ratio_to_reference": 1.4480809945361037,
+        "passes_rule": false,
+        "chosen": false
+      },
+      {
+        "alpha": 0.3,
+        "beta": 0.04,
+        "run": "calib_t4_a0p3_b0p04",
+        "validation_plain_loss": 0.03520426969235162,
+        "test_plain_loss": 0.03265339417767304,
+        "best_epoch": 98,
+        "test_variance_penalty": 0.04359929636120796,
+        "test_covariance_penalty": 0.6153625249862671,
+        "spread": {
+          "team": {
+            "random_pair_cosine": 0.7035728255317986,
+            "mean_vector_norm": 0.839081154393535,
+            "effective_rank": 10.385328907113085,
+            "dimensions": 16
+          },
+          "league": {
+            "random_pair_cosine": 0.7650148350957189,
+            "mean_vector_norm": 0.878839076109127,
+            "effective_rank": 7.040761884815581,
+            "dimensions": 16
+          }
+        },
+        "ratio_to_reference": 1.4044957624529937,
+        "passes_rule": false,
+        "chosen": false
+      }
+    ],
+    "player_chosen": {
+      "alpha": 0.1,
+      "beta": 0.04
+    },
+    "team_chosen": {
+      "alpha": 0.03,
+      "beta": 0.04
+    }
+  },
+  "player_models": {
+    "ae0a": {
+      "experiment_id": "ae0a",
+      "players": 2917,
+      "split_counts": {
+        "train": 2332,
+        "test": 293,
+        "validation": 292
+      },
+      "feature_count": 70,
+      "embedding_size": 16,
+      "architecture": "73-64-32-16-32-64-70",
+      "epochs_run": 100,
+      "best_epoch": 100,
+      "best_validation_loss": 0.017926638945937157,
+      "test_loss": 0.018499798411379064,
+      "test_loss_by_block": {
+        "raw": 0.018499798411379064
+      },
+      "test_loss_by_position": {
+        "D": {
+          "raw": 0.018431843059477804
+        },
+        "M": {
+          "raw": 0.016661681158496866
+        },
+        "F": {
+          "raw": 0.022242081198519652
+        }
+      },
+      "known_domestic_leagues_by_split": null,
+      "train_loss_at_best_epoch": 0.016359632468655513,
+      "v3": {
+        "alpha": 0.1,
+        "beta": 0.04,
+        "loss": "group-balanced reconstruction + alpha*variance + beta*covariance (VICReg terms)",
+        "groups": {
+          "passing": [
+            "passes_per90",
+            "touches_per90",
+            "passes_per_touch",
+            "own_half_pass_share",
+            "opposition_half_pass_share",
+            "opposition_half_passes_per90",
+            "final_third_passes_per90",
+            "final_third_pass_share",
+            "pass_accuracy"
+          ],
+          "ball_security": [
+            "possession_losses_per90",
+            "possession_losses_per100_touches",
+            "dispossessed_per90"
+          ],
+          "long_passing": [
+            "long_balls_per90",
+            "long_ball_share",
+            "long_ball_accuracy",
+            "chipped_passes_per90",
+            "chipped_pass_share",
+            "chipped_pass_accuracy"
+          ],
+          "wide_play": [
+            "crosses_per90",
+            "crossing_share",
+            "cross_accuracy"
+          ],
+          "creating": [
+            "key_passes_per90",
+            "big_chances_created_per90",
+            "expected_assists_per90",
+            "assists_per90"
+          ],
+          "carrying": [
+            "dribble_attempts_per90",
+            "successful_dribbles_per90",
+            "dribble_success",
+            "dribble_reliance",
+            "fouls_won_per90"
+          ],
+          "shooting": [
+            "shots_per90",
+            "shots_on_target_per90",
+            "shot_accuracy",
+            "expected_goals_per90",
+            "expected_goals_per_shot",
+            "goals_per90",
+            "non_penalty_goals_per90",
+            "goals_minus_xg_per90",
+            "goal_conversion",
+            "inside_box_shots_per90",
+            "outside_box_shots_per90",
+            "box_shot_share",
+            "big_chances_missed_per90",
+            "headed_goals_per90",
+            "penalties_won_per90",
+            "offsides_per90"
+          ],
+          "defending": [
+            "attacking_third_recoveries_per90",
+            "tackles_per90",
+            "tackle_success",
+            "interceptions_per90",
+            "ball_recoveries_per90",
+            "clearances_per90",
+            "clearance_reliance",
+            "defensive_blocks_per90",
+            "defensive_activity_per90",
+            "dribbled_past_per90",
+            "defensive_errors_per90"
+          ],
+          "duels_discipline": [
+            "duels_per90",
+            "duel_win_rate",
+            "ground_duels_per90",
+            "ground_duel_win_rate",
+            "aerial_duels_per90",
+            "aerial_duel_win_rate",
+            "aerial_reliance",
+            "fouls_per90",
+            "yellow_cards_per90",
+            "dismissals_per90"
+          ],
+          "physical": [
+            "distance_covered_per90",
+            "sprints_per90",
+            "top_speed"
+          ]
+        },
+        "best_validation_v3_loss": 0.017926638945937157,
+        "train": {
+          "v3_loss": 0.013529804535210133,
+          "group_balanced_reconstruction": 0.012708206661045551,
+          "variance_penalty": 0.0034037865698337555,
+          "covariance_penalty": 0.012030486017465591,
+          "plain_reconstruction": 0.016359632468655513
+        },
+        "validation": {
+          "v3_loss": 0.017926638945937157,
+          "group_balanced_reconstruction": 0.014020217582583427,
+          "variance_penalty": 0.014251045882701874,
+          "covariance_penalty": 0.062032945454120636,
+          "plain_reconstruction": 0.01789717884112656
+        },
+        "test": {
+          "v3_loss": 0.018552204594016075,
+          "group_balanced_reconstruction": 0.01435947697609663,
+          "variance_penalty": 0.011369802057743073,
+          "covariance_penalty": 0.07639368623495102,
+          "plain_reconstruction": 0.018499798411379064
+        }
+      }
+    },
+    "ae0b": {
+      "experiment_id": "ae0b",
+      "players": 2917,
+      "split_counts": {
+        "train": 2332,
+        "test": 293,
+        "validation": 292
+      },
+      "feature_count": 140,
+      "embedding_size": 16,
+      "architecture": "143-64-32-16-32-64-140",
+      "epochs_run": 100,
+      "best_epoch": 94,
+      "best_validation_loss": 0.03698518127202988,
+      "test_loss": 0.04319502702399866,
+      "test_loss_by_block": {
+        "raw": 0.020461429317261606,
+        "trait_level": 0.06592862473073571
+      },
+      "test_loss_by_position": {
+        "D": {
+          "raw": 0.020591093757096175,
+          "trait_level": 0.06386804145997449
+        },
+        "M": {
+          "raw": 0.01813982670529826,
+          "trait_level": 0.06093570725851269
+        },
+        "F": {
+          "raw": 0.02480945923644963,
+          "trait_level": 0.07938994227899039
+        }
+      },
+      "known_domestic_leagues_by_split": null,
+      "train_loss_at_best_epoch": 0.041353330269163116,
+      "v3": {
+        "alpha": 0.1,
+        "beta": 0.04,
+        "loss": "group-balanced reconstruction + alpha*variance + beta*covariance (VICReg terms)",
+        "groups": {
+          "passing": [
+            "passes_per90",
+            "touches_per90",
+            "passes_per_touch",
+            "own_half_pass_share",
+            "opposition_half_pass_share",
+            "opposition_half_passes_per90",
+            "final_third_passes_per90",
+            "final_third_pass_share",
+            "pass_accuracy"
+          ],
+          "ball_security": [
+            "possession_losses_per90",
+            "possession_losses_per100_touches",
+            "dispossessed_per90"
+          ],
+          "long_passing": [
+            "long_balls_per90",
+            "long_ball_share",
+            "long_ball_accuracy",
+            "chipped_passes_per90",
+            "chipped_pass_share",
+            "chipped_pass_accuracy"
+          ],
+          "wide_play": [
+            "crosses_per90",
+            "crossing_share",
+            "cross_accuracy"
+          ],
+          "creating": [
+            "key_passes_per90",
+            "big_chances_created_per90",
+            "expected_assists_per90",
+            "assists_per90"
+          ],
+          "carrying": [
+            "dribble_attempts_per90",
+            "successful_dribbles_per90",
+            "dribble_success",
+            "dribble_reliance",
+            "fouls_won_per90"
+          ],
+          "shooting": [
+            "shots_per90",
+            "shots_on_target_per90",
+            "shot_accuracy",
+            "expected_goals_per90",
+            "expected_goals_per_shot",
+            "goals_per90",
+            "non_penalty_goals_per90",
+            "goals_minus_xg_per90",
+            "goal_conversion",
+            "inside_box_shots_per90",
+            "outside_box_shots_per90",
+            "box_shot_share",
+            "big_chances_missed_per90",
+            "headed_goals_per90",
+            "penalties_won_per90",
+            "offsides_per90"
+          ],
+          "defending": [
+            "attacking_third_recoveries_per90",
+            "tackles_per90",
+            "tackle_success",
+            "interceptions_per90",
+            "ball_recoveries_per90",
+            "clearances_per90",
+            "clearance_reliance",
+            "defensive_blocks_per90",
+            "defensive_activity_per90",
+            "dribbled_past_per90",
+            "defensive_errors_per90"
+          ],
+          "duels_discipline": [
+            "duels_per90",
+            "duel_win_rate",
+            "ground_duels_per90",
+            "ground_duel_win_rate",
+            "aerial_duels_per90",
+            "aerial_duel_win_rate",
+            "aerial_reliance",
+            "fouls_per90",
+            "yellow_cards_per90",
+            "dismissals_per90"
+          ],
+          "physical": [
+            "distance_covered_per90",
+            "sprints_per90",
+            "top_speed"
+          ]
+        },
+        "best_validation_v3_loss": 0.03698518127202988,
+        "train": {
+          "v3_loss": 0.03239671140909195,
+          "group_balanced_reconstruction": 0.032184991985559464,
+          "variance_penalty": 0.0,
+          "covariance_penalty": 0.005292980931699276,
+          "plain_reconstruction": 0.041353330269163116
+        },
+        "validation": {
+          "v3_loss": 0.03698518127202988,
+          "group_balanced_reconstruction": 0.03460018336772919,
+          "variance_penalty": 0.0032164976000785828,
+          "covariance_penalty": 0.051583755761384964,
+          "plain_reconstruction": 0.04423399180473838
+        },
+        "test": {
+          "v3_loss": 0.03687245771288872,
+          "group_balanced_reconstruction": 0.033591561019420624,
+          "variance_penalty": 0.005255814641714096,
+          "covariance_penalty": 0.06888282299041748,
+          "plain_reconstruction": 0.04319502702399866
+        }
+      }
+    },
+    "ae1": {
+      "experiment_id": "ae1",
+      "players": 2917,
+      "split_counts": {
+        "train": 2332,
+        "test": 293,
+        "validation": 292
+      },
+      "feature_count": 70,
+      "embedding_size": 16,
+      "architecture": "73-64-32-16-32-64-70",
+      "epochs_run": 100,
+      "best_epoch": 94,
+      "best_validation_loss": 0.017538439482450485,
+      "test_loss": 0.013606274103993251,
+      "test_loss_by_block": {
+        "raw": 0.013606274103993251
+      },
+      "test_loss_by_position": null,
+      "known_domestic_leagues_by_split": null,
+      "train_loss_at_best_epoch": 0.012505075620059598,
+      "v3": {
+        "alpha": 0.1,
+        "beta": 0.04,
+        "loss": "group-balanced reconstruction + alpha*variance + beta*covariance (VICReg terms)",
+        "groups": {
+          "passing": [
+            "passes_per90",
+            "touches_per90",
+            "passes_per_touch",
+            "own_half_pass_share",
+            "opposition_half_pass_share",
+            "opposition_half_passes_per90",
+            "final_third_passes_per90",
+            "final_third_pass_share",
+            "pass_accuracy"
+          ],
+          "ball_security": [
+            "possession_losses_per90",
+            "possession_losses_per100_touches",
+            "dispossessed_per90"
+          ],
+          "long_passing": [
+            "long_balls_per90",
+            "long_ball_share",
+            "long_ball_accuracy",
+            "chipped_passes_per90",
+            "chipped_pass_share",
+            "chipped_pass_accuracy"
+          ],
+          "wide_play": [
+            "crosses_per90",
+            "crossing_share",
+            "cross_accuracy"
+          ],
+          "creating": [
+            "key_passes_per90",
+            "big_chances_created_per90",
+            "expected_assists_per90",
+            "assists_per90"
+          ],
+          "carrying": [
+            "dribble_attempts_per90",
+            "successful_dribbles_per90",
+            "dribble_success",
+            "dribble_reliance",
+            "fouls_won_per90"
+          ],
+          "shooting": [
+            "shots_per90",
+            "shots_on_target_per90",
+            "shot_accuracy",
+            "expected_goals_per90",
+            "expected_goals_per_shot",
+            "goals_per90",
+            "non_penalty_goals_per90",
+            "goals_minus_xg_per90",
+            "goal_conversion",
+            "inside_box_shots_per90",
+            "outside_box_shots_per90",
+            "box_shot_share",
+            "big_chances_missed_per90",
+            "headed_goals_per90",
+            "penalties_won_per90",
+            "offsides_per90"
+          ],
+          "defending": [
+            "attacking_third_recoveries_per90",
+            "tackles_per90",
+            "tackle_success",
+            "interceptions_per90",
+            "ball_recoveries_per90",
+            "clearances_per90",
+            "clearance_reliance",
+            "defensive_blocks_per90",
+            "defensive_activity_per90",
+            "dribbled_past_per90",
+            "defensive_errors_per90"
+          ],
+          "duels_discipline": [
+            "duels_per90",
+            "duel_win_rate",
+            "ground_duels_per90",
+            "ground_duel_win_rate",
+            "aerial_duels_per90",
+            "aerial_duel_win_rate",
+            "aerial_reliance",
+            "fouls_per90",
+            "yellow_cards_per90",
+            "dismissals_per90"
+          ],
+          "physical": [
+            "distance_covered_per90",
+            "sprints_per90",
+            "top_speed"
+          ]
+        },
+        "best_validation_v3_loss": 0.017538439482450485,
+        "train": {
+          "v3_loss": 0.013900469988584518,
+          "group_balanced_reconstruction": 0.009871713817119598,
+          "variance_penalty": 0.011274479329586029,
+          "covariance_penalty": 0.07253270596265793,
+          "plain_reconstruction": 0.012505075620059598
+        },
+        "validation": {
+          "v3_loss": 0.017538439482450485,
+          "group_balanced_reconstruction": 0.0108409458771348,
+          "variance_penalty": 0.02200533077120781,
+          "covariance_penalty": 0.11242402344942093,
+          "plain_reconstruction": 0.013586625462683534
+        },
+        "test": {
+          "v3_loss": 0.01726362481713295,
+          "group_balanced_reconstruction": 0.01067715510725975,
+          "variance_penalty": 0.013186488300561905,
+          "covariance_penalty": 0.13169550895690918,
+          "plain_reconstruction": 0.013606274103993251
+        }
+      }
+    },
+    "ae2": {
+      "experiment_id": "ae2",
+      "players": 2917,
+      "split_counts": {
+        "train": 2332,
+        "test": 293,
+        "validation": 292
+      },
+      "feature_count": 140,
+      "embedding_size": 16,
+      "architecture": "143-64-32-16-32-64-140",
+      "epochs_run": 100,
+      "best_epoch": 93,
+      "best_validation_loss": 0.03596406802535057,
+      "test_loss": 0.04207228922138954,
+      "test_loss_by_block": {
+        "raw": 0.016203629323442787,
+        "trait_level": 0.06794094911933629
+      },
+      "test_loss_by_position": null,
+      "known_domestic_leagues_by_split": null,
+      "train_loss_at_best_epoch": 0.040743388650681896,
+      "v3": {
+        "alpha": 0.1,
+        "beta": 0.04,
+        "loss": "group-balanced reconstruction + alpha*variance + beta*covariance (VICReg terms)",
+        "groups": {
+          "passing": [
+            "passes_per90",
+            "touches_per90",
+            "passes_per_touch",
+            "own_half_pass_share",
+            "opposition_half_pass_share",
+            "opposition_half_passes_per90",
+            "final_third_passes_per90",
+            "final_third_pass_share",
+            "pass_accuracy"
+          ],
+          "ball_security": [
+            "possession_losses_per90",
+            "possession_losses_per100_touches",
+            "dispossessed_per90"
+          ],
+          "long_passing": [
+            "long_balls_per90",
+            "long_ball_share",
+            "long_ball_accuracy",
+            "chipped_passes_per90",
+            "chipped_pass_share",
+            "chipped_pass_accuracy"
+          ],
+          "wide_play": [
+            "crosses_per90",
+            "crossing_share",
+            "cross_accuracy"
+          ],
+          "creating": [
+            "key_passes_per90",
+            "big_chances_created_per90",
+            "expected_assists_per90",
+            "assists_per90"
+          ],
+          "carrying": [
+            "dribble_attempts_per90",
+            "successful_dribbles_per90",
+            "dribble_success",
+            "dribble_reliance",
+            "fouls_won_per90"
+          ],
+          "shooting": [
+            "shots_per90",
+            "shots_on_target_per90",
+            "shot_accuracy",
+            "expected_goals_per90",
+            "expected_goals_per_shot",
+            "goals_per90",
+            "non_penalty_goals_per90",
+            "goals_minus_xg_per90",
+            "goal_conversion",
+            "inside_box_shots_per90",
+            "outside_box_shots_per90",
+            "box_shot_share",
+            "big_chances_missed_per90",
+            "headed_goals_per90",
+            "penalties_won_per90",
+            "offsides_per90"
+          ],
+          "defending": [
+            "attacking_third_recoveries_per90",
+            "tackles_per90",
+            "tackle_success",
+            "interceptions_per90",
+            "ball_recoveries_per90",
+            "clearances_per90",
+            "clearance_reliance",
+            "defensive_blocks_per90",
+            "defensive_activity_per90",
+            "dribbled_past_per90",
+            "defensive_errors_per90"
+          ],
+          "duels_discipline": [
+            "duels_per90",
+            "duel_win_rate",
+            "ground_duels_per90",
+            "ground_duel_win_rate",
+            "aerial_duels_per90",
+            "aerial_duel_win_rate",
+            "aerial_reliance",
+            "fouls_per90",
+            "yellow_cards_per90",
+            "dismissals_per90"
+          ],
+          "physical": [
+            "distance_covered_per90",
+            "sprints_per90",
+            "top_speed"
+          ]
+        },
+        "best_validation_v3_loss": 0.03596406802535057,
+        "train": {
+          "v3_loss": 0.03170965984463692,
+          "group_balanced_reconstruction": 0.03140997886657715,
+          "variance_penalty": 0.0005649514496326447,
+          "covariance_penalty": 0.006079657934606075,
+          "plain_reconstruction": 0.040743388650681896
+        },
+        "validation": {
+          "v3_loss": 0.03596406802535057,
+          "group_balanced_reconstruction": 0.033415742218494415,
+          "variance_penalty": 0.007191259413957596,
+          "covariance_penalty": 0.04573001712560654,
+          "plain_reconstruction": 0.0430326886566126
+        },
+        "test": {
+          "v3_loss": 0.0368851013481617,
+          "group_balanced_reconstruction": 0.032347530126571655,
+          "variance_penalty": 0.016776960343122482,
+          "covariance_penalty": 0.07149690389633179,
+          "plain_reconstruction": 0.04207228922138954
+        }
+      }
+    },
+    "ae3": {
+      "experiment_id": "ae3",
+      "players": 2917,
+      "split_counts": {
+        "train": 2332,
+        "test": 293,
+        "validation": 292
+      },
+      "feature_count": 140,
+      "embedding_size": 16,
+      "architecture": "143-64-32-16-32-64-140",
+      "epochs_run": 100,
+      "best_epoch": 89,
+      "best_validation_loss": 0.028439078480005264,
+      "test_loss": 0.031663152309079706,
+      "test_loss_by_block": {
+        "raw": 0.015005340374147993,
+        "trait_level": 0.04832096424401142
+      },
+      "test_loss_by_position": null,
+      "known_domestic_leagues_by_split": null,
+      "train_loss_at_best_epoch": 0.029798420095315255,
+      "v3": {
+        "alpha": 0.1,
+        "beta": 0.04,
+        "loss": "group-balanced reconstruction + alpha*variance + beta*covariance (VICReg terms)",
+        "groups": {
+          "passing": [
+            "passes_per90",
+            "touches_per90",
+            "passes_per_touch",
+            "own_half_pass_share",
+            "opposition_half_pass_share",
+            "opposition_half_passes_per90",
+            "final_third_passes_per90",
+            "final_third_pass_share",
+            "pass_accuracy"
+          ],
+          "ball_security": [
+            "possession_losses_per90",
+            "possession_losses_per100_touches",
+            "dispossessed_per90"
+          ],
+          "long_passing": [
+            "long_balls_per90",
+            "long_ball_share",
+            "long_ball_accuracy",
+            "chipped_passes_per90",
+            "chipped_pass_share",
+            "chipped_pass_accuracy"
+          ],
+          "wide_play": [
+            "crosses_per90",
+            "crossing_share",
+            "cross_accuracy"
+          ],
+          "creating": [
+            "key_passes_per90",
+            "big_chances_created_per90",
+            "expected_assists_per90",
+            "assists_per90"
+          ],
+          "carrying": [
+            "dribble_attempts_per90",
+            "successful_dribbles_per90",
+            "dribble_success",
+            "dribble_reliance",
+            "fouls_won_per90"
+          ],
+          "shooting": [
+            "shots_per90",
+            "shots_on_target_per90",
+            "shot_accuracy",
+            "expected_goals_per90",
+            "expected_goals_per_shot",
+            "goals_per90",
+            "non_penalty_goals_per90",
+            "goals_minus_xg_per90",
+            "goal_conversion",
+            "inside_box_shots_per90",
+            "outside_box_shots_per90",
+            "box_shot_share",
+            "big_chances_missed_per90",
+            "headed_goals_per90",
+            "penalties_won_per90",
+            "offsides_per90"
+          ],
+          "defending": [
+            "attacking_third_recoveries_per90",
+            "tackles_per90",
+            "tackle_success",
+            "interceptions_per90",
+            "ball_recoveries_per90",
+            "clearances_per90",
+            "clearance_reliance",
+            "defensive_blocks_per90",
+            "defensive_activity_per90",
+            "dribbled_past_per90",
+            "defensive_errors_per90"
+          ],
+          "duels_discipline": [
+            "duels_per90",
+            "duel_win_rate",
+            "ground_duels_per90",
+            "ground_duel_win_rate",
+            "aerial_duels_per90",
+            "aerial_duel_win_rate",
+            "aerial_reliance",
+            "fouls_per90",
+            "yellow_cards_per90",
+            "dismissals_per90"
+          ],
+          "physical": [
+            "distance_covered_per90",
+            "sprints_per90",
+            "top_speed"
+          ]
+        },
+        "best_validation_v3_loss": 0.028439078480005264,
+        "train": {
+          "v3_loss": 0.024261433631181717,
+          "group_balanced_reconstruction": 0.02384793572127819,
+          "variance_penalty": 0.0014982186257839203,
+          "covariance_penalty": 0.006591904442757368,
+          "plain_reconstruction": 0.029798420095315255
+        },
+        "validation": {
+          "v3_loss": 0.028439078480005264,
+          "group_balanced_reconstruction": 0.026050690561532974,
+          "variance_penalty": 0.006532158702611923,
+          "covariance_penalty": 0.0433792881667614,
+          "plain_reconstruction": 0.03233533023989102
+        },
+        "test": {
+          "v3_loss": 0.028493542224168777,
+          "group_balanced_reconstruction": 0.025238271802663803,
+          "variance_penalty": 0.012466780841350555,
+          "covariance_penalty": 0.05021481588482857,
+          "plain_reconstruction": 0.031663152309079706
+        }
+      }
+    },
+    "ae1_league": {
+      "experiment_id": "ae1_league",
+      "players": 2917,
+      "split_counts": {
+        "train": 2332,
+        "test": 293,
+        "validation": 292
+      },
+      "feature_count": 70,
+      "embedding_size": 16,
+      "architecture": "81-64-32-16-32-64-78",
+      "epochs_run": 100,
+      "best_epoch": 98,
+      "best_validation_loss": 0.018773192539811134,
+      "test_loss": 0.015898087983288463,
+      "test_loss_by_block": {
+        "raw": 0.015437197101850972,
+        "domestic_league": 0.0018435635257499617
+      },
+      "test_loss_by_position": null,
+      "known_domestic_leagues_by_split": {
+        "train": 2332,
+        "validation": 292,
+        "test": 293
+      },
+      "train_loss_at_best_epoch": 0.013878890391215372,
+      "v3": {
+        "alpha": 0.1,
+        "beta": 0.04,
+        "loss": "group-balanced reconstruction + alpha*variance + beta*covariance (VICReg terms)",
+        "groups": {
+          "passing": [
+            "passes_per90",
+            "touches_per90",
+            "passes_per_touch",
+            "own_half_pass_share",
+            "opposition_half_pass_share",
+            "opposition_half_passes_per90",
+            "final_third_passes_per90",
+            "final_third_pass_share",
+            "pass_accuracy"
+          ],
+          "ball_security": [
+            "possession_losses_per90",
+            "possession_losses_per100_touches",
+            "dispossessed_per90"
+          ],
+          "long_passing": [
+            "long_balls_per90",
+            "long_ball_share",
+            "long_ball_accuracy",
+            "chipped_passes_per90",
+            "chipped_pass_share",
+            "chipped_pass_accuracy"
+          ],
+          "wide_play": [
+            "crosses_per90",
+            "crossing_share",
+            "cross_accuracy"
+          ],
+          "creating": [
+            "key_passes_per90",
+            "big_chances_created_per90",
+            "expected_assists_per90",
+            "assists_per90"
+          ],
+          "carrying": [
+            "dribble_attempts_per90",
+            "successful_dribbles_per90",
+            "dribble_success",
+            "dribble_reliance",
+            "fouls_won_per90"
+          ],
+          "shooting": [
+            "shots_per90",
+            "shots_on_target_per90",
+            "shot_accuracy",
+            "expected_goals_per90",
+            "expected_goals_per_shot",
+            "goals_per90",
+            "non_penalty_goals_per90",
+            "goals_minus_xg_per90",
+            "goal_conversion",
+            "inside_box_shots_per90",
+            "outside_box_shots_per90",
+            "box_shot_share",
+            "big_chances_missed_per90",
+            "headed_goals_per90",
+            "penalties_won_per90",
+            "offsides_per90"
+          ],
+          "defending": [
+            "attacking_third_recoveries_per90",
+            "tackles_per90",
+            "tackle_success",
+            "interceptions_per90",
+            "ball_recoveries_per90",
+            "clearances_per90",
+            "clearance_reliance",
+            "defensive_blocks_per90",
+            "defensive_activity_per90",
+            "dribbled_past_per90",
+            "defensive_errors_per90"
+          ],
+          "duels_discipline": [
+            "duels_per90",
+            "duel_win_rate",
+            "ground_duels_per90",
+            "ground_duel_win_rate",
+            "aerial_duels_per90",
+            "aerial_duel_win_rate",
+            "aerial_reliance",
+            "fouls_per90",
+            "yellow_cards_per90",
+            "dismissals_per90"
+          ],
+          "physical": [
+            "distance_covered_per90",
+            "sprints_per90",
+            "top_speed"
+          ]
+        },
+        "best_validation_v3_loss": 0.018773192539811134,
+        "train": {
+          "v3_loss": 0.015080074779689312,
+          "group_balanced_reconstruction": 0.011302913539111614,
+          "variance_penalty": 0.008832264691591263,
+          "covariance_penalty": 0.07234837114810944,
+          "plain_reconstruction": 0.013878890391215372
+        },
+        "validation": {
+          "v3_loss": 0.018773192539811134,
+          "group_balanced_reconstruction": 0.012609469704329967,
+          "variance_penalty": 0.015284504741430283,
+          "covariance_penalty": 0.11588182300329208,
+          "plain_reconstruction": 0.01529901351601341
+        },
+        "test": {
+          "v3_loss": 0.01929483562707901,
+          "group_balanced_reconstruction": 0.012959878891706467,
+          "variance_penalty": 0.008146043866872787,
+          "covariance_penalty": 0.13800880312919617,
+          "plain_reconstruction": 0.015898087983288463
+        }
+      }
+    },
+    "ae2_league": {
+      "experiment_id": "ae2_league",
+      "players": 2917,
+      "split_counts": {
+        "train": 2332,
+        "test": 293,
+        "validation": 292
+      },
+      "feature_count": 140,
+      "embedding_size": 16,
+      "architecture": "151-64-32-16-32-64-148",
+      "epochs_run": 100,
+      "best_epoch": 93,
+      "best_validation_loss": 0.04083613306283951,
+      "test_loss": 0.047643317646469674,
+      "test_loss_by_block": {
+        "raw": 0.017546907072413787,
+        "trait_level": 0.07638595447120336,
+        "domestic_league": 0.0027075474986444155
+      },
+      "test_loss_by_position": null,
+      "known_domestic_leagues_by_split": {
+        "train": 2332,
+        "validation": 292,
+        "test": 293
+      },
+      "train_loss_at_best_epoch": 0.045516956916550826,
+      "v3": {
+        "alpha": 0.1,
+        "beta": 0.04,
+        "loss": "group-balanced reconstruction + alpha*variance + beta*covariance (VICReg terms)",
+        "groups": {
+          "passing": [
+            "passes_per90",
+            "touches_per90",
+            "passes_per_touch",
+            "own_half_pass_share",
+            "opposition_half_pass_share",
+            "opposition_half_passes_per90",
+            "final_third_passes_per90",
+            "final_third_pass_share",
+            "pass_accuracy"
+          ],
+          "ball_security": [
+            "possession_losses_per90",
+            "possession_losses_per100_touches",
+            "dispossessed_per90"
+          ],
+          "long_passing": [
+            "long_balls_per90",
+            "long_ball_share",
+            "long_ball_accuracy",
+            "chipped_passes_per90",
+            "chipped_pass_share",
+            "chipped_pass_accuracy"
+          ],
+          "wide_play": [
+            "crosses_per90",
+            "crossing_share",
+            "cross_accuracy"
+          ],
+          "creating": [
+            "key_passes_per90",
+            "big_chances_created_per90",
+            "expected_assists_per90",
+            "assists_per90"
+          ],
+          "carrying": [
+            "dribble_attempts_per90",
+            "successful_dribbles_per90",
+            "dribble_success",
+            "dribble_reliance",
+            "fouls_won_per90"
+          ],
+          "shooting": [
+            "shots_per90",
+            "shots_on_target_per90",
+            "shot_accuracy",
+            "expected_goals_per90",
+            "expected_goals_per_shot",
+            "goals_per90",
+            "non_penalty_goals_per90",
+            "goals_minus_xg_per90",
+            "goal_conversion",
+            "inside_box_shots_per90",
+            "outside_box_shots_per90",
+            "box_shot_share",
+            "big_chances_missed_per90",
+            "headed_goals_per90",
+            "penalties_won_per90",
+            "offsides_per90"
+          ],
+          "defending": [
+            "attacking_third_recoveries_per90",
+            "tackles_per90",
+            "tackle_success",
+            "interceptions_per90",
+            "ball_recoveries_per90",
+            "clearances_per90",
+            "clearance_reliance",
+            "defensive_blocks_per90",
+            "defensive_activity_per90",
+            "dribbled_past_per90",
+            "defensive_errors_per90"
+          ],
+          "duels_discipline": [
+            "duels_per90",
+            "duel_win_rate",
+            "ground_duels_per90",
+            "ground_duel_win_rate",
+            "aerial_duels_per90",
+            "aerial_duel_win_rate",
+            "aerial_reliance",
+            "fouls_per90",
+            "yellow_cards_per90",
+            "dismissals_per90"
+          ],
+          "physical": [
+            "distance_covered_per90",
+            "sprints_per90",
+            "top_speed"
+          ]
+        },
+        "best_validation_v3_loss": 0.04083613306283951,
+        "train": {
+          "v3_loss": 0.03615100309252739,
+          "group_balanced_reconstruction": 0.03598904237151146,
+          "variance_penalty": 0.00017302855849266052,
+          "covariance_penalty": 0.0036164354532957077,
+          "plain_reconstruction": 0.045516956916550826
+        },
+        "validation": {
+          "v3_loss": 0.04083613306283951,
+          "group_balanced_reconstruction": 0.03828016668558121,
+          "variance_penalty": 0.007771514356136322,
+          "covariance_penalty": 0.04447038099169731,
+          "plain_reconstruction": 0.04820877340093079
+        },
+        "test": {
+          "v3_loss": 0.04109768196940422,
+          "group_balanced_reconstruction": 0.03778855502605438,
+          "variance_penalty": 0.006555426865816116,
+          "covariance_penalty": 0.0663396418094635,
+          "plain_reconstruction": 0.047643317646469674
+        }
+      }
+    },
+    "ae3_league": {
+      "experiment_id": "ae3_league",
+      "players": 2917,
+      "split_counts": {
+        "train": 2332,
+        "test": 293,
+        "validation": 292
+      },
+      "feature_count": 140,
+      "embedding_size": 16,
+      "architecture": "151-64-32-16-32-64-148",
+      "epochs_run": 100,
+      "best_epoch": 95,
+      "best_validation_loss": 0.03285376727581024,
+      "test_loss": 0.03760807059889714,
+      "test_loss_by_block": {
+        "raw": 0.017334280676695128,
+        "trait_level": 0.05640529560924704,
+        "domestic_league": 0.0029531298237042217
+      },
+      "test_loss_by_position": null,
+      "known_domestic_leagues_by_split": {
+        "train": 2332,
+        "validation": 292,
+        "test": 293
+      },
+      "train_loss_at_best_epoch": 0.03542249915405867,
+      "v3": {
+        "alpha": 0.1,
+        "beta": 0.04,
+        "loss": "group-balanced reconstruction + alpha*variance + beta*covariance (VICReg terms)",
+        "groups": {
+          "passing": [
+            "passes_per90",
+            "touches_per90",
+            "passes_per_touch",
+            "own_half_pass_share",
+            "opposition_half_pass_share",
+            "opposition_half_passes_per90",
+            "final_third_passes_per90",
+            "final_third_pass_share",
+            "pass_accuracy"
+          ],
+          "ball_security": [
+            "possession_losses_per90",
+            "possession_losses_per100_touches",
+            "dispossessed_per90"
+          ],
+          "long_passing": [
+            "long_balls_per90",
+            "long_ball_share",
+            "long_ball_accuracy",
+            "chipped_passes_per90",
+            "chipped_pass_share",
+            "chipped_pass_accuracy"
+          ],
+          "wide_play": [
+            "crosses_per90",
+            "crossing_share",
+            "cross_accuracy"
+          ],
+          "creating": [
+            "key_passes_per90",
+            "big_chances_created_per90",
+            "expected_assists_per90",
+            "assists_per90"
+          ],
+          "carrying": [
+            "dribble_attempts_per90",
+            "successful_dribbles_per90",
+            "dribble_success",
+            "dribble_reliance",
+            "fouls_won_per90"
+          ],
+          "shooting": [
+            "shots_per90",
+            "shots_on_target_per90",
+            "shot_accuracy",
+            "expected_goals_per90",
+            "expected_goals_per_shot",
+            "goals_per90",
+            "non_penalty_goals_per90",
+            "goals_minus_xg_per90",
+            "goal_conversion",
+            "inside_box_shots_per90",
+            "outside_box_shots_per90",
+            "box_shot_share",
+            "big_chances_missed_per90",
+            "headed_goals_per90",
+            "penalties_won_per90",
+            "offsides_per90"
+          ],
+          "defending": [
+            "attacking_third_recoveries_per90",
+            "tackles_per90",
+            "tackle_success",
+            "interceptions_per90",
+            "ball_recoveries_per90",
+            "clearances_per90",
+            "clearance_reliance",
+            "defensive_blocks_per90",
+            "defensive_activity_per90",
+            "dribbled_past_per90",
+            "defensive_errors_per90"
+          ],
+          "duels_discipline": [
+            "duels_per90",
+            "duel_win_rate",
+            "ground_duels_per90",
+            "ground_duel_win_rate",
+            "aerial_duels_per90",
+            "aerial_duel_win_rate",
+            "aerial_reliance",
+            "fouls_per90",
+            "yellow_cards_per90",
+            "dismissals_per90"
+          ],
+          "physical": [
+            "distance_covered_per90",
+            "sprints_per90",
+            "top_speed"
+          ]
+        },
+        "best_validation_v3_loss": 0.03285376727581024,
+        "train": {
+          "v3_loss": 0.02862028405070305,
+          "group_balanced_reconstruction": 0.02832852303981781,
+          "variance_penalty": 0.0010435320436954498,
+          "covariance_penalty": 0.0046852040104568005,
+          "plain_reconstruction": 0.03542249915405867
+        },
+        "validation": {
+          "v3_loss": 0.03285376727581024,
+          "group_balanced_reconstruction": 0.029983075335621834,
+          "variance_penalty": 0.008020076900720596,
+          "covariance_penalty": 0.05171705782413483,
+          "plain_reconstruction": 0.037390677539286245
+        },
+        "test": {
+          "v3_loss": 0.034066375344991684,
+          "group_balanced_reconstruction": 0.03021118976175785,
+          "variance_penalty": 0.01783643290400505,
+          "covariance_penalty": 0.051788561046123505,
+          "plain_reconstruction": 0.03760807059889714
+        }
+      }
+    },
+    "ae3b": {
+      "experiment_id": "ae3b",
+      "players": 226,
+      "split_counts": {
+        "train": 180,
+        "test": 23,
+        "validation": 23
+      },
+      "feature_count": 58,
+      "embedding_size": 16,
+      "architecture": "63-64-32-16-32-64-58",
+      "epochs_run": 100,
+      "best_epoch": 100,
+      "best_validation_loss": 0.07578255236148834,
+      "test_loss": 0.04166870347335148,
+      "test_loss_by_block": {
+        "raw": 0.019427154218808917,
+        "trait_level": 0.06391025272789404
+      },
+      "test_loss_by_position": null,
+      "known_domestic_leagues_by_split": null,
+      "train_loss_at_best_epoch": 0.03295563226585469,
+      "v3": {
+        "alpha": 0.1,
+        "beta": 0.04,
+        "loss": "group-balanced reconstruction + alpha*variance + beta*covariance (VICReg terms)",
+        "groups": {
+          "distribution": [
+            "passes_per90",
+            "touches_per90",
+            "passes_per_touch",
+            "own_half_pass_share",
+            "opposition_half_pass_share",
+            "opposition_half_passes_per90",
+            "final_third_passes_per90",
+            "final_third_pass_share",
+            "pass_accuracy"
+          ],
+          "ball_security": [
+            "possession_losses_per90",
+            "possession_losses_per100_touches"
+          ],
+          "long_passing": [
+            "long_balls_per90",
+            "long_ball_share",
+            "long_ball_accuracy",
+            "chipped_passes_per90",
+            "chipped_pass_share",
+            "chipped_pass_accuracy"
+          ],
+          "shot_stopping": [
+            "saves_per90",
+            "save_percentage",
+            "inside_box_save_rate",
+            "outside_box_save_rate",
+            "penalty_save_rate",
+            "caught_save_share"
+          ],
+          "claiming": [
+            "high_claims_per90",
+            "crosses_not_claimed_per90",
+            "claim_success_proxy",
+            "punch_share"
+          ],
+          "sweeping": [
+            "sweeper_actions_per90",
+            "sweeper_success"
+          ]
+        },
+        "best_validation_v3_loss": 0.07578255236148834,
+        "train": {
+          "v3_loss": 0.05986780673265457,
+          "group_balanced_reconstruction": 0.029264051467180252,
+          "variance_penalty": 0.17851902544498444,
+          "covariance_penalty": 0.31879639625549316,
+          "plain_reconstruction": 0.03295563226585469
+        },
+        "validation": {
+          "v3_loss": 0.07578255236148834,
+          "group_balanced_reconstruction": 0.03341596573591232,
+          "variance_penalty": 0.21773183345794678,
+          "covariance_penalty": 0.5148350596427917,
+          "plain_reconstruction": 0.037269926718457254
+        },
+        "test": {
+          "v3_loss": 0.09120038896799088,
+          "group_balanced_reconstruction": 0.039410993456840515,
+          "variance_penalty": 0.22795137763023376,
+          "covariance_penalty": 0.7248563766479492,
+          "plain_reconstruction": 0.04166870347335148
+        }
+      }
+    },
+    "ae3_d08": {
+      "experiment_id": "ae3_d08",
+      "players": 2917,
+      "split_counts": {
+        "train": 2332,
+        "test": 293,
+        "validation": 292
+      },
+      "feature_count": 140,
+      "embedding_size": 8,
+      "architecture": "143-64-32-8-32-64-140",
+      "epochs_run": 92,
+      "best_epoch": 80,
+      "best_validation_loss": 0.04489729180932045,
+      "test_loss": 0.05259890526639809,
+      "test_loss_by_block": {
+        "raw": 0.023172809804911612,
+        "trait_level": 0.08202500072788457
+      },
+      "test_loss_by_position": null,
+      "known_domestic_leagues_by_split": null,
+      "train_loss_at_best_epoch": 0.04982162899955986,
+      "v3": {
+        "alpha": 0.1,
+        "beta": 0.04,
+        "loss": "group-balanced reconstruction + alpha*variance + beta*covariance (VICReg terms)",
+        "groups": {
+          "passing": [
+            "passes_per90",
+            "touches_per90",
+            "passes_per_touch",
+            "own_half_pass_share",
+            "opposition_half_pass_share",
+            "opposition_half_passes_per90",
+            "final_third_passes_per90",
+            "final_third_pass_share",
+            "pass_accuracy"
+          ],
+          "ball_security": [
+            "possession_losses_per90",
+            "possession_losses_per100_touches",
+            "dispossessed_per90"
+          ],
+          "long_passing": [
+            "long_balls_per90",
+            "long_ball_share",
+            "long_ball_accuracy",
+            "chipped_passes_per90",
+            "chipped_pass_share",
+            "chipped_pass_accuracy"
+          ],
+          "wide_play": [
+            "crosses_per90",
+            "crossing_share",
+            "cross_accuracy"
+          ],
+          "creating": [
+            "key_passes_per90",
+            "big_chances_created_per90",
+            "expected_assists_per90",
+            "assists_per90"
+          ],
+          "carrying": [
+            "dribble_attempts_per90",
+            "successful_dribbles_per90",
+            "dribble_success",
+            "dribble_reliance",
+            "fouls_won_per90"
+          ],
+          "shooting": [
+            "shots_per90",
+            "shots_on_target_per90",
+            "shot_accuracy",
+            "expected_goals_per90",
+            "expected_goals_per_shot",
+            "goals_per90",
+            "non_penalty_goals_per90",
+            "goals_minus_xg_per90",
+            "goal_conversion",
+            "inside_box_shots_per90",
+            "outside_box_shots_per90",
+            "box_shot_share",
+            "big_chances_missed_per90",
+            "headed_goals_per90",
+            "penalties_won_per90",
+            "offsides_per90"
+          ],
+          "defending": [
+            "attacking_third_recoveries_per90",
+            "tackles_per90",
+            "tackle_success",
+            "interceptions_per90",
+            "ball_recoveries_per90",
+            "clearances_per90",
+            "clearance_reliance",
+            "defensive_blocks_per90",
+            "defensive_activity_per90",
+            "dribbled_past_per90",
+            "defensive_errors_per90"
+          ],
+          "duels_discipline": [
+            "duels_per90",
+            "duel_win_rate",
+            "ground_duels_per90",
+            "ground_duel_win_rate",
+            "aerial_duels_per90",
+            "aerial_duel_win_rate",
+            "aerial_reliance",
+            "fouls_per90",
+            "yellow_cards_per90",
+            "dismissals_per90"
+          ],
+          "physical": [
+            "distance_covered_per90",
+            "sprints_per90",
+            "top_speed"
+          ]
+        },
+        "best_validation_v3_loss": 0.04489729180932045,
+        "train": {
+          "v3_loss": 0.04142511263489723,
+          "group_balanced_reconstruction": 0.04112742841243744,
+          "variance_penalty": 0.0,
+          "covariance_penalty": 0.007442121393978596,
+          "plain_reconstruction": 0.04982162899955986
+        },
+        "validation": {
+          "v3_loss": 0.04489729180932045,
+          "group_balanced_reconstruction": 0.04406650364398956,
+          "variance_penalty": 0.0,
+          "covariance_penalty": 0.020769715309143066,
+          "plain_reconstruction": 0.053055578674629164
+        },
+        "test": {
+          "v3_loss": 0.045290958136320114,
+          "group_balanced_reconstruction": 0.04371783882379532,
+          "variance_penalty": 0.0028453096747398376,
+          "covariance_penalty": 0.03221476823091507,
+          "plain_reconstruction": 0.05259890526639809
+        }
+      }
+    },
+    "ae3b_d08": {
+      "experiment_id": "ae3b_d08",
+      "players": 226,
+      "split_counts": {
+        "train": 180,
+        "test": 23,
+        "validation": 23
+      },
+      "feature_count": 58,
+      "embedding_size": 8,
+      "architecture": "63-64-32-8-32-64-58",
+      "epochs_run": 100,
+      "best_epoch": 100,
+      "best_validation_loss": 0.07672189921140671,
+      "test_loss": 0.060700315875345405,
+      "test_loss_by_block": {
+        "raw": 0.02695471704635505,
+        "trait_level": 0.09444591470433576
+      },
+      "test_loss_by_position": null,
+      "known_domestic_leagues_by_split": null,
+      "train_loss_at_best_epoch": 0.044051832791488936,
+      "v3": {
+        "alpha": 0.1,
+        "beta": 0.04,
+        "loss": "group-balanced reconstruction + alpha*variance + beta*covariance (VICReg terms)",
+        "groups": {
+          "distribution": [
+            "passes_per90",
+            "touches_per90",
+            "passes_per_touch",
+            "own_half_pass_share",
+            "opposition_half_pass_share",
+            "opposition_half_passes_per90",
+            "final_third_passes_per90",
+            "final_third_pass_share",
+            "pass_accuracy"
+          ],
+          "ball_security": [
+            "possession_losses_per90",
+            "possession_losses_per100_touches"
+          ],
+          "long_passing": [
+            "long_balls_per90",
+            "long_ball_share",
+            "long_ball_accuracy",
+            "chipped_passes_per90",
+            "chipped_pass_share",
+            "chipped_pass_accuracy"
+          ],
+          "shot_stopping": [
+            "saves_per90",
+            "save_percentage",
+            "inside_box_save_rate",
+            "outside_box_save_rate",
+            "penalty_save_rate",
+            "caught_save_share"
+          ],
+          "claiming": [
+            "high_claims_per90",
+            "crosses_not_claimed_per90",
+            "claim_success_proxy",
+            "punch_share"
+          ],
+          "sweeping": [
+            "sweeper_actions_per90",
+            "sweeper_success"
+          ]
+        },
+        "best_validation_v3_loss": 0.07672189921140671,
+        "train": {
+          "v3_loss": 0.05144507437944412,
+          "group_balanced_reconstruction": 0.039989084005355835,
+          "variance_penalty": 0.02851548045873642,
+          "covariance_penalty": 0.21511098742485046,
+          "plain_reconstruction": 0.044051832791488936
+        },
+        "validation": {
+          "v3_loss": 0.07672189921140671,
+          "group_balanced_reconstruction": 0.048546213656663895,
+          "variance_penalty": 0.13369280099868774,
+          "covariance_penalty": 0.3701600730419159,
+          "plain_reconstruction": 0.05293777086076693
+        },
+        "test": {
+          "v3_loss": 0.08194185048341751,
+          "group_balanced_reconstruction": 0.05987371504306793,
+          "variance_penalty": 0.1282845139503479,
+          "covariance_penalty": 0.23099210858345032,
+          "plain_reconstruction": 0.060700315875345405
+        }
+      }
+    },
+    "ae3_d32": {
+      "experiment_id": "ae3_d32",
+      "players": 2917,
+      "split_counts": {
+        "train": 2332,
+        "test": 293,
+        "validation": 292
+      },
+      "feature_count": 140,
+      "embedding_size": 32,
+      "architecture": "143-64-32-32-32-64-140",
+      "epochs_run": 100,
+      "best_epoch": 100,
+      "best_validation_loss": 0.04123719781637192,
+      "test_loss": 0.02258093893829033,
+      "test_loss_by_block": {
+        "raw": 0.011914475227310688,
+        "trait_level": 0.03324740264926997
+      },
+      "test_loss_by_position": null,
+      "known_domestic_leagues_by_split": null,
+      "train_loss_at_best_epoch": 0.0212336488781058,
+      "v3": {
+        "alpha": 0.1,
+        "beta": 0.04,
+        "loss": "group-balanced reconstruction + alpha*variance + beta*covariance (VICReg terms)",
+        "groups": {
+          "passing": [
+            "passes_per90",
+            "touches_per90",
+            "passes_per_touch",
+            "own_half_pass_share",
+            "opposition_half_pass_share",
+            "opposition_half_passes_per90",
+            "final_third_passes_per90",
+            "final_third_pass_share",
+            "pass_accuracy"
+          ],
+          "ball_security": [
+            "possession_losses_per90",
+            "possession_losses_per100_touches",
+            "dispossessed_per90"
+          ],
+          "long_passing": [
+            "long_balls_per90",
+            "long_ball_share",
+            "long_ball_accuracy",
+            "chipped_passes_per90",
+            "chipped_pass_share",
+            "chipped_pass_accuracy"
+          ],
+          "wide_play": [
+            "crosses_per90",
+            "crossing_share",
+            "cross_accuracy"
+          ],
+          "creating": [
+            "key_passes_per90",
+            "big_chances_created_per90",
+            "expected_assists_per90",
+            "assists_per90"
+          ],
+          "carrying": [
+            "dribble_attempts_per90",
+            "successful_dribbles_per90",
+            "dribble_success",
+            "dribble_reliance",
+            "fouls_won_per90"
+          ],
+          "shooting": [
+            "shots_per90",
+            "shots_on_target_per90",
+            "shot_accuracy",
+            "expected_goals_per90",
+            "expected_goals_per_shot",
+            "goals_per90",
+            "non_penalty_goals_per90",
+            "goals_minus_xg_per90",
+            "goal_conversion",
+            "inside_box_shots_per90",
+            "outside_box_shots_per90",
+            "box_shot_share",
+            "big_chances_missed_per90",
+            "headed_goals_per90",
+            "penalties_won_per90",
+            "offsides_per90"
+          ],
+          "defending": [
+            "attacking_third_recoveries_per90",
+            "tackles_per90",
+            "tackle_success",
+            "interceptions_per90",
+            "ball_recoveries_per90",
+            "clearances_per90",
+            "clearance_reliance",
+            "defensive_blocks_per90",
+            "defensive_activity_per90",
+            "dribbled_past_per90",
+            "defensive_errors_per90"
+          ],
+          "duels_discipline": [
+            "duels_per90",
+            "duel_win_rate",
+            "ground_duels_per90",
+            "ground_duel_win_rate",
+            "aerial_duels_per90",
+            "aerial_duel_win_rate",
+            "aerial_reliance",
+            "fouls_per90",
+            "yellow_cards_per90",
+            "dismissals_per90"
+          ],
+          "physical": [
+            "distance_covered_per90",
+            "sprints_per90",
+            "top_speed"
+          ]
+        },
+        "best_validation_v3_loss": 0.04123719781637192,
+        "train": {
+          "v3_loss": 0.03688650578260422,
+          "group_balanced_reconstruction": 0.017308831214904785,
+          "variance_penalty": 0.13201937079429626,
+          "covariance_penalty": 0.15939341485500336,
+          "plain_reconstruction": 0.0212336488781058
+        },
+        "validation": {
+          "v3_loss": 0.04123719781637192,
+          "group_balanced_reconstruction": 0.019054118543863297,
+          "variance_penalty": 0.13580787181854248,
+          "covariance_penalty": 0.21505732834339142,
+          "plain_reconstruction": 0.023043327647304268
+        },
+        "test": {
+          "v3_loss": 0.04101812094449997,
+          "group_balanced_reconstruction": 0.018336186185479164,
+          "variance_penalty": 0.13866585493087769,
+          "covariance_penalty": 0.22038370370864868,
+          "plain_reconstruction": 0.02258093893829033
+        }
+      }
+    },
+    "ae3b_d32": {
+      "experiment_id": "ae3b_d32",
+      "players": 226,
+      "split_counts": {
+        "train": 180,
+        "test": 23,
+        "validation": 23
+      },
+      "feature_count": 58,
+      "embedding_size": 32,
+      "architecture": "63-64-32-32-32-64-58",
+      "epochs_run": 100,
+      "best_epoch": 100,
+      "best_validation_loss": 0.08661047369241714,
+      "test_loss": 0.035459276058375386,
+      "test_loss_by_block": {
+        "raw": 0.016260367173414964,
+        "trait_level": 0.05465818494333581
+      },
+      "test_loss_by_position": null,
+      "known_domestic_leagues_by_split": null,
+      "train_loss_at_best_epoch": 0.028674901370623448,
+      "v3": {
+        "alpha": 0.1,
+        "beta": 0.04,
+        "loss": "group-balanced reconstruction + alpha*variance + beta*covariance (VICReg terms)",
+        "groups": {
+          "distribution": [
+            "passes_per90",
+            "touches_per90",
+            "passes_per_touch",
+            "own_half_pass_share",
+            "opposition_half_pass_share",
+            "opposition_half_passes_per90",
+            "final_third_passes_per90",
+            "final_third_pass_share",
+            "pass_accuracy"
+          ],
+          "ball_security": [
+            "possession_losses_per90",
+            "possession_losses_per100_touches"
+          ],
+          "long_passing": [
+            "long_balls_per90",
+            "long_ball_share",
+            "long_ball_accuracy",
+            "chipped_passes_per90",
+            "chipped_pass_share",
+            "chipped_pass_accuracy"
+          ],
+          "shot_stopping": [
+            "saves_per90",
+            "save_percentage",
+            "inside_box_save_rate",
+            "outside_box_save_rate",
+            "penalty_save_rate",
+            "caught_save_share"
+          ],
+          "claiming": [
+            "high_claims_per90",
+            "crosses_not_claimed_per90",
+            "claim_success_proxy",
+            "punch_share"
+          ],
+          "sweeping": [
+            "sweeper_actions_per90",
+            "sweeper_success"
+          ]
+        },
+        "best_validation_v3_loss": 0.08661047369241714,
+        "train": {
+          "v3_loss": 0.07504027336835861,
+          "group_balanced_reconstruction": 0.024227304384112358,
+          "variance_penalty": 0.3746604025363922,
+          "covariance_penalty": 0.3336731195449829,
+          "plain_reconstruction": 0.028674901370623448
+        },
+        "validation": {
+          "v3_loss": 0.08661047369241714,
+          "group_balanced_reconstruction": 0.02691631391644478,
+          "variance_penalty": 0.39756879210472107,
+          "covariance_penalty": 0.49843207001686096,
+          "plain_reconstruction": 0.03137555129567602
+        },
+        "test": {
+          "v3_loss": 0.09571342170238495,
+          "group_balanced_reconstruction": 0.030990097671747208,
+          "variance_penalty": 0.3841026723384857,
+          "covariance_penalty": 0.6578263640403748,
+          "plain_reconstruction": 0.035459276058375386
+        }
+      }
+    }
+  },
+  "team_models": {
+    "t1": {
+      "team_rows": 153,
+      "league_inference_rows": 8,
+      "split_counts": {
+        "train": 120,
+        "test": 17,
+        "validation": 16
+      },
+      "model": "246-64-32-16-32-64-123",
+      "best_epoch": 100,
+      "epochs_run": 100,
+      "best_validation_loss": 0.054352641105651855,
+      "best_validation_plain_loss": 0.0367936452876267,
+      "test_loss": 0.028038165645846123,
+      "test_loss_by_block": {
+        "raw": 0.028038165645846123
+      },
+      "reconstruction_loss_by_split": {
+        "train": {
+          "total": 0.02409407884686462,
+          "by_block": {
+            "raw": 0.02409407884686462
+          }
+        },
+        "validation": {
+          "total": 0.0367936452876267,
+          "by_block": {
+            "raw": 0.0367936452876267
+          }
+        },
+        "test": {
+          "total": 0.028038165645846123,
+          "by_block": {
+            "raw": 0.028038165645846123
+          }
+        }
+      },
+      "v3": {
+        "alpha": 0.03,
+        "beta": 0.04,
+        "loss": "group-balanced reconstruction + alpha*variance + beta*covariance (VICReg terms)",
+        "groups": {
+          "passing": [
+            "passes_per_match",
+            "completed_passes_per_match",
+            "touches_per_match",
+            "own_half_passes_per_match",
+            "opposition_half_passes_per_match",
+            "accurate_final_third_passes_per_match",
+            "pass_completion_rate",
+            "passes_per_touch",
+            "opposition_half_pass_share",
+            "own_half_pass_completion",
+            "opposition_half_pass_completion",
+            "accurate_final_third_pass_share"
+          ],
+          "long_passing": [
+            "long_balls_per_match",
+            "accurate_long_balls_per_match",
+            "chipped_passes_per_match",
+            "accurate_chipped_passes_per_match",
+            "long_ball_share_of_passes",
+            "long_ball_accuracy",
+            "chipped_pass_share_of_passes",
+            "chipped_pass_accuracy"
+          ],
+          "crossing": [
+            "crosses_per_match",
+            "accurate_crosses_per_match",
+            "cross_accuracy",
+            "crosses_per_100_passes",
+            "crosses_per_shot"
+          ],
+          "creating": [
+            "key_passes_per_match",
+            "shot_assists_per_match",
+            "big_chances_created_per_match",
+            "passes_leading_to_assists_per_match",
+            "assists_per_match",
+            "expected_assists_per_match",
+            "key_passes_per_100_passes",
+            "big_chances_per_shot_assist",
+            "assists_per_shot_assist"
+          ],
+          "shooting": [
+            "shots_per_match",
+            "on_target_shots_per_match",
+            "off_target_shots_per_match",
+            "blocked_attacking_shots_per_match",
+            "inside_box_shots_per_match",
+            "outside_box_shots_per_match",
+            "woodwork_hits_per_match",
+            "big_chances_missed_per_match",
+            "inside_box_shot_share",
+            "on_target_shot_rate",
+            "offsides_per_match"
+          ],
+          "goals": [
+            "goals_per_match",
+            "expected_goals_per_match",
+            "inside_box_goals_per_match",
+            "outside_box_goals_per_match",
+            "non_penalty_goals_per_match",
+            "goals_per_shot",
+            "non_penalty_goals_per_total_shot",
+            "goals_relative_to_expected_goals",
+            "outside_box_goal_share"
+          ],
+          "set_pieces": [
+            "set_piece_shots_per_match",
+            "free_kick_goals_per_match",
+            "penalties_won_per_match",
+            "penalties_taken_per_match",
+            "penalty_goals_per_match",
+            "set_piece_shot_share"
+          ],
+          "carrying": [
+            "dribble_attempts_per_match",
+            "successful_dribbles_per_match",
+            "possession_losses_per_match",
+            "dispossessions_per_match",
+            "fouls_won_per_match",
+            "dribble_success_rate",
+            "dribble_attempts_per_100_touches",
+            "successful_dribbles_per_100_touches",
+            "possession_losses_per_100_touches",
+            "fouls_won_per_100_touches"
+          ],
+          "defending": [
+            "tackles_per_match",
+            "tackles_won_per_match",
+            "interceptions_per_match",
+            "ball_recoveries_per_match",
+            "attacking_third_possession_wins_per_match",
+            "clearances_per_match",
+            "defensive_outfielder_blocks_per_match",
+            "dribbled_past_per_match",
+            "errors_leading_to_shots_per_match",
+            "errors_leading_to_goals_per_match",
+            "tackle_success_rate",
+            "interception_share_of_tackles_and_interceptions",
+            "clearance_share_of_defensive_actions"
+          ],
+          "duels": [
+            "duels_won_per_match",
+            "duels_lost_per_match",
+            "ground_duels_won_per_match",
+            "aerial_duels_won_per_match",
+            "aerial_duels_lost_per_match",
+            "duels_contested_per_match",
+            "ground_duels_contested_per_match",
+            "aerial_duels_contested_per_match",
+            "overall_duel_win_rate",
+            "ground_duel_win_rate",
+            "aerial_duel_win_rate",
+            "aerial_share_of_duels"
+          ],
+          "discipline": [
+            "fouls_committed_per_match",
+            "yellow_cards_per_match",
+            "red_cards_per_match",
+            "yellow_cards_per_100_fouls",
+            "red_cards_per_100_fouls"
+          ],
+          "goalkeeping": [
+            "saves_per_match",
+            "gk_goals_conceded_per_match",
+            "inside_box_goals_conceded_per_match",
+            "outside_box_goals_conceded_per_match",
+            "inside_box_saves_per_match",
+            "outside_box_saves_per_match",
+            "goal_kicks_per_match",
+            "high_claims_per_match",
+            "punches_per_match",
+            "crosses_not_claimed_per_match",
+            "caught_saves_per_match",
+            "parried_saves_per_match",
+            "runs_out_per_match",
+            "successful_runs_out_per_match",
+            "penalties_faced_per_match",
+            "penalties_saved_per_match",
+            "save_rate",
+            "inside_box_share_of_saves",
+            "caught_save_share",
+            "punch_share_of_high_ball_actions",
+            "high_claim_rate",
+            "run_out_success_rate",
+            "penalty_save_rate"
+          ]
+        },
+        "best_validation_v3_loss": 0.054352641105651855,
+        "train": {
+          "v3_loss": 0.040812961757183075,
+          "group_balanced_reconstruction": 0.022009579464793205,
+          "variance_penalty": 0.5403594970703125,
+          "covariance_penalty": 0.06481491029262543,
+          "plain_reconstruction": 0.02409407884686462
+        },
+        "validation": {
+          "v3_loss": 0.054352641105651855,
+          "group_balanced_reconstruction": 0.033198464661836624,
+          "variance_penalty": 0.5267923474311829,
+          "covariance_penalty": 0.13376019895076752,
+          "plain_reconstruction": 0.0367936452876267
+        },
+        "test": {
+          "v3_loss": 0.04657646641135216,
+          "group_balanced_reconstruction": 0.02561442367732525,
+          "variance_penalty": 0.6058694124221802,
+          "covariance_penalty": 0.06964904814958572,
+          "plain_reconstruction": 0.028038165645846123
+        }
+      },
+      "equal_weight_retrieval": {
+        "embeddings": "t1_ae3_ae3b_embeddings.csv",
+        "embedding_rows": 3143,
+        "coverage_by_split": {
+          "train": {
+            "matched": 2512
+          },
+          "test": {
+            "matched": 316
+          },
+          "validation": {
+            "matched": 315
+          }
+        },
+        "weights": {
+          "player": 1,
+          "team": 1,
+          "league": 1
+        },
+        "diagnostics": {
+          "outfield": {
+            "queries": 293,
+            "same_league_top10_share": 0.3433447098976109,
+            "same_team_top10_share": 0.041638225255972695,
+            "top10_overlap_with_baseline": null
+          },
+          "goalkeeper": {
+            "queries": 23,
+            "same_league_top10_share": 0.24782608695652175,
+            "same_team_top10_share": 0.008695652173913044,
+            "top10_overlap_with_baseline": null
+          },
+          "all": {
+            "queries": 316,
+            "same_league_top10_share": 0.33639240506329116,
+            "same_team_top10_share": 0.039240506329113925,
+            "top10_overlap_with_baseline": null
+          }
+        }
+      }
+    },
+    "t2": {
+      "team_rows": 153,
+      "league_inference_rows": 8,
+      "split_counts": {
+        "train": 120,
+        "test": 17,
+        "validation": 16
+      },
+      "model": "369-64-32-16-32-64-246",
+      "best_epoch": 100,
+      "epochs_run": 100,
+      "best_validation_loss": 0.09481386095285416,
+      "best_validation_plain_loss": 0.08194335681506082,
+      "test_loss": 0.07230793121732704,
+      "test_loss_by_block": {
+        "raw": 0.02769406423308259,
+        "trait_level": 0.11692179820157149
+      },
+      "reconstruction_loss_by_split": {
+        "train": {
+          "total": 0.060081508823150186,
+          "by_block": {
+            "raw": 0.0230338608683715,
+            "trait_level": 0.09712915677792887
+          }
+        },
+        "validation": {
+          "total": 0.08194335681506082,
+          "by_block": {
+            "raw": 0.034342053582599216,
+            "trait_level": 0.1295446600475224
+          }
+        },
+        "test": {
+          "total": 0.07230793121732704,
+          "by_block": {
+            "raw": 0.02769406423308259,
+            "trait_level": 0.11692179820157149
+          }
+        }
+      },
+      "v3": {
+        "alpha": 0.03,
+        "beta": 0.04,
+        "loss": "group-balanced reconstruction + alpha*variance + beta*covariance (VICReg terms)",
+        "groups": {
+          "passing": [
+            "passes_per_match",
+            "completed_passes_per_match",
+            "touches_per_match",
+            "own_half_passes_per_match",
+            "opposition_half_passes_per_match",
+            "accurate_final_third_passes_per_match",
+            "pass_completion_rate",
+            "passes_per_touch",
+            "opposition_half_pass_share",
+            "own_half_pass_completion",
+            "opposition_half_pass_completion",
+            "accurate_final_third_pass_share"
+          ],
+          "long_passing": [
+            "long_balls_per_match",
+            "accurate_long_balls_per_match",
+            "chipped_passes_per_match",
+            "accurate_chipped_passes_per_match",
+            "long_ball_share_of_passes",
+            "long_ball_accuracy",
+            "chipped_pass_share_of_passes",
+            "chipped_pass_accuracy"
+          ],
+          "crossing": [
+            "crosses_per_match",
+            "accurate_crosses_per_match",
+            "cross_accuracy",
+            "crosses_per_100_passes",
+            "crosses_per_shot"
+          ],
+          "creating": [
+            "key_passes_per_match",
+            "shot_assists_per_match",
+            "big_chances_created_per_match",
+            "passes_leading_to_assists_per_match",
+            "assists_per_match",
+            "expected_assists_per_match",
+            "key_passes_per_100_passes",
+            "big_chances_per_shot_assist",
+            "assists_per_shot_assist"
+          ],
+          "shooting": [
+            "shots_per_match",
+            "on_target_shots_per_match",
+            "off_target_shots_per_match",
+            "blocked_attacking_shots_per_match",
+            "inside_box_shots_per_match",
+            "outside_box_shots_per_match",
+            "woodwork_hits_per_match",
+            "big_chances_missed_per_match",
+            "inside_box_shot_share",
+            "on_target_shot_rate",
+            "offsides_per_match"
+          ],
+          "goals": [
+            "goals_per_match",
+            "expected_goals_per_match",
+            "inside_box_goals_per_match",
+            "outside_box_goals_per_match",
+            "non_penalty_goals_per_match",
+            "goals_per_shot",
+            "non_penalty_goals_per_total_shot",
+            "goals_relative_to_expected_goals",
+            "outside_box_goal_share"
+          ],
+          "set_pieces": [
+            "set_piece_shots_per_match",
+            "free_kick_goals_per_match",
+            "penalties_won_per_match",
+            "penalties_taken_per_match",
+            "penalty_goals_per_match",
+            "set_piece_shot_share"
+          ],
+          "carrying": [
+            "dribble_attempts_per_match",
+            "successful_dribbles_per_match",
+            "possession_losses_per_match",
+            "dispossessions_per_match",
+            "fouls_won_per_match",
+            "dribble_success_rate",
+            "dribble_attempts_per_100_touches",
+            "successful_dribbles_per_100_touches",
+            "possession_losses_per_100_touches",
+            "fouls_won_per_100_touches"
+          ],
+          "defending": [
+            "tackles_per_match",
+            "tackles_won_per_match",
+            "interceptions_per_match",
+            "ball_recoveries_per_match",
+            "attacking_third_possession_wins_per_match",
+            "clearances_per_match",
+            "defensive_outfielder_blocks_per_match",
+            "dribbled_past_per_match",
+            "errors_leading_to_shots_per_match",
+            "errors_leading_to_goals_per_match",
+            "tackle_success_rate",
+            "interception_share_of_tackles_and_interceptions",
+            "clearance_share_of_defensive_actions"
+          ],
+          "duels": [
+            "duels_won_per_match",
+            "duels_lost_per_match",
+            "ground_duels_won_per_match",
+            "aerial_duels_won_per_match",
+            "aerial_duels_lost_per_match",
+            "duels_contested_per_match",
+            "ground_duels_contested_per_match",
+            "aerial_duels_contested_per_match",
+            "overall_duel_win_rate",
+            "ground_duel_win_rate",
+            "aerial_duel_win_rate",
+            "aerial_share_of_duels"
+          ],
+          "discipline": [
+            "fouls_committed_per_match",
+            "yellow_cards_per_match",
+            "red_cards_per_match",
+            "yellow_cards_per_100_fouls",
+            "red_cards_per_100_fouls"
+          ],
+          "goalkeeping": [
+            "saves_per_match",
+            "gk_goals_conceded_per_match",
+            "inside_box_goals_conceded_per_match",
+            "outside_box_goals_conceded_per_match",
+            "inside_box_saves_per_match",
+            "outside_box_saves_per_match",
+            "goal_kicks_per_match",
+            "high_claims_per_match",
+            "punches_per_match",
+            "crosses_not_claimed_per_match",
+            "caught_saves_per_match",
+            "parried_saves_per_match",
+            "runs_out_per_match",
+            "successful_runs_out_per_match",
+            "penalties_faced_per_match",
+            "penalties_saved_per_match",
+            "save_rate",
+            "inside_box_share_of_saves",
+            "caught_save_share",
+            "punch_share_of_high_ball_actions",
+            "high_claim_rate",
+            "run_out_success_rate",
+            "penalty_save_rate"
+          ]
+        },
+        "best_validation_v3_loss": 0.09481386095285416,
+        "train": {
+          "v3_loss": 0.0681622251868248,
+          "group_balanced_reconstruction": 0.05434802174568176,
+          "variance_penalty": 0.38868263363838196,
+          "covariance_penalty": 0.05384307727217674,
+          "plain_reconstruction": 0.060081508823150186
+        },
+        "validation": {
+          "v3_loss": 0.09481386095285416,
+          "group_balanced_reconstruction": 0.07417045533657074,
+          "variance_penalty": 0.42381933331489563,
+          "covariance_penalty": 0.1982206404209137,
+          "plain_reconstruction": 0.08194335681506082
+        },
+        "test": {
+          "v3_loss": 0.08788235485553741,
+          "group_balanced_reconstruction": 0.067136749625206,
+          "variance_penalty": 0.48118066787719727,
+          "covariance_penalty": 0.15775468945503235,
+          "plain_reconstruction": 0.07230793121732704
+        }
+      },
+      "equal_weight_retrieval": {
+        "embeddings": "t2_ae3_ae3b_embeddings.csv",
+        "embedding_rows": 3143,
+        "coverage_by_split": {
+          "train": {
+            "matched": 2512
+          },
+          "test": {
+            "matched": 316
+          },
+          "validation": {
+            "matched": 315
+          }
+        },
+        "weights": {
+          "player": 1,
+          "team": 1,
+          "league": 1
+        },
+        "diagnostics": {
+          "outfield": {
+            "queries": 293,
+            "same_league_top10_share": 0.4,
+            "same_team_top10_share": 0.05187713310580205,
+            "top10_overlap_with_baseline": null
+          },
+          "goalkeeper": {
+            "queries": 23,
+            "same_league_top10_share": 0.24347826086956523,
+            "same_team_top10_share": 0.008695652173913044,
+            "top10_overlap_with_baseline": null
+          },
+          "all": {
+            "queries": 316,
+            "same_league_top10_share": 0.3886075949367089,
+            "same_team_top10_share": 0.048734177215189876,
+            "top10_overlap_with_baseline": null
+          }
+        }
+      }
+    },
+    "t3": {
+      "team_rows": 612,
+      "league_inference_rows": 32,
+      "split_counts": {
+        "train": 480,
+        "test": 68,
+        "validation": 64
+      },
+      "model": "246-64-32-16-32-64-123",
+      "best_epoch": 100,
+      "epochs_run": 100,
+      "best_validation_loss": 0.030054986476898193,
+      "best_validation_plain_loss": 0.013342976606396292,
+      "test_loss": 0.011998157923260729,
+      "test_loss_by_block": {
+        "raw": 0.011998157923260729
+      },
+      "reconstruction_loss_by_split": {
+        "train": {
+          "total": 0.010209442603149129,
+          "by_block": {
+            "raw": 0.010209442603149129
+          }
+        },
+        "validation": {
+          "total": 0.013342976606396292,
+          "by_block": {
+            "raw": 0.013342976606396292
+          }
+        },
+        "test": {
+          "total": 0.011998157923260729,
+          "by_block": {
+            "raw": 0.011998157923260729
+          }
+        }
+      },
+      "v3": {
+        "alpha": 0.03,
+        "beta": 0.04,
+        "loss": "group-balanced reconstruction + alpha*variance + beta*covariance (VICReg terms)",
+        "groups": {
+          "passing": [
+            "passes_per_match",
+            "completed_passes_per_match",
+            "touches_per_match",
+            "own_half_passes_per_match",
+            "opposition_half_passes_per_match",
+            "accurate_final_third_passes_per_match",
+            "pass_completion_rate",
+            "passes_per_touch",
+            "opposition_half_pass_share",
+            "own_half_pass_completion",
+            "opposition_half_pass_completion",
+            "accurate_final_third_pass_share"
+          ],
+          "long_passing": [
+            "long_balls_per_match",
+            "accurate_long_balls_per_match",
+            "chipped_passes_per_match",
+            "accurate_chipped_passes_per_match",
+            "long_ball_share_of_passes",
+            "long_ball_accuracy",
+            "chipped_pass_share_of_passes",
+            "chipped_pass_accuracy"
+          ],
+          "crossing": [
+            "crosses_per_match",
+            "accurate_crosses_per_match",
+            "cross_accuracy",
+            "crosses_per_100_passes",
+            "crosses_per_shot"
+          ],
+          "creating": [
+            "key_passes_per_match",
+            "shot_assists_per_match",
+            "big_chances_created_per_match",
+            "passes_leading_to_assists_per_match",
+            "assists_per_match",
+            "expected_assists_per_match",
+            "key_passes_per_100_passes",
+            "big_chances_per_shot_assist",
+            "assists_per_shot_assist"
+          ],
+          "shooting": [
+            "shots_per_match",
+            "on_target_shots_per_match",
+            "off_target_shots_per_match",
+            "blocked_attacking_shots_per_match",
+            "inside_box_shots_per_match",
+            "outside_box_shots_per_match",
+            "woodwork_hits_per_match",
+            "big_chances_missed_per_match",
+            "inside_box_shot_share",
+            "on_target_shot_rate",
+            "offsides_per_match"
+          ],
+          "goals": [
+            "goals_per_match",
+            "expected_goals_per_match",
+            "inside_box_goals_per_match",
+            "outside_box_goals_per_match",
+            "non_penalty_goals_per_match",
+            "goals_per_shot",
+            "non_penalty_goals_per_total_shot",
+            "goals_relative_to_expected_goals",
+            "outside_box_goal_share"
+          ],
+          "set_pieces": [
+            "set_piece_shots_per_match",
+            "free_kick_goals_per_match",
+            "penalties_won_per_match",
+            "penalties_taken_per_match",
+            "penalty_goals_per_match",
+            "set_piece_shot_share"
+          ],
+          "carrying": [
+            "dribble_attempts_per_match",
+            "successful_dribbles_per_match",
+            "possession_losses_per_match",
+            "dispossessions_per_match",
+            "fouls_won_per_match",
+            "dribble_success_rate",
+            "dribble_attempts_per_100_touches",
+            "successful_dribbles_per_100_touches",
+            "possession_losses_per_100_touches",
+            "fouls_won_per_100_touches"
+          ],
+          "defending": [
+            "tackles_per_match",
+            "tackles_won_per_match",
+            "interceptions_per_match",
+            "ball_recoveries_per_match",
+            "attacking_third_possession_wins_per_match",
+            "clearances_per_match",
+            "defensive_outfielder_blocks_per_match",
+            "dribbled_past_per_match",
+            "errors_leading_to_shots_per_match",
+            "errors_leading_to_goals_per_match",
+            "tackle_success_rate",
+            "interception_share_of_tackles_and_interceptions",
+            "clearance_share_of_defensive_actions"
+          ],
+          "duels": [
+            "duels_won_per_match",
+            "duels_lost_per_match",
+            "ground_duels_won_per_match",
+            "aerial_duels_won_per_match",
+            "aerial_duels_lost_per_match",
+            "duels_contested_per_match",
+            "ground_duels_contested_per_match",
+            "aerial_duels_contested_per_match",
+            "overall_duel_win_rate",
+            "ground_duel_win_rate",
+            "aerial_duel_win_rate",
+            "aerial_share_of_duels"
+          ],
+          "discipline": [
+            "fouls_committed_per_match",
+            "yellow_cards_per_match",
+            "red_cards_per_match",
+            "yellow_cards_per_100_fouls",
+            "red_cards_per_100_fouls"
+          ],
+          "goalkeeping": [
+            "saves_per_match",
+            "gk_goals_conceded_per_match",
+            "inside_box_goals_conceded_per_match",
+            "outside_box_goals_conceded_per_match",
+            "inside_box_saves_per_match",
+            "outside_box_saves_per_match",
+            "goal_kicks_per_match",
+            "high_claims_per_match",
+            "punches_per_match",
+            "crosses_not_claimed_per_match",
+            "caught_saves_per_match",
+            "parried_saves_per_match",
+            "runs_out_per_match",
+            "successful_runs_out_per_match",
+            "penalties_faced_per_match",
+            "penalties_saved_per_match",
+            "save_rate",
+            "inside_box_share_of_saves",
+            "caught_save_share",
+            "punch_share_of_high_ball_actions",
+            "high_claim_rate",
+            "run_out_success_rate",
+            "penalty_save_rate"
+          ]
+        },
+        "best_validation_v3_loss": 0.030054986476898193,
+        "train": {
+          "v3_loss": 0.024501105770468712,
+          "group_balanced_reconstruction": 0.010342632420361042,
+          "variance_penalty": 0.4201463758945465,
+          "covariance_penalty": 0.0388520322740078,
+          "plain_reconstruction": 0.010209442603149129
+        },
+        "validation": {
+          "v3_loss": 0.030054986476898193,
+          "group_balanced_reconstruction": 0.013608238659799099,
+          "variance_penalty": 0.4342181086540222,
+          "covariance_penalty": 0.08550510555505753,
+          "plain_reconstruction": 0.013342976606396292
+        },
+        "test": {
+          "v3_loss": 0.02792593091726303,
+          "group_balanced_reconstruction": 0.012473504059016705,
+          "variance_penalty": 0.4357108175754547,
+          "covariance_penalty": 0.05952751263976097,
+          "plain_reconstruction": 0.011998157923260729
+        }
+      },
+      "equal_weight_retrieval": {
+        "embeddings": "t3_ae3_ae3b_embeddings.csv",
+        "embedding_rows": 3143,
+        "coverage_by_split": {
+          "train": {
+            "matched": 2512
+          },
+          "test": {
+            "matched": 316
+          },
+          "validation": {
+            "matched": 315
+          }
+        },
+        "weights": {
+          "player": 1,
+          "team": 1,
+          "league": 1
+        },
+        "diagnostics": {
+          "outfield": {
+            "queries": 293,
+            "same_league_top10_share": 0.2651877133105802,
+            "same_team_top10_share": 0.03822525597269624,
+            "top10_overlap_with_baseline": null
+          },
+          "goalkeeper": {
+            "queries": 23,
+            "same_league_top10_share": 0.2608695652173913,
+            "same_team_top10_share": 0.008695652173913044,
+            "top10_overlap_with_baseline": null
+          },
+          "all": {
+            "queries": 316,
+            "same_league_top10_share": 0.264873417721519,
+            "same_team_top10_share": 0.036075949367088606,
+            "top10_overlap_with_baseline": null
+          }
+        }
+      }
+    },
+    "t4": {
+      "team_rows": 612,
+      "league_inference_rows": 32,
+      "split_counts": {
+        "train": 480,
+        "test": 68,
+        "validation": 64
+      },
+      "model": "369-64-32-16-32-64-246",
+      "best_epoch": 100,
+      "epochs_run": 100,
+      "best_validation_loss": 0.03929738700389862,
+      "best_validation_plain_loss": 0.025269204590289397,
+      "test_loss": 0.023261672679566213,
+      "test_loss_by_block": {
+        "raw": 0.011825754300429939,
+        "trait_level": 0.03469759105870249
+      },
+      "reconstruction_loss_by_split": {
+        "train": {
+          "total": 0.021680229163354922,
+          "by_block": {
+            "raw": 0.010828476364982749,
+            "trait_level": 0.032531981961727095
+          }
+        },
+        "validation": {
+          "total": 0.025269204590289397,
+          "by_block": {
+            "raw": 0.01240062800663599,
+            "trait_level": 0.03813778117394281
+          }
+        },
+        "test": {
+          "total": 0.023261672679566213,
+          "by_block": {
+            "raw": 0.011825754300429939,
+            "trait_level": 0.03469759105870249
+          }
+        }
+      },
+      "v3": {
+        "alpha": 0.03,
+        "beta": 0.04,
+        "loss": "group-balanced reconstruction + alpha*variance + beta*covariance (VICReg terms)",
+        "groups": {
+          "passing": [
+            "passes_per_match",
+            "completed_passes_per_match",
+            "touches_per_match",
+            "own_half_passes_per_match",
+            "opposition_half_passes_per_match",
+            "accurate_final_third_passes_per_match",
+            "pass_completion_rate",
+            "passes_per_touch",
+            "opposition_half_pass_share",
+            "own_half_pass_completion",
+            "opposition_half_pass_completion",
+            "accurate_final_third_pass_share"
+          ],
+          "long_passing": [
+            "long_balls_per_match",
+            "accurate_long_balls_per_match",
+            "chipped_passes_per_match",
+            "accurate_chipped_passes_per_match",
+            "long_ball_share_of_passes",
+            "long_ball_accuracy",
+            "chipped_pass_share_of_passes",
+            "chipped_pass_accuracy"
+          ],
+          "crossing": [
+            "crosses_per_match",
+            "accurate_crosses_per_match",
+            "cross_accuracy",
+            "crosses_per_100_passes",
+            "crosses_per_shot"
+          ],
+          "creating": [
+            "key_passes_per_match",
+            "shot_assists_per_match",
+            "big_chances_created_per_match",
+            "passes_leading_to_assists_per_match",
+            "assists_per_match",
+            "expected_assists_per_match",
+            "key_passes_per_100_passes",
+            "big_chances_per_shot_assist",
+            "assists_per_shot_assist"
+          ],
+          "shooting": [
+            "shots_per_match",
+            "on_target_shots_per_match",
+            "off_target_shots_per_match",
+            "blocked_attacking_shots_per_match",
+            "inside_box_shots_per_match",
+            "outside_box_shots_per_match",
+            "woodwork_hits_per_match",
+            "big_chances_missed_per_match",
+            "inside_box_shot_share",
+            "on_target_shot_rate",
+            "offsides_per_match"
+          ],
+          "goals": [
+            "goals_per_match",
+            "expected_goals_per_match",
+            "inside_box_goals_per_match",
+            "outside_box_goals_per_match",
+            "non_penalty_goals_per_match",
+            "goals_per_shot",
+            "non_penalty_goals_per_total_shot",
+            "goals_relative_to_expected_goals",
+            "outside_box_goal_share"
+          ],
+          "set_pieces": [
+            "set_piece_shots_per_match",
+            "free_kick_goals_per_match",
+            "penalties_won_per_match",
+            "penalties_taken_per_match",
+            "penalty_goals_per_match",
+            "set_piece_shot_share"
+          ],
+          "carrying": [
+            "dribble_attempts_per_match",
+            "successful_dribbles_per_match",
+            "possession_losses_per_match",
+            "dispossessions_per_match",
+            "fouls_won_per_match",
+            "dribble_success_rate",
+            "dribble_attempts_per_100_touches",
+            "successful_dribbles_per_100_touches",
+            "possession_losses_per_100_touches",
+            "fouls_won_per_100_touches"
+          ],
+          "defending": [
+            "tackles_per_match",
+            "tackles_won_per_match",
+            "interceptions_per_match",
+            "ball_recoveries_per_match",
+            "attacking_third_possession_wins_per_match",
+            "clearances_per_match",
+            "defensive_outfielder_blocks_per_match",
+            "dribbled_past_per_match",
+            "errors_leading_to_shots_per_match",
+            "errors_leading_to_goals_per_match",
+            "tackle_success_rate",
+            "interception_share_of_tackles_and_interceptions",
+            "clearance_share_of_defensive_actions"
+          ],
+          "duels": [
+            "duels_won_per_match",
+            "duels_lost_per_match",
+            "ground_duels_won_per_match",
+            "aerial_duels_won_per_match",
+            "aerial_duels_lost_per_match",
+            "duels_contested_per_match",
+            "ground_duels_contested_per_match",
+            "aerial_duels_contested_per_match",
+            "overall_duel_win_rate",
+            "ground_duel_win_rate",
+            "aerial_duel_win_rate",
+            "aerial_share_of_duels"
+          ],
+          "discipline": [
+            "fouls_committed_per_match",
+            "yellow_cards_per_match",
+            "red_cards_per_match",
+            "yellow_cards_per_100_fouls",
+            "red_cards_per_100_fouls"
+          ],
+          "goalkeeping": [
+            "saves_per_match",
+            "gk_goals_conceded_per_match",
+            "inside_box_goals_conceded_per_match",
+            "outside_box_goals_conceded_per_match",
+            "inside_box_saves_per_match",
+            "outside_box_saves_per_match",
+            "goal_kicks_per_match",
+            "high_claims_per_match",
+            "punches_per_match",
+            "crosses_not_claimed_per_match",
+            "caught_saves_per_match",
+            "parried_saves_per_match",
+            "runs_out_per_match",
+            "successful_runs_out_per_match",
+            "penalties_faced_per_match",
+            "penalties_saved_per_match",
+            "save_rate",
+            "inside_box_share_of_saves",
+            "caught_save_share",
+            "punch_share_of_high_ball_actions",
+            "high_claim_rate",
+            "run_out_success_rate",
+            "penalty_save_rate"
+          ]
+        },
+        "best_validation_v3_loss": 0.03929738700389862,
+        "train": {
+          "v3_loss": 0.033253684639930725,
+          "group_balanced_reconstruction": 0.02200371026992798,
+          "variance_penalty": 0.34387487173080444,
+          "covariance_penalty": 0.023343225941061974,
+          "plain_reconstruction": 0.021680229163354922
+        },
+        "validation": {
+          "v3_loss": 0.03929738700389862,
+          "group_balanced_reconstruction": 0.02583683654665947,
+          "variance_penalty": 0.3520606756210327,
+          "covariance_penalty": 0.07246828824281693,
+          "plain_reconstruction": 0.025269204590289397
+        },
+        "test": {
+          "v3_loss": 0.036704808473587036,
+          "group_balanced_reconstruction": 0.023774385452270508,
+          "variance_penalty": 0.36273428797721863,
+          "covariance_penalty": 0.05120992287993431,
+          "plain_reconstruction": 0.023261672679566213
+        }
+      },
+      "equal_weight_retrieval": {
+        "embeddings": "t4_ae3_ae3b_embeddings.csv",
+        "embedding_rows": 3143,
+        "coverage_by_split": {
+          "train": {
+            "matched": 2512
+          },
+          "test": {
+            "matched": 316
+          },
+          "validation": {
+            "matched": 315
+          }
+        },
+        "weights": {
+          "player": 1,
+          "team": 1,
+          "league": 1
+        },
+        "diagnostics": {
+          "outfield": {
+            "queries": 293,
+            "same_league_top10_share": 0.29692832764505117,
+            "same_team_top10_share": 0.048464163822525594,
+            "top10_overlap_with_baseline": null
+          },
+          "goalkeeper": {
+            "queries": 23,
+            "same_league_top10_share": 0.25217391304347825,
+            "same_team_top10_share": 0.008695652173913044,
+            "top10_overlap_with_baseline": null
+          },
+          "all": {
+            "queries": 316,
+            "same_league_top10_share": 0.2936708860759494,
+            "same_team_top10_share": 0.04556962025316456,
+            "top10_overlap_with_baseline": null
+          }
+        }
+      }
+    },
+    "t3_d08": {
+      "model": "246-64-32-8-32-64-123",
+      "best_epoch": 100,
+      "best_validation_loss": 0.022749587893486023,
+      "best_validation_plain_loss": 0.01569898098770666,
+      "test_loss": 0.014115178219171015,
+      "test_loss_by_block": {
+        "raw": 0.014115178219171015
+      },
+      "v3": {
+        "alpha": 0.03,
+        "beta": 0.04,
+        "loss": "group-balanced reconstruction + alpha*variance + beta*covariance (VICReg terms)",
+        "groups": {
+          "passing": [
+            "passes_per_match",
+            "completed_passes_per_match",
+            "touches_per_match",
+            "own_half_passes_per_match",
+            "opposition_half_passes_per_match",
+            "accurate_final_third_passes_per_match",
+            "pass_completion_rate",
+            "passes_per_touch",
+            "opposition_half_pass_share",
+            "own_half_pass_completion",
+            "opposition_half_pass_completion",
+            "accurate_final_third_pass_share"
+          ],
+          "long_passing": [
+            "long_balls_per_match",
+            "accurate_long_balls_per_match",
+            "chipped_passes_per_match",
+            "accurate_chipped_passes_per_match",
+            "long_ball_share_of_passes",
+            "long_ball_accuracy",
+            "chipped_pass_share_of_passes",
+            "chipped_pass_accuracy"
+          ],
+          "crossing": [
+            "crosses_per_match",
+            "accurate_crosses_per_match",
+            "cross_accuracy",
+            "crosses_per_100_passes",
+            "crosses_per_shot"
+          ],
+          "creating": [
+            "key_passes_per_match",
+            "shot_assists_per_match",
+            "big_chances_created_per_match",
+            "passes_leading_to_assists_per_match",
+            "assists_per_match",
+            "expected_assists_per_match",
+            "key_passes_per_100_passes",
+            "big_chances_per_shot_assist",
+            "assists_per_shot_assist"
+          ],
+          "shooting": [
+            "shots_per_match",
+            "on_target_shots_per_match",
+            "off_target_shots_per_match",
+            "blocked_attacking_shots_per_match",
+            "inside_box_shots_per_match",
+            "outside_box_shots_per_match",
+            "woodwork_hits_per_match",
+            "big_chances_missed_per_match",
+            "inside_box_shot_share",
+            "on_target_shot_rate",
+            "offsides_per_match"
+          ],
+          "goals": [
+            "goals_per_match",
+            "expected_goals_per_match",
+            "inside_box_goals_per_match",
+            "outside_box_goals_per_match",
+            "non_penalty_goals_per_match",
+            "goals_per_shot",
+            "non_penalty_goals_per_total_shot",
+            "goals_relative_to_expected_goals",
+            "outside_box_goal_share"
+          ],
+          "set_pieces": [
+            "set_piece_shots_per_match",
+            "free_kick_goals_per_match",
+            "penalties_won_per_match",
+            "penalties_taken_per_match",
+            "penalty_goals_per_match",
+            "set_piece_shot_share"
+          ],
+          "carrying": [
+            "dribble_attempts_per_match",
+            "successful_dribbles_per_match",
+            "possession_losses_per_match",
+            "dispossessions_per_match",
+            "fouls_won_per_match",
+            "dribble_success_rate",
+            "dribble_attempts_per_100_touches",
+            "successful_dribbles_per_100_touches",
+            "possession_losses_per_100_touches",
+            "fouls_won_per_100_touches"
+          ],
+          "defending": [
+            "tackles_per_match",
+            "tackles_won_per_match",
+            "interceptions_per_match",
+            "ball_recoveries_per_match",
+            "attacking_third_possession_wins_per_match",
+            "clearances_per_match",
+            "defensive_outfielder_blocks_per_match",
+            "dribbled_past_per_match",
+            "errors_leading_to_shots_per_match",
+            "errors_leading_to_goals_per_match",
+            "tackle_success_rate",
+            "interception_share_of_tackles_and_interceptions",
+            "clearance_share_of_defensive_actions"
+          ],
+          "duels": [
+            "duels_won_per_match",
+            "duels_lost_per_match",
+            "ground_duels_won_per_match",
+            "aerial_duels_won_per_match",
+            "aerial_duels_lost_per_match",
+            "duels_contested_per_match",
+            "ground_duels_contested_per_match",
+            "aerial_duels_contested_per_match",
+            "overall_duel_win_rate",
+            "ground_duel_win_rate",
+            "aerial_duel_win_rate",
+            "aerial_share_of_duels"
+          ],
+          "discipline": [
+            "fouls_committed_per_match",
+            "yellow_cards_per_match",
+            "red_cards_per_match",
+            "yellow_cards_per_100_fouls",
+            "red_cards_per_100_fouls"
+          ],
+          "goalkeeping": [
+            "saves_per_match",
+            "gk_goals_conceded_per_match",
+            "inside_box_goals_conceded_per_match",
+            "outside_box_goals_conceded_per_match",
+            "inside_box_saves_per_match",
+            "outside_box_saves_per_match",
+            "goal_kicks_per_match",
+            "high_claims_per_match",
+            "punches_per_match",
+            "crosses_not_claimed_per_match",
+            "caught_saves_per_match",
+            "parried_saves_per_match",
+            "runs_out_per_match",
+            "successful_runs_out_per_match",
+            "penalties_faced_per_match",
+            "penalties_saved_per_match",
+            "save_rate",
+            "inside_box_share_of_saves",
+            "caught_save_share",
+            "punch_share_of_high_ball_actions",
+            "high_claim_rate",
+            "run_out_success_rate",
+            "penalty_save_rate"
+          ]
+        },
+        "best_validation_v3_loss": 0.022749587893486023,
+        "train": {
+          "v3_loss": 0.01729741133749485,
+          "group_balanced_reconstruction": 0.013523806817829609,
+          "variance_penalty": 0.12361348420381546,
+          "covariance_penalty": 0.001630015205591917,
+          "plain_reconstruction": 0.012687188168154551
+        },
+        "validation": {
+          "v3_loss": 0.022749587893486023,
+          "group_balanced_reconstruction": 0.016931992024183273,
+          "variance_penalty": 0.1399955153465271,
+          "covariance_penalty": 0.04044322669506073,
+          "plain_reconstruction": 0.01569898098770666
+        },
+        "test": {
+          "v3_loss": 0.02191539853811264,
+          "group_balanced_reconstruction": 0.015526220202445984,
+          "variance_penalty": 0.14749814569950104,
+          "covariance_penalty": 0.04910585656762123,
+          "plain_reconstruction": 0.014115178219171015
+        }
+      }
+    },
+    "t4_d08": {
+      "model": "369-64-32-8-32-64-246",
+      "best_epoch": 96,
+      "best_validation_loss": 0.040095627307891846,
+      "best_validation_plain_loss": 0.03116199852015278,
+      "test_loss": 0.02899946529979284,
+      "test_loss_by_block": {
+        "raw": 0.014446830885653662,
+        "trait_level": 0.043552099713932015
+      },
+      "v3": {
+        "alpha": 0.03,
+        "beta": 0.04,
+        "loss": "group-balanced reconstruction + alpha*variance + beta*covariance (VICReg terms)",
+        "groups": {
+          "passing": [
+            "passes_per_match",
+            "completed_passes_per_match",
+            "touches_per_match",
+            "own_half_passes_per_match",
+            "opposition_half_passes_per_match",
+            "accurate_final_third_passes_per_match",
+            "pass_completion_rate",
+            "passes_per_touch",
+            "opposition_half_pass_share",
+            "own_half_pass_completion",
+            "opposition_half_pass_completion",
+            "accurate_final_third_pass_share"
+          ],
+          "long_passing": [
+            "long_balls_per_match",
+            "accurate_long_balls_per_match",
+            "chipped_passes_per_match",
+            "accurate_chipped_passes_per_match",
+            "long_ball_share_of_passes",
+            "long_ball_accuracy",
+            "chipped_pass_share_of_passes",
+            "chipped_pass_accuracy"
+          ],
+          "crossing": [
+            "crosses_per_match",
+            "accurate_crosses_per_match",
+            "cross_accuracy",
+            "crosses_per_100_passes",
+            "crosses_per_shot"
+          ],
+          "creating": [
+            "key_passes_per_match",
+            "shot_assists_per_match",
+            "big_chances_created_per_match",
+            "passes_leading_to_assists_per_match",
+            "assists_per_match",
+            "expected_assists_per_match",
+            "key_passes_per_100_passes",
+            "big_chances_per_shot_assist",
+            "assists_per_shot_assist"
+          ],
+          "shooting": [
+            "shots_per_match",
+            "on_target_shots_per_match",
+            "off_target_shots_per_match",
+            "blocked_attacking_shots_per_match",
+            "inside_box_shots_per_match",
+            "outside_box_shots_per_match",
+            "woodwork_hits_per_match",
+            "big_chances_missed_per_match",
+            "inside_box_shot_share",
+            "on_target_shot_rate",
+            "offsides_per_match"
+          ],
+          "goals": [
+            "goals_per_match",
+            "expected_goals_per_match",
+            "inside_box_goals_per_match",
+            "outside_box_goals_per_match",
+            "non_penalty_goals_per_match",
+            "goals_per_shot",
+            "non_penalty_goals_per_total_shot",
+            "goals_relative_to_expected_goals",
+            "outside_box_goal_share"
+          ],
+          "set_pieces": [
+            "set_piece_shots_per_match",
+            "free_kick_goals_per_match",
+            "penalties_won_per_match",
+            "penalties_taken_per_match",
+            "penalty_goals_per_match",
+            "set_piece_shot_share"
+          ],
+          "carrying": [
+            "dribble_attempts_per_match",
+            "successful_dribbles_per_match",
+            "possession_losses_per_match",
+            "dispossessions_per_match",
+            "fouls_won_per_match",
+            "dribble_success_rate",
+            "dribble_attempts_per_100_touches",
+            "successful_dribbles_per_100_touches",
+            "possession_losses_per_100_touches",
+            "fouls_won_per_100_touches"
+          ],
+          "defending": [
+            "tackles_per_match",
+            "tackles_won_per_match",
+            "interceptions_per_match",
+            "ball_recoveries_per_match",
+            "attacking_third_possession_wins_per_match",
+            "clearances_per_match",
+            "defensive_outfielder_blocks_per_match",
+            "dribbled_past_per_match",
+            "errors_leading_to_shots_per_match",
+            "errors_leading_to_goals_per_match",
+            "tackle_success_rate",
+            "interception_share_of_tackles_and_interceptions",
+            "clearance_share_of_defensive_actions"
+          ],
+          "duels": [
+            "duels_won_per_match",
+            "duels_lost_per_match",
+            "ground_duels_won_per_match",
+            "aerial_duels_won_per_match",
+            "aerial_duels_lost_per_match",
+            "duels_contested_per_match",
+            "ground_duels_contested_per_match",
+            "aerial_duels_contested_per_match",
+            "overall_duel_win_rate",
+            "ground_duel_win_rate",
+            "aerial_duel_win_rate",
+            "aerial_share_of_duels"
+          ],
+          "discipline": [
+            "fouls_committed_per_match",
+            "yellow_cards_per_match",
+            "red_cards_per_match",
+            "yellow_cards_per_100_fouls",
+            "red_cards_per_100_fouls"
+          ],
+          "goalkeeping": [
+            "saves_per_match",
+            "gk_goals_conceded_per_match",
+            "inside_box_goals_conceded_per_match",
+            "outside_box_goals_conceded_per_match",
+            "inside_box_saves_per_match",
+            "outside_box_saves_per_match",
+            "goal_kicks_per_match",
+            "high_claims_per_match",
+            "punches_per_match",
+            "crosses_not_claimed_per_match",
+            "caught_saves_per_match",
+            "parried_saves_per_match",
+            "runs_out_per_match",
+            "successful_runs_out_per_match",
+            "penalties_faced_per_match",
+            "penalties_saved_per_match",
+            "save_rate",
+            "inside_box_share_of_saves",
+            "caught_save_share",
+            "punch_share_of_high_ball_actions",
+            "high_claim_rate",
+            "run_out_success_rate",
+            "penalty_save_rate"
+          ]
+        },
+        "best_validation_v3_loss": 0.040095627307891846,
+        "train": {
+          "v3_loss": 0.032038915902376175,
+          "group_balanced_reconstruction": 0.028837813064455986,
+          "variance_penalty": 0.09866253286600113,
+          "covariance_penalty": 0.006030713208019733,
+          "plain_reconstruction": 0.02753741660536639
+        },
+        "validation": {
+          "v3_loss": 0.040095627307891846,
+          "group_balanced_reconstruction": 0.033003173768520355,
+          "variance_penalty": 0.0922124832868576,
+          "covariance_penalty": 0.10815194994211197,
+          "plain_reconstruction": 0.03116199852015278
+        },
+        "test": {
+          "v3_loss": 0.03632492944598198,
+          "group_balanced_reconstruction": 0.030901184305548668,
+          "variance_penalty": 0.12593558430671692,
+          "covariance_penalty": 0.04114196076989174,
+          "plain_reconstruction": 0.02899946529979284
+        }
+      }
+    }
+  },
+  "weight_trials": {
+    "w0_player_only": {
+      "embeddings": "t4_ae3_ae3b_w0_player_only_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 1.0,
+        "team": 0.0,
+        "league": 0.0
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.18532423208191126,
+          "same_team_top10_share": 0.011604095563139932,
+          "top10_overlap_with_baseline": 1.0
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.21304347826086956,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 1.0
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.18734177215189873,
+          "same_team_top10_share": 0.01139240506329114,
+          "top10_overlap_with_baseline": 1.0
+        }
+      }
+    },
+    "w1_equal": {
+      "embeddings": "t4_ae3_ae3b_w1_equal_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 0.3333333333333333,
+        "team": 0.3333333333333333,
+        "league": 0.3333333333333333
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.29692832764505117,
+          "same_team_top10_share": 0.048464163822525594,
+          "top10_overlap_with_baseline": 0.6174061433447099
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.25217391304347825,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.7695652173913043
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.2936708860759494,
+          "same_team_top10_share": 0.04556962025316456,
+          "top10_overlap_with_baseline": 0.6284810126582279
+        }
+      }
+    },
+    "w2_player_priority": {
+      "embeddings": "t4_ae3_ae3b_w2_player_priority_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 0.6,
+        "team": 0.25,
+        "league": 0.15
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.23242320819112627,
+          "same_team_top10_share": 0.026621160409556314,
+          "top10_overlap_with_baseline": 0.8040955631399317
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.22608695652173913,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.8913043478260869
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.23196202531645568,
+          "same_team_top10_share": 0.02531645569620253,
+          "top10_overlap_with_baseline": 0.8104430379746836
+        }
+      }
+    },
+    "w3_team_priority": {
+      "embeddings": "t4_ae3_ae3b_w3_team_priority_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 0.25,
+        "team": 0.6,
+        "league": 0.15
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.27508532423208193,
+          "same_team_top10_share": 0.06348122866894199,
+          "top10_overlap_with_baseline": 0.44607508532423207
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.21739130434782608,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.7043478260869565
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.2708860759493671,
+          "same_team_top10_share": 0.05949367088607595,
+          "top10_overlap_with_baseline": 0.464873417721519
+        }
+      }
+    },
+    "w4_league_priority": {
+      "embeddings": "t4_ae3_ae3b_w4_league_priority_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 0.25,
+        "team": 0.15,
+        "league": 0.6
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.39283276450511945,
+          "same_team_top10_share": 0.04436860068259386,
+          "top10_overlap_with_baseline": 0.6515358361774745
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.2608695652173913,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.7130434782608696
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.3832278481012658,
+          "same_team_top10_share": 0.04177215189873418,
+          "top10_overlap_with_baseline": 0.6560126582278482
+        }
+      }
+    },
+    "w5_league_light": {
+      "embeddings": "t4_ae3_ae3b_w5_league_light_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 0.55,
+        "team": 0.4,
+        "league": 0.05
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.22559726962457338,
+          "same_team_top10_share": 0.03447098976109215,
+          "top10_overlap_with_baseline": 0.7078498293515358
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.23478260869565218,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.8652173913043477
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.22626582278481014,
+          "same_team_top10_share": 0.03259493670886076,
+          "top10_overlap_with_baseline": 0.7193037974683545
+        }
+      }
+    }
+  },
+  "dimension_trials": {
+    "t3_ae3_ae3b_d08": {
+      "embeddings": "t3_ae3_ae3b_d08_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 1,
+        "team": 1,
+        "league": 1
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.2617747440273038,
+          "same_team_top10_share": 0.0348122866894198,
+          "top10_overlap_with_baseline": 0.5075085324232081
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.2217391304347826,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.8434782608695651
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.2588607594936709,
+          "same_team_top10_share": 0.03291139240506329,
+          "top10_overlap_with_baseline": 0.5319620253164556
+        }
+      }
+    },
+    "t3_ae3_ae3b_d32": {
+      "embeddings": "t3_ae3_ae3b_d32_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 1,
+        "team": 1,
+        "league": 1
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.26552901023890785,
+          "same_team_top10_share": 0.03924914675767918,
+          "top10_overlap_with_baseline": 0.6098976109215016
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.2565217391304348,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.9086956521739131
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.264873417721519,
+          "same_team_top10_share": 0.037025316455696206,
+          "top10_overlap_with_baseline": 0.6316455696202532
+        }
+      }
+    },
+    "t3_d08_ae3_ae3b": {
+      "embeddings": "t3_d08_ae3_ae3b_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 1,
+        "team": 1,
+        "league": 1
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.2819112627986348,
+          "same_team_top10_share": 0.049146757679180884,
+          "top10_overlap_with_baseline": 0.6832764505119453
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.24782608695652175,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.7478260869565218
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.27943037974683543,
+          "same_team_top10_share": 0.046202531645569624,
+          "top10_overlap_with_baseline": 0.6879746835443038
+        }
+      }
+    },
+    "t3_d08_ae3_ae3b_d08": {
+      "embeddings": "t3_d08_ae3_ae3b_d08_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 1,
+        "team": 1,
+        "league": 1
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.283617747440273,
+          "same_team_top10_share": 0.041979522184300344,
+          "top10_overlap_with_baseline": 0.4808873720136519
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.22608695652173913,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.7347826086956522
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.27943037974683543,
+          "same_team_top10_share": 0.03955696202531646,
+          "top10_overlap_with_baseline": 0.499367088607595
+        }
+      }
+    },
+    "t3_d08_ae3_ae3b_d32": {
+      "embeddings": "t3_d08_ae3_ae3b_d32_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 1,
+        "team": 1,
+        "league": 1
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.29488054607508535,
+          "same_team_top10_share": 0.050511945392491465,
+          "top10_overlap_with_baseline": 0.5177474402730375
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.24347826086956523,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.726086956521739
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.2911392405063291,
+          "same_team_top10_share": 0.04746835443037975,
+          "top10_overlap_with_baseline": 0.5329113924050634
+        }
+      }
+    },
+    "t4_ae3_ae3b_d08": {
+      "embeddings": "t4_ae3_ae3b_d08_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 1,
+        "team": 1,
+        "league": 1
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.29897610921501705,
+          "same_team_top10_share": 0.040955631399317405,
+          "top10_overlap_with_baseline": 0.5525597269624574
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.21739130434782608,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.8086956521739131
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.2930379746835443,
+          "same_team_top10_share": 0.03860759493670886,
+          "top10_overlap_with_baseline": 0.5712025316455697
+        }
+      }
+    },
+    "t4_ae3_ae3b_d32": {
+      "embeddings": "t4_ae3_ae3b_d32_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 1,
+        "team": 1,
+        "league": 1
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.30921501706484644,
+          "same_team_top10_share": 0.050853242320819114,
+          "top10_overlap_with_baseline": 0.6242320819112628
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.24782608695652175,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.8695652173913043
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.304746835443038,
+          "same_team_top10_share": 0.047784810126582276,
+          "top10_overlap_with_baseline": 0.6420886075949367
+        }
+      }
+    },
+    "t4_d08_ae3_ae3b": {
+      "embeddings": "t4_d08_ae3_ae3b_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 1,
+        "team": 1,
+        "league": 1
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.30716723549488056,
+          "same_team_top10_share": 0.04368600682593857,
+          "top10_overlap_with_baseline": 0.7675767918088737
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.25217391304347825,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.8608695652173913
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.3031645569620253,
+          "same_team_top10_share": 0.04113924050632911,
+          "top10_overlap_with_baseline": 0.774367088607595
+        }
+      }
+    },
+    "t4_d08_ae3_ae3b_d08": {
+      "embeddings": "t4_d08_ae3_ae3b_d08_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 1,
+        "team": 1,
+        "league": 1
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.30341296928327643,
+          "same_team_top10_share": 0.03890784982935153,
+          "top10_overlap_with_baseline": 0.504778156996587
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.21739130434782608,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.7652173913043478
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.2971518987341772,
+          "same_team_top10_share": 0.03670886075949367,
+          "top10_overlap_with_baseline": 0.5237341772151899
+        }
+      }
+    },
+    "t4_d08_ae3_ae3b_d32": {
+      "embeddings": "t4_d08_ae3_ae3b_d32_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 1,
+        "team": 1,
+        "league": 1
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.3129692832764505,
+          "same_team_top10_share": 0.04368600682593857,
+          "top10_overlap_with_baseline": 0.5761092150170649
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.24347826086956523,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.7999999999999999
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.30791139240506327,
+          "same_team_top10_share": 0.04113924050632911,
+          "top10_overlap_with_baseline": 0.5924050632911392
+        }
+      }
+    }
+  },
+  "spread": {
+    "v2": {
+      "players": {
+        "D": {
+          "random_pair_cosine": 0.8380425558199207,
+          "mean_vector_norm": 0.9155284690791775,
+          "effective_rank": 10.064829751892283,
+          "dimensions": 16
+        },
+        "F": {
+          "random_pair_cosine": 0.8438712205062785,
+          "mean_vector_norm": 0.9187616889715473,
+          "effective_rank": 10.069855678232063,
+          "dimensions": 16
+        },
+        "G": {
+          "random_pair_cosine": 0.850647630989298,
+          "mean_vector_norm": 0.9226637969478868,
+          "effective_rank": 7.016765211314765,
+          "dimensions": 16
+        },
+        "M": {
+          "random_pair_cosine": 0.8108265487816596,
+          "mean_vector_norm": 0.9005454564058846,
+          "effective_rank": 12.6539559363388,
+          "dimensions": 16
+        }
+      },
+      "t4": {
+        "team": {
+          "random_pair_cosine": 0.7444709966443311,
+          "mean_vector_norm": 0.8630692484995843,
+          "effective_rank": 4.412043950590677,
+          "dimensions": 16
+        },
+        "league": {
+          "random_pair_cosine": 0.7608842162648811,
+          "mean_vector_norm": 0.8765595155679831,
+          "effective_rank": 2.665760394136756,
+          "dimensions": 16
+        }
+      }
+    },
+    "v3": {
+      "players": {
+        "D": {
+          "random_pair_cosine": 0.7056318621443363,
+          "mean_vector_norm": 0.8401810359067521,
+          "effective_rank": 13.801210407941177,
+          "dimensions": 16
+        },
+        "F": {
+          "random_pair_cosine": 0.7283047863332376,
+          "mean_vector_norm": 0.8536644565737559,
+          "effective_rank": 13.202658380062674,
+          "dimensions": 16
+        },
+        "G": {
+          "random_pair_cosine": 0.7191177711102912,
+          "mean_vector_norm": 0.848740603973652,
+          "effective_rank": 8.409787547870605,
+          "dimensions": 16
+        },
+        "M": {
+          "random_pair_cosine": 0.6727632490444688,
+          "mean_vector_norm": 0.8203854936635017,
+          "effective_rank": 14.495035630977268,
+          "dimensions": 16
+        }
+      },
+      "t4": {
+        "team": {
+          "random_pair_cosine": 0.8026558129284527,
+          "mean_vector_norm": 0.896090548299002,
+          "effective_rank": 12.12270626723598,
+          "dimensions": 16
+        },
+        "league": {
+          "random_pair_cosine": 0.8876104464394406,
+          "mean_vector_norm": 0.9439929128811884,
+          "effective_rank": 7.659216616817155,
+          "dimensions": 16
+        }
+      }
+    }
+  },
+  "diagnostics_rule": "test-only queries and candidates, same position, own club not excluded (as v2)"
+}

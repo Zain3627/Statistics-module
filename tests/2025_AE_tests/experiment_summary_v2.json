@@ -1,0 +1,1436 @@
+{
+  "player_models": {
+    "ae0a": {
+      "experiment_id": "ae0a",
+      "players": 2917,
+      "split_counts": {
+        "train": 2332,
+        "test": 293,
+        "validation": 292
+      },
+      "feature_count": 70,
+      "embedding_size": 16,
+      "architecture": "73-64-32-16-32-64-70",
+      "epochs_run": 100,
+      "best_epoch": 98,
+      "best_validation_loss": 0.014294190874508153,
+      "test_loss": 0.014670168988272045,
+      "test_loss_by_block": {
+        "raw": 0.014670168988272045
+      },
+      "test_loss_by_position": {
+        "D": {
+          "raw": 0.014419015387213676
+        },
+        "M": {
+          "raw": 0.013390294543257198
+        },
+        "F": {
+          "raw": 0.017634056183399707
+        }
+      },
+      "known_domestic_leagues_by_split": null,
+      "train_loss_at_best_epoch": 0.013301592174246165
+    },
+    "ae0b": {
+      "experiment_id": "ae0b",
+      "players": 2917,
+      "split_counts": {
+        "train": 2332,
+        "test": 293,
+        "validation": 292
+      },
+      "feature_count": 140,
+      "embedding_size": 16,
+      "architecture": "143-64-32-16-32-64-140",
+      "epochs_run": 100,
+      "best_epoch": 100,
+      "best_validation_loss": 0.03831388128328446,
+      "test_loss": 0.03772672966345032,
+      "test_loss_by_block": {
+        "raw": 0.01858699705688764,
+        "trait_level": 0.05686646227001301
+      },
+      "test_loss_by_position": {
+        "D": {
+          "raw": 0.018646603106885404,
+          "trait_level": 0.053964448299601994
+        },
+        "M": {
+          "raw": 0.016619734314273937,
+          "trait_level": 0.052910680414832614
+        },
+        "F": {
+          "raw": 0.022359711656774098,
+          "trait_level": 0.0697619934932103
+        }
+      },
+      "known_domestic_leagues_by_split": null,
+      "train_loss_at_best_epoch": 0.03609676231133613
+    },
+    "ae1": {
+      "experiment_id": "ae1",
+      "players": 2917,
+      "split_counts": {
+        "train": 2332,
+        "test": 293,
+        "validation": 292
+      },
+      "feature_count": 70,
+      "embedding_size": 16,
+      "architecture": "73-64-32-16-32-64-70",
+      "epochs_run": 100,
+      "best_epoch": 100,
+      "best_validation_loss": 0.009615624096621948,
+      "test_loss": 0.01034749867735712,
+      "test_loss_by_block": {
+        "raw": 0.01034749867735712
+      },
+      "test_loss_by_position": null,
+      "known_domestic_leagues_by_split": null,
+      "train_loss_at_best_epoch": 0.009102898214839969
+    },
+    "ae2": {
+      "experiment_id": "ae2",
+      "players": 2917,
+      "split_counts": {
+        "train": 2332,
+        "test": 293,
+        "validation": 292
+      },
+      "feature_count": 140,
+      "embedding_size": 16,
+      "architecture": "143-64-32-16-32-64-140",
+      "epochs_run": 100,
+      "best_epoch": 100,
+      "best_validation_loss": 0.03638041296670603,
+      "test_loss": 0.036007254656689414,
+      "test_loss_by_block": {
+        "raw": 0.014409987962608953,
+        "trait_level": 0.05760452135076987
+      },
+      "test_loss_by_position": null,
+      "known_domestic_leagues_by_split": null,
+      "train_loss_at_best_epoch": 0.03425297632963477
+    },
+    "ae3": {
+      "experiment_id": "ae3",
+      "players": 2917,
+      "split_counts": {
+        "train": 2332,
+        "test": 293,
+        "validation": 292
+      },
+      "feature_count": 140,
+      "embedding_size": 16,
+      "architecture": "143-64-32-16-32-64-140",
+      "epochs_run": 100,
+      "best_epoch": 100,
+      "best_validation_loss": 0.027082219197142064,
+      "test_loss": 0.026697012439690936,
+      "test_loss_by_block": {
+        "raw": 0.01299091234919381,
+        "trait_level": 0.04040311253018806
+      },
+      "test_loss_by_position": null,
+      "known_domestic_leagues_by_split": null,
+      "train_loss_at_best_epoch": 0.02512798462550006
+    },
+    "ae1_league": {
+      "experiment_id": "ae1_league",
+      "players": 2917,
+      "split_counts": {
+        "train": 2332,
+        "test": 293,
+        "validation": 292
+      },
+      "feature_count": 70,
+      "embedding_size": 16,
+      "architecture": "81-64-32-16-32-64-78",
+      "epochs_run": 100,
+      "best_epoch": 100,
+      "best_validation_loss": 0.011890036933673482,
+      "test_loss": 0.012481831596434933,
+      "test_loss_by_block": {
+        "raw": 0.012268940346603308,
+        "domestic_league": 0.0008515649993265041
+      },
+      "test_loss_by_position": null,
+      "known_domestic_leagues_by_split": {
+        "train": 2332,
+        "validation": 292,
+        "test": 293
+      },
+      "train_loss_at_best_epoch": 0.011279838718774516
+    },
+    "ae2_league": {
+      "experiment_id": "ae2_league",
+      "players": 2917,
+      "split_counts": {
+        "train": 2332,
+        "test": 293,
+        "validation": 292
+      },
+      "feature_count": 140,
+      "embedding_size": 16,
+      "architecture": "151-64-32-16-32-64-148",
+      "epochs_run": 100,
+      "best_epoch": 99,
+      "best_validation_loss": 0.044824671709552184,
+      "test_loss": 0.044749865246850304,
+      "test_loss_by_block": {
+        "raw": 0.017163685723961652,
+        "trait_level": 0.07069110772155274,
+        "domestic_league": 0.0032898740963724286
+      },
+      "test_loss_by_position": null,
+      "known_domestic_leagues_by_split": {
+        "train": 2332,
+        "validation": 292,
+        "test": 293
+      },
+      "train_loss_at_best_epoch": 0.04284745204288398
+    },
+    "ae3_league": {
+      "experiment_id": "ae3_league",
+      "players": 2917,
+      "split_counts": {
+        "train": 2332,
+        "test": 293,
+        "validation": 292
+      },
+      "feature_count": 140,
+      "embedding_size": 16,
+      "architecture": "151-64-32-16-32-64-148",
+      "epochs_run": 100,
+      "best_epoch": 99,
+      "best_validation_loss": 0.03557262343902869,
+      "test_loss": 0.03556599290007901,
+      "test_loss_by_block": {
+        "raw": 0.0162960380404926,
+        "trait_level": 0.05342926532695042,
+        "domestic_league": 0.002813364865429979
+      },
+      "test_loss_by_position": null,
+      "known_domestic_leagues_by_split": {
+        "train": 2332,
+        "validation": 292,
+        "test": 293
+      },
+      "train_loss_at_best_epoch": 0.03386968616275454
+    },
+    "ae3b": {
+      "experiment_id": "ae3b",
+      "players": 226,
+      "split_counts": {
+        "train": 180,
+        "test": 23,
+        "validation": 23
+      },
+      "feature_count": 58,
+      "embedding_size": 16,
+      "architecture": "63-64-32-16-32-64-58",
+      "epochs_run": 100,
+      "best_epoch": 100,
+      "best_validation_loss": 0.03566105153585811,
+      "test_loss": 0.044014233809251055,
+      "test_loss_by_block": {
+        "raw": 0.022339357689674804,
+        "trait_level": 0.0656891099288273
+      },
+      "test_loss_by_position": null,
+      "known_domestic_leagues_by_split": null,
+      "train_loss_at_best_epoch": 0.03154354341829446
+    },
+    "ae3_d08": {
+      "experiment_id": "ae3_d08",
+      "players": 2917,
+      "split_counts": {
+        "train": 2332,
+        "test": 293,
+        "validation": 292
+      },
+      "feature_count": 140,
+      "embedding_size": 8,
+      "architecture": "143-64-32-8-32-64-140",
+      "epochs_run": 69,
+      "best_epoch": 57,
+      "best_validation_loss": 0.04456859072879585,
+      "test_loss": 0.045674711762499695,
+      "test_loss_by_block": {
+        "raw": 0.020603927981185332,
+        "trait_level": 0.07074549554381405
+      },
+      "test_loss_by_position": null,
+      "known_domestic_leagues_by_split": null,
+      "train_loss_at_best_epoch": 0.04247391420361475
+    },
+    "ae3b_d08": {
+      "experiment_id": "ae3b_d08",
+      "players": 226,
+      "split_counts": {
+        "train": 180,
+        "test": 23,
+        "validation": 23
+      },
+      "feature_count": 58,
+      "embedding_size": 8,
+      "architecture": "63-64-32-8-32-64-58",
+      "epochs_run": 100,
+      "best_epoch": 98,
+      "best_validation_loss": 0.045801124601522365,
+      "test_loss": 0.05768696970529685,
+      "test_loss_by_block": {
+        "raw": 0.026529605572040264,
+        "trait_level": 0.08884433383855345
+      },
+      "test_loss_by_position": null,
+      "known_domestic_leagues_by_split": null,
+      "train_loss_at_best_epoch": 0.041297156571284736
+    },
+    "ae3_d32": {
+      "experiment_id": "ae3_d32",
+      "players": 2917,
+      "split_counts": {
+        "train": 2332,
+        "test": 293,
+        "validation": 292
+      },
+      "feature_count": 140,
+      "embedding_size": 32,
+      "architecture": "143-64-32-32-32-64-140",
+      "epochs_run": 100,
+      "best_epoch": 100,
+      "best_validation_loss": 0.01939083621123197,
+      "test_loss": 0.019439287231966085,
+      "test_loss_by_block": {
+        "raw": 0.010431585506898813,
+        "trait_level": 0.028446988957033358
+      },
+      "test_loss_by_position": null,
+      "known_domestic_leagues_by_split": null,
+      "train_loss_at_best_epoch": 0.018103127006270318
+    },
+    "ae3b_d32": {
+      "experiment_id": "ae3b_d32",
+      "players": 226,
+      "split_counts": {
+        "train": 180,
+        "test": 23,
+        "validation": 23
+      },
+      "feature_count": 58,
+      "embedding_size": 32,
+      "architecture": "63-64-32-32-32-64-58",
+      "epochs_run": 100,
+      "best_epoch": 100,
+      "best_validation_loss": 0.031195609637874645,
+      "test_loss": 0.03674997787130364,
+      "test_loss_by_block": {
+        "raw": 0.018738578347598806,
+        "trait_level": 0.054761377395008484
+      },
+      "test_loss_by_position": null,
+      "known_domestic_leagues_by_split": null,
+      "train_loss_at_best_epoch": 0.028090906299468248
+    }
+  },
+  "team_models": {
+    "t1": {
+      "team_rows": 153,
+      "league_inference_rows": 8,
+      "split_counts": {
+        "train": 120,
+        "test": 17,
+        "validation": 16
+      },
+      "model": "246-64-32-16-32-64-123",
+      "best_epoch": 99,
+      "epochs_run": 100,
+      "best_validation_loss": 0.036700669676065445,
+      "test_loss": 0.029203525501172625,
+      "test_loss_by_block": {
+        "raw": 0.029203525501172625
+      },
+      "reconstruction_loss_by_split": {
+        "train": {
+          "total": 0.023375875341935873,
+          "by_block": {
+            "raw": 0.023375875341935873
+          }
+        },
+        "validation": {
+          "total": 0.036700669071913126,
+          "by_block": {
+            "raw": 0.036700669071913126
+          }
+        },
+        "test": {
+          "total": 0.029203525501172625,
+          "by_block": {
+            "raw": 0.029203525501172625
+          }
+        }
+      },
+      "equal_weight_retrieval": {
+        "embeddings": "t1_ae3_ae3b_embeddings.csv",
+        "embedding_rows": 3143,
+        "coverage_by_split": {
+          "train": {
+            "matched": 2512
+          },
+          "test": {
+            "matched": 316
+          },
+          "validation": {
+            "matched": 315
+          }
+        },
+        "weights": {
+          "player": 1,
+          "team": 1,
+          "league": 1
+        },
+        "diagnostics": {
+          "outfield": {
+            "queries": 293,
+            "same_league_top10_share": 0.42150170648464164,
+            "same_team_top10_share": 0.05494880546075085,
+            "top10_overlap_with_baseline": null
+          },
+          "goalkeeper": {
+            "queries": 23,
+            "same_league_top10_share": 0.25217391304347825,
+            "same_team_top10_share": 0.008695652173913044,
+            "top10_overlap_with_baseline": null
+          },
+          "all": {
+            "queries": 316,
+            "same_league_top10_share": 0.40917721518987343,
+            "same_team_top10_share": 0.051582278481012656,
+            "top10_overlap_with_baseline": null
+          }
+        }
+      }
+    },
+    "t2": {
+      "team_rows": 153,
+      "league_inference_rows": 8,
+      "split_counts": {
+        "train": 120,
+        "test": 17,
+        "validation": 16
+      },
+      "model": "369-64-32-16-32-64-246",
+      "best_epoch": 97,
+      "epochs_run": 100,
+      "best_validation_loss": 0.08448347449302673,
+      "test_loss": 0.07526973565343355,
+      "test_loss_by_block": {
+        "raw": 0.029675963054048314,
+        "trait_level": 0.12086350825281879
+      },
+      "reconstruction_loss_by_split": {
+        "train": {
+          "total": 0.05384614542924535,
+          "by_block": {
+            "raw": 0.020206581209836105,
+            "trait_level": 0.0874857096486546
+          }
+        },
+        "validation": {
+          "total": 0.08448347199308612,
+          "by_block": {
+            "raw": 0.03574277473453586,
+            "trait_level": 0.13322416925163638
+          }
+        },
+        "test": {
+          "total": 0.07526973565343355,
+          "by_block": {
+            "raw": 0.029675963054048314,
+            "trait_level": 0.12086350825281879
+          }
+        }
+      },
+      "equal_weight_retrieval": {
+        "embeddings": "t2_ae3_ae3b_embeddings.csv",
+        "embedding_rows": 3143,
+        "coverage_by_split": {
+          "train": {
+            "matched": 2512
+          },
+          "test": {
+            "matched": 316
+          },
+          "validation": {
+            "matched": 315
+          }
+        },
+        "weights": {
+          "player": 1,
+          "team": 1,
+          "league": 1
+        },
+        "diagnostics": {
+          "outfield": {
+            "queries": 293,
+            "same_league_top10_share": 0.49385665529010236,
+            "same_team_top10_share": 0.062457337883959047,
+            "top10_overlap_with_baseline": null
+          },
+          "goalkeeper": {
+            "queries": 23,
+            "same_league_top10_share": 0.24782608695652175,
+            "same_team_top10_share": 0.008695652173913044,
+            "top10_overlap_with_baseline": null
+          },
+          "all": {
+            "queries": 316,
+            "same_league_top10_share": 0.4759493670886076,
+            "same_team_top10_share": 0.058544303797468354,
+            "top10_overlap_with_baseline": null
+          }
+        }
+      }
+    },
+    "t3": {
+      "team_rows": 612,
+      "league_inference_rows": 32,
+      "split_counts": {
+        "train": 480,
+        "test": 68,
+        "validation": 64
+      },
+      "model": "246-64-32-16-32-64-123",
+      "best_epoch": 99,
+      "epochs_run": 100,
+      "best_validation_loss": 0.013292674906551838,
+      "test_loss": 0.012029493442184154,
+      "test_loss_by_block": {
+        "raw": 0.012029493442184154
+      },
+      "reconstruction_loss_by_split": {
+        "train": {
+          "total": 0.010275838729895197,
+          "by_block": {
+            "raw": 0.010275838729895197
+          }
+        },
+        "validation": {
+          "total": 0.013292675291037611,
+          "by_block": {
+            "raw": 0.013292675291037611
+          }
+        },
+        "test": {
+          "total": 0.012029493442184154,
+          "by_block": {
+            "raw": 0.012029493442184154
+          }
+        }
+      },
+      "equal_weight_retrieval": {
+        "embeddings": "t3_ae3_ae3b_embeddings.csv",
+        "embedding_rows": 3143,
+        "coverage_by_split": {
+          "train": {
+            "matched": 2512
+          },
+          "test": {
+            "matched": 316
+          },
+          "validation": {
+            "matched": 315
+          }
+        },
+        "weights": {
+          "player": 1,
+          "team": 1,
+          "league": 1
+        },
+        "diagnostics": {
+          "outfield": {
+            "queries": 293,
+            "same_league_top10_share": 0.2839590443686007,
+            "same_team_top10_share": 0.04436860068259386,
+            "top10_overlap_with_baseline": null
+          },
+          "goalkeeper": {
+            "queries": 23,
+            "same_league_top10_share": 0.24347826086956523,
+            "same_team_top10_share": 0.008695652173913044,
+            "top10_overlap_with_baseline": null
+          },
+          "all": {
+            "queries": 316,
+            "same_league_top10_share": 0.2810126582278481,
+            "same_team_top10_share": 0.04177215189873418,
+            "top10_overlap_with_baseline": null
+          }
+        }
+      }
+    },
+    "t4": {
+      "team_rows": 612,
+      "league_inference_rows": 32,
+      "split_counts": {
+        "train": 480,
+        "test": 68,
+        "validation": 64
+      },
+      "model": "369-64-32-16-32-64-246",
+      "best_epoch": 99,
+      "epochs_run": 100,
+      "best_validation_loss": 0.024725642055273056,
+      "test_loss": 0.02381149008816944,
+      "test_loss_by_block": {
+        "raw": 0.011706361083113067,
+        "trait_level": 0.03591661909322582
+      },
+      "reconstruction_loss_by_split": {
+        "train": {
+          "total": 0.020299230361065495,
+          "by_block": {
+            "raw": 0.009597526908855803,
+            "trait_level": 0.031000933813275185
+          }
+        },
+        "validation": {
+          "total": 0.024725642144806957,
+          "by_block": {
+            "raw": 0.012191331455473266,
+            "trait_level": 0.03725995283414065
+          }
+        },
+        "test": {
+          "total": 0.02381149008816944,
+          "by_block": {
+            "raw": 0.011706361083113067,
+            "trait_level": 0.03591661909322582
+          }
+        }
+      },
+      "equal_weight_retrieval": {
+        "embeddings": "t4_ae3_ae3b_embeddings.csv",
+        "embedding_rows": 3143,
+        "coverage_by_split": {
+          "train": {
+            "matched": 2512
+          },
+          "test": {
+            "matched": 316
+          },
+          "validation": {
+            "matched": 315
+          }
+        },
+        "weights": {
+          "player": 1,
+          "team": 1,
+          "league": 1
+        },
+        "diagnostics": {
+          "outfield": {
+            "queries": 293,
+            "same_league_top10_share": 0.2716723549488055,
+            "same_team_top10_share": 0.03993174061433447,
+            "top10_overlap_with_baseline": null
+          },
+          "goalkeeper": {
+            "queries": 23,
+            "same_league_top10_share": 0.25217391304347825,
+            "same_team_top10_share": 0.008695652173913044,
+            "top10_overlap_with_baseline": null
+          },
+          "all": {
+            "queries": 316,
+            "same_league_top10_share": 0.270253164556962,
+            "same_team_top10_share": 0.037658227848101265,
+            "top10_overlap_with_baseline": null
+          }
+        }
+      }
+    },
+    "t3_d08": {
+      "model": "246-64-32-8-32-64-123",
+      "best_epoch": 98,
+      "best_validation_loss": 0.014487829059362411,
+      "test_loss": 0.01324489138791767,
+      "test_loss_by_block": {
+        "raw": 0.01324489138791767
+      }
+    },
+    "t4_d08": {
+      "model": "369-64-32-8-32-64-246",
+      "best_epoch": 97,
+      "best_validation_loss": 0.029065391048789024,
+      "test_loss": 0.02816009031373377,
+      "test_loss_by_block": {
+        "raw": 0.01351462234181221,
+        "trait_level": 0.04280555828565533
+      }
+    }
+  },
+  "weight_trials": {
+    "w0_player_only": {
+      "embeddings": "t4_ae3_ae3b_w0_player_only_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 1.0,
+        "team": 0.0,
+        "league": 0.0
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.1720136518771331,
+          "same_team_top10_share": 0.009897610921501706,
+          "top10_overlap_with_baseline": 1.0
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.1826086956521739,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 1.0
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.17278481012658228,
+          "same_team_top10_share": 0.009810126582278481,
+          "top10_overlap_with_baseline": 1.0
+        }
+      }
+    },
+    "w1_equal": {
+      "embeddings": "t4_ae3_ae3b_w1_equal_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 0.3333333333333333,
+        "team": 0.3333333333333333,
+        "league": 0.3333333333333333
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.2716723549488055,
+          "same_team_top10_share": 0.03993174061433447,
+          "top10_overlap_with_baseline": 0.6877133105802048
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.25217391304347825,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.7565217391304347
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.270253164556962,
+          "same_team_top10_share": 0.037658227848101265,
+          "top10_overlap_with_baseline": 0.6927215189873418
+        }
+      }
+    },
+    "w2_player_priority": {
+      "embeddings": "t4_ae3_ae3b_w2_player_priority_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 0.6,
+        "team": 0.25,
+        "league": 0.15
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.2150170648464164,
+          "same_team_top10_share": 0.02696245733788396,
+          "top10_overlap_with_baseline": 0.8290102389078499
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.20434782608695654,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.8869565217391305
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.21424050632911393,
+          "same_team_top10_share": 0.025632911392405065,
+          "top10_overlap_with_baseline": 0.8332278481012658
+        }
+      }
+    },
+    "w3_team_priority": {
+      "embeddings": "t4_ae3_ae3b_w3_team_priority_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 0.25,
+        "team": 0.6,
+        "league": 0.15
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.26791808873720135,
+          "same_team_top10_share": 0.050511945392491465,
+          "top10_overlap_with_baseline": 0.525938566552901
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.22608695652173913,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.7217391304347827
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.264873417721519,
+          "same_team_top10_share": 0.04746835443037975,
+          "top10_overlap_with_baseline": 0.5401898734177215
+        }
+      }
+    },
+    "w4_league_priority": {
+      "embeddings": "t4_ae3_ae3b_w4_league_priority_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 0.25,
+        "team": 0.15,
+        "league": 0.6
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.33754266211604095,
+          "same_team_top10_share": 0.03822525597269624,
+          "top10_overlap_with_baseline": 0.7017064846416382
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.26521739130434785,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.7391304347826086
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.3322784810126582,
+          "same_team_top10_share": 0.036075949367088606,
+          "top10_overlap_with_baseline": 0.7044303797468354
+        }
+      }
+    },
+    "w5_league_light": {
+      "embeddings": "t4_ae3_ae3b_w5_league_light_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 0.55,
+        "team": 0.4,
+        "league": 0.05
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.22218430034129694,
+          "same_team_top10_share": 0.032764505119453925,
+          "top10_overlap_with_baseline": 0.7631399317406143
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.21304347826086956,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.8608695652173913
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.22151898734177214,
+          "same_team_top10_share": 0.0310126582278481,
+          "top10_overlap_with_baseline": 0.770253164556962
+        }
+      }
+    }
+  },
+  "dimension_trials": {
+    "t3_ae3_ae3b_d08": {
+      "embeddings": "t3_ae3_ae3b_d08_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 1,
+        "team": 1,
+        "league": 1
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.2402730375426621,
+          "same_team_top10_share": 0.032764505119453925,
+          "top10_overlap_with_baseline": 0.5771331058020478
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.20869565217391303,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.7695652173913043
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.2379746835443038,
+          "same_team_top10_share": 0.0310126582278481,
+          "top10_overlap_with_baseline": 0.5911392405063292
+        }
+      }
+    },
+    "t3_ae3_ae3b_d32": {
+      "embeddings": "t3_ae3_ae3b_d32_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 1,
+        "team": 1,
+        "league": 1
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.30921501706484644,
+          "same_team_top10_share": 0.050853242320819114,
+          "top10_overlap_with_baseline": 0.7023890784982936
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.26521739130434785,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.8608695652173913
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.3060126582278481,
+          "same_team_top10_share": 0.047784810126582276,
+          "top10_overlap_with_baseline": 0.7139240506329114
+        }
+      }
+    },
+    "t3_d08_ae3_ae3b": {
+      "embeddings": "t3_d08_ae3_ae3b_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 1,
+        "team": 1,
+        "league": 1
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.26621160409556316,
+          "same_team_top10_share": 0.039590443686006824,
+          "top10_overlap_with_baseline": 0.7764505119453925
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.2217391304347826,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.8826086956521739
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.2629746835443038,
+          "same_team_top10_share": 0.03734177215189873,
+          "top10_overlap_with_baseline": 0.7841772151898735
+        }
+      }
+    },
+    "t3_d08_ae3_ae3b_d08": {
+      "embeddings": "t3_d08_ae3_ae3b_d08_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 1,
+        "team": 1,
+        "league": 1
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.23686006825938566,
+          "same_team_top10_share": 0.030034129692832763,
+          "top10_overlap_with_baseline": 0.5290102389078498
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.1782608695652174,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.7217391304347827
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.23259493670886075,
+          "same_team_top10_share": 0.028481012658227847,
+          "top10_overlap_with_baseline": 0.5430379746835443
+        }
+      }
+    },
+    "t3_d08_ae3_ae3b_d32": {
+      "embeddings": "t3_d08_ae3_ae3b_d32_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 1,
+        "team": 1,
+        "league": 1
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.2976109215017065,
+          "same_team_top10_share": 0.04641638225255973,
+          "top10_overlap_with_baseline": 0.6317406143344709
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.25217391304347825,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.8217391304347827
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.29430379746835444,
+          "same_team_top10_share": 0.043670886075949364,
+          "top10_overlap_with_baseline": 0.6455696202531646
+        }
+      }
+    },
+    "t4_ae3_ae3b_d08": {
+      "embeddings": "t4_ae3_ae3b_d08_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 1,
+        "team": 1,
+        "league": 1
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.2354948805460751,
+          "same_team_top10_share": 0.028668941979522185,
+          "top10_overlap_with_baseline": 0.5614334470989761
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.1782608695652174,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.726086956521739
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.23132911392405064,
+          "same_team_top10_share": 0.02721518987341772,
+          "top10_overlap_with_baseline": 0.5734177215189873
+        }
+      }
+    },
+    "t4_ae3_ae3b_d32": {
+      "embeddings": "t4_ae3_ae3b_d32_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 1,
+        "team": 1,
+        "league": 1
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.2986348122866894,
+          "same_team_top10_share": 0.04744027303754266,
+          "top10_overlap_with_baseline": 0.6880546075085324
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.2565217391304348,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.8347826086956521
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.2955696202531646,
+          "same_team_top10_share": 0.044620253164556964,
+          "top10_overlap_with_baseline": 0.6987341772151899
+        }
+      }
+    },
+    "t4_d08_ae3_ae3b": {
+      "embeddings": "t4_d08_ae3_ae3b_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 1,
+        "team": 1,
+        "league": 1
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.29897610921501705,
+          "same_team_top10_share": 0.04812286689419795,
+          "top10_overlap_with_baseline": 0.6822525597269625
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.2565217391304348,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.8347826086956521
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.2958860759493671,
+          "same_team_top10_share": 0.045253164556962024,
+          "top10_overlap_with_baseline": 0.6933544303797469
+        }
+      }
+    },
+    "t4_d08_ae3_ae3b_d08": {
+      "embeddings": "t4_d08_ae3_ae3b_d08_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 1,
+        "team": 1,
+        "league": 1
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.2668941979522184,
+          "same_team_top10_share": 0.03651877133105802,
+          "top10_overlap_with_baseline": 0.5160409556313993
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.21304347826086956,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.7217391304347827
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.2629746835443038,
+          "same_team_top10_share": 0.03449367088607595,
+          "top10_overlap_with_baseline": 0.5310126582278482
+        }
+      }
+    },
+    "t4_d08_ae3_ae3b_d32": {
+      "embeddings": "t4_d08_ae3_ae3b_d32_embeddings.csv",
+      "embedding_rows": 3143,
+      "coverage_by_split": {
+        "train": {
+          "matched": 2512
+        },
+        "test": {
+          "matched": 316
+        },
+        "validation": {
+          "matched": 315
+        }
+      },
+      "weights": {
+        "player": 1,
+        "team": 1,
+        "league": 1
+      },
+      "diagnostics": {
+        "outfield": {
+          "queries": 293,
+          "same_league_top10_share": 0.3320819112627986,
+          "same_team_top10_share": 0.05597269624573379,
+          "top10_overlap_with_baseline": 0.532764505119454
+        },
+        "goalkeeper": {
+          "queries": 23,
+          "same_league_top10_share": 0.2608695652173913,
+          "same_team_top10_share": 0.008695652173913044,
+          "top10_overlap_with_baseline": 0.7652173913043478
+        },
+        "all": {
+          "queries": 316,
+          "same_league_top10_share": 0.3268987341772152,
+          "same_team_top10_share": 0.052531645569620256,
+          "top10_overlap_with_baseline": 0.5496835443037974
+        }
+      }
+    }
+  },
+  "cohort": {
+    "players": 3143,
+    "by_position": {
+      "M": 1216,
+      "D": 1081,
+      "F": 620,
+      "G": 226
+    },
+    "by_league_position": {
+      "bundesliga": {
+        "D": 123,
+        "F": 74,
+        "G": 23,
+        "M": 136
+      },
+      "egyptian_premier_league": {
+        "D": 152,
+        "F": 76,
+        "G": 33,
+        "M": 184
+      },
+      "la_liga": {
+        "D": 148,
+        "F": 69,
+        "G": 29,
+        "M": 177
+      },
+      "ligue_1": {
+        "D": 124,
+        "F": 79,
+        "G": 27,
+        "M": 140
+      },
+      "premier_league": {
+        "D": 142,
+        "F": 69,
+        "G": 28,
+        "M": 157
+      },
+      "saudi_pro_league": {
+        "D": 130,
+        "F": 70,
+        "G": 24,
+        "M": 127
+      },
+      "serie_a": {
+        "D": 138,
+        "F": 94,
+        "G": 32,
+        "M": 164
+      },
+      "turkish_super_lig": {
+        "D": 124,
+        "F": 89,
+        "G": 30,
+        "M": 131
+      }
+    },
+    "by_split_position": {
+      "test": {
+        "D": 109,
+        "F": 62,
+        "G": 23,
+        "M": 122
+      },
+      "train": {
+        "D": 864,
+        "F": 496,
+        "G": 180,
+        "M": 972
+      },
+      "validation": {
+        "D": 108,
+        "F": 62,
+        "G": 23,
+        "M": 122
+      }
+    },
+    "by_split_league": {
+      "test": {
+        "bundesliga": 36,
+        "egyptian_premier_league": 37,
+        "la_liga": 40,
+        "ligue_1": 39,
+        "premier_league": 33,
+        "saudi_pro_league": 42,
+        "serie_a": 41,
+        "turkish_super_lig": 48
+      },
+      "train": {
+        "bundesliga": 289,
+        "egyptian_premier_league": 358,
+        "la_liga": 341,
+        "ligue_1": 299,
+        "premier_league": 326,
+        "saudi_pro_league": 270,
+        "serie_a": 337,
+        "turkish_super_lig": 292
+      },
+      "validation": {
+        "bundesliga": 31,
+        "egyptian_premier_league": 50,
+        "la_liga": 42,
+        "ligue_1": 32,
+        "premier_league": 37,
+        "saudi_pro_league": 39,
+        "serie_a": 50,
+        "turkish_super_lig": 34
+      }
+    },
+    "cohort_report_status": {
+      "kept": 3143,
+      "under_450_minutes": 1313,
+      "club_without_team_profile": 2
+    },
+    "kept_players_with_two_domestic_clubs": 101
+  }
+}

@@ -1,0 +1,216 @@
+# Loader settings and the competitions each pipeline covers.
+# Facts about competitions live in Supabase; this file seeds them
+# (`python -m statistics_module.db seed-competitions`) and tells the pipelines
+# what to load. The previous configuration is in archive/config/competitions.toml.
+
+[settings]
+data_dir = "data"
+request_delay_seconds = 3.0
+page_limit = 100
+
+# Statistics requested from SofaScore's /unique-tournament/{id}/season/{id}/statistics.
+# Every field maps to a snake_case column of player_competition_season_stats.
+detailed_fields = [
+    "rating", "totalRating", "countRating", "goals", "bigChancesCreated", "bigChancesMissed", "assists",
+    "expectedAssists", "goalsAssistsSum", "accuratePasses", "inaccuratePasses", "totalPasses",
+    "accuratePassesPercentage", "accurateOwnHalfPasses", "accurateOppositionHalfPasses",
+    "accurateFinalThirdPasses", "keyPasses", "successfulDribbles", "successfulDribblesPercentage",
+    "tackles", "interceptions", "yellowCards", "directRedCards", "redCards", "accurateCrosses",
+    "accurateCrossesPercentage", "totalShots", "shotsOnTarget", "shotsOffTarget", "groundDuelsWon",
+    "groundDuelsWonPercentage", "aerialDuelsWon", "aerialDuelsWonPercentage", "totalDuelsWon",
+    "totalDuelsWonPercentage", "minutesPlayed", "goalConversionPercentage", "penaltiesTaken",
+    "penaltyGoals", "penaltyWon", "penaltyConceded", "shotFromSetPiece", "freeKickGoal",
+    "goalsFromInsideTheBox", "goalsFromOutsideTheBox", "shotsFromInsideTheBox", "shotsFromOutsideTheBox",
+    "headedGoals", "leftFootGoals", "rightFootGoals", "accurateLongBalls", "accurateLongBallsPercentage",
+    "clearances", "errorLeadToGoal", "errorLeadToShot", "dispossessed", "possessionLost",
+    "possessionWonAttThird", "totalChippedPasses", "accurateChippedPasses", "touches", "wasFouled",
+    "fouls", "hitWoodwork", "ownGoals", "dribbledPast", "offsides", "blockedShots", "passToAssist",
+    "saves", "kilometersCovered", "numberOfSprints", "topSpeed", "cleanSheet", "penaltyFaced",
+    "penaltySave", "savedShotsFromInsideTheBox", "savedShotsFromOutsideTheBox", "goalsConcededInsideTheBox",
+    "goalsConcededOutsideTheBox", "punches", "runsOut", "successfulRunsOut", "highClaims",
+    "crossesNotClaimed", "matchesStarted", "penaltyConversion", "setPieceConversion", "totalAttemptAssist",
+    "totalContest", "totalCross", "duelLost", "aerialLost", "attemptPenaltyMiss", "attemptPenaltyPost",
+    "attemptPenaltyTarget", "totalLongBalls", "goalsConceded", "tacklesWon", "tacklesWonPercentage",
+    "scoringFrequency", "yellowRedCards", "savesCaught", "savesParried", "totalOwnHalfPasses",
+    "totalOppositionHalfPasses", "totwAppearances", "expectedGoals", "goalKicks", "ballRecovery",
+    "outfielderBlocks", "appearances",
+]
+
+# ---------------------------------------------------------------------------
+# Clubs whose rows leaked into another competition's export (a Ligue 2 club
+# with one player who moved mid-season); skipped on load by every pipeline.
+# ---------------------------------------------------------------------------
+
+[excluded_clubs."2023"]
+ligue_1 = ["Paris FC", "Rodez AF"]
+
+[excluded_clubs."2024"]
+ligue_1 = ["USL Dunkerque"]
+
+[excluded_clubs."2025"]
+ligue_1 = ["Saint-Étienne", "Rodez AF"]
+
+# ---------------------------------------------------------------------------
+# Historical statistics: finished seasons from first_year to the last finished
+# season (computed from today's date; a season starting in year Y counts as
+# finished from July of Y + 1). The same competitions are used by current_stats
+# for the season being played.
+# ---------------------------------------------------------------------------
+
+[historical]
+first_year = 2022
+
+# type: domestic_league | domestic_cup | continental_club
+# tournament_id: SofaScore unique-tournament id (stored as competitions.source_id)
+
+[[historical.competitions]]
+slug = "premier_league"
+name = "Premier League"
+type = "domestic_league"
+country = "England"
+tournament_id = 17
+
+[[historical.competitions]]
+slug = "la_liga"
+name = "La Liga"
+type = "domestic_league"
+country = "Spain"
+tournament_id = 8
+
+[[historical.competitions]]
+slug = "serie_a"
+name = "Serie A"
+type = "domestic_league"
+country = "Italy"
+tournament_id = 23
+
+[[historical.competitions]]
+slug = "bundesliga"
+name = "Bundesliga"
+type = "domestic_league"
+country = "Germany"
+tournament_id = 35
+
+[[historical.competitions]]
+slug = "ligue_1"
+name = "Ligue 1"
+type = "domestic_league"
+country = "France"
+tournament_id = 34
+
+[[historical.competitions]]
+slug = "saudi_pro_league"
+name = "Saudi Pro League"
+type = "domestic_league"
+country = "Saudi Arabia"
+tournament_id = 955
+
+[[historical.competitions]]
+slug = "turkish_super_lig"
+name = "Trendyol Süper Lig"
+type = "domestic_league"
+country = "Turkey"
+tournament_id = 52
+
+[[historical.competitions]]
+slug = "egyptian_premier_league"
+name = "Egyptian Premier League"
+type = "domestic_league"
+country = "Egypt"
+tournament_id = 808
+
+[[historical.competitions]]
+slug = "botola_pro"
+name = "Botola Pro"
+type = "domestic_league"
+country = "Morocco"
+tournament_id = 937
+
+[[historical.competitions]]
+slug = "algerian_ligue_1"
+name = "Algerian Ligue 1"
+type = "domestic_league"
+country = "Algeria"
+tournament_id = 841
+
+[[historical.competitions]]
+slug = "uefa_champions_league"
+name = "UEFA Champions League"
+type = "continental_club"
+tournament_id = 7
+
+[[historical.competitions]]
+slug = "uefa_europa_league"
+name = "UEFA Europa League"
+type = "continental_club"
+tournament_id = 679
+
+[[historical.competitions]]
+slug = "uefa_conference_league"
+name = "UEFA Conference League"
+type = "continental_club"
+tournament_id = 17015
+
+[[historical.competitions]]
+slug = "caf_champions_league"
+name = "CAF Champions League"
+type = "continental_club"
+tournament_id = 1054
+
+[[historical.competitions]]
+slug = "caf_confederation_cup"
+name = "CAF Confederation Cup"
+type = "continental_club"
+tournament_id = 1115
+
+# ---------------------------------------------------------------------------
+# Squads: current squads (player details, club metadata, memberships) of the
+# clubs in these domestic leagues, one league per run:
+#   python -m statistics_module.pipelines.squads [INDEX]
+# The order of `leagues` is the index shown by the pipeline (1 = first).
+# Every slug must be a domestic_league of [historical].
+# season: start year whose clubs are loaded (2026 = 2026/27). The clubs are the
+# ones with statistics for that season in Supabase, so load the season first
+# (current_stats for the season being played, historical_stats for a finished one).
+# SofaScore always returns each club's CURRENT squad.
+# ---------------------------------------------------------------------------
+
+[squads]
+season = 2026
+cache_max_age_days = 7
+leagues = [
+    "premier_league",
+    "la_liga",
+    "serie_a",
+    "bundesliga",
+    "ligue_1",
+    "saudi_pro_league",
+    "turkish_super_lig",
+    "egyptian_premier_league",
+    "botola_pro",
+    "algerian_ligue_1",
+]
+
+# ---------------------------------------------------------------------------
+# Scouting (similarity and trait search): chosen players with traits, and
+# player / team / league embeddings from the frozen 2025 v3 models
+# (src/statistics_module/scouting/models/), for ONE season:
+#   python -m statistics_module.pipelines.scouting
+# season: the season embeddings are exported for (26 = 2026/27; 2026 also works).
+# leagues: domestic leagues of the cohort (the 8 the models were trained on).
+# Run current_stats and squads (positions) for these leagues first.
+# ---------------------------------------------------------------------------
+
+[scouting]
+season = 26
+min_minutes = 270
+leagues = [
+    "premier_league",
+    "la_liga",
+    "serie_a",
+    "bundesliga",
+    "ligue_1",
+    "saudi_pro_league",
+    "turkish_super_lig",
+    "egyptian_premier_league",
+]

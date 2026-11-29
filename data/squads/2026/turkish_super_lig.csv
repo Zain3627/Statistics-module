@@ -1,0 +1,542 @@
+team_source_id,team_name,player_source_id,player_name,player_position,jersey_number,market_value,contract_until,captured_at,team_slug,team_short_name,team_name_code,team_country,player_slug,player_short_name,player_first_name,player_last_name,player_date_of_birth,player_height_cm,player_preferred_foot,player_country
+6362,Alanyaspor,1138102,Bedirhan Özyurt,D,4,195000.0,2030-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,bedirhan-ozyurt,B. Özyurt,Bedirhan Özyurt,,2003-03-25,195,Right,Türkiye
+6362,Alanyaspor,2128104,Bilal Demirağ,D,,265000.0,2029-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,bilal-demirag,B. Demirağ,Bilal Demirağ,,2009-04-27,181,Right,Türkiye
+6362,Alanyaspor,827922,Fatih Aksoy,D,20,1100000.0,2027-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,fatih-aksoy,F. Aksoy,Fatih,Aksoy,1997-11-06,189,Right,Türkiye
+6362,Alanyaspor,385296,Fidan Aliti,D,5,870000.0,2028-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,fidan-aliti,F. Aliti,Fidan,Aliti,1993-10-03,182,Left,Kosovo
+6362,Alanyaspor,1133301,Nuno Lima,D,3,3100000.0,2029-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,nuno-lima,N. Lima,Nuno Lima,,2001-03-16,184,Right,Portugal
+6362,Alanyaspor,1618838,Arda Usluoğlu,F,17,2100000.0,2029-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,arda-usluoglu,A. Usluoğlu,Arda Usluoğlu,,2006-10-12,189,Right,Türkiye
+6362,Alanyaspor,791314,Hwang Ui-Jo,F,16,390000.0,2027-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,hwang-ui-jo,H. Ui-Jo,Hwang,Ui-Jo,1992-08-28,186,Right,South Korea
+6362,Alanyaspor,756344,Ianis Hagi,F,10,1700000.0,2027-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,ianis-hagi,I. Hagi,Ianis,Hagi,1998-10-22,180,Both,Romania
+6362,Alanyaspor,996405,Ibrahim Kaya,F,7,1600000.0,2029-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,ibrahim-kaya,İ. Kaya,Ibrahim,Kaya,2001-03-09,184,Right,Türkiye
+6362,Alanyaspor,1514612,Iván Cédric,F,19,1500000.0,2030-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,ivan-cedric,I. Cédric,,,2001-12-22,187,Right,Cameroon
+6362,Alanyaspor,862078,Meschak Elia,F,12,1600000.0,2028-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,meschak-elia,M. Elia,Meschak,Elia,1997-08-06,173,Right,DR Congo
+6362,Alanyaspor,1996692,Omar Ben Ali,F,9,1100000.0,2030-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,omar-ben-ali,O. B. Ali,,,2005-04-22,187,Right,Tunisia
+6362,Alanyaspor,2456080,Mahmut Can Kara,G,99,,2028-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,mahmut-can-kara,M. C. Kara,Mahmut Can Kara,,2006-01-01,190,Right,Türkiye
+6362,Alanyaspor,1149021,Mert Furkan Bayram,G,23,280000.0,2029-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,mert-furkan-bayram,M. F. Bayram,Mert Furkan Bayram,,2005-01-02,187,Right,Türkiye
+6362,Alanyaspor,34142,Paulo Victor,G,48,55000.0,2027-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,paulo-victor,P. Victor,,,1987-01-12,187,Left,Brazil
+6362,Alanyaspor,2690190,Arouna Soro,M,32,,2031-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,arouna-soro,A. Soro,Arouna Soro,,2007-07-12,175,Right,Côte d'Ivoire
+6362,Alanyaspor,1215110,Baran Ali Gezek,M,55,1600000.0,2030-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,baran-ali-gezek,B. A. Gezek,Baran Ali Gezek,,2005-08-26,182,Right,Türkiye
+6362,Alanyaspor,974075,Emre Demir,M,14,480000.0,2029-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,emre-demir,E. Demir,Emre,Demir,2004-01-15,175,Left,Türkiye
+6362,Alanyaspor,897168,Enes Keskin,M,8,370000.0,2029-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,enes-keskin,E. Keskin,Enes,Keskin,2001-06-03,185,Right,Türkiye
+6362,Alanyaspor,354860,Florent Hadergjonaj,M,94,1900000.0,2027-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,florent-hadergjonaj,F. Hadergjonaj,Florent,Hadergjonaj,1994-07-31,183,Right,Kosovo
+6362,Alanyaspor,847013,Gaius Makouta,M,42,2100000.0,2027-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,gaius-makouta,G. Makouta,Gaius,Makouta,1997-07-25,180,Right,Congo Republic
+6362,Alanyaspor,1002146,Maestro,M,58,6200000.0,2029-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,maestro,Maestro,Antonio Simao,Maestro,2003-08-04,173,Right,Angola
+6362,Alanyaspor,851099,Paolo Fernandes,M,22,1000000.0,2027-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,paolo-fernandes,P. Fernandes,Paolo,Fernandes,1998-08-09,167,Left,Spain
+6362,Alanyaspor,1400494,Ruan Pereira Duarte,M,11,4200000.0,2030-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,ruan-pereira-duarte,R. Pereira Duarte,Ruan,Pereira Duarte,2005-05-03,172,Right,Brazil
+6362,Alanyaspor,1084884,Yusuf Özdemir,M,88,2200000.0,2028-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,yusuf-ozdemir,Y. Özdemir,Yusuf Ozdemir,,2001-01-10,181,Right,Türkiye
+6362,Alanyaspor,826836,İzzet Çelik,M,26,245000.0,2029-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,celik-izzet,İ. Çelik,Izzet,Celik,2004-06-20,166,Right,Türkiye
+6362,Alanyaspor,1214454,Şahin Dik,M,17,220000.0,2031-06-30,2026-11-28T17:44:23+00:00,alanyaspor,Alanyaspor,ALA,Türkiye,sahin-dik,Ş. Dik,Sahin Dik,,2004-02-07,170,Left,Türkiye
+207011,Amedspor,1149043,Ali Turap Bülbül,D,81,540000.0,2028-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,ali-turap-bulbul,A. T. Bülbül,,,2005-01-25,179,Right,Türkiye
+207011,Amedspor,1935903,Amadou Cissé,D,33,740000.0,2029-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,amadou-cisse,A. Cissé,,,2006-02-26,183,Right,Guinea
+207011,Amedspor,1989916,Berat Perçin,D,56,,2029-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,berat-percin,B. Perçin,Berat,Perçin,2005-09-20,181,Right,Türkiye
+207011,Amedspor,839675,David Robert Bates,D,4,1600000.0,2028-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,david-robert-bates,D. Bates,David Robert,Bates,1996-10-05,193,Right,Scotland
+207011,Amedspor,845313,Kahraman Demirtaş,D,47,47000.0,2027-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,kahraman-demirtas,K. Demirtaş,,,1994-03-01,184,Left,Türkiye
+207011,Amedspor,970518,Lumbardh Dellova,D,5,2100000.0,2029-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,lumbardh-dellova,L. Dellova,,,1999-01-01,187,Right,Kosovo
+207011,Amedspor,840639,Mehmet Yeşil,D,21,930000.0,2028-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,mehmet-yesil,M. Yeşil,Mehmet,Yesil,1998-05-31,188,Right,Türkiye
+207011,Amedspor,899065,Miraç Acer,D,3,105000.0,2027-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,mirac-acer,M. Acer,Mirac,Acer,1996-08-03,177,Right,Türkiye
+207011,Amedspor,609746,Umut Meraş,D,17,430000.0,2028-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,umut-meras,U. Meraş,Umut,Meras,1995-12-20,178,Left,Türkiye
+207011,Amedspor,1405687,Berk Kızıldemir,F,97,,2029-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,berk-kizildemir,B. Kızıldemir,,,2006-02-11,185,Left,Türkiye
+207011,Amedspor,1907100,Dilhan Demir,F,77,97000.0,2027-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,dilhan-demir,D. Demir,Dilhan,Demir,2003-06-28,183,Left,Germany
+207011,Amedspor,1217613,Gift Orban,F,99,7300000.0,2027-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,gift-orban,G. Orban,Gift,Orban,2002-07-17,178,Right,Nigeria
+207011,Amedspor,1513097,Mohamed Khalil,F,74,270000.0,2029-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,mohamed-khalil,M. Khalil,Mohamed Khalil,,2000-11-08,174,Right,Syria
+207011,Amedspor,2216073,Muhammed Yıldırım,F,19,,2029-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,muhammed-yildirim,M. Yildirim,Muhammed Yildirim,,2005-10-10,174,Right,Türkiye
+207011,Amedspor,966663,Samuel Ballet,F,10,3800000.0,2029-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,samuel-ballet,S. Ballet,,,2001-03-12,184,Both,Switzerland
+207011,Amedspor,2829552,İsmail Duyu,F,30,,,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,ismail-duyu,İ. Duyu,İsmail Duyu,,2009-01-16,,,Türkiye
+207011,Amedspor,826201,Alban Lafont,G,40,2700000.0,2029-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,alban-lafont,A. Lafont,Alban,Lafont,1999-01-23,195,Right,Côte d'Ivoire
+207011,Amedspor,934201,Burak Bozan,G,27,550000.0,2029-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,burak-bozan,B. Bozan,Burak,Bozan,2000-08-23,196,Right,Türkiye
+207011,Amedspor,794259,Veysel Sapan,G,96,49000.0,2028-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,veysel-sapan,V. Sapan,Veysel,Sapan,1996-01-11,197,Right,Türkiye
+207011,Amedspor,2396821,Yakup Girişen,G,18,,2029-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,yakup-girisen,Y. Girişen,Yakup Girişen,,2007-12-21,,,Türkiye
+207011,Amedspor,1387006,Cem Üstündag,M,6,730000.0,2028-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,cem-ustundag,C. Üstündag,,,2001-01-20,178,Right,Austria
+207011,Amedspor,609926,Dia Saba,M,91,670000.0,2027-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,dia-saba,D. Saba,Dia,Saba,1992-11-18,172,Left,Israel
+207011,Amedspor,1160858,Ermal Krasniqi,M,7,970000.0,2028-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,ermal-krasniqi,E. Krasniqi,Ermal,Krasniqi,1998-09-07,188,Left,Kosovo
+207011,Amedspor,226992,Furkan Soyalp,M,8,380000.0,2027-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,furkan-soyalp,F. Soyalp,Furkan,Soyalp,1995-06-12,175,Right,Türkiye
+207011,Amedspor,797820,Gökhan Gül,M,18,1400000.0,2028-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,gokhan-gul,G. Gül,Gokhan,Gul,1998-07-17,180,Right,Germany
+207011,Amedspor,2270585,Hüseyin Ülgüt,M,,,2027-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,huseyin-ulgut,H. Ülgüt,Hüseyin Ülgüt,,2007-01-29,,,Türkiye
+207011,Amedspor,1218519,Rayan Lutin,M,93,850000.0,2028-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,rayan-lutin,R. Lutin,Rayan Lutin,,2003-01-16,170,Left,Comoros
+207011,Amedspor,757742,Rayan Raveloson,M,22,1100000.0,2029-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,rayan-raveloson,R. Raveloson,Rayan,Raveloson,1997-01-16,182,Right,Madagascar
+207011,Amedspor,985162,Yira Collins Sor,M,11,3900000.0,2029-06-30,2026-11-28T17:44:26+00:00,amed-sportif-faaliyetler,Amedspor,AMS,Türkiye,yira-collins-sor,Y. C. Sor,,,2000-07-24,174,Right,Nigeria
+3086,Başakşehir FK,858977,Christopher Operi,D,21,2800000.0,2027-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,christopher-operi,C. Operi,Christopher,Operi,1997-04-29,182,Left,Côte d'Ivoire
+3086,Başakşehir FK,1148991,Efe Arda Koyuncu,D,,53000.0,2028-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,efe-arda-koyuncu,E. A. Koyuncu,Efe Arda Koyuncu,,2005-07-08,185,Right,Türkiye
+3086,Başakşehir FK,997153,Emin Bayram,D,23,3900000.0,2030-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,emin-bayram,E. Bayram,,,2003-04-02,193,Right,Türkiye
+3086,Başakşehir FK,1562294,Hamza Güreler,D,15,1400000.0,2028-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,hamza-gureler,H. Güreler,Hamza Güreler,,2006-04-10,192,Right,Türkiye
+3086,Başakşehir FK,920514,Jerome Opoku,D,3,7500000.0,2027-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,opoku-jerome,J. Opoku,,,1998-10-14,194,Left,Ghana
+3086,Başakşehir FK,910043,Michał Karbownik,D,33,1700000.0,2029-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,michal-karbownik,M. Karbownik,Michal,Karbownik,2001-03-13,175,Right,Poland
+3086,Başakşehir FK,142494,Onur Bulut,D,6,390000.0,2027-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,onur-bulut,O. Bulut,Onur,Bulut,1994-04-16,179,Right,Türkiye
+3086,Başakşehir FK,889430,Ousseynou Ba,D,27,1000000.0,2027-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,ousseynou-ba,O. Ba,Ousseynou,Ba,1995-11-11,192,Right,Senegal
+3086,Başakşehir FK,1652678,Saba Kharebashvili,D,38,2300000.0,2030-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,kharebashvili-saba,S. Kharebashvili,Saba,Kharebashvili,2008-09-03,184,Left,Georgia
+3086,Başakşehir FK,103912,Ömer Ali Şahiner,D,42,185000.0,2028-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,omer-ali-sahiner,Ö. A. Şahiner,,,1992-01-02,175,Right,Türkiye
+3086,Başakşehir FK,2923031,Ömer Doğan,D,25,,2029-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,omer-dogan,Ö. Doğan,Ömer Doğan,,2008-06-25,,,Türkiye
+3086,Başakşehir FK,1148977,Batuhan Çelik,F,91,980000.0,2027-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,batuhan-celik,B. Çelik,Batuhan Celik,,2005-01-12,186,Right,Türkiye
+3086,Başakşehir FK,1382235,Bertuğ Yıldırım,F,91,7600000.0,2029-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,bertug-ozgur-yildirim,B. Yıldırım,Bertug Yildirim,,2002-07-12,186,Right,Türkiye
+3086,Başakşehir FK,187437,Davie Selke,F,9,1600000.0,2028-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,davie-selke,D. Selke,Davie,Selke,1995-01-20,195,Right,Germany
+3086,Başakşehir FK,916182,Ivan Brnić,F,77,2100000.0,2028-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,ivan-brnic,I. Brnić,Ivan,Brnic,2001-08-23,175,Right,Croatia
+3086,Başakşehir FK,869839,Umut Bozok,F,17,1500000.0,2028-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,umut-bozok,U. Bozok,Umut,Bozok,1996-09-19,178,Right,Türkiye
+3086,Başakşehir FK,1065508,Deniz Dilmen,G,98,1400000.0,2029-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,deniz-dilmen,D. Dilmen,Deniz Dilmen,,2005-06-05,198,Left,Türkiye
+3086,Başakşehir FK,2693729,Ege Öztürk,G,80,,2029-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,ege-ozturk,E. Öztürk,Ege Öztürk,,2007-12-04,192,Right,Türkiye
+3086,Başakşehir FK,1549522,Luca Stancic,G,78,,2028-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,luca-stancic,L. Stancic,Luca Stancic,,2007-01-20,189,Right,Türkiye
+3086,Başakşehir FK,827418,Muhammed Şengezer,G,16,3600000.0,2028-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,muhammed-sengezer,M. Şengezer,Muhammed,Sengezer,1997-01-05,185,Right,Türkiye
+3086,Başakşehir FK,30143,Volkan Babacan,G,1,52000.0,2027-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,volkan-babacan,V. Babacan,,,1988-08-11,192,Right,Türkiye
+3086,Başakşehir FK,1118429,Abbosbek Fayzullaev,M,11,6500000.0,2030-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,abbosbek-fayzullaev,A. Fayzullaev,Abbosbek,Fayzullaev,2003-10-03,167,Right,Uzbekistan
+3086,Başakşehir FK,888537,Andreas Skov Olsen,M,70,5500000.0,2027-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,andreas-skov-olsen,A. Skov Olsen,Andreas,Skov Olsen,1999-12-29,187,Left,Denmark
+3086,Başakşehir FK,806964,Berkay Özcan,M,19,1000000.0,2028-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,berkay-ozcan,B. Özcan,Berkay,Ozcan,1998-02-15,178,Both,Türkiye
+3086,Başakşehir FK,109779,Edin Višća,M,10,90000.0,2027-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,edin-visca,E. Višća,,,1990-02-17,172,Right,Bosnia & Herzegovina
+3086,Başakşehir FK,791355,Eldor Shomurodov,M,14,7400000.0,2028-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,eldor-shomurodov,E. Shomurodov,Eldor,Shomurodov,1995-06-29,190,Right,Uzbekistan
+3086,Başakşehir FK,1019026,Jakub Kałuziński,M,18,2300000.0,2029-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,jakub-kaluzinski,J. Kałuziński,Jakub,Kaluzinski,2002-10-31,185,Both,Poland
+3086,Başakşehir FK,280447,Olivier Kemen,M,8,1900000.0,2027-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,olivier-kemen,O. Kemen,Olivier,Kemen,1996-07-20,177,Right,Cameroon
+3086,Başakşehir FK,893009,Onur Ergün,M,4,145000.0,2027-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,onur-ergun,O. Ergün,Onur,Ergun,1992-11-15,185,Right,Türkiye
+3086,Başakşehir FK,876782,Umut Güneş,M,20,2900000.0,2028-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,umut-gunes,U. Güneş,Umut,Gunes,2000-03-16,177,Left,Türkiye
+3086,Başakşehir FK,896364,Yusuf Sarı,M,7,4300000.0,2028-06-30,2026-11-28T17:44:29+00:00,basaksehir-fk,Başakşehir,BAS,Türkiye,yusuf-sari,Y. Sarı,Yusuf,Sari,1998-11-20,168,Left,Türkiye
+3050,Beşiktaş JK,839493,Amir Murillo,D,62,6600000.0,2028-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,amir-murillo,A. Murillo,Amir,Murillo,1996-02-11,183,Right,Panama
+3050,Beşiktaş JK,895009,Emirhan Topçu,D,53,8400000.0,2028-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,emirhan-topcu,E. Topçu,Emirhan,Topcu,2000-10-11,188,Left,Türkiye
+3050,Beşiktaş JK,1013842,Emmanuel Agbadou,D,12,14400000.0,2030-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,emmanuel-agbadou,E. Agbadou,,,1997-06-17,192,Right,Côte d'Ivoire
+3050,Beşiktaş JK,1397558,Kassoum Ouattara,D,11,11600000.0,2030-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,kassoum-ouattara,K. Ouattara,Kassoum,Ouattara,2004-10-14,184,Left,Côte d'Ivoire
+3050,Beşiktaş JK,1899886,Mustafa Yortaç,D,63,,2028-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,mustafa-yortac,M. Yortaç,Mustafa Yortaç,,2008-03-01,184,Right,Türkiye
+3050,Beşiktaş JK,910086,Rıdvan Yılmaz,D,33,6500000.0,2028-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,ridvan-yilmaz,R. Yılmaz,Ridvan,Yilmaz,2001-05-21,174,Left,Türkiye
+3050,Beşiktaş JK,1418644,Taylan Bulut,D,22,5200000.0,2030-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,taylan-bulut,T. Bulut,Taylan Bulut,,2006-01-19,188,Right,Germany
+3050,Beşiktaş JK,892735,Tiago Djaló,D,35,8600000.0,2028-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,tiago-djalo,T. Djaló,Tiago,Djalo,2000-04-09,190,Right,Portugal
+3050,Beşiktaş JK,1392102,Yasin Özcan,D,58,5300000.0,2027-01-27,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,yasin-ozcan,Y. Özcan,,,2006-04-20,185,Left,Türkiye
+3050,Beşiktaş JK,1215071,Ümit Akdağ,D,50,8600000.0,2030-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,umit-akdag,Ü. Akdağ,Umit Akdag,,2003-10-06,192,Left,Türkiye
+3050,Beşiktaş JK,1992478,Ahmet Sami Bircan,F,70,110000.0,2028-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,ahmet-sami-bircan,A. S. Bircan,Ahmet Sami Bircan,,2007-01-24,177,Right,Türkiye
+3050,Beşiktaş JK,918408,Can Keleş,F,25,865000.0,2028-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,can-keles,C. Keleş,Can,Keles,2001-09-02,180,Left,Austria
+3050,Beşiktaş JK,832208,Dušan Vlahović,F,28,31000000.0,2029-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,dusan-vlahovic,D. Vlahović,Dusan,Vlahovic,2000-01-28,190,Left,Serbia
+3050,Beşiktaş JK,1119502,Ernest Poku,F,17,21000000.0,2027-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,ernest-poku,E. Poku,Ernest,Poku,2004-01-28,172,Right,Netherlands
+3050,Beşiktaş JK,1010634,Hyeon-gyu Oh,F,9,16000000.0,2029-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,hyun-gyu-oh,H. Oh,,,2001-04-12,185,Right,South Korea
+3050,Beşiktaş JK,135666,Leandro Trossard,F,19,19300000.0,2029-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,leandro-trossard,L. Trossard,Leandro,Trossard,1994-12-04,172,Right,Belgium
+3050,Beşiktaş JK,1524303,Mustafa Hekimoğlu,F,23,5200000.0,2028-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,mustafa-hekimoglu,M. Hekimoğlu,Mustafa Hekimoglu,,2007-04-22,186,Right,Türkiye
+3050,Beşiktaş JK,1584906,Ozan Sevim,F,66,,2028-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,ozan-sevim,O. Sevim,Ozan Sevim,,2007-01-24,185,Right,Türkiye
+3050,Beşiktaş JK,1142606,Semih Kılıçsoy,F,90,8500000.0,2028-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,semih-kilicsoy,S. Kilicsoy,,,2005-08-15,178,Right,Türkiye
+3050,Beşiktaş JK,584722,Alexander Nübel,G,1,9000000.0,2029-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,alexander-nubel,A. Nübel,Alexander,Nubel,1996-09-30,193,Right,Germany
+3050,Beşiktaş JK,947874,Doğan Alemdar,G,80,1900000.0,2030-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,dogan-alemdar,D. Alemdar,,,2002-10-29,192,Right,Türkiye
+3050,Beşiktaş JK,1417036,Emir Yaşar,G,96,94000.0,2029-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,emir-yasar,E. Yaşar,Emir Yasar,,2006-01-16,190,Right,Türkiye
+3050,Beşiktaş JK,1010223,Fabio Miretti,M,21,14600000.0,2027-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,fabio-miretti,F. Miretti,,,2003-08-03,179,Right,Italy
+3050,Beşiktaş JK,1124357,Junior Olaitan,M,15,11600000.0,2029-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,junior-olaitan,J. Olaitan,Junior Olaitan,,2002-05-09,174,Right,Benin
+3050,Beşiktaş JK,966811,Kartal Kayra Yılmaz,M,8,1900000.0,2028-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,kartal-kayra-yilmaz,K. K. Yılmaz,,,2000-11-04,177,Right,Türkiye
+3050,Beşiktaş JK,800411,Milot Rashica,M,7,2400000.0,2027-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,milot-rashica,M. Rashica,Milot,Rashica,1996-06-28,177,Right,Kosovo
+3050,Beşiktaş JK,907461,Orkun Kökçü,M,10,27000000.0,2030-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,orkun-kokcu,O. Kökçü,Orkun,Kokcu,2000-12-29,175,Both,Türkiye
+3050,Beşiktaş JK,795005,Salih Özcan,M,6,5800000.0,2029-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,salih-ozcan,S. Özcan,Salih,Ozcan,1998-01-11,180,Right,Türkiye
+3050,Beşiktaş JK,280631,Václav Černý,M,18,7200000.0,2028-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,vaclav-cerny,V. Černý,,,1997-10-17,182,Left,Czechia
+3050,Beşiktaş JK,787885,Wilfred Ndidi,M,4,5600000.0,2028-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,wilfred-ndidi,W. Ndidi,Wilfred,Ndidi,1996-12-16,186,Right,Nigeria
+3050,Beşiktaş JK,1858278,İlhan Fakılı,M,29,7400000.0,2030-06-30,2026-11-28T17:44:32+00:00,besiktas,Beşiktaş,BES,Türkiye,ilhan-fakili,I. Fakili,Ilhan Fakili,,2006-01-18,180,Right,Türkiye
+55603,Erzurumspor FK,1123371,Amar Gerxhaliu,D,4,825000.0,2027-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,amar-gerxhaliu,A. Gerxhaliu,,,2002-04-26,193,Right,Kosovo
+55603,Erzurumspor FK,1009337,Cengizhan Bayrak,D,23,110000.0,2027-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,cengizhan-bayrak,C. Bayrak,Cengizhan,Bayrak,1999-11-15,172,Left,Türkiye
+55603,Erzurumspor FK,1431652,Emre Erdem,D,35,105000.0,2028-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,emre-erdem,E. Erdem,Emre Erdem,,2002-06-21,183,Right,Türkiye
+55603,Erzurumspor FK,983059,Festy Ebosele,D,2,1600000.0,2027-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,festy-ebosele,F. Ebosele,,,2002-08-02,180,Right,Ireland
+55603,Erzurumspor FK,564370,Guram Giorbelidze,D,15,360000.0,2027-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,guram-giorbelidze,G. Giorbelidze,Guram,Giorbelidze,1996-02-25,173,Left,Georgia
+55603,Erzurumspor FK,124643,Mustafa Yumlu,D,22,48000.0,2027-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,mustafa-yumlu,M. Yumlu,Mustafa,Yumlu,1987-09-25,191,Right,Türkiye
+55603,Erzurumspor FK,858004,Nihad Mujakić,D,18,940000.0,2029-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,nihad-mujakic,N. Mujakić,Nihad,Mujakic,1998-04-15,189,Left,Bosnia & Herzegovina
+55603,Erzurumspor FK,130454,Orhan Ovacıklı,D,53,46000.0,2027-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,orhan-ovackl,O. Ovacıklı,,,1988-11-23,180,Right,Türkiye
+55603,Erzurumspor FK,1989832,Taha Rençber,D,44,47000.0,2027-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,taha-rencber,T. Rençber,Taha,Rençber,2008-03-07,186,Left,Türkiye
+55603,Erzurumspor FK,1177440,Yakup Kırtay,D,3,1600000.0,2027-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,kirtay-yakup,Y. Kırtay,Yakup,Kirtay,2003-07-16,187,Left,Türkiye
+55603,Erzurumspor FK,1907733,Ömer Arda Kara,D,25,140000.0,2027-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,omer-arda-kara,Ö. A. Kara,Ömer Arda Kara,,2007-10-31,187,Left,Türkiye
+55603,Erzurumspor FK,100908,Eren Tozlu,F,10,95000.0,2027-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,eren-tozlu,E. Tozlu,,,1990-12-27,175,Right,Türkiye
+55603,Erzurumspor FK,386950,Gyrano Kerk,F,9,2400000.0,2029-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,gyrano-kerk,G. Kerk,Gyrano,Kerk,1995-12-02,175,Right,Suriname
+55603,Erzurumspor FK,1084043,Ibrahim Diabaté,F,19,1400000.0,2027-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,ibrahim-diabate,I. Diabaté,Ibrahim,Diabate,1999-11-17,185,Right,Côte d'Ivoire
+55603,Erzurumspor FK,1156696,Nariman Akhundzade,F,90,2100000.0,2027-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,nariman-akhundzade,N. Akhundzade,Nariman Akhundzade,,2004-04-23,185,Left,Azerbaijan
+55603,Erzurumspor FK,934055,Erkan Anapa,G,17,54000.0,2027-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,erkan-anapa,E. Anapa,Erkan,Anapa,1998-01-27,187,Right,Türkiye
+55603,Erzurumspor FK,105974,Ertuğrul Taşkıran,G,1,105000.0,2027-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,ertugrul-taskran,E. Taşkıran,,,1989-11-05,191,Right,Türkiye
+55603,Erzurumspor FK,909010,Matija Orbanić,G,31,1100000.0,2027-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,matija-orbanic,M. Orbanić,Matija,Orbanic,2000-05-29,188,Left,Croatia
+55603,Erzurumspor FK,2283613,Şerefhan Sağlık,G,96,,2028-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,serefhan-saglik,Ş. Sağlık,Şerefhan Sağlık,,2005-01-08,195,Left,Türkiye
+55603,Erzurumspor FK,861975,Brandon Baiye,M,6,1600000.0,2027-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,brandon-baiye,B. Baiye,Brandon,Baiye,2000-12-27,177,Right,Belgium
+55603,Erzurumspor FK,904424,Elisha Owusu,M,42,2700000.0,2028-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,elisha-owusu,E. Owusu,Elisha,Owusu,1997-11-07,179,Right,Ghana
+55603,Erzurumspor FK,1149000,Emirhan Acar,M,21,630000.0,2029-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,emirhan-acar,E. Acar,Emirhan Acar,,2005-07-25,185,Both,Türkiye
+55603,Erzurumspor FK,1185568,Lawrence Agyekum,M,77,1400000.0,2027-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,lawrence-agyekum,L. Agyekum,Lawrence Agyekum,,2003-11-23,174,Right,Ghana
+55603,Erzurumspor FK,312130,Martín Rodríguez,M,65,415000.0,2027-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,martin-rodriguez,M. Rodríguez,,,1994-08-05,171,Right,Chile
+55603,Erzurumspor FK,344009,Miguel Cardoso,M,20,725000.0,2028-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,miguel-cardoso,M. Cardoso,Miguel,Cardoso,1994-06-19,176,Both,Portugal
+55603,Erzurumspor FK,997157,Mustafa Fettahoglu,M,99,1600000.0,2027-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,mustafa-fettahoglu,M. Fettahoglu,,,2001-01-02,177,Right,Türkiye
+55603,Erzurumspor FK,857751,Sefa Akgün,M,8,1100000.0,2027-06-30,2026-11-28T17:44:41+00:00,erzurumspor-fk,Erzurumspor,ERZ,Türkiye,sefa-akgun,S. Akgün,Sefa,Akgun,2000-06-30,173,Left,Türkiye
+7040,Eyüpspor,1618417,Arda Yavuz,D,3,46000.0,2030-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,yavuz-arda,A. Yavuz,,,2006-05-20,180,Left,Türkiye
+7040,Eyüpspor,2404820,Berhan Satli,D,42,47000.0,2029-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,berhan-satli,B. Satli,Berhan,Satli,2006-01-14,186,Right,Türkiye
+7040,Eyüpspor,2169895,Diabel Ndoye,D,14,,2028-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,diabel-ndoye,D. Ndoye,,,2007-08-27,180,Right,Senegal
+7040,Eyüpspor,877103,Jawad El Yamiq,D,5,290000.0,2027-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,jawad-el-yamiq,J. El Yamiq,Jawad,El Yamiq,1992-02-29,190,Right,Morocco
+7040,Eyüpspor,999646,Seyfettin Anıl Yaşar,D,4,310000.0,2027-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,seyfettin-anil-yasar,S. A. Yaşar,Anil,Yasar,2002-07-01,192,Left,Türkiye
+7040,Eyüpspor,928830,Simone Giordano,D,21,680000.0,2028-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,simone-giordano,S. Giordano,,,2001-12-21,185,Left,Italy
+7040,Eyüpspor,1084164,Talha Ülvan,D,7,770000.0,2028-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,talha-ulvan,T. Ülvan,Talha Gür,,2001-04-20,179,Right,Türkiye
+7040,Eyüpspor,1932064,Yiğit Demir,D,27,155000.0,2029-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,yigit-demir,Y. Demir,Yiğit Demir,,2003-02-20,185,Right,Türkiye
+7040,Eyüpspor,556774,Zak Jules,D,33,330000.0,2028-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,zak-jules,Z. Jules,Zak,Jules,1997-07-02,190,Left,Scotland
+7040,Eyüpspor,2425215,Ömer Ahmet Ceyhan,D,44,47000.0,2029-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,ceylan-omer-ahmet,O. A. Ceylan,Ömer Ahmet,Ceyhan,2007-08-22,180,Right,Türkiye
+7040,Eyüpspor,2460449,Abdou Sy,F,25,90000.0,2028-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,abdou-sy,A. Sy,Abdou Sy,,2007-12-15,180,Right,Senegal
+7040,Eyüpspor,1442017,Ahmed Abdullahi,F,29,1400000.0,2028-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,abdullahi-ahmed,A. Abdullahi,,,2004-06-19,181,Right,Nigeria
+7040,Eyüpspor,2266454,Christ Sadia,F,84,110000.0,2028-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,christ-sadia,C. Sadia,Christ,Sadia,2007-04-11,185,Left,Côte d'Ivoire
+7040,Eyüpspor,2921395,Halil brahim Balta,F,56,,,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,halil-brahim-balta,H. b. Balta,,,2008-08-31,,,Türkiye
+7040,Eyüpspor,1388003,Musa Karakas,F,53,,2029-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,musa-karakas,M. Karakas,,,2004-07-17,174,Right,Türkiye
+7040,Eyüpspor,1000187,Yusuf Barası,F,9,775000.0,2027-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,yusuf-barasi,Y. Barası,,,2003-03-31,182,Right,Türkiye
+7040,Eyüpspor,1050730,Emre Bilgin,G,1,435000.0,2028-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,emre-bilgin,E. Bilgin,Emre Bilgin,,2004-02-26,188,Left,Türkiye
+7040,Eyüpspor,857065,Horațiu Moldovan,G,31,1500000.0,2027-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,horatiu-moldovan,H. Moldovan,Horatiu,Moldovan,1998-01-20,186,Both,Romania
+7040,Eyüpspor,2477769,Umut Keseci,G,23,210000.0,2029-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,umut-keseci,U. Keseci,Umut,Keseci,2004-02-05,189,Right,Türkiye
+7040,Eyüpspor,807400,Abdelhamid Sabiri,M,10,760000.0,2027-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,abdelhamid-sabiri,A. Sabiri,Abdelhamid,Sabiri,1996-11-28,186,Both,Morocco
+7040,Eyüpspor,769163,Bilal Boutobba,M,98,1300000.0,2027-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,bilal-boutobba,B. Boutobba,Bilal,Boutobba,1998-08-29,172,Left,France
+7040,Eyüpspor,1083138,Chandrel Massanga,M,88,480000.0,2027-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,chandrel-massanga,C. Massanga,Chandrel Massanga,,1999-08-17,172,Right,Congo Republic
+7040,Eyüpspor,1622183,Charles-Andre Raux Yao,M,15,1900000.0,2028-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,charles-andre-raux-yao,C. R. Yao,Charles-Andre Raux Yao,,2001-11-15,183,Right,France
+7040,Eyüpspor,1512413,David Costa,M,8,750000.0,2029-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,david-costa,D. Costa,David Costa,,2004-01-12,170,Right,Cape Verde
+7040,Eyüpspor,1394720,Hamza Akman,M,18,390000.0,2028-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,hamza-akman,H. Akman,Hamza,Akman,2004-09-27,170,Right,Türkiye
+7040,Eyüpspor,896596,Lenny Pintor,M,11,195000.0,2027-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,lenny-pintor,L. Pintor,Lenny,Pintor,2000-08-05,179,Right,France
+7040,Eyüpspor,845929,Mete Demir,M,70,320000.0,2027-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,mete-demir,M. Demir,Mete,Demir,1998-05-13,169,Left,Türkiye
+7040,Eyüpspor,171911,Taşkın Ilter,M,28,105000.0,2027-06-30,2026-11-28T17:44:44+00:00,eyupspor,Eyüpspor,EYU,Türkiye,taskn-ilter,T. Ilter,,,1994-07-05,185,Right,Azerbaijan
+3052,Fenerbahçe,1009738,Archie Brown,D,3,17500000.0,2028-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,brown-archie,A. Brown,,,2002-05-28,190,Left,England
+3052,Fenerbahçe,1048324,Jayden Oosterwolde,D,24,18000000.0,2028-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,jayden-oosterwolde,J. Oosterwolde,Jayden Oosterwolde,,2001-04-26,189,Left,Netherlands
+3052,Fenerbahçe,1473092,Kojo Peprah Oppong,D,21,11600000.0,2030-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,peprah-oppong-kojo,K. P. Oppong,,,2004-06-04,185,Right,Ghana
+3052,Fenerbahçe,1085938,Levent Mercan,D,22,4600000.0,2028-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,levent-mercan,L. Mercan,Levent,Mercan,2000-12-10,176,Left,Türkiye
+3052,Fenerbahçe,836683,Mert Müldür,D,18,7400000.0,2027-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,mert-muldur,M. Müldür,Mert,Muldur,1999-04-03,184,Right,Türkiye
+3052,Fenerbahçe,187205,Milan Škriniar,D,37,8800000.0,2029-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,milan-skriniar,M. Škriniar,,,1995-02-11,187,Right,Slovakia
+3052,Fenerbahçe,149663,Nathan Aké,D,15,9100000.0,2029-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,nathan-ake,N. Aké,,,1995-02-18,180,Left,Netherlands
+3052,Fenerbahçe,252821,Nélson Semedo,D,27,3700000.0,2027-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,nelson-semedo,N. Semedo,,,1993-11-16,177,Right,Portugal
+3052,Fenerbahçe,1146274,Ognjen Mimović,D,77,2300000.0,2029-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,ognjen-mimovic,O. Mimović,Ognjen Mimovic,,2004-08-17,180,Right,Serbia
+3052,Fenerbahçe,1133200,Yiğit Efe Demir,D,14,4200000.0,2029-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,yigit-efe-demir,Y. E. Demir,,,2004-08-02,194,Right,Türkiye
+3052,Fenerbahçe,2421366,Alaettin Ekici,F,17,310000.0,2028-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,alaettin-ekici,A. Ekici,Alaettin Ekici,,2009-01-01,183,Right,Türkiye
+3052,Fenerbahçe,1536761,Amara Diouf,F,,825000.0,2031-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,amara-diouf,A. Diouf,Amara Diouf,,2008-06-07,175,Right,Senegal
+3052,Fenerbahçe,2128112,Emin Eren Sayar,F,16,,2028-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,emin-eren-sayar,E. E. Sayar,Emin Eren Sayar,,2009-01-13,185,Left,Türkiye
+3052,Fenerbahçe,903324,Kerem Aktürkoğlu,F,7,18600000.0,2029-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,kerem-akturkoglu,K. Aktürkoğlu,Kerem,Akturkoglu,1998-10-21,173,Right,Türkiye
+3052,Fenerbahçe,78893,Romelu Lukaku,F,9,5800000.0,2027-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,romelu-lukaku,R. Lukaku,,,1993-05-13,191,Left,Belgium
+3052,Fenerbahçe,310874,Vedat Muriqi,F,19,6800000.0,2029-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,vedat-muriqi,V. Muriqi,Vedat,Muriqi,1994-04-24,194,Left,Kosovo
+3052,Fenerbahçe,2048954,Çağrı Balta,F,9,,2031-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,cagri-balta,Ç. Balta,Çağrı Balta,,2008-05-15,185,Right,Türkiye
+3052,Fenerbahçe,254491,Ederson,G,31,7400000.0,2028-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,ederson,Ederson,Ederson,Ederson,1993-08-17,188,Left,Brazil
+3052,Fenerbahçe,2690252,Kuzey Sapaz,G,1,,2028-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,kuzey-sapaz,K. Sapaz,Kuzey Sapaz,,2008-02-14,193,Left,Türkiye
+3052,Fenerbahçe,39573,Mert Günok,G,34,330000.0,2028-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,mert-gunok,M. Günok,,,1989-03-01,196,Right,Türkiye
+3052,Fenerbahçe,913985,Tarık Çetin,G,13,550000.0,2029-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,tarik-cetin,T. Çetin,Tarik,Cetin,1997-01-08,193,Right,Türkiye
+3052,Fenerbahçe,997165,Bartuğ Elmaz,M,28,2900000.0,2028-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,bartug-elmaz,B. Elmaz,,,2003-02-19,179,Right,Türkiye
+3052,Fenerbahçe,1102788,Dorgeles Nene,M,45,21000000.0,2030-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,nene-dorgeles,D. Nene,Nene Dorgeles,,2002-12-23,174,Right,Mali
+3052,Fenerbahçe,361004,Marco Asensio,M,10,12400000.0,2028-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,marco-asensio,M. Asensio,Marco,Asensio,1996-01-21,182,Left,Spain
+3052,Fenerbahçe,942116,Mason Greenwood,M,11,39000000.0,2030-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,mason-greenwood,M. Greenwood,,,2001-10-01,181,Both,England
+3052,Fenerbahçe,852404,Mattéo Guendouzi,M,6,26000000.0,2030-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,matteo-guendouzi,M. Guendouzi,Matteo,Guendouzi,1999-04-14,185,Right,France
+3052,Fenerbahçe,856849,Mert Hakan Yandaş,M,8,195000.0,2027-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,mert-hakan-yandas,M. H. Yandaş,,,1994-08-19,174,Right,Türkiye
+3052,Fenerbahçe,234148,N'Golo Kanté,M,91,3900000.0,2028-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,n-golo-kante,N. Kanté,,,1991-03-29,169,Right,France
+3052,Fenerbahçe,999396,Oğuz Aydın,M,70,8400000.0,2028-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,oguz-aydin,O. Aydın,Oguz,Aydin,2000-10-27,183,Right,Türkiye
+3052,Fenerbahçe,226986,İrfan Can Kahveci,M,17,2600000.0,2028-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,irfan-can-kahveci,İ. C. Kahveci,,,1995-07-15,180,Left,Türkiye
+3052,Fenerbahçe,952600,İsmail Yüksek,M,5,14000000.0,2028-06-30,2026-11-28T17:44:47+00:00,fenerbahce,Fenerbahçe,FEN,Türkiye,ismail-yuksek,İ. Yüksek,Ismail,Yuksek,1999-01-26,183,Right,Türkiye
+3061,Galatasaray,178963,Abdülkerim Bardakcı,D,42,6000000.0,2027-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,abdulkerim-bardakc,A. Bardakcı,,,1994-09-07,185,Left,Türkiye
+3061,Galatasaray,1464636,Arda Ünyay,D,91,970000.0,2028-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,arda-unyay,A. Ünyay,,,2007-01-18,187,Right,Türkiye
+3061,Galatasaray,566102,Davinson Sánchez,D,6,16500000.0,2029-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,davinson-sanchez,D. Sánchez,Davinson,Sanchez,1996-06-12,187,Right,Colombia
+3061,Galatasaray,1048009,El Chadaille Bitshiabu,D,3,17500000.0,2027-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,el-chadaille-bitshiabu,E. C. Bitshiabu,,,2005-05-16,196,Left,France
+3061,Galatasaray,981483,Eren Elmalı,D,17,5400000.0,2028-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,eren-elmali,E. Elmalı,,,2000-07-07,180,Left,Türkiye
+3061,Galatasaray,897291,Ismail Jakobs,D,4,8700000.0,2027-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,ismail-jakobs,I. Jakobs,Ismail,Jakobs,1999-08-17,184,Left,Senegal
+3061,Galatasaray,138152,Kaan Ayhan,D,23,960000.0,2028-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,kaan-ayhan,K. Ayhan,Kaan,Ayhan,1994-11-10,185,Right,Türkiye
+3061,Galatasaray,1008884,Kazımcan Karataş,D,88,2600000.0,2027-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,kazimcan-karatas,K. Karataş,Kazimcan,Karatas,2003-01-15,182,Left,Türkiye
+3061,Galatasaray,355088,Roland Sallai,D,7,12400000.0,2028-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,roland-sallai,R. Sallai,Roland,Sallai,1997-05-22,182,Right,Hungary
+3061,Galatasaray,978285,Wilfried Singo,D,90,18600000.0,2030-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,wilfried-singo,W. Singo,Wilfried,Singo,2000-12-25,182,Right,Côte d'Ivoire
+3061,Galatasaray,2128081,Ada Yüzgeç,F,9,95000.0,2029-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,ada-yuzgec,A. Yüzgeç,Ada Yüzgeç,,2009-04-03,175,Right,Türkiye
+3061,Galatasaray,1945952,Berat Luş,F,73,920000.0,2029-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,berat-lus,M. B. Luş,,,2007-04-20,178,Right,Türkiye
+3061,Galatasaray,1861964,Can Armando Güner,F,17,485000.0,2030-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,can-armando-guner,C. Güner,Armando Güner,,2008-01-07,178,Left,Argentina
+3061,Galatasaray,1407720,Deniz Gül,F,21,10300000.0,2031-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,deniz-gul,D. Gül,Deniz Daniel,Gul,2004-07-02,190,Right,Türkiye
+3061,Galatasaray,851284,Rafael Leão,F,27,38000000.0,2030-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,rafael-leao,R. Leão,Rafael,Leao,1999-06-10,188,Right,Portugal
+3061,Galatasaray,822471,Victor Osimhen,F,45,63000000.0,2029-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,victor-osimhen,V. Osimhen,Victor,Osimhen,1998-12-29,186,Right,Nigeria
+3061,Galatasaray,1931417,Arda Yılmaz,G,1,265000.0,2028-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,arda-yilmaz,A. Yılmaz,Arda Yılmaz,,2008-02-13,187,Right,Türkiye
+3061,Galatasaray,1405619,Enes Emre Büyük,G,70,,2028-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,enes-emre-buyuk,E. Buyuk,,,2006-05-08,188,Right,Türkiye
+3061,Galatasaray,103457,Günay Güvenç,G,19,210000.0,2028-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,gunay-guvenc,G. Güvenç,,,1991-06-25,187,Right,Türkiye
+3061,Galatasaray,1210422,Jankat Yılmaz,G,24,2200000.0,2027-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,jankat-yilmaz,J. Yılmaz,,,2004-08-16,193,Left,Türkiye
+3061,Galatasaray,754330,Uğurcan Çakır,G,1,12600000.0,2030-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,ugurcan-cakir,U. Çakır,Ugurcan,Cakir,1996-04-05,192,Right,Türkiye
+3061,Galatasaray,1415147,Aleksey Batrakov,M,83,29000000.0,2031-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,aleksey-batrakov,A. Batrakov,,,2005-06-09,173,Right,Russia
+3061,Galatasaray,904096,Barış Alper Yılmaz,M,53,32000000.0,2028-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,baris-alper-yilmaz,B. A. Yılmaz,Baris,Yilmaz,2000-05-23,186,Right,Türkiye
+3061,Galatasaray,1130115,Eyüp Aydın,M,5,720000.0,2027-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,eyup-aydin,E. Aydın,Eyup,Aydin,2004-08-02,181,Left,Türkiye
+3061,Galatasaray,913593,Gabriel Sara,M,8,25000000.0,2029-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,gabriel-sara,G. Sara,,,1999-06-26,178,Left,Brazil
+3061,Galatasaray,293519,Leroy Sané,M,10,16500000.0,2028-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,leroy-sane,L. Sané,,,1996-01-11,184,Left,Germany
+3061,Galatasaray,1048916,Lesley Ugochukwu,M,18,21000000.0,2027-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,lesley-ugochukwu,L. Ugochukwu,,,2004-03-26,188,Right,France
+3061,Galatasaray,754794,Lucas Torreira,M,34,9300000.0,2028-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,lucas-torreira,L. Torreira,Lucas,Torreira,1996-02-11,168,Right,Uruguay
+3061,Galatasaray,307284,Mario Lemina,M,99,3200000.0,2028-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,mario-lemina,M. Lemina,Mario,Lemina,1993-09-01,184,Right,Gabon
+3061,Galatasaray,2119726,Renato Nhaga,M,74,5800000.0,2030-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,renato-nhaga,R. Nhaga,Renato Nhaga,,2007-03-27,172,Right,Guinea-Bissau
+3061,Galatasaray,857738,Yunus Akgün,M,11,16700000.0,2029-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,yunus-akgun,Y. Akgün,Yunus,Akgun,2000-07-07,173,Left,Türkiye
+3061,Galatasaray,45853,İlkay Gündoğan,M,20,1400000.0,2027-06-30,2026-11-28T17:44:50+00:00,galatasaray,Galatasaray,GAL,Türkiye,ilkay-gundogan,İ. Gündoğan,,,1990-10-24,180,Right,Germany
+5138,Gaziantep FK,1170197,Abakar Sylla,D,21,2400000.0,2028-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,abakar-sylla,A. Sylla,Abakar Sylla,,2002-12-25,188,Left,Côte d'Ivoire
+5138,Gaziantep FK,2876154,Ahmet Sırma,D,79,,,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,ahmet-sirma,A. Sırma,Ahmet Sırma,,2009-01-01,,,Türkiye
+5138,Gaziantep FK,904228,Arda Kızıldağ,D,4,840000.0,2027-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,arda-kizildag,A. Kızıldağ,Arda,Kizildag,1998-10-15,187,Right,Türkiye
+5138,Gaziantep FK,1191140,Efe Sarıkaya,D,5,245000.0,2028-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,sarikaya-efe,E. Sarıkaya,Efe,Sarikaya,2005-11-30,190,Left,Türkiye
+5138,Gaziantep FK,980630,Kerim Çalhanoğlu,D,23,720000.0,2028-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,kerim-calhanoglu,K. Çalhanoğlu,Kerim,Calhanoglu,2002-08-26,180,Left,Germany
+5138,Gaziantep FK,843180,Luis Pérez,D,2,875000.0,2027-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,luis-perez,L. Pérez,Luis,Perez,1995-02-04,173,Right,Spain
+5138,Gaziantep FK,555422,Myenty Abena,D,14,625000.0,2027-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,myenty-abena,M. Abena,Myenty,Abena,1994-12-12,191,Right,Suriname
+5138,Gaziantep FK,169425,Nazım Sangaré,D,30,165000.0,2028-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,nazm-sangare,N. Sangaré,,,1994-05-30,180,Right,Türkiye
+5138,Gaziantep FK,962738,Sabahattin Destici,D,77,260000.0,2028-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,sabahattin-destici,S. Destici,Sabahattin,Destici,2000-06-05,172,Right,Türkiye
+5138,Gaziantep FK,2161813,Ali Osman Kalın,F,46,53000.0,2027-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,kaln-ali-osman,A. O. Kalın,,,2008-03-23,181,Right,Türkiye
+5138,Gaziantep FK,953954,Fuat Bavuk,F,97,205000.0,2028-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,bavuk-fuat,F. Bavuk,,,2000-08-11,189,Right,Türkiye
+5138,Gaziantep FK,930775,Halil Dervişoğlu,F,28,660000.0,2027-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,halil-dervisoglu,H. Dervişoğlu,Halil,Dervisoglu,1999-12-08,183,Right,Türkiye
+5138,Gaziantep FK,2738654,Kadir Gümüş,F,,,2028-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,kadir-gumus,K. Gümüş,Kadir Gümüş,,2003-11-15,178,Left,Türkiye
+5138,Gaziantep FK,123917,Serdar Dursun,F,19,180000.0,2027-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,serdar-dursun,S. Dursun,Serdar,Dursun,1991-10-19,190,Right,Türkiye
+5138,Gaziantep FK,1199057,Sontje Hansen,F,22,2900000.0,2027-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,sontje-hansen,S. Hansen,Sontje,Hansen,2002-05-18,172,Right,Curacao
+5138,Gaziantep FK,1431516,Trivante Stewart,F,9,1500000.0,2027-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,stewart-trivante,T. Stewart,Trivante Stewart,,2000-03-22,183,Right,Jamaica
+5138,Gaziantep FK,840605,Ataberk Dadakdeniz,G,35,260000.0,2027-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,ataberk-dadakdeniz,A. Dadakdeniz,Ataberk,Dadakdeniz,1999-08-05,194,Right,Türkiye
+5138,Gaziantep FK,2405903,Cemilhan Aslan,G,81,,2027-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,cemilhan-aslan,C. Aslan,Cemilhan Aslan,,2008-05-07,191,Right,Türkiye
+5138,Gaziantep FK,2166431,Ibrahim Kagan Alkis,G,95,,2027-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,ibrahim-kagan-alkis,I. Alkis,Ibrahim Kagan,Alkis,2006-01-01,190,Right,Türkiye
+5138,Gaziantep FK,1083777,Kacper Tobiasz,G,25,915000.0,2029-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,kacper-tobiasz,K. Tobiasz,,,2002-11-04,191,Left,Poland
+5138,Gaziantep FK,180511,Alexandru Maxim,M,44,195000.0,2027-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,alexandru-maxim,A. Maxim,Alexandru,Maxim,1990-07-08,177,Right,Romania
+5138,Gaziantep FK,1923338,Burak Enes Yikici,M,85,24000.0,2027-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,burak-enes-yikici,B. Yikici,Burak Enes,Yikici,2004-03-29,181,,Türkiye
+5138,Gaziantep FK,797602,Deian Sorescu,M,18,1600000.0,2027-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,deian-sorescu,D. Sorescu,Deian,Sorescu,1997-08-29,175,Right,Romania
+5138,Gaziantep FK,958167,Drissa Camara,M,3,4099999.0,2028-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,drissa-camara,D. Camara,,,2002-02-18,179,Right,Côte d'Ivoire
+5138,Gaziantep FK,1124590,Enver Kulašin,M,27,580000.0,2028-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,enver-kulasin,E. Kulašin,Enver Kulasin,,2003-09-11,168,Right,Bosnia & Herzegovina
+5138,Gaziantep FK,1632791,Gidado Victor Ntino-Emo,M,8,840000.0,2029-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,gidado-victor-ntino-emo,G. Ntino-Emo,Gidado Victor,Ntino-Emo,2004-07-14,181,Right,Nigeria
+5138,Gaziantep FK,788971,Juninho Bacuna,M,7,1600000.0,2027-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,juninho-bacuna,J. Bacuna,Juninho,Bacuna,1997-08-07,178,Right,Curacao
+5138,Gaziantep FK,984602,Kacper Kozłowski,M,10,6500000.0,2027-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,kacper-kozlowski,K. Kozłowski,Kacper,Kozlowski,2003-10-16,182,Right,Poland
+5138,Gaziantep FK,1528256,Karamba Gassama,M,17,470000.0,2029-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,karamba-gassama,K. Gassama,Karamba Gassama,,2005-01-02,173,Right,Gambia
+5138,Gaziantep FK,909289,Mirza Cihan,M,11,195000.0,2028-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,mirza-cihan,M. Cihan,Mirza,Cihan,2000-10-26,175,Right,Türkiye
+5138,Gaziantep FK,859783,Ogün Özçiçek,M,61,540000.0,2027-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,ogun-ozcicek,O. Özçiçek,Ogun,Ozcicek,1999-01-24,172,Right,Türkiye
+5138,Gaziantep FK,933448,Ulrich Meleke,M,6,1600000.0,2028-06-30,2026-11-28T17:44:53+00:00,gaziantep-fk,Gaziantep,GAZ,Türkiye,ulrich-meleke,U. Meleke,,,1999-05-24,181,Right,Côte d'Ivoire
+7802,Gençlerbirliği,883275,Abdurrahim Dursun,D,77,240000.0,2027-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,abdurrahim-dursun,A. Dursun,,,1998-12-01,176,Left,Türkiye
+7802,Gençlerbirliği,1431436,Arda Cagan Celik,D,15,,2028-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,celik-arda-cagan,A. Ç. Çelik,,,2005-03-29,184,Right,Türkiye
+7802,Gençlerbirliği,2128603,Batin Sarsmaz,D,26,,,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,batin-sarsmaz,B. Sarsmaz,Batin Sarsmaz,,2008-05-20,,Right,Türkiye
+7802,Gençlerbirliği,1155739,Berat Can Sebat,D,22,,2027-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,berat-can-sebat,B. C. Sebat,,,2003-10-10,182,Right,Türkiye
+7802,Gençlerbirliği,2592988,Bilal Sari,D,60,,,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,bilal-sari,B. Sari,Bilal Sari,,2008-07-09,,Right,Türkiye
+7802,Gençlerbirliği,257497,Dimitris Goutas,D,6,845000.0,2027-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,dimitris-goutas,D. Goutas,Dimitris,Goutas,1994-04-04,189,Right,Greece
+7802,Gençlerbirliği,1932183,Ensar Çavuşoğlu,D,53,370000.0,2029-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,ensar-cavusoglu,E. Çavuşoğlu,Ensar Çavuşoğlu,,2002-01-01,185,Right,Türkiye
+7802,Gençlerbirliği,904112,Fıratcan Üzüm,D,88,220000.0,2027-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,firatcan-uzum,F. Üzüm,Firatcan,Uzum,1999-06-04,178,Right,Türkiye
+7802,Gençlerbirliği,234232,Kévin Rodrigues,D,,740000.0,2027-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,kevin-rodrigues,K. Rodrigues,,,1994-03-05,169,Left,Portugal
+7802,Gençlerbirliği,997155,Metehan Baltacı,D,90,1500000.0,2027-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,metehan-baltaci,M. Baltacı,,,2002-11-02,189,Right,Türkiye
+7802,Gençlerbirliği,807291,Pedro Pereira,D,13,1100000.0,2027-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,pedro-pereira,P. Pereira,Pedro,Pereira,1998-01-22,185,Right,Portugal
+7802,Gençlerbirliği,2019624,Ramazan Onder,D,21,26000.0,,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,ramazan-onder,R. Onder,Ramazan,Onder,2007-03-14,180,Left,Türkiye
+7802,Gençlerbirliği,863277,Thalisson,D,2,720000.0,2027-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,thalisson,Thalisson,Thalisson Kelven,Thalisson,1998-05-07,184,Right,Brazil
+7802,Gençlerbirliği,2180673,Yiğit Hamza Aydar,D,3,,2028-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,yigit-hamza-aydar,Y. H. Aydar,Yiğit Hamza Aydar,,2008-09-19,177,Left,Türkiye
+7802,Gençlerbirliği,2311147,Ayaz Özcan,F,99,52000.0,2028-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,ayaz-ozcan,A. Özcan,Ayaz Özcan,,2009-10-01,186,Right,Türkiye
+7802,Gençlerbirliği,2460557,Erk Arda Aslan,F,17,,,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,erk-arda-aslan,E. A. Aslan,,,2008-11-05,185,Right,Türkiye
+7802,Gençlerbirliği,905004,Pedro Mendes,F,9,1300000.0,,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,pedro-mendes,P. Mendes,Pedro,Mendes,1999-07-31,187,Right,Portugal
+7802,Gençlerbirliği,2403602,Prince Martor,F,45,105000.0,2028-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,prince-martor,P. Martor,Prince,Martor,2007-07-09,175,Right,Liberia
+7802,Gençlerbirliği,822710,Sekou Koita,F,20,2400000.0,2027-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,sekou-koita,S. Koita,Sekou,Koita,1999-11-28,173,Left,Mali
+7802,Gençlerbirliği,976410,Tiago Gouveia,F,7,3600000.0,2027-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,tiago-gouveia,T. Gouveia,,,2001-06-17,176,Right,Portugal
+7802,Gençlerbirliği,1897296,Victor Orakpo,F,12,390000.0,2027-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,victor-orakpo,V. Orakpo,,,2006-01-13,194,Right,Nigeria
+7802,Gençlerbirliği,2220751,Berk Deniz Çukurcu,G,19,,2027-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,berk-deniz-cukurcu,B. D. Çukurcu,Berk Deniz Çukurcu,,2008-01-01,189,Right,Türkiye
+7802,Gençlerbirliği,2668576,Emir Arslan,G,61,,,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,emir-arslan,E. Arslan,,,2009-02-06,,,Türkiye
+7802,Gençlerbirliği,225012,Gökhan Akkan,G,23,370000.0,2027-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,gokhan-akkan,G. Akkan,,,1995-01-01,188,Right,Türkiye
+7802,Gençlerbirliği,2668575,Hasan Oğul,G,32,,,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,hasan-ogul,H. Oğul,,,2007-04-19,190,Right,Türkiye
+7802,Gençlerbirliği,594618,İrfan Can Eğribayat,G,70,1100000.0,2028-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,irfan-can-egribayat,İ. C. Eğribayat,Irfan Can,Egribayat,1998-03-30,193,Right,Türkiye
+7802,Gençlerbirliği,1172372,Adama Malouda Traoré,M,14,1600000.0,2027-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,adama-malouda-traore,A. M. Traoré,Adama,Traore,1995-06-05,177,Left,Mali
+7802,Gençlerbirliği,972523,Cheikh Niasse,M,19,1800000.0,2027-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,cheikh-niasse,C. Niasse,Cheikh,Niasse,2000-01-19,188,Right,Senegal
+7802,Gençlerbirliği,965015,Franco Tongya,M,10,1900000.0,2027-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,franco-tongya,F. Tongya,Franco,Tongya,2002-03-13,175,Right,Italy
+7802,Gençlerbirliği,1618326,Göktug Erdem,M,52,81000.0,2027-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,goktug-erdem,G. Erdem,Göktug Erdem,,2003-08-30,180,Right,Türkiye
+7802,Gençlerbirliği,2434516,Ousmane Diabate,M,42,1100000.0,2027-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,ousmane-diabate,O. Diabate,Ousmane,Diabate,2007-09-24,188,Right,Guinea
+7802,Gençlerbirliği,1063942,Oğulcan Ülgün,M,35,1100000.0,2027-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,ogulcan-ulgun,O. Ülgün,Ogulcan Ülgün,,1998-05-11,178,Right,Türkiye
+7802,Gençlerbirliği,839110,Peter Etebo,M,5,195000.0,2027-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,peter-etebo,P. Etebo,Peter,Etebo,1995-11-08,176,Right,Nigeria
+7802,Gençlerbirliği,1153333,Rafael Luis,M,83,5300000.0,2028-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,luis-rafael,R. Luís,Rafael Luís,,2005-02-17,186,Left,Portugal
+7802,Gençlerbirliği,135695,Salih Uçan,M,48,845000.0,2028-06-30,2026-11-28T17:44:56+00:00,genclerbirligi,Gençlerbirliği,GEN,Türkiye,salih-ucan,S. Uçan,,,1994-01-06,182,Right,Türkiye
+3054,Göztepe,987088,Allan,D,3,105000.0,2027-06-30,2026-11-28T17:44:59+00:00,goztepe,Göztepe,GOZ,Türkiye,allan,Allan,,,1994-04-04,187,Right,Brazil
+3054,Göztepe,1533919,Ege Yildirim,D,13,1100000.0,2029-06-30,2026-11-28T17:44:59+00:00,goztepe,Göztepe,GOZ,Türkiye,yildirim-ege,E. Yildirim,Ege Yildirim,,2007-04-18,179,Left,Türkiye
+3054,Göztepe,1003161,Furkan Bayır,D,23,875000.0,2028-06-30,2026-11-28T17:44:59+00:00,goztepe,Göztepe,GOZ,Türkiye,furkan-bayir,F. Bayır,,,2000-02-09,188,Right,Türkiye
+3054,Göztepe,1122632,Malcom Bokele,D,26,5400000.0,2027-06-30,2026-11-28T17:44:59+00:00,goztepe,Göztepe,GOZ,Türkiye,malcom-bokele,M. Bokele,Malcom,Bokele,2000-02-12,193,Right,Cameroon
+3054,Göztepe,279541,Noah Sonko Sundberg,D,19,820000.0,2028-06-30,2026-11-28T17:44:59+00:00,goztepe,Göztepe,GOZ,Türkiye,noah-sonko-sundberg,N. Sonko,Noah,Sonko Sundberg,1996-06-06,186,Right,Gambia
+3054,Göztepe,1438692,Richard Akonnor,D,12,1600000.0,2027-06-30,2026-11-28T17:44:59+00:00,goztepe,Göztepe,GOZ,Türkiye,richard-akonnor,R. Akonnor,Richard Akonnor,,2004-02-06,185,Left,United Arab Emirates
+3054,Göztepe,1101279,Taha Altıkardeş,D,4,4099999.0,2028-06-30,2026-11-28T17:44:59+00:00,goztepe,Göztepe,GOZ,Türkiye,taha-altikardes,T. Altıkardeş,Taha,Altikardes,2003-08-22,188,Right,Türkiye
+3054,Göztepe,865516,Alexis Antunes,F,8,1500000.0,2029-06-30,2026-11-28T17:44:59+00:00,goztepe,Göztepe,GOZ,Türkiye,alexis-antunes,A. Antunes,Alexis,Antunes,2000-07-31,181,Right,Switzerland
+3054,Göztepe,1463912,André Henrique,F,77,3200000.0,2030-06-30,2026-11-28T17:44:59+00:00,goztepe,Göztepe,GOZ,Türkiye,andre-henrique,A. Henrique,,,2001-12-17,189,Right,Brazil
+3054,Göztepe,997681,Bekir Turaç Böke,F,14,1000000.0,2029-06-30,2026-11-28T17:44:59+00:00,goztepe,Göztepe,GOZ,Türkiye,turac-boke,B. T. Böke,,,1999-06-21,190,Right,Türkiye
+3054,Göztepe,800458,Efkan Bekiroğlu,F,10,840000.0,2027-06-30,2026-11-28T17:44:59+00:00,goztepe,Göztepe,GOZ,Türkiye,efkan-bekiroglu,E. Bekiroğlu,Efkan,Bekiroglu,1995-09-14,185,Right,Türkiye
+3054,Göztepe,952564,Gökdeniz Bayrakdar,F,17,680000.0,2029-06-30,2026-11-28T17:44:59+00:00,goztepe,Göztepe,GOZ,Türkiye,gokdeniz-bayrakdar,G. Bayrakdar,Gokdeniz,Bayrakdar,2001-11-23,181,Left,Türkiye
+3054,Göztepe,1522038,Ibrahim Sabra,F,7,455000.0,2029-06-30,2026-11-28T17:44:59+00:00,goztepe,Göztepe,GOZ,Türkiye,ibrahim-sabra,I. Sabra,Ibrahim Sabra,,2006-02-01,183,Right,Jordan
+3054,Göztepe,1462989,Janderson,F,39,5800000.0,2028-06-30,2026-11-28T17:44:59+00:00,goztepe,Göztepe,GOZ,Türkiye,janderson,Janderson,Janderson,,1999-05-06,189,Both,Brazil
+3054,Göztepe,1009928,Juan Santos da Silva,F,9,12600000.0,2029-06-30,2026-11-28T17:44:59+00:00,goztepe,Göztepe,GOZ,Türkiye,juan,Juan,,,2002-03-07,176,Right,Brazil
+3054,Göztepe,958056,Sinclair Armstrong,F,22,2300000.0,2030-06-30,2026-11-28T17:44:59+00:00,goztepe,Göztepe,GOZ,Türkiye,sinclair-armstrong,S. Armstrong,Sinclair,Armstrong,2003-06-22,182,Right,Ireland
+3054,Göztepe,964196,Arda Özçimen,G,1,875000.0,2027-06-30,2026-11-28T17:44:59+00:00,goztepe,Göztepe,GOZ,Türkiye,arda-ozcimen,A. Özçimen,Arda,Ozcimen,2002-01-08,202,Right,Türkiye
+3054,Göztepe,827472,Luka Gugeshashvili,G,25,465000.0,2027-06-30,2026-11-28T17:44:59+00:00,goztepe,Göztepe,GOZ,Türkiye,luka-gugeshashvili,L. Gugeshashvili,Luka,Gugeshashvili,1999-04-29,196,Left,Georgia
+3054,Göztepe,1216027,Mehmet Şamil Öztürk,G,33,91000.0,2028-06-30,2026-11-28T17:44:59+00:00,goztepe,Göztepe,GOZ,Türkiye,ozturk-mehmet-samil,M. Ş. Öztürk,Mehmet Ozturk,,2005-05-09,194,Right,Türkiye
+3054,Göztepe,2337924,Nevzat Üzel,G,71,,2030-06-30,2026-11-28T17:44:59+00:00,goztepe,Göztepe,GOZ,Türkiye,nevzat-uzel,N. Üzel,Nevzat Üzel,,2007-03-07,192,Right,Türkiye
+3054,Göztepe,1186050,Alex Matos,M,6,1600000.0,2027-06-30,2026-11-28T17:44:59+00:00,goztepe,Göztepe,GOZ,Türkiye,matos-alex,A. Matos,,,2004-10-03,175,Right,England
+3054,Göztepe,1063395,Arda Okan Kurtulan,M,2,7700000.0,2029-06-30,2026-11-28T17:44:59+00:00,goztepe,Göztepe,GOZ,Türkiye,arda-kurtulan,A. O. Kurtulan,Arda Kurtulan,,2002-11-19,183,Right,Türkiye
+3054,Göztepe,1103597,Novatus Miroshi,M,20,4600000.0,2028-06-30,2026-11-28T17:44:59+00:00,goztepe,Göztepe,GOZ,Türkiye,novatus-miroshi,N. Miroshi,,,2002-09-02,185,Left,Tanzania
+3054,Göztepe,903999,Ogün Bayrak,M,16,740000.0,2028-06-30,2026-11-28T17:44:59+00:00,goztepe,Göztepe,GOZ,Türkiye,ogun-bayrak,O. Bayrak,Ogun,Bayrak,1998-10-10,175,Right,Türkiye
+3054,Göztepe,992024,Rhaldney,M,5,1100000.0,2028-06-30,2026-11-28T17:44:59+00:00,goztepe,Göztepe,GOZ,Türkiye,rhaldney,Rhaldney,,,1998-11-20,184,Right,Brazil
+3054,Göztepe,907667,Tino Anjorin,M,18,4099999.0,2027-06-30,2026-11-28T17:44:59+00:00,goztepe,Göztepe,GOZ,Türkiye,tino-anjorin,T. Anjorin,Tino,Anjorin,2001-11-23,186,Right,England
+6063,Kasımpaşa,2018238,Adem Arous,D,4,3900000.0,2028-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,adem-arous,A. Arous,Adem Arous,,2004-07-17,188,Right,Tunisia
+6063,Kasımpaşa,2430362,Ahmet Taha Dağbaşı,D,30,55000.0,2030-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,ahmet-taha-dagbasi,A. T. Dağbaşı,,,2005-04-01,197,Right,Türkiye
+6063,Kasımpaşa,1395701,Ayberk Karapo,D,45,2600000.0,2030-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,ayberk-karapo,A. Karapo,Ayberk Karapo,,2004-07-21,186,Right,Türkiye
+6063,Kasımpaşa,155998,Cláudio Winck,D,2,740000.0,2027-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,claudio-winck,C. Winck,,,1994-04-15,183,Right,Brazil
+6063,Kasımpaşa,931743,Godfried Frimpong,D,21,1600000.0,2027-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,frimpong,Frimpong,Godfried Ayesu,Frimpong,1999-04-21,180,Left,Netherlands
+6063,Kasımpaşa,1133228,Jakob Jessen,D,5,1100000.0,2030-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,jakob-jessen,J. Jessen,,,2004-03-05,184,Left,Denmark
+6063,Kasımpaşa,124728,Kamil Ahmet Çörekçi,D,22,48000.0,2027-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,kamil-ahmet-corekci,K. A. Çörekçi,,,1992-02-01,173,Right,Türkiye
+6063,Kasımpaşa,962404,Kevin Mouanga,D,14,2700000.0,2030-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,kevin-mouanga,K. Mouanga,,,2000-07-24,191,Right,Congo Republic
+6063,Kasımpaşa,1005347,Matei Ilie,D,27,2400000.0,2030-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,matei-ilie,M. Ilie,Matei,Ilie,2002-12-11,191,Left,Romania
+6063,Kasımpaşa,2692955,Salih Arici,D,24,,,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,salih-arici,S. Arici,Salih Arici,,2008-03-27,,Left,Türkiye
+6063,Kasımpaşa,68335,Ömer Bayram,D,18,52000.0,2027-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,omer-bayram,Ö. Bayram,,,1991-07-27,175,Left,Türkiye
+6063,Kasımpaşa,928295,Adrian Benedyczak,F,9,6800000.0,2030-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,adrian-benedyczak,A. Benedyczak,Adrian,Benedyczak,2000-11-24,190,Both,Poland
+6063,Kasımpaşa,910091,Ali Yavuz Kol,F,7,485000.0,2027-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,ali-yavuz-kol,A. Kol,Ali Yavuz,Kol,2001-01-29,175,Right,Türkiye
+6063,Kasımpaşa,1521036,Emirhan Yiğit,F,42,110000.0,2028-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,emirhan-yigit,E. Yiğit,Emirhan Yigit,,2006-04-30,179,Left,Türkiye
+6063,Kasımpaşa,826162,Güven Yalçın,F,50,1100000.0,2028-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,guven-yalcin,G. Yalçın,Guven,Yalcin,1999-01-18,184,Right,Türkiye
+6063,Kasımpaşa,2010186,Mecit Deniz,F,35,330000.0,2030-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,mecit-deniz,M. Deniz,,,2007-06-29,182,Right,Türkiye
+6063,Kasımpaşa,2287517,Muhammed Bektaş,F,99,220000.0,2030-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,muhammed-bektas,M. Bektas,Muhammed Bektas,,2006-07-01,186,Right,Türkiye
+6063,Kasımpaşa,1548530,Sinan Alkas,F,23,165000.0,2028-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,alkas-sinan,S. Alkas,,,2006-11-07,195,Right,Türkiye
+6063,Kasımpaşa,2635559,Stann Élysée Dalo,F,99,,,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,stann-elysee-dalo,S. É. Dalo,Stann Élysée Dalo,,2007-12-06,180,Right,Côte d'Ivoire
+6063,Kasımpaşa,840297,Ali Emre Yanar,G,25,110000.0,2027-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,ali-emre-yanar,A. Yanar,Ali Emre,Yanar,1998-05-15,190,Right,Türkiye
+6063,Kasımpaşa,236746,Andreas Gianniotis,G,1,220000.0,2027-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,andreas-gianniotis,A. Gianniotis,Andreas,Gianniotis,1992-12-18,190,Right,Greece
+6063,Kasımpaşa,2028660,Ege Albayrak,G,61,,2028-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,ege-albayrak,E. Albayrak,,,2007-08-20,191,Right,Türkiye
+6063,Kasımpaşa,932856,Andri Fannar Baldursson,M,16,3100000.0,2028-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,andri-fannar-baldursson,A. Baldursson,Andri Fannar,Baldursson,2002-01-10,187,Right,Iceland
+6063,Kasımpaşa,1134704,Atakan Mujde,M,8,140000.0,2027-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,atakan-mujde,A. Mujde,Atakan,Mujde,2003-10-25,182,Right,Türkiye
+6063,Kasımpaşa,1625623,Elson Mendes,M,51,2000000.0,2030-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,elson-mendes-da-silva,E. Mendes,Elson,Mendes,2005-09-17,176,Right,Cape Verde
+6063,Kasımpaşa,2010104,Emirhan Boz,M,66,720000.0,2030-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,emirhan-boz,E. Boz,Emirhan Boz,,2006-02-12,181,Right,Türkiye
+6063,Kasımpaşa,796374,Fousseni Diabaté,M,34,775000.0,2027-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,fousseni-diabate,F. Diabaté,Fousseni,Diabate,1995-10-18,175,Left,Mali
+6063,Kasımpaşa,254979,Haris Hajradinović,M,10,765000.0,2027-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,haris-hajradinovic,H. Hajradinović,,,1994-02-18,179,Left,Bosnia & Herzegovina
+6063,Kasımpaşa,1101362,Jesurun Rak-Sakyi,M,17,4700000.0,2027-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,jesurun-rak-sakyi,J. Rak-Sakyi,,,2002-10-05,178,Left,Ghana
+6063,Kasımpaşa,142619,Kerem Demirbay,M,26,870000.0,2029-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,kerem-demirbay,K. Demirbay,Kerem,Demirbay,1993-07-03,185,Left,Germany
+6063,Kasımpaşa,1145731,Marcus Rafferty,M,19,1700000.0,2030-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,rafferty-marcus,M. Rafferty,,,2004-10-01,180,Right,Sweden
+6063,Kasımpaşa,919225,Mortadha Ben Ouanes,M,12,950000.0,2027-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,mortadha-ben-ouanes,M. B. Ouanes,,,1994-07-02,182,Left,Tunisia
+6063,Kasımpaşa,1427156,Thiemoko Diarra,M,11,1900000.0,2030-06-30,2026-11-28T17:45:02+00:00,kasimpasa,Kasımpaşa,KAS,Türkiye,thiemoko-diarra,T. Diarra,Thiemoko Diarra,,2003-04-19,176,Right,Mali
+3065,Kocaelispor,869199,Anfernee Jamal Dijksteel,D,2,1300000.0,2027-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,anfernee-jamal-dijksteel,A. Dijksteel,Anfernee Jamal,Dijksteel,1996-10-27,183,Right,Suriname
+3065,Kocaelispor,1091815,Emir Ortakaya,D,5,550000.0,2028-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,emir-ortakaya,E. Ortakaya,Emir,Ortakaya,2004-06-22,185,Left,Türkiye
+3065,Kocaelispor,143344,Massadio Haïdara,D,21,540000.0,2027-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,massadio-haidara,M. Haïdara,,,1992-12-02,179,Left,Mali
+3065,Kocaelispor,1082797,Matej Maglica,D,6,1100000.0,2028-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,matej-maglica,M. Maglica,Matej,Maglica,1998-09-25,196,Left,Croatia
+3065,Kocaelispor,957582,Muharrem Cinan,D,3,290000.0,2027-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,muharrem-cinan,M. Cinan,Muharrem,Cinan,1998-05-13,179,Left,Türkiye
+3065,Kocaelispor,908756,Onur Öztonga,D,41,320000.0,2027-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,onur-oztonga,O. Öztonga,Onur,Oztonga,2000-01-06,181,Right,Türkiye
+3065,Kocaelispor,1133520,Tanguy Zoukrou,D,4,1100000.0,2027-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,tanguy-zoukrou,T. Zoukrou,Tanguy Zoukrou,,2003-05-07,189,Right,France
+3065,Kocaelispor,995383,Uğur Kaan Yıldız,D,22,620000.0,2028-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,ugur-kaan-yildiz,U. K. Yıldız,,,2002-08-06,181,Right,Türkiye
+3065,Kocaelispor,2492573,Arda Ozyar,F,17,105000.0,2031-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,arda-ozyar,A. Özyar,,,2007-04-16,181,Right,Türkiye
+3065,Kocaelispor,1480564,Bedirhan Yıldız,F,89,52000.0,2027-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,yildiz-bedirhan,B. Yıldız,Bedirhan Yildiz,,2005-01-30,179,Both,Türkiye
+3065,Kocaelispor,309306,Bruno Petković,F,9,1100000.0,2027-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,bruno-petkovic,B. Petković,,,1994-09-16,192,Right,Croatia
+3065,Kocaelispor,793227,Dan Agyei,F,7,1300000.0,2027-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,dan-agyei,D. Agyei,Dan,Agyei,1997-06-01,183,Left,Ghana
+3065,Kocaelispor,2857710,Fati̇hhan Demi̇r,F,29,,,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,fatihhan-demir,F. Demi̇r,Fati̇hhan Demi̇r,,2007-11-26,,,Türkiye
+3065,Kocaelispor,801280,Florian Ayé,F,97,965000.0,2028-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,florian-aye,F. Ayé,Florian,Aye,1997-01-19,184,Right,France
+3065,Kocaelispor,1432418,Gonçalo Sousa,F,11,3100000.0,2027-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,goncalo-sousa,G. Sousa,Gonçalo Sousa,,2006-06-30,186,Right,Portugal
+3065,Kocaelispor,1823934,Haydar Karataş,F,19,110000.0,2030-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,haydar-karatas,H. Karataş,Haydar Karataş,,2007-03-13,173,Right,Türkiye
+3065,Kocaelispor,800971,Aleksandar Jovanović,G,1,425000.0,2027-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,aleksandar-jovanovic,A. Jovanović,Aleksandar,Jovanovic,1992-12-06,191,Right,Serbia
+3065,Kocaelispor,213542,Onurcan Piri,G,23,210000.0,2027-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,onurcan-piri,O. Piri,Onurcan,Piri,1994-09-28,190,Right,Türkiye
+3065,Kocaelispor,1102775,Serhat Öztaşdelen,G,83,910000.0,2030-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,serhat-oztasdelen,S. Öztaşdelen,Serhat Oztasdelen,,2004-12-09,187,Right,Türkiye
+3065,Kocaelispor,2609976,Talha Polat,G,,,2027-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,talha-polat,T. Polat,Talha Polat,,2006-11-17,188,Right,Türkiye
+3065,Kocaelispor,992912,Berkan Kutlu,M,10,2300000.0,2027-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,berkan-kutlu,B. Kutlu,,,1998-01-25,186,Left,Türkiye
+3065,Kocaelispor,1942371,Ege Bilim,M,27,46000.0,2030-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,ege-bilim,E. Bilim,Ege Bilim,,2006-04-14,170,Right,Türkiye
+3065,Kocaelispor,2403618,Hulisi Destici,M,18,,2030-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,hulisi-destici,H. Destici,Hulisi Destici,Destici,2008-08-06,182,Right,Türkiye
+3065,Kocaelispor,1156644,Mahamadou Susoho,M,20,1000000.0,2028-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,susoho-mahamadou,M. Susoho,,,2005-01-20,175,Right,Spain
+3065,Kocaelispor,886328,Makana Baku,M,32,775000.0,2028-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,makana-baku,M. Baku,Makana,Baku,1998-04-08,177,Left,Germany
+3065,Kocaelispor,957798,Metehan Altunbaş,M,26,1800000.0,2029-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,metehan-altunbas,M. Altunbaş,Metehan,Altunbas,2003-01-07,184,Right,Türkiye
+3065,Kocaelispor,837742,Rigoberto Rivas,M,99,1000000.0,2027-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,rigoberto-rivas,R. Rivas,Rigoberto,Rivas,1998-07-31,178,Right,Honduras
+3065,Kocaelispor,933115,Show,M,14,1600000.0,2029-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,show,Show,,,1999-03-06,180,Right,Angola
+3065,Kocaelispor,255957,Tayfur Bingöl,M,75,215000.0,2027-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,tayfur-bingol,T. Bingöl,,,1993-01-11,180,Right,Türkiye
+3065,Kocaelispor,996734,Tobias Fjeld Gulliksen,M,8,2100000.0,2027-06-30,2026-11-28T17:45:05+00:00,kocaelispor,Kocaelispor,KOC,Türkiye,tobias-fjeld-gulliksen,T. Gulliksen,Tobias Fjeld,Gulliksen,2003-07-09,177,Right,Norway
+3085,Konyaspor,787949,Adil Demirbağ,D,4,3300000.0,2027-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,adil-demirbag,A. Demirbağ,Adil,Demirbag,1997-12-10,185,Right,Türkiye
+3085,Konyaspor,603902,Ahmet Oğuz,D,2,190000.0,2027-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,ahmet-oguz,A. Oğuz,Ahmet,Oguz,1993-01-16,175,Right,Türkiye
+3085,Konyaspor,1138095,Arif Boşluk,D,3,725000.0,2029-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,arif-bosluk,A. Boşluk,Arif Bosluk,,2003-06-06,183,Left,Türkiye
+3085,Konyaspor,174975,Arthur Masuaku,D,26,1400000.0,2028-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,arthur-masuaku,A. Masuaku,Arthur,Masuaku,1993-11-07,179,Left,DR Congo
+3085,Konyaspor,2128093,Ata Yanık,D,16,48000.0,2028-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,ata-yanik,A. Yanık,Ata Yanık,,2009-05-15,182,Left,Türkiye
+3085,Konyaspor,804764,Chidozie Awaziem,D,15,2100000.0,2028-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,chidozie-awaziem,C. Awaziem,,,1997-01-01,189,Right,Nigeria
+3085,Konyaspor,1482346,Da Mata,D,41,245000.0,2029-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,da-mata,D. Mata,Da Mata,,2006-03-12,186,Right,Brazil
+3085,Konyaspor,929739,Rayyan Baniya,D,22,970000.0,2030-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,rayyan-baniya,R. Baniya,,,1999-02-18,192,Right,Türkiye
+3085,Konyaspor,904303,Uğurcan Yazğılı,D,5,1900000.0,2027-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,ugurcan-yazgili,U. Yazğılı,Ugurcan,Yazgili,1999-04-09,184,Right,Türkiye
+3085,Konyaspor,605548,Yhoan Andzouana,D,17,825000.0,2028-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,yhoan-andzouana,Y. Andzouana,Yhoan,Andzouana,1996-12-13,179,Right,Congo Republic
+3085,Konyaspor,928106,Ebrima Colley,F,19,945000.0,2027-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,colley-ebrima,E. Colley,,,2000-02-01,179,Right,Gambia
+3085,Konyaspor,1012480,Enis Destan,F,94,1700000.0,2029-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,enis-destan,E. Destan,Enis,Destan,2002-06-15,184,Right,Türkiye
+3085,Konyaspor,927649,Jackson Muleka,F,11,2900000.0,2027-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,jackson-muleka,J. Muleka,,,1999-10-04,180,Right,DR Congo
+3085,Konyaspor,789192,Jean-Luc Dompé,F,91,1400000.0,2028-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,jean-luc-dompe,J. Dompé,Jean-Luc,Dompe,1995-08-12,170,Right,France
+3085,Konyaspor,873551,Mostafa Mohamed,F,42,2100000.0,2029-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,mostafa-mohamed,M. Mohamed,Mostafa,Mohamed,1997-11-28,185,Right,Egypt
+3085,Konyaspor,807289,Bahadır Han Güngördü,G,13,660000.0,2027-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,bahadir-han-gungordu,B. H. Güngördü,Bahadir,Gungordu,1996-01-16,190,Right,Türkiye
+3085,Konyaspor,1195772,Deniz Ertaş,G,1,3400000.0,2027-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,deniz-ertas,D. Ertaş,Deniz Ertas,,2005-03-20,194,Right,Türkiye
+3085,Konyaspor,1892942,Egemen Aydin,G,29,45000.0,2027-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,egemen-aydin,E. Aydın,,,2007-05-12,193,Right,Türkiye
+3085,Konyaspor,2166292,Emir Gündoğdu,G,66,,2029-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,gundogdu-emir,E. Gundogdu,,,2009-10-16,190,Right,Türkiye
+3085,Konyaspor,252207,Deniz Türüç,M,9,425000.0,2028-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,deniz-turuc,D. Türüç,,,1993-01-29,175,Left,Türkiye
+3085,Konyaspor,357746,Diogo Gonçalves,M,7,1900000.0,2028-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,diogo-goncalves,D. Gonçalves,,,1997-02-06,178,Right,Portugal
+3085,Konyaspor,1148996,Emir Bars,M,45,410000.0,2029-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,emir-bars,E. Bars,Emir Bars,,2005-04-11,180,Right,Türkiye
+3085,Konyaspor,355024,Enis Bardhi,M,10,1600000.0,2027-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,enis-bardhi,E. Bardhi,Enis,Bardhi,1995-07-02,172,Right,North Macedonia
+3085,Konyaspor,310068,Marko Jevtović,M,8,435000.0,2027-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,marko-jevtovic,M. Jevtović,,,1993-07-24,194,Right,Serbia
+3085,Konyaspor,998462,Melih İbrahimoğlu,M,77,2600000.0,2027-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,melih-ibrahimoglu,M. Ibrahimoglu,,,2000-07-17,175,Both,Türkiye
+3085,Konyaspor,1149209,Mücahit Ibrahimoglu,M,24,140000.0,2028-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,mucahit-ibrahimoglu,M. Ibrahimoglu,Mücahit Ibrahimoglu,,2005-03-09,172,Right,Austria
+3085,Konyaspor,2486668,Omer Cobanoglu,M,25,,2030-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,omer-cobanoglu,O. Cobanoglu,Omer,Cobanoglu,2007-07-04,,Right,Türkiye
+3085,Konyaspor,1434416,Rajmund Tóth,M,66,2600000.0,2030-06-30,2026-11-28T17:45:08+00:00,konyaspor,Konyaspor,KON,Türkiye,rajmund-toth,R. Tóth,Rajmund,Tóth,2004-04-09,182,Right,Hungary
+3053,Samsunspor,1215897,Bedirhan Çetin,D,96,105000.0,2030-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,bedirhan-cetin,B. Çetin,Bedirhan Çetin,,2006-06-29,182,Right,Türkiye
+3053,Samsunspor,1431471,Enes Albak,D,23,155000.0,2027-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,albak-enes,E. Albak,,,2005-05-16,175,Left,Türkiye
+3053,Samsunspor,1137373,Gabriele Guarino,D,34,4099999.0,2031-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,gabriele-guarino,G. Guarino,,,2004-04-14,193,Right,Italy
+3053,Samsunspor,1605311,Haluk Mustafa Tan,D,29,195000.0,2028-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,tan-haluk-mustafa,H. M. Tan,Haluk Mustafa Tan,,2005-04-27,181,Right,Türkiye
+3053,Samsunspor,1161838,Igor Drapiński,D,3,2300000.0,2031-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,igor-drapinski,I. Drapiński,Igor Drapinski,,2004-05-31,186,Left,Poland
+3053,Samsunspor,1133258,Josafat Mendes,D,2,3900000.0,2030-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,josafat-mendes,J. Mendes,,,2002-12-31,177,Right,Sweden
+3053,Samsunspor,1640288,Kerem Fidan,D,,,2029-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,kerem-fidan,K. Fidan,,,2006-04-07,189,Left,Türkiye
+3053,Samsunspor,858266,Logi Tomasson,D,17,3800000.0,2029-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,logi-tomasson,L. Tómasson,Logi,Tomasson,2000-09-13,182,Left,Iceland
+3053,Samsunspor,940827,Strahinja Eraković,D,16,5800000.0,2027-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,strahinja-erakovic,S. Eraković,Strahinja,Erakovic,2001-01-22,184,Right,Serbia
+3053,Samsunspor,1063325,Yunus Emre Çift,D,22,620000.0,2027-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,yunus-emre-cift,Y. E. Çift,Yunus Cift,,2003-09-01,185,Right,Türkiye
+3053,Samsunspor,929631,Elayis Tavsan,F,7,1400000.0,2030-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,elayis-tavsan,E. Tavsan,Elayis,Tavsan,2001-04-30,183,Left,Netherlands
+3053,Samsunspor,930697,Fatih Kaya,F,14,775000.0,2029-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,fatih-kaya,F. Kaya,Fatih,Kaya,1999-11-12,183,Both,Türkiye
+3053,Samsunspor,909318,Mohamed Bayo,F,18,4800000.0,2030-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,mohamed-bayo,M. Bayo,Mohamed,Bayo,1998-06-04,188,Right,Guinea
+3053,Samsunspor,2430544,Saikuba Jarju,F,30,1600000.0,2029-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,saikuba-jarju,S. Jarju,Saikuba Jarju,,2007-12-09,180,Right,Gambia
+3053,Samsunspor,825850,Bilal Bayazit,G,25,1600000.0,2030-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,bilal-bayazit,B. Bayazit,Bilal,Bayazit,1999-04-08,185,Right,Türkiye
+3053,Samsunspor,1417040,Efe Berat Törüz,G,,,2029-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,efe-berat-toruz,E. B. Törüz,Efe Berat Törüz,,2006-09-08,194,Right,Türkiye
+3053,Samsunspor,2237096,Efe Yiğit Üstün,G,13,,2028-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,efe-yigit-ustun,E. Y. Üstün,Efe Yiğit Üstün,,2008-05-07,188,Right,Türkiye
+3053,Samsunspor,190179,Okan Kocuk,G,1,1900000.0,2028-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,okan-kocuk,O. Koçuk,,,1995-07-27,187,Right,Türkiye
+3053,Samsunspor,855672,Afonso Sousa,M,77,1800000.0,2030-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,afonso-sousa,A. Sousa,Afonso,Sousa,2000-05-03,170,Right,Portugal
+3053,Samsunspor,1513644,Antoine Sekongo,M,42,3900000.0,2031-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,anto-sekongo,A. Sekongo,,,2004-06-13,178,Left,Mali
+3053,Samsunspor,806972,Celil Yüksel,M,5,1100000.0,2027-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,celil-yuksel,C. Yüksel,Celil,Yuksel,1998-01-01,165,Right,Türkiye
+3053,Samsunspor,942060,Elliot Watt,M,4,2300000.0,2030-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,elliot-watt,E. Watt,,,2000-03-11,175,Right,Scotland
+3053,Samsunspor,202032,Emre Kılınç,M,11,825000.0,2028-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,emre-klnc,E. Kılınç,,,1994-08-23,174,Left,Türkiye
+3053,Samsunspor,1514452,Jaures Assoumou,M,15,1900000.0,2030-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,assoumou-jaures,J. Assoumou,,,2002-10-17,182,Right,Côte d'Ivoire
+3053,Samsunspor,1513104,Oskar Øhlenschlaeger,M,19,3300000.0,2031-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,oskar-ohlenschlaeger,O. Öhlenschlaeger,Oskar Öhlenschlaeger,,2004-04-19,180,Both,Denmark
+3053,Samsunspor,980608,Samed Onur,M,8,955000.0,2029-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,samed-onur,S. Onur,Samed,Onur,2002-07-15,175,Left,Türkiye
+3053,Samsunspor,954060,Tanguy Coulibaly,M,10,1300000.0,2028-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,tanguy-coulibaly,T. Coulibaly,,,2001-02-18,180,Left,France
+3053,Samsunspor,945548,Yalçın Kayan,M,20,1200000.0,2028-06-30,2026-11-28T17:45:11+00:00,yilport-samsunspor,Samsunspor,SAM,Türkiye,yalcin-kayan,Y. Kayan,,,1999-01-30,182,Left,Türkiye
+3051,Trabzonspor,981395,Arseniy Batagov,D,44,10400000.0,2028-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,arseniy-batagov,A. Batagov,Arseniy,Batagov,2002-03-05,185,Left,Ukraine
+3051,Trabzonspor,953097,Cenk Özkaçar,D,39,3100000.0,2029-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,cenk-ozkacar,C. Özkaçar,Cenk,Ozkacar,2000-10-06,190,Left,Türkiye
+3051,Trabzonspor,1481134,Chibuike Nwaiwu,D,27,16500000.0,2030-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,chibuike-nwaiwu,C. Nwaiwu,Chibuike Nwaiwu,,2003-07-23,193,Right,Nigeria
+3051,Trabzonspor,899069,Mustafa Eskihellaç,D,19,4300000.0,2029-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,mustafa-eskihellac,M. Eskihellaç,Mustafa,Eskihellac,1997-05-05,175,Right,Türkiye
+3051,Trabzonspor,2671116,Mustafa Kuzey Akcay,D,81,,,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,mustafa-akcay,M. Akcay,Mustafa Akcay,,2010-04-09,175,Right,Türkiye
+3051,Trabzonspor,863600,Samet Akaydın,D,4,1100000.0,2028-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,samet-akaydin,S. Akaydın,Samet,Akaydin,1994-03-13,190,Right,Türkiye
+3051,Trabzonspor,1117723,Sidny Lopes Cabral,D,55,10300000.0,2031-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,sidny-lopes-cabral,S. L. Cabral,Sidny Lopes Cabral,,2002-09-18,176,Both,Cape Verde
+3051,Trabzonspor,76265,Stefan Savić,D,15,430000.0,2027-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,stefan-savic,S. Savić,,,1991-01-08,186,Right,Montenegro
+3051,Trabzonspor,1513625,Wagner Pina,D,20,12400000.0,2029-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,wagner-pina,W. Pina,,,2002-11-03,180,Right,Cape Verde
+3051,Trabzonspor,1480626,Ali Habeşoğlu,F,99,2000000.0,2029-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,ali-habesoglu,A. Habeşoğlu,Ali Habesoglu,,2004-07-29,190,Right,Türkiye
+3051,Trabzonspor,999186,Aral Şimşir,F,58,13800000.0,2030-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,aral-simsir,A. Şimşir,Aral,Simsir,2002-06-19,175,Right,Türkiye
+3051,Trabzonspor,1127335,Cihan Çanak,F,61,1700000.0,2027-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,cihan-canak,C. Çanak,Cihan Canak,,2005-01-24,175,Left,Türkiye
+3051,Trabzonspor,1146009,Franculino Djú,F,9,24000000.0,2030-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,franculino-dju,F. Djú,Franculino,,2004-06-28,182,Left,Guinea-Bissau
+3051,Trabzonspor,295123,Paul Onuachu,F,30,6200000.0,2028-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,paul-onuachu,P. Onuachu,Paul,Onuachu,1994-05-28,201,Right,Nigeria
+3051,Trabzonspor,284767,Umut Nayir,F,14,415000.0,2027-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,umut-nayir,U. Nayir,Umut,Nayir,1993-06-28,191,Right,Türkiye
+3051,Trabzonspor,1907056,Ahmet Doğan Yıldırım,G,1,470000.0,2029-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,ahmet-dogan-yildirim,A. D. Yıldırım,Ahmet Doğan Yıldırım,,2006-11-01,194,Right,Türkiye
+3051,Trabzonspor,787498,André Onana,G,24,7400000.0,2027-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,andre-onana,A. Onana,Andre,Onana,1996-04-02,190,Right,Cameroon
+3051,Trabzonspor,1974349,Erol Can Çolak,G,96,,2028-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,erol-can-colak,E. C. Çolak,Erol Can Çolak,,2006-01-02,190,Left,Türkiye
+3051,Trabzonspor,1417078,Onuralp Çevikkan,G,25,755000.0,2028-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,onuralp-cevikkan,O. Çevikkan,Onuralp Cevikkan,,2006-01-02,190,Right,Türkiye
+3051,Trabzonspor,859021,Batista Mendy,M,3,4500000.0,2027-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,batista-mendy,B. Mendy,Batista,Mendy,2000-01-12,191,Both,France
+3051,Trabzonspor,1046446,Benjamin Bouchouari,M,8,3700000.0,2028-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,benjamin-bouchouari,B. Bouchouari,,,2001-11-13,165,Right,Morocco
+3051,Trabzonspor,924670,Ernest Muçi,M,7,11700000.0,2029-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,ernest-muci,E. Muçi,Ernest,Muci,2001-03-19,180,Right,Albania
+3051,Trabzonspor,243585,Fabinho,M,6,7300000.0,2028-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,fabinho,Fabinho,Fabio,Fabinho,1993-10-23,187,Right,Brazil
+3051,Trabzonspor,828872,Melih Kabasakal,M,57,930000.0,2028-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,melih-kabasakal,M. Kabasakal,Melih,Kabasakal,1996-02-18,178,Right,Türkiye
+3051,Trabzonspor,900809,Metehan Mimaroğlu,M,77,420000.0,2027-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,metehan-mimaroglu,M. Mimaroğlu,Metehan,Mimaroglu,1994-07-07,178,Left,Türkiye
+3051,Trabzonspor,159665,Mohamed Salah,M,10,16399999.0,2028-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,mohamed-salah,M. Salah,Mohamed,Salah,1992-06-15,175,Left,Egypt
+3051,Trabzonspor,1153328,Noah Saviolo,M,70,11000000.0,2031-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,noah-saviolo,N. Saviolo,Noah Saviolo,,2004-03-07,181,Right,Portugal
+3051,Trabzonspor,97967,Okay Yokuşlu,M,5,775000.0,2027-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,okay-yokuslu,O. Yokuşlu,,,1994-03-09,190,Right,Türkiye
+3051,Trabzonspor,251907,Ozan Tufan,M,11,1400000.0,2027-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,ozan-tufan,O. Tufan,Ozan,Tufan,1995-03-23,182,Right,Türkiye
+3051,Trabzonspor,1931486,Oğuzhan Ertem,M,90,105000.0,2030-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,oguzhan-ertem,O. Ertem,Oğuzhan Ertem,,2008-01-01,176,Right,Türkiye
+3051,Trabzonspor,195850,Ruslan Malinovskyi,M,17,2100000.0,2029-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,ruslan-malinovskyi,R. Malinovskyi,Ruslan,Malinovskyi,1993-05-04,181,Left,Ukraine
+3051,Trabzonspor,1106446,Tim Jabol-Folcarelli,M,26,6600000.0,2029-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,tim-jabol-folcarelli,T. Jabol-Folcarelli,Tim Jabol-Folcarelli,,1999-12-06,187,Right,France
+3051,Trabzonspor,2128605,Yiğithan Çubukcu,M,82,105000.0,2029-06-30,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,yigithan-cubukcu,Y. Çubukcu,Yigithan Çubukcu,,2008-09-09,170,Right,Türkiye
+3051,Trabzonspor,2907512,Mehmet Ali,,,,,2026-11-28T17:45:14+00:00,trabzonspor,Trabzonspor,TRA,Türkiye,mehmet-ali,M. Ali,,,,183,Right,Türkiye
+3064,Çaykur Rizespor,889382,Attila Mocsi,D,4,2100000.0,2027-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,attila-mocsi,A. Mocsi,Attila,Mocsi,2000-05-29,188,Right,Hungary
+3064,Çaykur Rizespor,1121174,Husniddin Aliqulov,D,2,1200000.0,2027-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,husniddin-aliqulov,H. Aliqulov,Husniddin,Aliqulov,1999-04-04,186,Right,Uzbekistan
+3064,Çaykur Rizespor,1016393,Mithat Pala,D,54,3700000.0,2028-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,mithat-pala,M. Pala,Mithat,Pala,2000-08-15,172,Right,Türkiye
+3064,Çaykur Rizespor,904759,Modibo Sagnan,D,93,2100000.0,2028-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,modibo-sagnan,M. Sagnan,,,1999-04-14,187,Left,Mali
+3064,Çaykur Rizespor,1550065,Siaka Bakayoko,D,21,2700000.0,2029-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,siaka-bakayoko,S. Bakayoko,,,2005-05-26,188,Right,France
+3064,Çaykur Rizespor,1394729,Taha Şahin,D,37,3200000.0,2028-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,taha-sahin,T. Şahin,Taha Sahin,,2000-10-22,178,Right,Türkiye
+3064,Çaykur Rizespor,851909,Tayyip Talha Sanuç,D,5,910000.0,2028-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,tayyip-talha-sanuc,T. T. Sanuç,Tayyib,Sanuc,1999-12-17,188,Right,Türkiye
+3064,Çaykur Rizespor,1405660,Umut Erdem,D,19,660000.0,2029-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,erdem-umut,U. Erdem,,,2004-02-05,182,Left,Türkiye
+3064,Çaykur Rizespor,2327161,Yakup Ayan,D,94,,2028-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,yakup-ayan,Y. Ayan,Yakup Ayan,,2008-04-23,,,Türkiye
+3064,Çaykur Rizespor,1511915,Zakaria Ariss,D,17,1900000.0,2030-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,zakaria-ariss,Z. Ariss,,,2004-06-17,178,Left,France
+3064,Çaykur Rizespor,238394,Ali Sowe,F,9,1100000.0,2028-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,ali-sowe,A. Sowe,Ali,Sowe,1994-06-14,186,Right,Gambia
+3064,Çaykur Rizespor,1480663,Emrecan Bulut,F,99,1200000.0,2028-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,emrecan-bulut,E. Bulut,Emrecan Bulut,,2002-11-26,185,Right,Türkiye
+3064,Çaykur Rizespor,979479,Gennaro Borrelli,F,29,2900000.0,2027-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,gennaro-borrelli,G. Borrelli,Gennaro,Borrelli,2000-03-10,194,Right,Italy
+3064,Çaykur Rizespor,1504963,Iustin Doicaru,F,79,1500000.0,2031-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,doicaru-iustin,I. Doicaru,,,2007-02-07,180,Left,Romania
+3064,Çaykur Rizespor,2436717,Mustafa Coşkun Tosun,F,80,145000.0,2029-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,mustafa-coskun-tosun,M. C. Tosun,,,2009-01-06,,Right,Türkiye
+3064,Çaykur Rizespor,1618840,Efe Doğan,G,97,155000.0,2029-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,efe-dogan,E. Doğan,Efe Dogan,,2004-08-20,195,Right,Türkiye
+3064,Çaykur Rizespor,2696441,Hasan Yağız Döne,G,,,,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,hasan-yagiz-done,H. Y. Döne,Hasan Yağız Döne,,2010-09-17,188,Right,Türkiye
+3064,Çaykur Rizespor,877977,Yahia Fofana,G,75,6200000.0,2028-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,yahia-fofana,Y. Fofana,Yahia,Fofana,2000-08-21,194,Right,Côte d'Ivoire
+3064,Çaykur Rizespor,930907,Zafer Görgen,G,30,775000.0,2027-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,zafer-gorgen,Z. Görgen,Zafer,Gorgen,2000-02-21,188,Right,Türkiye
+3064,Çaykur Rizespor,1144096,Adedire Mebude,M,11,1600000.0,2030-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,adedire-mebude,A. Mebude,Adedire Mebude,,2004-05-28,179,Right,Scotland
+3064,Çaykur Rizespor,906049,Ahmed Kutucu,M,23,2800000.0,2027-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,ahmed-kutucu,A. Kutucu,Ahmed,Kutucu,2000-03-01,181,Right,Türkiye
+3064,Çaykur Rizespor,934249,Can Bozdoğan,M,70,2100000.0,2028-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,can-bozdogan,C. Bozdoğan,Can,Bozdogan,2001-04-05,175,Left,Germany
+3064,Çaykur Rizespor,979109,Dal Varešanović,M,8,1300000.0,2027-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,dal-varesanovic,D. Varešanović,,,2001-05-23,177,Right,Bosnia & Herzegovina
+3064,Çaykur Rizespor,1412860,Emirhan Yilmaz,M,47,49000.0,2028-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,emirhan-yilmaz,E. Yilmaz,Emirhan Yilmaz,,2004-04-21,179,Right,Türkiye
+3064,Çaykur Rizespor,1008173,Ibrahim Olawoyin,M,10,1900000.0,2027-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,ibrahim-olawoyin,I. Olawoyin,,,1997-12-01,178,Right,Nigeria
+3064,Çaykur Rizespor,1432130,Moussa Diakité,M,6,1100000.0,2027-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,moussa-diakite,M. Diakité,Moussa Diakité,,2003-11-04,189,Right,Mali
+3064,Çaykur Rizespor,284395,Qazim Laci,M,20,2600000.0,2028-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,qazim-laci,Q. Laci,Qazim,Laci,1996-01-19,173,Right,Albania
+3064,Çaykur Rizespor,190197,Taylan Antalyalı,M,14,725000.0,2027-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,taylan-antalyal,T. Antalyalı,,,1995-01-08,180,Right,Türkiye
+3064,Çaykur Rizespor,925242,Valentin Mihăilă,M,7,3600000.0,2029-06-30,2026-11-28T17:44:35+00:00,caykur-rizespor,Rizespor,RIZ,Türkiye,valentin-mihaila,V. Mihăilă,Valentin,Mihaila,2000-02-02,177,Right,Romania
+77629,Çorum FK,1004278,Alexandre Penetra,D,5,8199999.0,2027-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,alexandre-penetra,A. Penetra,,,2001-09-09,184,Right,Portugal
+77629,Çorum FK,1152501,Andrei Borza,D,24,2300000.0,2030-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,andrei-borza,A. Borza,,,2005-11-12,180,Left,Romania
+77629,Çorum FK,934521,Arda Şengül,D,15,640000.0,2028-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,arda-sengul,A. Sengul,Arda,Sengul,1998-12-11,186,Left,Türkiye
+77629,Çorum FK,929956,Cemali Sertel,D,88,530000.0,2028-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,cemali-sertel,C. Sertel,Cemali,Sertel,2000-01-06,186,Left,Türkiye
+77629,Çorum FK,595396,Gökhan Sazdağı,D,11,825000.0,2028-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,gokhan-sazdagi,G. Sazdağı,Gokhan,Sazdagi,1994-09-20,179,Right,Türkiye
+77629,Çorum FK,974582,Hrvoje Smolčić,D,6,1800000.0,2028-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,hrvoje-smolcic,H. Smolčić,,,2000-08-17,181,Left,Croatia
+77629,Çorum FK,904839,Huseyin Bulut,D,22,470000.0,2028-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,huseyin-bulut,H. Bulut,Huseyin,Bulut,1999-03-29,176,Right,Türkiye
+77629,Çorum FK,1084880,Serdar Saatçı,D,4,1600000.0,2029-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,serdar-saatci,S. Saatçı,Serdar Saatci,,2003-02-14,190,Right,Türkiye
+77629,Çorum FK,758608,Çağlar Söyüncü,D,2,2600000.0,2028-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,caglar-soyuncu,Ç. Söyüncü,Caglar,Soyuncu,1996-05-23,187,Both,Türkiye
+77629,Çorum FK,1595770,Hasan Ege Akdogan,F,7,410000.0,2027-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,hasanege-akdogan,H. E. Akdoğan,Hasanege Akdogan,,2008-03-08,181,Right,Türkiye
+77629,Çorum FK,987597,Jesús Ramírez,F,19,6200000.0,2029-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,jesus-ramirez,J. Ramírez,,,1998-05-04,187,Left,Venezuela
+77629,Çorum FK,180981,Mame Thiam,F,9,740000.0,2027-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,mame-thiam,M. Thiam,Mame,Thiam,1992-10-09,185,Right,Senegal
+77629,Çorum FK,997006,Youssoufa Moukoko,F,14,3900000.0,2027-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,youssoufa-moukoko,Y. Moukoko,,,2004-11-20,179,Left,Germany
+77629,Çorum FK,1148973,Arif Şimşir,G,54,850000.0,2029-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,arif-simsir,A. Şimşir,Arif Simsir,,2005-05-31,195,Right,Türkiye
+77629,Çorum FK,997705,Erhan Erentürk,G,18,190000.0,2028-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,erhan-erenturk,E. Erentürk,,,1995-05-30,190,Right,Türkiye
+77629,Çorum FK,358524,Marcos Felipe,G,22,930000.0,2028-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,marcos-felipe,M. Felipe,Marcos Felipe,Marcos Felipe,1996-04-13,189,Right,Brazil
+77629,Çorum FK,849329,Ahmed Ildız,M,30,340000.0,2027-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,ahmed-ildiz,A. Ildız,Ahmed,Ildiz,1996-11-28,181,Right,Türkiye
+77629,Çorum FK,982754,Alexandros Kyziridis,M,89,3100000.0,2029-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,alexandros-kyziridis,A. Kyziridis,Alexandros,Kyziridis,2000-09-16,179,Both,Greece
+77629,Çorum FK,836704,Atakan Akkaynak,M,28,410000.0,2028-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,atakan-akkaynak,A. Akkaynak,Atakan,Akkaynak,1999-01-05,180,Right,Germany
+77629,Çorum FK,789251,Atakan Cangöz,M,,72000.0,,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,atakan-cangoz,A. Cangöz,Atakan,Cangoz,1992-03-30,175,Right,Türkiye
+77629,Çorum FK,876857,Berat Özdemir,M,3,2100000.0,2028-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,berat-ayberk-ozdemir,B. Özdemir,Berat,Ozdemir,1998-05-23,187,Right,Türkiye
+77629,Çorum FK,758876,Cengiz Ünder,M,7,2800000.0,2027-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,cengiz-under,C. Ünder,Cengiz,Under,1997-07-14,173,Left,Türkiye
+77629,Çorum FK,1100654,Emircan Gürlük,M,17,1200000.0,2028-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,emircan-gurluk,E. Gürlük,Emircan,Gurluk,2003-10-15,180,Right,Türkiye
+77629,Çorum FK,1149353,Ermin Mahmić,M,26,7300000.0,2029-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,mahmic-ermin,E. Mahmić,,,2005-03-14,182,Right,Bosnia & Herzegovina
+77629,Çorum FK,845281,Fredy,M,16,145000.0,2027-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,fredy,Fredy,Alfredo,Fredy,1990-03-27,169,Right,Angola
+77629,Çorum FK,2334092,Furkan Çetinkaya,M,45,,2028-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,furkan-cetinkaya,F. Çetinkaya,Furkan Çetinkaya,,2009-03-03,,Left,Türkiye
+77629,Çorum FK,997007,Göktan Gürpüz,M,21,2100000.0,2027-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,goktan-gurpuz,G. Gürpüz,,,2003-01-22,178,Right,Türkiye
+77629,Çorum FK,878844,Markus Karlsbakk,M,8,1900000.0,2029-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,markus-karlsbakk,M. Karlsbakk,,,2000-05-07,180,Right,Norway
+77629,Çorum FK,1018785,Mohammed Diomande,M,10,7200000.0,2029-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,mohammed-diomande,M. Diomande,,,2001-10-30,183,Left,Côte d'Ivoire
+77629,Çorum FK,841977,Ylber Ramadani,M,20,2000000.0,2028-06-30,2026-11-28T17:44:38+00:00,corum-fk,Çorum,COR,Türkiye,ylber-ramadani,Y. Ramadani,Ylber,Ramadani,1996-04-12,185,Right,Albania

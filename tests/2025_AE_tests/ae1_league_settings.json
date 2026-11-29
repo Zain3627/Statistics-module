@@ -1,0 +1,1547 @@
+{
+  "experiment": "ae1",
+  "experiment_id": "ae1_league",
+  "seed": 42,
+  "players": 2917,
+  "split_counts": {
+    "train": 2332,
+    "test": 293,
+    "validation": 292
+  },
+  "feature_count": 70,
+  "embedding_size": 16,
+  "epochs_run": 100,
+  "best_epoch": 100,
+  "best_validation_loss": 0.011890036933673482,
+  "test_loss": 0.012481831596434933,
+  "test_loss_by_block": {
+    "raw": 0.012268940346603308,
+    "domestic_league": 0.0008515649993265041
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.08286274234172367,
+      "validation_loss": 0.08343185782616004
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.061212010800254055,
+      "validation_loss": 0.06147049314911976
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.052373170804592674,
+      "validation_loss": 0.052438428487285485
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.046711260912340805,
+      "validation_loss": 0.04711582166834567
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.04103641196273038,
+      "validation_loss": 0.04162847598288624
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0355851545965276,
+      "validation_loss": 0.03617589924593091
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.03096799621819118,
+      "validation_loss": 0.03152560911655758
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.02778068922875235,
+      "validation_loss": 0.028410346173791342
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.02632081676280583,
+      "validation_loss": 0.027010410107701298
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.025697893990243796,
+      "validation_loss": 0.026376069300194704
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.02504143867648376,
+      "validation_loss": 0.02581540474624003
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.02451689735998655,
+      "validation_loss": 0.02520794924490704
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.02403427149687605,
+      "validation_loss": 0.02474402239860102
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.023503708238334448,
+      "validation_loss": 0.024200920862509252
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.02289118627086501,
+      "validation_loss": 0.023721918174918075
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.022491923024060122,
+      "validation_loss": 0.02317730693084321
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.021947448588255834,
+      "validation_loss": 0.022726231951108886
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.021305127339441315,
+      "validation_loss": 0.022101703582285685
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.020676194356653445,
+      "validation_loss": 0.021460041345417267
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.019968542065854182,
+      "validation_loss": 0.020671295693259147
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.01958398190285947,
+      "validation_loss": 0.02039454982122625
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.01917878662732936,
+      "validation_loss": 0.019957797993666367
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.01882879272561013,
+      "validation_loss": 0.019564898682136674
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.018476326495878794,
+      "validation_loss": 0.019223772035549362
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.018066480928653116,
+      "validation_loss": 0.018782167509707095
+    },
+    {
+      "epoch": 26,
+      "train_loss": 0.017934389337559697,
+      "validation_loss": 0.018508795741824312
+    },
+    {
+      "epoch": 27,
+      "train_loss": 0.017397232466983926,
+      "validation_loss": 0.018038708261834183
+    },
+    {
+      "epoch": 28,
+      "train_loss": 0.01698057623578391,
+      "validation_loss": 0.017550575343262476
+    },
+    {
+      "epoch": 29,
+      "train_loss": 0.016584310284341344,
+      "validation_loss": 0.017155394757174258
+    },
+    {
+      "epoch": 30,
+      "train_loss": 0.016148476900911393,
+      "validation_loss": 0.016749996197941618
+    },
+    {
+      "epoch": 31,
+      "train_loss": 0.015726299887739447,
+      "validation_loss": 0.01628694060658194
+    },
+    {
+      "epoch": 32,
+      "train_loss": 0.01535574672186075,
+      "validation_loss": 0.015924076201535877
+    },
+    {
+      "epoch": 33,
+      "train_loss": 0.015125706110277977,
+      "validation_loss": 0.015687592575530394
+    },
+    {
+      "epoch": 34,
+      "train_loss": 0.014921476461817684,
+      "validation_loss": 0.015438552414619095
+    },
+    {
+      "epoch": 35,
+      "train_loss": 0.014640856385993972,
+      "validation_loss": 0.01523071754665233
+    },
+    {
+      "epoch": 36,
+      "train_loss": 0.014418707485242306,
+      "validation_loss": 0.014928400972714804
+    },
+    {
+      "epoch": 37,
+      "train_loss": 0.01432797822560294,
+      "validation_loss": 0.014864515818253557
+    },
+    {
+      "epoch": 38,
+      "train_loss": 0.014241692969129496,
+      "validation_loss": 0.014827663129301909
+    },
+    {
+      "epoch": 39,
+      "train_loss": 0.014143464453430241,
+      "validation_loss": 0.01467433506602142
+    },
+    {
+      "epoch": 40,
+      "train_loss": 0.01393873180591253,
+      "validation_loss": 0.014470306968862564
+    },
+    {
+      "epoch": 41,
+      "train_loss": 0.013840107501723951,
+      "validation_loss": 0.014373917258756266
+    },
+    {
+      "epoch": 42,
+      "train_loss": 0.013960120051324767,
+      "validation_loss": 0.014401812648556644
+    },
+    {
+      "epoch": 43,
+      "train_loss": 0.01377277731355195,
+      "validation_loss": 0.014329383135270445
+    },
+    {
+      "epoch": 44,
+      "train_loss": 0.013590013814278639,
+      "validation_loss": 0.01411054697502019
+    },
+    {
+      "epoch": 45,
+      "train_loss": 0.013581679764382846,
+      "validation_loss": 0.014087167922802745
+    },
+    {
+      "epoch": 46,
+      "train_loss": 0.013493156325257437,
+      "validation_loss": 0.013983884269815151
+    },
+    {
+      "epoch": 47,
+      "train_loss": 0.013368549095877537,
+      "validation_loss": 0.013895532715937695
+    },
+    {
+      "epoch": 48,
+      "train_loss": 0.013366167148708877,
+      "validation_loss": 0.013931869515806276
+    },
+    {
+      "epoch": 49,
+      "train_loss": 0.013275541679749083,
+      "validation_loss": 0.013861493165268073
+    },
+    {
+      "epoch": 50,
+      "train_loss": 0.013186601502580475,
+      "validation_loss": 0.013734846141791032
+    },
+    {
+      "epoch": 51,
+      "train_loss": 0.01316760423595018,
+      "validation_loss": 0.013654860178384451
+    },
+    {
+      "epoch": 52,
+      "train_loss": 0.012954169759731767,
+      "validation_loss": 0.013486203180199588
+    },
+    {
+      "epoch": 53,
+      "train_loss": 0.012890038316934076,
+      "validation_loss": 0.013488007333125641
+    },
+    {
+      "epoch": 54,
+      "train_loss": 0.012942724519442146,
+      "validation_loss": 0.01353200996971955
+    },
+    {
+      "epoch": 55,
+      "train_loss": 0.012777207866853603,
+      "validation_loss": 0.013336314162052897
+    },
+    {
+      "epoch": 56,
+      "train_loss": 0.01280117846516219,
+      "validation_loss": 0.013378173189707989
+    },
+    {
+      "epoch": 57,
+      "train_loss": 0.012742217564148235,
+      "validation_loss": 0.013216081212327294
+    },
+    {
+      "epoch": 58,
+      "train_loss": 0.012697216427929418,
+      "validation_loss": 0.013195228559809946
+    },
+    {
+      "epoch": 59,
+      "train_loss": 0.012683101304126141,
+      "validation_loss": 0.013212439997736091
+    },
+    {
+      "epoch": 60,
+      "train_loss": 0.012622433817578169,
+      "validation_loss": 0.013127316973722917
+    },
+    {
+      "epoch": 61,
+      "train_loss": 0.012634152339548687,
+      "validation_loss": 0.013122678611877775
+    },
+    {
+      "epoch": 62,
+      "train_loss": 0.012486968638090592,
+      "validation_loss": 0.013013260888062069
+    },
+    {
+      "epoch": 63,
+      "train_loss": 0.012662184856698686,
+      "validation_loss": 0.01311480732670297
+    },
+    {
+      "epoch": 64,
+      "train_loss": 0.012462716370039076,
+      "validation_loss": 0.013007124067433413
+    },
+    {
+      "epoch": 65,
+      "train_loss": 0.012415251063102116,
+      "validation_loss": 0.012957143410181402
+    },
+    {
+      "epoch": 66,
+      "train_loss": 0.012504664962283548,
+      "validation_loss": 0.012906290244325033
+    },
+    {
+      "epoch": 67,
+      "train_loss": 0.01233188060294741,
+      "validation_loss": 0.012859235162004842
+    },
+    {
+      "epoch": 68,
+      "train_loss": 0.01235339290227963,
+      "validation_loss": 0.012890557102147477
+    },
+    {
+      "epoch": 69,
+      "train_loss": 0.012307761941474272,
+      "validation_loss": 0.012798458732779119
+    },
+    {
+      "epoch": 70,
+      "train_loss": 0.01222761576570215,
+      "validation_loss": 0.012751967340571642
+    },
+    {
+      "epoch": 71,
+      "train_loss": 0.012198982060093646,
+      "validation_loss": 0.012674980896064923
+    },
+    {
+      "epoch": 72,
+      "train_loss": 0.012227209222728673,
+      "validation_loss": 0.012615769383074979
+    },
+    {
+      "epoch": 73,
+      "train_loss": 0.01214647454901869,
+      "validation_loss": 0.012672116043187957
+    },
+    {
+      "epoch": 74,
+      "train_loss": 0.01212409125527629,
+      "validation_loss": 0.012717011872637135
+    },
+    {
+      "epoch": 75,
+      "train_loss": 0.012128700557850227,
+      "validation_loss": 0.012604493230963706
+    },
+    {
+      "epoch": 76,
+      "train_loss": 0.012196509362383673,
+      "validation_loss": 0.012738122724204184
+    },
+    {
+      "epoch": 77,
+      "train_loss": 0.012022503427294263,
+      "validation_loss": 0.012491225859254697
+    },
+    {
+      "epoch": 78,
+      "train_loss": 0.012014334030954733,
+      "validation_loss": 0.01251285402305055
+    },
+    {
+      "epoch": 79,
+      "train_loss": 0.012035876864070798,
+      "validation_loss": 0.012484911623810267
+    },
+    {
+      "epoch": 80,
+      "train_loss": 0.011944430263438026,
+      "validation_loss": 0.01257040228664163
+    },
+    {
+      "epoch": 81,
+      "train_loss": 0.01201370967330453,
+      "validation_loss": 0.01259027714463336
+    },
+    {
+      "epoch": 82,
+      "train_loss": 0.011831884134781175,
+      "validation_loss": 0.01235523233490041
+    },
+    {
+      "epoch": 83,
+      "train_loss": 0.011794827944319197,
+      "validation_loss": 0.012366760487268117
+    },
+    {
+      "epoch": 84,
+      "train_loss": 0.011782694793257822,
+      "validation_loss": 0.012263639039664974
+    },
+    {
+      "epoch": 85,
+      "train_loss": 0.011744689625020208,
+      "validation_loss": 0.012308774118627642
+    },
+    {
+      "epoch": 86,
+      "train_loss": 0.011669352194740407,
+      "validation_loss": 0.01220953937691795
+    },
+    {
+      "epoch": 87,
+      "train_loss": 0.01169662100713109,
+      "validation_loss": 0.012230150007542347
+    },
+    {
+      "epoch": 88,
+      "train_loss": 0.01163855414478927,
+      "validation_loss": 0.012151183426998408
+    },
+    {
+      "epoch": 89,
+      "train_loss": 0.01171146252925082,
+      "validation_loss": 0.012335774040643581
+    },
+    {
+      "epoch": 90,
+      "train_loss": 0.01158276972977632,
+      "validation_loss": 0.012080952722767255
+    },
+    {
+      "epoch": 91,
+      "train_loss": 0.011675797649268549,
+      "validation_loss": 0.012242095448755118
+    },
+    {
+      "epoch": 92,
+      "train_loss": 0.011536747955592466,
+      "validation_loss": 0.012103157420107997
+    },
+    {
+      "epoch": 93,
+      "train_loss": 0.011506035518340138,
+      "validation_loss": 0.01207794327673643
+    },
+    {
+      "epoch": 94,
+      "train_loss": 0.011433882558402685,
+      "validation_loss": 0.011992017078748998
+    },
+    {
+      "epoch": 95,
+      "train_loss": 0.011428282821810392,
+      "validation_loss": 0.01197145805366688
+    },
+    {
+      "epoch": 96,
+      "train_loss": 0.011433234508668287,
+      "validation_loss": 0.012055633516186041
+    },
+    {
+      "epoch": 97,
+      "train_loss": 0.011466868193802337,
+      "validation_loss": 0.012032796889597441
+    },
+    {
+      "epoch": 98,
+      "train_loss": 0.011389662075277762,
+      "validation_loss": 0.011996780412707698
+    },
+    {
+      "epoch": 99,
+      "train_loss": 0.011328428994247039,
+      "validation_loss": 0.011970961110519464
+    },
+    {
+      "epoch": 100,
+      "train_loss": 0.011279838718774516,
+      "validation_loss": 0.011890036933673482
+    }
+  ],
+  "architecture": "81-64-32-16-32-64-78",
+  "source": "/home/zain/Projects/graduation_project/statistics-module/data/processed/2025/player_trait_profiles.csv",
+  "epochs_limit": 100,
+  "patience": 12,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "preprocessing": {
+    "experiment": "ae1",
+    "features": [
+      "raw_passes_per90",
+      "raw_touches_per90",
+      "raw_passes_per_touch",
+      "raw_own_half_pass_share",
+      "raw_opposition_half_pass_share",
+      "raw_opposition_half_passes_per90",
+      "raw_final_third_passes_per90",
+      "raw_final_third_pass_share",
+      "raw_pass_accuracy",
+      "raw_possession_losses_per90",
+      "raw_possession_losses_per100_touches",
+      "raw_dispossessed_per90",
+      "raw_long_balls_per90",
+      "raw_long_ball_share",
+      "raw_long_ball_accuracy",
+      "raw_chipped_passes_per90",
+      "raw_chipped_pass_share",
+      "raw_chipped_pass_accuracy",
+      "raw_crosses_per90",
+      "raw_crossing_share",
+      "raw_cross_accuracy",
+      "raw_key_passes_per90",
+      "raw_big_chances_created_per90",
+      "raw_expected_assists_per90",
+      "raw_assists_per90",
+      "raw_dribble_attempts_per90",
+      "raw_successful_dribbles_per90",
+      "raw_dribble_success",
+      "raw_dribble_reliance",
+      "raw_fouls_won_per90",
+      "raw_shots_per90",
+      "raw_shots_on_target_per90",
+      "raw_shot_accuracy",
+      "raw_expected_goals_per90",
+      "raw_expected_goals_per_shot",
+      "raw_goals_per90",
+      "raw_non_penalty_goals_per90",
+      "raw_goals_minus_xg_per90",
+      "raw_goal_conversion",
+      "raw_inside_box_shots_per90",
+      "raw_outside_box_shots_per90",
+      "raw_box_shot_share",
+      "raw_big_chances_missed_per90",
+      "raw_headed_goals_per90",
+      "raw_penalties_won_per90",
+      "raw_offsides_per90",
+      "raw_attacking_third_recoveries_per90",
+      "raw_tackles_per90",
+      "raw_tackle_success",
+      "raw_interceptions_per90",
+      "raw_ball_recoveries_per90",
+      "raw_clearances_per90",
+      "raw_clearance_reliance",
+      "raw_defensive_blocks_per90",
+      "raw_defensive_activity_per90",
+      "raw_dribbled_past_per90",
+      "raw_defensive_errors_per90",
+      "raw_duels_per90",
+      "raw_duel_win_rate",
+      "raw_ground_duels_per90",
+      "raw_ground_duel_win_rate",
+      "raw_aerial_duels_per90",
+      "raw_aerial_duel_win_rate",
+      "raw_aerial_reliance",
+      "raw_fouls_per90",
+      "raw_yellow_cards_per90",
+      "raw_dismissals_per90",
+      "raw_distance_covered_per90",
+      "raw_sprints_per90",
+      "raw_top_speed"
+    ],
+    "physical_features": [
+      "distance_covered_per90",
+      "sprints_per90",
+      "top_speed"
+    ],
+    "raw_medians_all_outfield": [
+      36.19257247839781,
+      55.209884860362564,
+      0.6587019127840458,
+      0.4130445535650046,
+      0.5869554464349953,
+      19.28672814755413,
+      7.015446465011196,
+      0.2254051429404489,
+      0.8196338882798357,
+      11.492077618182272,
+      22.192147095450885,
+      0.7017543859649122,
+      3.065210572305578,
+      0.0775871335841567,
+      0.4938120702826585,
+      2.2605176343356677,
+      0.0601086426131634,
+      0.5,
+      1.070301442647134,
+      0.0356021675477037,
+      0.2105263157894736,
+      0.8088678757592728,
+      0.11061609355491919,
+      0.07525757059396294,
+      0.0641940085592011,
+      1.1871626268191742,
+      0.5373139648166776,
+      0.4827586206896552,
+      0.0228042099047504,
+      1.0164092758792478,
+      1.0026333425850082,
+      0.2817636507983181,
+      0.3076923076923077,
+      0.08139164933283866,
+      0.08529824561403505,
+      0.0727566693613581,
+      0.06679038928842415,
+      -0.012005719733079099,
+      0.074074074074074,
+      0.5680714916151809,
+      0.3416864371845245,
+      0.6646586345381527,
+      0.06500562907377475,
+      0.0,
+      0.0,
+      0.09207163534294915,
+      0.3146853146853147,
+      1.4516129032258065,
+      0.6176470588235294,
+      0.7775971585356687,
+      3.758897497455849,
+      1.4640948263549922,
+      0.2056197478991596,
+      0.2114428684498991,
+      8.454221955521216,
+      0.6103764689648827,
+      0.03198300705429505,
+      9.145744715802248,
+      0.5020413604625973,
+      6.511566817716476,
+      0.5038482031851281,
+      2.28550090686013,
+      0.4705882352941176,
+      0.2575303937579386,
+      1.1538461538461535,
+      0.1736781424281424,
+      0.0,
+      9.920382663022258,
+      15.205175600739372,
+      34.5
+    ],
+    "raw_iqrs_all_outfield": [
+      20.11577181565161,
+      19.4057073449994,
+      0.17621327503210038,
+      0.2006191248501602,
+      0.20061912485016004,
+      9.253540921728145,
+      4.921768581977582,
+      0.13809830667941664,
+      0.09977674043341456,
+      4.956547679853243,
+      13.509228207224295,
+      0.8574106405054249,
+      3.270378757863954,
+      0.061663429670366275,
+      0.19326690258893642,
+      2.116114901604017,
+      0.04245427312147597,
+      0.16467958271236954,
+      2.3440918392348236,
+      0.07290290715944873,
+      0.1725067385444744,
+      0.8270759594037491,
+      0.23393079753108936,
+      0.09537887429453507,
+      0.14040664459613858,
+      1.5291002453932467,
+      0.7137214869972435,
+      0.20833333333333337,
+      0.035141288759084496,
+      0.8590106712542454,
+      1.3137467388343227,
+      0.5139369224235957,
+      0.2,
+      0.15156951705597857,
+      0.06627998345740285,
+      0.19237627565017007,
+      0.17742731846138296,
+      0.07290581654031018,
+      0.1333333333333333,
+      0.8823843459106961,
+      0.5002246848755851,
+      0.3859649122807018,
+      0.17877848035713342,
+      1.0,
+      1.0,
+      0.2517702654113987,
+      0.40229935309837134,
+      0.9440630516782389,
+      0.16153846153846152,
+      0.6871981124382999,
+      1.5560390341644768,
+      2.3868633174822236,
+      0.21600658111104426,
+      0.360778409308476,
+      4.206448915785591,
+      0.5032667288904212,
+      0.08967513322914013,
+      3.780475263753182,
+      0.11639337289260226,
+      3.4921716160555825,
+      0.12064481184661663,
+      2.0796922541441,
+      0.20171390903098224,
+      0.24198644886689719,
+      0.6902060032479785,
+      0.16664718623823435,
+      1.0,
+      1.391998837603527,
+      7.4160555335515195,
+      1.4100000000000037
+    ],
+    "raw_transform": "clip((zero_filled_value - training_outfield_median) / training_outfield_iqr, -3, 3) / 3",
+    "trait_transform": "(clip(zero_filled_value, 0, 100) - 50) / 50",
+    "physical_missing": "raw global training median, trait level 50; excluded from reconstruction loss"
+  },
+  "league_one_hot": true,
+  "league_reconstruction_weight": 0.25,
+  "trait_level_source": "none",
+  "domestic_league_mapping": {
+    "leagues_in_order": [
+      "premier_league",
+      "la_liga",
+      "serie_a",
+      "bundesliga",
+      "ligue_1",
+      "egyptian_premier_league",
+      "saudi_pro_league",
+      "turkish_super_lig"
+    ],
+    "minimum_votes": 3,
+    "minimum_agreement": 0.7,
+    "unknown_handling": "all-zero input, excluded from league reconstruction loss",
+    "mapping_is_train_only": true,
+    "teams": {
+      "3": {
+        "league": "premier_league",
+        "votes": 14,
+        "agreement": 1.0
+      },
+      "6": {
+        "league": "premier_league",
+        "votes": 17,
+        "agreement": 1.0
+      },
+      "7": {
+        "league": "premier_league",
+        "votes": 15,
+        "agreement": 1.0
+      },
+      "14": {
+        "league": "premier_league",
+        "votes": 18,
+        "agreement": 1.0
+      },
+      "17": {
+        "league": "premier_league",
+        "votes": 13,
+        "agreement": 1.0
+      },
+      "30": {
+        "league": "premier_league",
+        "votes": 13,
+        "agreement": 1.0
+      },
+      "33": {
+        "league": "premier_league",
+        "votes": 17,
+        "agreement": 1.0
+      },
+      "34": {
+        "league": "premier_league",
+        "votes": 13,
+        "agreement": 1.0
+      },
+      "35": {
+        "league": "premier_league",
+        "votes": 15,
+        "agreement": 1.0
+      },
+      "37": {
+        "league": "premier_league",
+        "votes": 18,
+        "agreement": 1.0
+      },
+      "38": {
+        "league": "premier_league",
+        "votes": 14,
+        "agreement": 1.0
+      },
+      "39": {
+        "league": "premier_league",
+        "votes": 16,
+        "agreement": 1.0
+      },
+      "40": {
+        "league": "premier_league",
+        "votes": 17,
+        "agreement": 1.0
+      },
+      "41": {
+        "league": "premier_league",
+        "votes": 17,
+        "agreement": 1.0
+      },
+      "42": {
+        "league": "premier_league",
+        "votes": 16,
+        "agreement": 1.0
+      },
+      "43": {
+        "league": "premier_league",
+        "votes": 13,
+        "agreement": 1.0
+      },
+      "44": {
+        "league": "premier_league",
+        "votes": 15,
+        "agreement": 1.0
+      },
+      "48": {
+        "league": "premier_league",
+        "votes": 14,
+        "agreement": 1.0
+      },
+      "50": {
+        "league": "premier_league",
+        "votes": 12,
+        "agreement": 1.0
+      },
+      "60": {
+        "league": "premier_league",
+        "votes": 15,
+        "agreement": 1.0
+      },
+      "1641": {
+        "league": "ligue_1",
+        "votes": 17,
+        "agreement": 1.0
+      },
+      "1643": {
+        "league": "ligue_1",
+        "votes": 16,
+        "agreement": 1.0
+      },
+      "1644": {
+        "league": "ligue_1",
+        "votes": 16,
+        "agreement": 1.0
+      },
+      "1646": {
+        "league": "ligue_1",
+        "votes": 16,
+        "agreement": 1.0
+      },
+      "1647": {
+        "league": "ligue_1",
+        "votes": 18,
+        "agreement": 1.0
+      },
+      "1648": {
+        "league": "ligue_1",
+        "votes": 13,
+        "agreement": 1.0
+      },
+      "1649": {
+        "league": "ligue_1",
+        "votes": 13,
+        "agreement": 1.0
+      },
+      "1651": {
+        "league": "ligue_1",
+        "votes": 17,
+        "agreement": 1.0
+      },
+      "1653": {
+        "league": "ligue_1",
+        "votes": 17,
+        "agreement": 1.0
+      },
+      "1656": {
+        "league": "ligue_1",
+        "votes": 18,
+        "agreement": 1.0
+      },
+      "1658": {
+        "league": "ligue_1",
+        "votes": 17,
+        "agreement": 1.0
+      },
+      "1659": {
+        "league": "ligue_1",
+        "votes": 15,
+        "agreement": 1.0
+      },
+      "1661": {
+        "league": "ligue_1",
+        "votes": 13,
+        "agreement": 1.0
+      },
+      "1662": {
+        "league": "ligue_1",
+        "votes": 13,
+        "agreement": 1.0
+      },
+      "1681": {
+        "league": "ligue_1",
+        "votes": 17,
+        "agreement": 1.0
+      },
+      "1684": {
+        "league": "ligue_1",
+        "votes": 13,
+        "agreement": 1.0
+      },
+      "1715": {
+        "league": "ligue_1",
+        "votes": 13,
+        "agreement": 1.0
+      },
+      "2524": {
+        "league": "bundesliga",
+        "votes": 15,
+        "agreement": 1.0
+      },
+      "2526": {
+        "league": "bundesliga",
+        "votes": 16,
+        "agreement": 1.0
+      },
+      "2527": {
+        "league": "bundesliga",
+        "votes": 13,
+        "agreement": 1.0
+      },
+      "2534": {
+        "league": "bundesliga",
+        "votes": 15,
+        "agreement": 1.0
+      },
+      "2538": {
+        "league": "bundesliga",
+        "votes": 17,
+        "agreement": 1.0
+      },
+      "2547": {
+        "league": "bundesliga",
+        "votes": 16,
+        "agreement": 1.0
+      },
+      "2556": {
+        "league": "bundesliga",
+        "votes": 18,
+        "agreement": 1.0
+      },
+      "2569": {
+        "league": "bundesliga",
+        "votes": 11,
+        "agreement": 1.0
+      },
+      "2600": {
+        "league": "bundesliga",
+        "votes": 16,
+        "agreement": 1.0
+      },
+      "2671": {
+        "league": "bundesliga",
+        "votes": 16,
+        "agreement": 1.0
+      },
+      "2672": {
+        "league": "bundesliga",
+        "votes": 13,
+        "agreement": 1.0
+      },
+      "2673": {
+        "league": "bundesliga",
+        "votes": 14,
+        "agreement": 1.0
+      },
+      "2674": {
+        "league": "bundesliga",
+        "votes": 15,
+        "agreement": 1.0
+      },
+      "2676": {
+        "league": "bundesliga",
+        "votes": 14,
+        "agreement": 1.0
+      },
+      "2677": {
+        "league": "bundesliga",
+        "votes": 14,
+        "agreement": 1.0
+      },
+      "2681": {
+        "league": "bundesliga",
+        "votes": 17,
+        "agreement": 1.0
+      },
+      "2685": {
+        "league": "serie_a",
+        "votes": 18,
+        "agreement": 1.0
+      },
+      "2686": {
+        "league": "serie_a",
+        "votes": 16,
+        "agreement": 1.0
+      },
+      "2687": {
+        "league": "serie_a",
+        "votes": 12,
+        "agreement": 1.0
+      },
+      "2689": {
+        "league": "serie_a",
+        "votes": 14,
+        "agreement": 1.0
+      },
+      "2690": {
+        "league": "serie_a",
+        "votes": 18,
+        "agreement": 1.0
+      },
+      "2692": {
+        "league": "serie_a",
+        "votes": 17,
+        "agreement": 1.0
+      },
+      "2693": {
+        "league": "serie_a",
+        "votes": 13,
+        "agreement": 1.0
+      },
+      "2695": {
+        "league": "serie_a",
+        "votes": 13,
+        "agreement": 1.0
+      },
+      "2696": {
+        "league": "serie_a",
+        "votes": 18,
+        "agreement": 1.0
+      },
+      "2697": {
+        "league": "serie_a",
+        "votes": 14,
+        "agreement": 1.0
+      },
+      "2699": {
+        "league": "serie_a",
+        "votes": 20,
+        "agreement": 1.0
+      },
+      "2701": {
+        "league": "serie_a",
+        "votes": 16,
+        "agreement": 1.0
+      },
+      "2702": {
+        "league": "serie_a",
+        "votes": 14,
+        "agreement": 1.0
+      },
+      "2704": {
+        "league": "serie_a",
+        "votes": 15,
+        "agreement": 1.0
+      },
+      "2713": {
+        "league": "serie_a",
+        "votes": 15,
+        "agreement": 1.0
+      },
+      "2714": {
+        "league": "serie_a",
+        "votes": 14,
+        "agreement": 1.0
+      },
+      "2719": {
+        "league": "serie_a",
+        "votes": 14,
+        "agreement": 1.0
+      },
+      "2737": {
+        "league": "serie_a",
+        "votes": 21,
+        "agreement": 1.0
+      },
+      "2761": {
+        "league": "serie_a",
+        "votes": 13,
+        "agreement": 1.0
+      },
+      "2793": {
+        "league": "serie_a",
+        "votes": 15,
+        "agreement": 1.0
+      },
+      "2814": {
+        "league": "la_liga",
+        "votes": 16,
+        "agreement": 1.0
+      },
+      "2816": {
+        "league": "la_liga",
+        "votes": 18,
+        "agreement": 1.0
+      },
+      "2817": {
+        "league": "la_liga",
+        "votes": 15,
+        "agreement": 1.0
+      },
+      "2818": {
+        "league": "la_liga",
+        "votes": 16,
+        "agreement": 1.0
+      },
+      "2819": {
+        "league": "la_liga",
+        "votes": 14,
+        "agreement": 1.0
+      },
+      "2820": {
+        "league": "la_liga",
+        "votes": 15,
+        "agreement": 1.0
+      },
+      "2821": {
+        "league": "la_liga",
+        "votes": 16,
+        "agreement": 1.0
+      },
+      "2824": {
+        "league": "la_liga",
+        "votes": 19,
+        "agreement": 1.0
+      },
+      "2825": {
+        "league": "la_liga",
+        "votes": 17,
+        "agreement": 1.0
+      },
+      "2826": {
+        "league": "la_liga",
+        "votes": 13,
+        "agreement": 1.0
+      },
+      "2828": {
+        "league": "la_liga",
+        "votes": 16,
+        "agreement": 1.0
+      },
+      "2829": {
+        "league": "la_liga",
+        "votes": 16,
+        "agreement": 1.0
+      },
+      "2833": {
+        "league": "la_liga",
+        "votes": 16,
+        "agreement": 1.0
+      },
+      "2836": {
+        "league": "la_liga",
+        "votes": 12,
+        "agreement": 1.0
+      },
+      "2846": {
+        "league": "la_liga",
+        "votes": 18,
+        "agreement": 1.0
+      },
+      "2849": {
+        "league": "la_liga",
+        "votes": 20,
+        "agreement": 1.0
+      },
+      "2851": {
+        "league": "la_liga",
+        "votes": 15,
+        "agreement": 1.0
+      },
+      "2859": {
+        "league": "la_liga",
+        "votes": 14,
+        "agreement": 1.0
+      },
+      "2885": {
+        "league": "la_liga",
+        "votes": 13,
+        "agreement": 1.0
+      },
+      "3050": {
+        "league": "turkish_super_lig",
+        "votes": 16,
+        "agreement": 1.0
+      },
+      "3051": {
+        "league": "turkish_super_lig",
+        "votes": 14,
+        "agreement": 1.0
+      },
+      "3052": {
+        "league": "turkish_super_lig",
+        "votes": 14,
+        "agreement": 1.0
+      },
+      "3053": {
+        "league": "turkish_super_lig",
+        "votes": 15,
+        "agreement": 1.0
+      },
+      "3054": {
+        "league": "turkish_super_lig",
+        "votes": 14,
+        "agreement": 1.0
+      },
+      "3056": {
+        "league": "turkish_super_lig",
+        "votes": 13,
+        "agreement": 1.0
+      },
+      "3061": {
+        "league": "turkish_super_lig",
+        "votes": 12,
+        "agreement": 1.0
+      },
+      "3064": {
+        "league": "turkish_super_lig",
+        "votes": 17,
+        "agreement": 1.0
+      },
+      "3065": {
+        "league": "turkish_super_lig",
+        "votes": 12,
+        "agreement": 1.0
+      },
+      "3072": {
+        "league": "turkish_super_lig",
+        "votes": 12,
+        "agreement": 1.0
+      },
+      "3085": {
+        "league": "turkish_super_lig",
+        "votes": 13,
+        "agreement": 1.0
+      },
+      "3086": {
+        "league": "turkish_super_lig",
+        "votes": 18,
+        "agreement": 1.0
+      },
+      "4954": {
+        "league": "turkish_super_lig",
+        "votes": 18,
+        "agreement": 1.0
+      },
+      "5138": {
+        "league": "turkish_super_lig",
+        "votes": 18,
+        "agreement": 1.0
+      },
+      "5885": {
+        "league": "bundesliga",
+        "votes": 14,
+        "agreement": 1.0
+      },
+      "6063": {
+        "league": "turkish_super_lig",
+        "votes": 19,
+        "agreement": 1.0
+      },
+      "6070": {
+        "league": "ligue_1",
+        "votes": 20,
+        "agreement": 1.0
+      },
+      "6362": {
+        "league": "turkish_super_lig",
+        "votes": 11,
+        "agreement": 1.0
+      },
+      "6910": {
+        "league": "egyptian_premier_league",
+        "votes": 15,
+        "agreement": 1.0
+      },
+      "7040": {
+        "league": "turkish_super_lig",
+        "votes": 20,
+        "agreement": 1.0
+      },
+      "7802": {
+        "league": "turkish_super_lig",
+        "votes": 12,
+        "agreement": 1.0
+      },
+      "21895": {
+        "league": "saudi_pro_league",
+        "votes": 15,
+        "agreement": 1.0
+      },
+      "23400": {
+        "league": "saudi_pro_league",
+        "votes": 14,
+        "agreement": 1.0
+      },
+      "24264": {
+        "league": "la_liga",
+        "votes": 17,
+        "agreement": 1.0
+      },
+      "34313": {
+        "league": "saudi_pro_league",
+        "votes": 20,
+        "agreement": 1.0
+      },
+      "34315": {
+        "league": "saudi_pro_league",
+        "votes": 17,
+        "agreement": 1.0
+      },
+      "34318": {
+        "league": "saudi_pro_league",
+        "votes": 10,
+        "agreement": 1.0
+      },
+      "34469": {
+        "league": "saudi_pro_league",
+        "votes": 13,
+        "agreement": 1.0
+      },
+      "35187": {
+        "league": "egyptian_premier_league",
+        "votes": 19,
+        "agreement": 1.0
+      },
+      "36360": {
+        "league": "bundesliga",
+        "votes": 15,
+        "agreement": 1.0
+      },
+      "42365": {
+        "league": "egyptian_premier_league",
+        "votes": 17,
+        "agreement": 1.0
+      },
+      "42366": {
+        "league": "egyptian_premier_league",
+        "votes": 15,
+        "agreement": 1.0
+      },
+      "42368": {
+        "league": "egyptian_premier_league",
+        "votes": 13,
+        "agreement": 1.0
+      },
+      "43560": {
+        "league": "egyptian_premier_league",
+        "votes": 13,
+        "agreement": 1.0
+      },
+      "43561": {
+        "league": "egyptian_premier_league",
+        "votes": 17,
+        "agreement": 1.0
+      },
+      "43563": {
+        "league": "egyptian_premier_league",
+        "votes": 11,
+        "agreement": 1.0
+      },
+      "43564": {
+        "league": "egyptian_premier_league",
+        "votes": 12,
+        "agreement": 1.0
+      },
+      "43565": {
+        "league": "egyptian_premier_league",
+        "votes": 15,
+        "agreement": 1.0
+      },
+      "43566": {
+        "league": "egyptian_premier_league",
+        "votes": 12,
+        "agreement": 1.0
+      },
+      "43567": {
+        "league": "egyptian_premier_league",
+        "votes": 15,
+        "agreement": 1.0
+      },
+      "43568": {
+        "league": "egyptian_premier_league",
+        "votes": 20,
+        "agreement": 1.0
+      },
+      "56021": {
+        "league": "saudi_pro_league",
+        "votes": 10,
+        "agreement": 1.0
+      },
+      "56023": {
+        "league": "saudi_pro_league",
+        "votes": 11,
+        "agreement": 1.0
+      },
+      "56027": {
+        "league": "saudi_pro_league",
+        "votes": 15,
+        "agreement": 1.0
+      },
+      "58319": {
+        "league": "egyptian_premier_league",
+        "votes": 19,
+        "agreement": 1.0
+      },
+      "167228": {
+        "league": "saudi_pro_league",
+        "votes": 13,
+        "agreement": 1.0
+      },
+      "168086": {
+        "league": "saudi_pro_league",
+        "votes": 15,
+        "agreement": 1.0
+      },
+      "168088": {
+        "league": "saudi_pro_league",
+        "votes": 17,
+        "agreement": 1.0
+      },
+      "168094": {
+        "league": "saudi_pro_league",
+        "votes": 9,
+        "agreement": 1.0
+      },
+      "175002": {
+        "league": "egyptian_premier_league",
+        "votes": 17,
+        "agreement": 1.0
+      },
+      "204126": {
+        "league": "saudi_pro_league",
+        "votes": 14,
+        "agreement": 1.0
+      },
+      "241702": {
+        "league": "egyptian_premier_league",
+        "votes": 19,
+        "agreement": 1.0
+      },
+      "241703": {
+        "league": "egyptian_premier_league",
+        "votes": 19,
+        "agreement": 1.0
+      },
+      "265830": {
+        "league": "egyptian_premier_league",
+        "votes": 13,
+        "agreement": 1.0
+      },
+      "266626": {
+        "league": "egyptian_premier_league",
+        "votes": 20,
+        "agreement": 1.0
+      },
+      "269199": {
+        "league": "saudi_pro_league",
+        "votes": 14,
+        "agreement": 1.0
+      },
+      "336456": {
+        "league": "saudi_pro_league",
+        "votes": 13,
+        "agreement": 1.0
+      },
+      "371622": {
+        "league": "egyptian_premier_league",
+        "votes": 15,
+        "agreement": 1.0
+      },
+      "373168": {
+        "league": "egyptian_premier_league",
+        "votes": 18,
+        "agreement": 1.0
+      },
+      "395831": {
+        "league": "saudi_pro_league",
+        "votes": 17,
+        "agreement": 1.0
+      },
+      "530631": {
+        "league": "saudi_pro_league",
+        "votes": 14,
+        "agreement": 1.0
+      }
+    }
+  },
+  "known_domestic_leagues_by_split": {
+    "train": 2332,
+    "validation": 292,
+    "test": 293
+  }
+}

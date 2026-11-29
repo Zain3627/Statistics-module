@@ -1,0 +1,1645 @@
+{
+  "experiment": "ae3",
+  "experiment_id": "calib_ae3_a0p3_b0p001",
+  "seed": 42,
+  "players": 2917,
+  "split_counts": {
+    "train": 2332,
+    "test": 293,
+    "validation": 292
+  },
+  "feature_count": 140,
+  "embedding_size": 16,
+  "epochs_run": 100,
+  "best_epoch": 100,
+  "best_validation_loss": 0.027901655063033104,
+  "test_loss": 0.03326321962283895,
+  "test_loss_by_block": {
+    "raw": 0.015526183384674735,
+    "trait_level": 0.051000255861003166
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.11726719426794496,
+      "validation_loss": 0.12089980038592887,
+      "train_v3_loss": 0.17012785375118256,
+      "validation_v3_loss": 0.169340118765831
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1067346194190855,
+      "validation_loss": 0.11017768477942468,
+      "train_v3_loss": 0.12983238697052002,
+      "validation_v3_loss": 0.1337810605764389
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.09814124466343235,
+      "validation_loss": 0.10102218279088629,
+      "train_v3_loss": 0.12044648826122284,
+      "validation_v3_loss": 0.1228775754570961
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.08907260555754429,
+      "validation_loss": 0.09229569967027061,
+      "train_v3_loss": 0.11006022989749908,
+      "validation_v3_loss": 0.11211080849170685
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.08445731646279704,
+      "validation_loss": 0.08752209847961112,
+      "train_v3_loss": 0.10345963388681412,
+      "validation_v3_loss": 0.10494477301836014
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.07909778785495075,
+      "validation_loss": 0.08149423324831555,
+      "train_v3_loss": 0.09239237755537033,
+      "validation_v3_loss": 0.09498432278633118
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.07640955383606712,
+      "validation_loss": 0.07846483584694566,
+      "train_v3_loss": 0.08889145404100418,
+      "validation_v3_loss": 0.09025130420923233
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.07516453395922504,
+      "validation_loss": 0.07727836275081912,
+      "train_v3_loss": 0.08518291264772415,
+      "validation_v3_loss": 0.08663347363471985
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.0736809765343228,
+      "validation_loss": 0.0757207513372401,
+      "train_v3_loss": 0.0854242742061615,
+      "validation_v3_loss": 0.08672777563333511
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.0717084731290368,
+      "validation_loss": 0.07373321136246058,
+      "train_v3_loss": 0.08211809396743774,
+      "validation_v3_loss": 0.08354228734970093
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.07008540717873954,
+      "validation_loss": 0.0723862322851293,
+      "train_v3_loss": 0.07916838675737381,
+      "validation_v3_loss": 0.08125518262386322
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.06923352649922895,
+      "validation_loss": 0.07141928847586963,
+      "train_v3_loss": 0.07791099697351456,
+      "validation_v3_loss": 0.0798756331205368
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.06862433732119283,
+      "validation_loss": 0.07087377173063274,
+      "train_v3_loss": 0.07418996840715408,
+      "validation_v3_loss": 0.07649371027946472
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.06716031804006961,
+      "validation_loss": 0.06955371205619719,
+      "train_v3_loss": 0.0710267424583435,
+      "validation_v3_loss": 0.07347840070724487
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.06539107518785277,
+      "validation_loss": 0.06790069862759672,
+      "train_v3_loss": 0.06732075661420822,
+      "validation_v3_loss": 0.07003478705883026
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.06436092221086251,
+      "validation_loss": 0.06649212654904677,
+      "train_v3_loss": 0.06606805324554443,
+      "validation_v3_loss": 0.06856263428926468
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.06233959545956086,
+      "validation_loss": 0.06451477513897827,
+      "train_v3_loss": 0.06321259588003159,
+      "validation_v3_loss": 0.06585072726011276
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.06088302010510141,
+      "validation_loss": 0.06299156366392623,
+      "train_v3_loss": 0.06207166239619255,
+      "validation_v3_loss": 0.06452687829732895
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.059679492913303545,
+      "validation_loss": 0.061581609753769216,
+      "train_v3_loss": 0.06024552881717682,
+      "validation_v3_loss": 0.06270728260278702
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.0583446738506788,
+      "validation_loss": 0.05998928715123593,
+      "train_v3_loss": 0.05820178985595703,
+      "validation_v3_loss": 0.0602051205933094
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.05709535157086887,
+      "validation_loss": 0.05886818717021288,
+      "train_v3_loss": 0.05730912461876869,
+      "validation_v3_loss": 0.05957058072090149
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.05607665931334252,
+      "validation_loss": 0.057903773962253186,
+      "train_v3_loss": 0.05560216307640076,
+      "validation_v3_loss": 0.057623449712991714
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.054953624705656706,
+      "validation_loss": 0.05657260099357632,
+      "train_v3_loss": 0.05398339405655861,
+      "validation_v3_loss": 0.05576753616333008
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.05416983966141707,
+      "validation_loss": 0.056085253494858135,
+      "train_v3_loss": 0.05259287357330322,
+      "validation_v3_loss": 0.05469006672501564
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.053576948701541977,
+      "validation_loss": 0.05540358348300619,
+      "train_v3_loss": 0.05145138502120972,
+      "validation_v3_loss": 0.05328833684325218
+    },
+    {
+      "epoch": 26,
+      "train_loss": 0.05272081190371521,
+      "validation_loss": 0.05444017469671518,
+      "train_v3_loss": 0.050492845475673676,
+      "validation_v3_loss": 0.05214135721325874
+    },
+    {
+      "epoch": 27,
+      "train_loss": 0.05199403732066782,
+      "validation_loss": 0.05381629276238044,
+      "train_v3_loss": 0.04941832646727562,
+      "validation_v3_loss": 0.05117901787161827
+    },
+    {
+      "epoch": 28,
+      "train_loss": 0.05144465299263222,
+      "validation_loss": 0.05308555118860012,
+      "train_v3_loss": 0.04853573068976402,
+      "validation_v3_loss": 0.05013444274663925
+    },
+    {
+      "epoch": 29,
+      "train_loss": 0.05028565238835185,
+      "validation_loss": 0.05220557856757104,
+      "train_v3_loss": 0.04716331511735916,
+      "validation_v3_loss": 0.04893171787261963
+    },
+    {
+      "epoch": 30,
+      "train_loss": 0.04966111514455719,
+      "validation_loss": 0.051762822579341373,
+      "train_v3_loss": 0.04679958149790764,
+      "validation_v3_loss": 0.048359811305999756
+    },
+    {
+      "epoch": 31,
+      "train_loss": 0.04877795582425466,
+      "validation_loss": 0.05090259255787778,
+      "train_v3_loss": 0.045371055603027344,
+      "validation_v3_loss": 0.047131430357694626
+    },
+    {
+      "epoch": 32,
+      "train_loss": 0.04861722032974107,
+      "validation_loss": 0.050787249464757524,
+      "train_v3_loss": 0.045109402388334274,
+      "validation_v3_loss": 0.04682798311114311
+    },
+    {
+      "epoch": 33,
+      "train_loss": 0.048057461278215245,
+      "validation_loss": 0.05024105157728124,
+      "train_v3_loss": 0.044219449162483215,
+      "validation_v3_loss": 0.045866142958402634
+    },
+    {
+      "epoch": 34,
+      "train_loss": 0.047899776619584104,
+      "validation_loss": 0.05008363103509467,
+      "train_v3_loss": 0.043770626187324524,
+      "validation_v3_loss": 0.04552280157804489
+    },
+    {
+      "epoch": 35,
+      "train_loss": 0.04721208660265033,
+      "validation_loss": 0.049382674022128745,
+      "train_v3_loss": 0.043116141110658646,
+      "validation_v3_loss": 0.044786036014556885
+    },
+    {
+      "epoch": 36,
+      "train_loss": 0.04669772620921339,
+      "validation_loss": 0.0488334365562045,
+      "train_v3_loss": 0.04216280207037926,
+      "validation_v3_loss": 0.043906547129154205
+    },
+    {
+      "epoch": 37,
+      "train_loss": 0.04626070238872032,
+      "validation_loss": 0.04837283103260225,
+      "train_v3_loss": 0.04195208102464676,
+      "validation_v3_loss": 0.04363342747092247
+    },
+    {
+      "epoch": 38,
+      "train_loss": 0.04554404589393998,
+      "validation_loss": 0.04785150987311616,
+      "train_v3_loss": 0.04099663347005844,
+      "validation_v3_loss": 0.04281953349709511
+    },
+    {
+      "epoch": 39,
+      "train_loss": 0.045054823522689046,
+      "validation_loss": 0.04722544016403902,
+      "train_v3_loss": 0.040175557136535645,
+      "validation_v3_loss": 0.041944410651922226
+    },
+    {
+      "epoch": 40,
+      "train_loss": 0.04487780166340084,
+      "validation_loss": 0.04696371840077401,
+      "train_v3_loss": 0.03990931436419487,
+      "validation_v3_loss": 0.0416533425450325
+    },
+    {
+      "epoch": 41,
+      "train_loss": 0.044579336592198274,
+      "validation_loss": 0.04660720283890221,
+      "train_v3_loss": 0.039184488356113434,
+      "validation_v3_loss": 0.04090946912765503
+    },
+    {
+      "epoch": 42,
+      "train_loss": 0.044449745776395336,
+      "validation_loss": 0.04635671390808611,
+      "train_v3_loss": 0.03895701467990875,
+      "validation_v3_loss": 0.040573325008153915
+    },
+    {
+      "epoch": 43,
+      "train_loss": 0.04429943975672823,
+      "validation_loss": 0.04626812030820805,
+      "train_v3_loss": 0.03897334635257721,
+      "validation_v3_loss": 0.04072527214884758
+    },
+    {
+      "epoch": 44,
+      "train_loss": 0.04390900350779559,
+      "validation_loss": 0.046006878953211226,
+      "train_v3_loss": 0.03853213042020798,
+      "validation_v3_loss": 0.04031413421034813
+    },
+    {
+      "epoch": 45,
+      "train_loss": 0.043667219448902755,
+      "validation_loss": 0.04564030564202537,
+      "train_v3_loss": 0.038168590515851974,
+      "validation_v3_loss": 0.039951492100954056
+    },
+    {
+      "epoch": 46,
+      "train_loss": 0.04333484183918895,
+      "validation_loss": 0.045313992648788166,
+      "train_v3_loss": 0.03782615065574646,
+      "validation_v3_loss": 0.03961751237511635
+    },
+    {
+      "epoch": 47,
+      "train_loss": 0.0429887323635458,
+      "validation_loss": 0.045072710415393194,
+      "train_v3_loss": 0.03744930028915405,
+      "validation_v3_loss": 0.03936164826154709
+    },
+    {
+      "epoch": 48,
+      "train_loss": 0.042774828222078856,
+      "validation_loss": 0.044944066253289214,
+      "train_v3_loss": 0.037280283868312836,
+      "validation_v3_loss": 0.03931935504078865
+    },
+    {
+      "epoch": 49,
+      "train_loss": 0.04229888277249802,
+      "validation_loss": 0.0445021680832661,
+      "train_v3_loss": 0.03686719760298729,
+      "validation_v3_loss": 0.03886336833238602
+    },
+    {
+      "epoch": 50,
+      "train_loss": 0.041560405134086834,
+      "validation_loss": 0.043590592266679704,
+      "train_v3_loss": 0.036078546196222305,
+      "validation_v3_loss": 0.03795948252081871
+    },
+    {
+      "epoch": 51,
+      "train_loss": 0.041180100331999585,
+      "validation_loss": 0.043425403244626015,
+      "train_v3_loss": 0.035599153488874435,
+      "validation_v3_loss": 0.037617672234773636
+    },
+    {
+      "epoch": 52,
+      "train_loss": 0.04092159547231285,
+      "validation_loss": 0.043397546331385345,
+      "train_v3_loss": 0.035674747079610825,
+      "validation_v3_loss": 0.03787221387028694
+    },
+    {
+      "epoch": 53,
+      "train_loss": 0.040564099219759085,
+      "validation_loss": 0.043100520199003955,
+      "train_v3_loss": 0.03521895408630371,
+      "validation_v3_loss": 0.037527479231357574
+    },
+    {
+      "epoch": 54,
+      "train_loss": 0.0405752938965503,
+      "validation_loss": 0.04314400955218239,
+      "train_v3_loss": 0.03504471853375435,
+      "validation_v3_loss": 0.03729719668626785
+    },
+    {
+      "epoch": 55,
+      "train_loss": 0.04015997306212199,
+      "validation_loss": 0.04264470071458046,
+      "train_v3_loss": 0.03478410840034485,
+      "validation_v3_loss": 0.03697539120912552
+    },
+    {
+      "epoch": 56,
+      "train_loss": 0.040159734301052935,
+      "validation_loss": 0.04279186803617015,
+      "train_v3_loss": 0.03495022654533386,
+      "validation_v3_loss": 0.03736184537410736
+    },
+    {
+      "epoch": 57,
+      "train_loss": 0.03979413936334813,
+      "validation_loss": 0.042406582860529396,
+      "train_v3_loss": 0.03413960337638855,
+      "validation_v3_loss": 0.03644315153360367
+    },
+    {
+      "epoch": 58,
+      "train_loss": 0.03955227270704842,
+      "validation_loss": 0.04228848437413391,
+      "train_v3_loss": 0.033955659717321396,
+      "validation_v3_loss": 0.03645481914281845
+    },
+    {
+      "epoch": 59,
+      "train_loss": 0.03944885962475349,
+      "validation_loss": 0.042277886823354205,
+      "train_v3_loss": 0.033888623118400574,
+      "validation_v3_loss": 0.03645150363445282
+    },
+    {
+      "epoch": 60,
+      "train_loss": 0.03891841475040883,
+      "validation_loss": 0.04163985051270493,
+      "train_v3_loss": 0.03353587165474892,
+      "validation_v3_loss": 0.03601168096065521
+    },
+    {
+      "epoch": 61,
+      "train_loss": 0.03848264023921329,
+      "validation_loss": 0.04117650688751786,
+      "train_v3_loss": 0.03320465609431267,
+      "validation_v3_loss": 0.035654742270708084
+    },
+    {
+      "epoch": 62,
+      "train_loss": 0.03801638032337014,
+      "validation_loss": 0.04076406323256622,
+      "train_v3_loss": 0.03263165429234505,
+      "validation_v3_loss": 0.03508876636624336
+    },
+    {
+      "epoch": 63,
+      "train_loss": 0.0376678886933571,
+      "validation_loss": 0.04030661156293112,
+      "train_v3_loss": 0.0324157178401947,
+      "validation_v3_loss": 0.034871213138103485
+    },
+    {
+      "epoch": 64,
+      "train_loss": 0.03695785494897111,
+      "validation_loss": 0.03968684129184938,
+      "train_v3_loss": 0.03193598613142967,
+      "validation_v3_loss": 0.03438885509967804
+    },
+    {
+      "epoch": 65,
+      "train_loss": 0.036811893289496765,
+      "validation_loss": 0.03955976240363326,
+      "train_v3_loss": 0.031577277928590775,
+      "validation_v3_loss": 0.03408155217766762
+    },
+    {
+      "epoch": 66,
+      "train_loss": 0.036385943636366436,
+      "validation_loss": 0.039093219063908835,
+      "train_v3_loss": 0.031101705506443977,
+      "validation_v3_loss": 0.03359450772404671
+    },
+    {
+      "epoch": 67,
+      "train_loss": 0.03604526893839102,
+      "validation_loss": 0.03878816282086641,
+      "train_v3_loss": 0.030750561505556107,
+      "validation_v3_loss": 0.03327508270740509
+    },
+    {
+      "epoch": 68,
+      "train_loss": 0.035753814392652405,
+      "validation_loss": 0.03837786258371223,
+      "train_v3_loss": 0.030503110960125923,
+      "validation_v3_loss": 0.03284617140889168
+    },
+    {
+      "epoch": 69,
+      "train_loss": 0.035589840665861745,
+      "validation_loss": 0.038453352089514635,
+      "train_v3_loss": 0.03031962178647518,
+      "validation_v3_loss": 0.03294564038515091
+    },
+    {
+      "epoch": 70,
+      "train_loss": 0.035337739174846325,
+      "validation_loss": 0.038140476243346516,
+      "train_v3_loss": 0.029978379607200623,
+      "validation_v3_loss": 0.032572146505117416
+    },
+    {
+      "epoch": 71,
+      "train_loss": 0.03518273281709626,
+      "validation_loss": 0.03796296726778637,
+      "train_v3_loss": 0.029737692326307297,
+      "validation_v3_loss": 0.032291755080223083
+    },
+    {
+      "epoch": 72,
+      "train_loss": 0.035119414190621936,
+      "validation_loss": 0.03771702229248336,
+      "train_v3_loss": 0.02965443953871727,
+      "validation_v3_loss": 0.03202858567237854
+    },
+    {
+      "epoch": 73,
+      "train_loss": 0.03486717045896962,
+      "validation_loss": 0.03761851980219125,
+      "train_v3_loss": 0.02937096357345581,
+      "validation_v3_loss": 0.0318254716694355
+    },
+    {
+      "epoch": 74,
+      "train_loss": 0.03457342764520743,
+      "validation_loss": 0.03743388890562257,
+      "train_v3_loss": 0.029139993712306023,
+      "validation_v3_loss": 0.03177504986524582
+    },
+    {
+      "epoch": 75,
+      "train_loss": 0.03432415582093601,
+      "validation_loss": 0.0371305295036776,
+      "train_v3_loss": 0.028894737362861633,
+      "validation_v3_loss": 0.03147301822900772
+    },
+    {
+      "epoch": 76,
+      "train_loss": 0.03411049401536895,
+      "validation_loss": 0.036827973789430105,
+      "train_v3_loss": 0.028548914939165115,
+      "validation_v3_loss": 0.031097134575247765
+    },
+    {
+      "epoch": 77,
+      "train_loss": 0.03398783884173169,
+      "validation_loss": 0.0366462140652811,
+      "train_v3_loss": 0.028549907729029655,
+      "validation_v3_loss": 0.031017456203699112
+    },
+    {
+      "epoch": 78,
+      "train_loss": 0.0335696019801727,
+      "validation_loss": 0.036341379606963424,
+      "train_v3_loss": 0.027920130640268326,
+      "validation_v3_loss": 0.03040406107902527
+    },
+    {
+      "epoch": 79,
+      "train_loss": 0.03352361733205261,
+      "validation_loss": 0.03623072331375525,
+      "train_v3_loss": 0.027943823486566544,
+      "validation_v3_loss": 0.030419640243053436
+    },
+    {
+      "epoch": 80,
+      "train_loss": 0.03354614130623782,
+      "validation_loss": 0.03646040131926395,
+      "train_v3_loss": 0.02783236652612686,
+      "validation_v3_loss": 0.030437583103775978
+    },
+    {
+      "epoch": 81,
+      "train_loss": 0.033400514175668757,
+      "validation_loss": 0.0363591374211956,
+      "train_v3_loss": 0.027942487969994545,
+      "validation_v3_loss": 0.03065437078475952
+    },
+    {
+      "epoch": 82,
+      "train_loss": 0.03304139231583628,
+      "validation_loss": 0.03579248196034625,
+      "train_v3_loss": 0.027392707765102386,
+      "validation_v3_loss": 0.029833681881427765
+    },
+    {
+      "epoch": 83,
+      "train_loss": 0.03302415419939275,
+      "validation_loss": 0.03576716391834444,
+      "train_v3_loss": 0.02752102166414261,
+      "validation_v3_loss": 0.030024323612451553
+    },
+    {
+      "epoch": 84,
+      "train_loss": 0.03293700292842916,
+      "validation_loss": 0.03566301531522914,
+      "train_v3_loss": 0.027262264862656593,
+      "validation_v3_loss": 0.029640506953001022
+    },
+    {
+      "epoch": 85,
+      "train_loss": 0.03290749524001116,
+      "validation_loss": 0.03572928835004627,
+      "train_v3_loss": 0.02721928060054779,
+      "validation_v3_loss": 0.029712367802858353
+    },
+    {
+      "epoch": 86,
+      "train_loss": 0.03254186671771154,
+      "validation_loss": 0.03532943454933392,
+      "train_v3_loss": 0.026798304170370102,
+      "validation_v3_loss": 0.02927022986114025
+    },
+    {
+      "epoch": 87,
+      "train_loss": 0.03254843866787841,
+      "validation_loss": 0.03524338658700837,
+      "train_v3_loss": 0.026838188990950584,
+      "validation_v3_loss": 0.029199672862887383
+    },
+    {
+      "epoch": 88,
+      "train_loss": 0.03249915934278408,
+      "validation_loss": 0.03527501684782023,
+      "train_v3_loss": 0.026764947921037674,
+      "validation_v3_loss": 0.02922612801194191
+    },
+    {
+      "epoch": 89,
+      "train_loss": 0.0322867016907568,
+      "validation_loss": 0.03514494348991373,
+      "train_v3_loss": 0.026457246392965317,
+      "validation_v3_loss": 0.028939932584762573
+    },
+    {
+      "epoch": 90,
+      "train_loss": 0.03229384241532224,
+      "validation_loss": 0.035030583767708616,
+      "train_v3_loss": 0.02666866034269333,
+      "validation_v3_loss": 0.029038256034255028
+    },
+    {
+      "epoch": 91,
+      "train_loss": 0.0322177371834473,
+      "validation_loss": 0.034982417388182245,
+      "train_v3_loss": 0.026477018371224403,
+      "validation_v3_loss": 0.028949862346053123
+    },
+    {
+      "epoch": 92,
+      "train_loss": 0.032113760218627566,
+      "validation_loss": 0.03496561287236016,
+      "train_v3_loss": 0.026392661035060883,
+      "validation_v3_loss": 0.028913279995322227
+    },
+    {
+      "epoch": 93,
+      "train_loss": 0.03189880131391936,
+      "validation_loss": 0.03476122659541135,
+      "train_v3_loss": 0.02607610449194908,
+      "validation_v3_loss": 0.028577091172337532
+    },
+    {
+      "epoch": 94,
+      "train_loss": 0.03161497837346264,
+      "validation_loss": 0.03440005881700828,
+      "train_v3_loss": 0.025916628539562225,
+      "validation_v3_loss": 0.028336480259895325
+    },
+    {
+      "epoch": 95,
+      "train_loss": 0.031710509518243696,
+      "validation_loss": 0.03455894614562868,
+      "train_v3_loss": 0.02589534968137741,
+      "validation_v3_loss": 0.028347423300147057
+    },
+    {
+      "epoch": 96,
+      "train_loss": 0.03149752335570185,
+      "validation_loss": 0.03440054975065322,
+      "train_v3_loss": 0.02579672820866108,
+      "validation_v3_loss": 0.02831963449716568
+    },
+    {
+      "epoch": 97,
+      "train_loss": 0.031457813006045526,
+      "validation_loss": 0.0344562898905765,
+      "train_v3_loss": 0.025706354528665543,
+      "validation_v3_loss": 0.02827291190624237
+    },
+    {
+      "epoch": 98,
+      "train_loss": 0.03136967686919068,
+      "validation_loss": 0.03435409524847684,
+      "train_v3_loss": 0.025668339803814888,
+      "validation_v3_loss": 0.028215507045388222
+    },
+    {
+      "epoch": 99,
+      "train_loss": 0.031141561928538834,
+      "validation_loss": 0.03409591301905625,
+      "train_v3_loss": 0.025378968566656113,
+      "validation_v3_loss": 0.02792486362159252
+    },
+    {
+      "epoch": 100,
+      "train_loss": 0.031091141573891052,
+      "validation_loss": 0.0339725413189002,
+      "train_v3_loss": 0.025426072999835014,
+      "validation_v3_loss": 0.027901655063033104
+    }
+  ],
+  "architecture": "143-64-32-16-32-64-140",
+  "source": "/home/zain/Projects/graduation_project/statistics-module/data/processed/2025/player_trait_profiles.csv",
+  "epochs_limit": 100,
+  "patience": 12,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "preprocessing": {
+    "experiment": "ae3",
+    "features": [
+      "raw_passes_per90",
+      "raw_touches_per90",
+      "raw_passes_per_touch",
+      "raw_own_half_pass_share",
+      "raw_opposition_half_pass_share",
+      "raw_opposition_half_passes_per90",
+      "raw_final_third_passes_per90",
+      "raw_final_third_pass_share",
+      "raw_pass_accuracy",
+      "raw_possession_losses_per90",
+      "raw_possession_losses_per100_touches",
+      "raw_dispossessed_per90",
+      "raw_long_balls_per90",
+      "raw_long_ball_share",
+      "raw_long_ball_accuracy",
+      "raw_chipped_passes_per90",
+      "raw_chipped_pass_share",
+      "raw_chipped_pass_accuracy",
+      "raw_crosses_per90",
+      "raw_crossing_share",
+      "raw_cross_accuracy",
+      "raw_key_passes_per90",
+      "raw_big_chances_created_per90",
+      "raw_expected_assists_per90",
+      "raw_assists_per90",
+      "raw_dribble_attempts_per90",
+      "raw_successful_dribbles_per90",
+      "raw_dribble_success",
+      "raw_dribble_reliance",
+      "raw_fouls_won_per90",
+      "raw_shots_per90",
+      "raw_shots_on_target_per90",
+      "raw_shot_accuracy",
+      "raw_expected_goals_per90",
+      "raw_expected_goals_per_shot",
+      "raw_goals_per90",
+      "raw_non_penalty_goals_per90",
+      "raw_goals_minus_xg_per90",
+      "raw_goal_conversion",
+      "raw_inside_box_shots_per90",
+      "raw_outside_box_shots_per90",
+      "raw_box_shot_share",
+      "raw_big_chances_missed_per90",
+      "raw_headed_goals_per90",
+      "raw_penalties_won_per90",
+      "raw_offsides_per90",
+      "raw_attacking_third_recoveries_per90",
+      "raw_tackles_per90",
+      "raw_tackle_success",
+      "raw_interceptions_per90",
+      "raw_ball_recoveries_per90",
+      "raw_clearances_per90",
+      "raw_clearance_reliance",
+      "raw_defensive_blocks_per90",
+      "raw_defensive_activity_per90",
+      "raw_dribbled_past_per90",
+      "raw_defensive_errors_per90",
+      "raw_duels_per90",
+      "raw_duel_win_rate",
+      "raw_ground_duels_per90",
+      "raw_ground_duel_win_rate",
+      "raw_aerial_duels_per90",
+      "raw_aerial_duel_win_rate",
+      "raw_aerial_reliance",
+      "raw_fouls_per90",
+      "raw_yellow_cards_per90",
+      "raw_dismissals_per90",
+      "raw_distance_covered_per90",
+      "raw_sprints_per90",
+      "raw_top_speed",
+      "trait_level_passes_per90",
+      "trait_level_touches_per90",
+      "trait_level_passes_per_touch",
+      "trait_level_own_half_pass_share",
+      "trait_level_opposition_half_pass_share",
+      "trait_level_opposition_half_passes_per90",
+      "trait_level_final_third_passes_per90",
+      "trait_level_final_third_pass_share",
+      "trait_level_pass_accuracy",
+      "trait_level_possession_losses_per90",
+      "trait_level_possession_losses_per100_touches",
+      "trait_level_dispossessed_per90",
+      "trait_level_long_balls_per90",
+      "trait_level_long_ball_share",
+      "trait_level_long_ball_accuracy",
+      "trait_level_chipped_passes_per90",
+      "trait_level_chipped_pass_share",
+      "trait_level_chipped_pass_accuracy",
+      "trait_level_crosses_per90",
+      "trait_level_crossing_share",
+      "trait_level_cross_accuracy",
+      "trait_level_key_passes_per90",
+      "trait_level_big_chances_created_per90",
+      "trait_level_expected_assists_per90",
+      "trait_level_assists_per90",
+      "trait_level_dribble_attempts_per90",
+      "trait_level_successful_dribbles_per90",
+      "trait_level_dribble_success",
+      "trait_level_dribble_reliance",
+      "trait_level_fouls_won_per90",
+      "trait_level_shots_per90",
+      "trait_level_shots_on_target_per90",
+      "trait_level_shot_accuracy",
+      "trait_level_expected_goals_per90",
+      "trait_level_expected_goals_per_shot",
+      "trait_level_goals_per90",
+      "trait_level_non_penalty_goals_per90",
+      "trait_level_goals_minus_xg_per90",
+      "trait_level_goal_conversion",
+      "trait_level_inside_box_shots_per90",
+      "trait_level_outside_box_shots_per90",
+      "trait_level_box_shot_share",
+      "trait_level_big_chances_missed_per90",
+      "trait_level_headed_goals_per90",
+      "trait_level_penalties_won_per90",
+      "trait_level_offsides_per90",
+      "trait_level_attacking_third_recoveries_per90",
+      "trait_level_tackles_per90",
+      "trait_level_tackle_success",
+      "trait_level_interceptions_per90",
+      "trait_level_ball_recoveries_per90",
+      "trait_level_clearances_per90",
+      "trait_level_clearance_reliance",
+      "trait_level_defensive_blocks_per90",
+      "trait_level_defensive_activity_per90",
+      "trait_level_dribbled_past_per90",
+      "trait_level_defensive_errors_per90",
+      "trait_level_duels_per90",
+      "trait_level_duel_win_rate",
+      "trait_level_ground_duels_per90",
+      "trait_level_ground_duel_win_rate",
+      "trait_level_aerial_duels_per90",
+      "trait_level_aerial_duel_win_rate",
+      "trait_level_aerial_reliance",
+      "trait_level_fouls_per90",
+      "trait_level_yellow_cards_per90",
+      "trait_level_dismissals_per90",
+      "trait_level_distance_covered_per90",
+      "trait_level_sprints_per90",
+      "trait_level_top_speed"
+    ],
+    "physical_features": [
+      "distance_covered_per90",
+      "sprints_per90",
+      "top_speed"
+    ],
+    "raw_medians_all_outfield": [
+      36.19257247839781,
+      55.209884860362564,
+      0.6587019127840458,
+      0.4130445535650046,
+      0.5869554464349953,
+      19.28672814755413,
+      7.015446465011196,
+      0.2254051429404489,
+      0.8196338882798357,
+      11.492077618182272,
+      22.192147095450885,
+      0.7017543859649122,
+      3.065210572305578,
+      0.0775871335841567,
+      0.4938120702826585,
+      2.2605176343356677,
+      0.0601086426131634,
+      0.5,
+      1.070301442647134,
+      0.0356021675477037,
+      0.2105263157894736,
+      0.8088678757592728,
+      0.11061609355491919,
+      0.07525757059396294,
+      0.0641940085592011,
+      1.1871626268191742,
+      0.5373139648166776,
+      0.4827586206896552,
+      0.0228042099047504,
+      1.0164092758792478,
+      1.0026333425850082,
+      0.2817636507983181,
+      0.3076923076923077,
+      0.08139164933283866,
+      0.08529824561403505,
+      0.0727566693613581,
+      0.06679038928842415,
+      -0.012005719733079099,
+      0.074074074074074,
+      0.5680714916151809,
+      0.3416864371845245,
+      0.6646586345381527,
+      0.06500562907377475,
+      0.0,
+      0.0,
+      0.09207163534294915,
+      0.3146853146853147,
+      1.4516129032258065,
+      0.6176470588235294,
+      0.7775971585356687,
+      3.758897497455849,
+      1.4640948263549922,
+      0.2056197478991596,
+      0.2114428684498991,
+      8.454221955521216,
+      0.6103764689648827,
+      0.03198300705429505,
+      9.145744715802248,
+      0.5020413604625973,
+      6.511566817716476,
+      0.5038482031851281,
+      2.28550090686013,
+      0.4705882352941176,
+      0.2575303937579386,
+      1.1538461538461535,
+      0.1736781424281424,
+      0.0,
+      9.920382663022258,
+      15.205175600739372,
+      34.5
+    ],
+    "raw_iqrs_all_outfield": [
+      20.11577181565161,
+      19.4057073449994,
+      0.17621327503210038,
+      0.2006191248501602,
+      0.20061912485016004,
+      9.253540921728145,
+      4.921768581977582,
+      0.13809830667941664,
+      0.09977674043341456,
+      4.956547679853243,
+      13.509228207224295,
+      0.8574106405054249,
+      3.270378757863954,
+      0.061663429670366275,
+      0.19326690258893642,
+      2.116114901604017,
+      0.04245427312147597,
+      0.16467958271236954,
+      2.3440918392348236,
+      0.07290290715944873,
+      0.1725067385444744,
+      0.8270759594037491,
+      0.23393079753108936,
+      0.09537887429453507,
+      0.14040664459613858,
+      1.5291002453932467,
+      0.7137214869972435,
+      0.20833333333333337,
+      0.035141288759084496,
+      0.8590106712542454,
+      1.3137467388343227,
+      0.5139369224235957,
+      0.2,
+      0.15156951705597857,
+      0.06627998345740285,
+      0.19237627565017007,
+      0.17742731846138296,
+      0.07290581654031018,
+      0.1333333333333333,
+      0.8823843459106961,
+      0.5002246848755851,
+      0.3859649122807018,
+      0.17877848035713342,
+      1.0,
+      1.0,
+      0.2517702654113987,
+      0.40229935309837134,
+      0.9440630516782389,
+      0.16153846153846152,
+      0.6871981124382999,
+      1.5560390341644768,
+      2.3868633174822236,
+      0.21600658111104426,
+      0.360778409308476,
+      4.206448915785591,
+      0.5032667288904212,
+      0.08967513322914013,
+      3.780475263753182,
+      0.11639337289260226,
+      3.4921716160555825,
+      0.12064481184661663,
+      2.0796922541441,
+      0.20171390903098224,
+      0.24198644886689719,
+      0.6902060032479785,
+      0.16664718623823435,
+      1.0,
+      1.391998837603527,
+      7.4160555335515195,
+      1.4100000000000037
+    ],
+    "raw_transform": "clip((zero_filled_value - training_outfield_median) / training_outfield_iqr, -3, 3) / 3",
+    "trait_transform": "(clip(zero_filled_value, 0, 100) - 50) / 50",
+    "physical_missing": "raw global training median, trait level 50; excluded from reconstruction loss"
+  },
+  "league_one_hot": false,
+  "league_reconstruction_weight": 0,
+  "trait_level_source": "global training-outfield shrinkage and scaling",
+  "v3": {
+    "alpha": 0.3,
+    "beta": 0.001,
+    "loss": "group-balanced reconstruction + alpha*variance + beta*covariance (VICReg terms)",
+    "groups": {
+      "passing": [
+        "passes_per90",
+        "touches_per90",
+        "passes_per_touch",
+        "own_half_pass_share",
+        "opposition_half_pass_share",
+        "opposition_half_passes_per90",
+        "final_third_passes_per90",
+        "final_third_pass_share",
+        "pass_accuracy"
+      ],
+      "ball_security": [
+        "possession_losses_per90",
+        "possession_losses_per100_touches",
+        "dispossessed_per90"
+      ],
+      "long_passing": [
+        "long_balls_per90",
+        "long_ball_share",
+        "long_ball_accuracy",
+        "chipped_passes_per90",
+        "chipped_pass_share",
+        "chipped_pass_accuracy"
+      ],
+      "wide_play": [
+        "crosses_per90",
+        "crossing_share",
+        "cross_accuracy"
+      ],
+      "creating": [
+        "key_passes_per90",
+        "big_chances_created_per90",
+        "expected_assists_per90",
+        "assists_per90"
+      ],
+      "carrying": [
+        "dribble_attempts_per90",
+        "successful_dribbles_per90",
+        "dribble_success",
+        "dribble_reliance",
+        "fouls_won_per90"
+      ],
+      "shooting": [
+        "shots_per90",
+        "shots_on_target_per90",
+        "shot_accuracy",
+        "expected_goals_per90",
+        "expected_goals_per_shot",
+        "goals_per90",
+        "non_penalty_goals_per90",
+        "goals_minus_xg_per90",
+        "goal_conversion",
+        "inside_box_shots_per90",
+        "outside_box_shots_per90",
+        "box_shot_share",
+        "big_chances_missed_per90",
+        "headed_goals_per90",
+        "penalties_won_per90",
+        "offsides_per90"
+      ],
+      "defending": [
+        "attacking_third_recoveries_per90",
+        "tackles_per90",
+        "tackle_success",
+        "interceptions_per90",
+        "ball_recoveries_per90",
+        "clearances_per90",
+        "clearance_reliance",
+        "defensive_blocks_per90",
+        "defensive_activity_per90",
+        "dribbled_past_per90",
+        "defensive_errors_per90"
+      ],
+      "duels_discipline": [
+        "duels_per90",
+        "duel_win_rate",
+        "ground_duels_per90",
+        "ground_duel_win_rate",
+        "aerial_duels_per90",
+        "aerial_duel_win_rate",
+        "aerial_reliance",
+        "fouls_per90",
+        "yellow_cards_per90",
+        "dismissals_per90"
+      ],
+      "physical": [
+        "distance_covered_per90",
+        "sprints_per90",
+        "top_speed"
+      ]
+    },
+    "best_validation_v3_loss": 0.027901655063033104,
+    "train": {
+      "v3_loss": 0.025426072999835014,
+      "group_balanced_reconstruction": 0.024543948471546173,
+      "variance_penalty": 0.0,
+      "covariance_penalty": 0.8821250200271606,
+      "plain_reconstruction": 0.031091141573891052
+    },
+    "validation": {
+      "v3_loss": 0.027901655063033104,
+      "group_balanced_reconstruction": 0.026909537613391876,
+      "variance_penalty": 0.0,
+      "covariance_penalty": 0.9921166896820068,
+      "plain_reconstruction": 0.0339725413189002
+    },
+    "test": {
+      "v3_loss": 0.0272668544203043,
+      "group_balanced_reconstruction": 0.026241883635520935,
+      "variance_penalty": 0.0,
+      "covariance_penalty": 1.024970531463623,
+      "plain_reconstruction": 0.03326321962283895
+    }
+  },
+  "best_validation_plain_loss": 0.0339725413189002,
+  "global_trait_levels": {
+    "scope": "all eligible outfield positions; training players only",
+    "method": "raw cohort median shrinkage with global positive-opportunity Q25 prior; robust adjusted median/IQR (MAD fallback); clip robust score to +/-3; 50+50*tanh(score)",
+    "parameters": {
+      "passes_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 36.19257247839781,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 36.19262954827235,
+        "adjusted_scale": 11.346570208262932
+      },
+      "touches_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 55.209884860362564,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 55.20961296318389,
+        "adjusted_scale": 10.899708572617975
+      },
+      "passes_per_touch": {
+        "sample_column": "touches",
+        "raw_median": 0.6587019127840458,
+        "opportunity_prior_q25": 529.75,
+        "adjusted_median": 0.6586980588304698,
+        "adjusted_scale": 0.10292254292151437
+      },
+      "own_half_pass_share": {
+        "sample_column": "totalPasses",
+        "raw_median": 0.4130445535650046,
+        "opportunity_prior_q25": 329.0,
+        "adjusted_median": 0.41304972102277526,
+        "adjusted_scale": 0.11258267520019166
+      },
+      "opposition_half_pass_share": {
+        "sample_column": "totalPasses",
+        "raw_median": 0.5869554464349953,
+        "opportunity_prior_q25": 329.0,
+        "adjusted_median": 0.5869502789772246,
+        "adjusted_scale": 0.1125826752001916
+      },
+      "opposition_half_passes_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 19.28672814755413,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 19.286797984703583,
+        "adjusted_scale": 5.3299849313401
+      },
+      "final_third_passes_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 7.015446465011196,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 7.015404205459134,
+        "adjusted_scale": 2.840443517456106
+      },
+      "final_third_pass_share": {
+        "sample_column": "totalPasses",
+        "raw_median": 0.2254051429404489,
+        "opportunity_prior_q25": 329.0,
+        "adjusted_median": 0.22539416539089785,
+        "adjusted_scale": 0.07841173009788005
+      },
+      "pass_accuracy": {
+        "sample_column": "totalPasses",
+        "raw_median": 0.8196338882798357,
+        "opportunity_prior_q25": 329.0,
+        "adjusted_median": 0.8196344311859232,
+        "adjusted_scale": 0.05985065406125811
+      },
+      "possession_losses_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 11.492077618182272,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 11.491937687168852,
+        "adjusted_scale": 2.8391311713926033
+      },
+      "possession_losses_per100_touches": {
+        "sample_column": "touches",
+        "raw_median": 22.192147095450885,
+        "opportunity_prior_q25": 529.75,
+        "adjusted_median": 22.192148175240135,
+        "adjusted_scale": 7.759608844807136
+      },
+      "dispossessed_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 0.7017543859649122,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 0.7017543859649122,
+        "adjusted_scale": 0.48399380834938055
+      },
+      "long_balls_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 3.065210572305578,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 3.065295198353981,
+        "adjusted_scale": 1.8513209874218832
+      },
+      "long_ball_share": {
+        "sample_column": "totalPasses",
+        "raw_median": 0.0775871335841567,
+        "opportunity_prior_q25": 329.0,
+        "adjusted_median": 0.07758328952662169,
+        "adjusted_scale": 0.035833156159097754
+      },
+      "long_ball_accuracy": {
+        "sample_column": "totalLongBalls",
+        "raw_median": 0.4952363669358497,
+        "opportunity_prior_q25": 20.0,
+        "adjusted_median": 0.4952365992791514,
+        "adjusted_scale": 0.11235782432597335
+      },
+      "chipped_passes_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 2.2605176343356677,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 2.2603217427661133,
+        "adjusted_scale": 1.2159861411758155
+      },
+      "chipped_pass_share": {
+        "sample_column": "totalPasses",
+        "raw_median": 0.0601086426131634,
+        "opportunity_prior_q25": 329.0,
+        "adjusted_median": 0.06010800866650534,
+        "adjusted_scale": 0.02506125511915512
+      },
+      "chipped_pass_accuracy": {
+        "sample_column": "totalChippedPasses",
+        "raw_median": 0.5,
+        "opportunity_prior_q25": 16.0,
+        "adjusted_median": 0.5,
+        "adjusted_scale": 0.101010101010101
+      },
+      "crosses_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 1.070301442647134,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 1.070306247080914,
+        "adjusted_scale": 1.3147599991804229
+      },
+      "crossing_share": {
+        "sample_column": "totalPasses",
+        "raw_median": 0.0356021675477037,
+        "opportunity_prior_q25": 329.0,
+        "adjusted_median": 0.035602070921117536,
+        "adjusted_scale": 0.04273924386963096
+      },
+      "cross_accuracy": {
+        "sample_column": "totalCross",
+        "raw_median": 0.21857040229885055,
+        "opportunity_prior_q25": 6.0,
+        "adjusted_median": 0.21856201700720096,
+        "adjusted_scale": 0.10195277361319338
+      },
+      "key_passes_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 0.8088678757592728,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 0.8088573437172984,
+        "adjusted_scale": 0.46949239027599776
+      },
+      "big_chances_created_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 0.11061609355491919,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 0.1106197559077011,
+        "adjusted_scale": 0.11731167467495257
+      },
+      "expected_assists_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 0.07525757059396294,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 0.07526502444273293,
+        "adjusted_scale": 0.05336156327411509
+      },
+      "assists_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 0.0641940085592011,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 0.0641940085592011,
+        "adjusted_scale": 0.07163162559328949
+      },
+      "dribble_attempts_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 1.1871626268191742,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 1.1871615434670684,
+        "adjusted_scale": 0.8754999200009582
+      },
+      "successful_dribbles_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 0.5373139648166776,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 0.5372690344884654,
+        "adjusted_scale": 0.39298172276482524
+      },
+      "dribble_success": {
+        "sample_column": "totalContest",
+        "raw_median": 0.4848484848484848,
+        "opportunity_prior_q25": 9.0,
+        "adjusted_median": 0.4848484848484848,
+        "adjusted_scale": 0.12436363636363634
+      },
+      "dribble_reliance": {
+        "sample_column": "touches",
+        "raw_median": 0.0228042099047504,
+        "opportunity_prior_q25": 529.75,
+        "adjusted_median": 0.02280197937496819,
+        "adjusted_scale": 0.019814884099395726
+      },
+      "fouls_won_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 1.0164092758792478,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 1.0164132914986586,
+        "adjusted_scale": 0.50244162627329
+      },
+      "shots_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 1.0026333425850082,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 1.0026886865235367,
+        "adjusted_scale": 0.7442302698967842
+      },
+      "shots_on_target_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 0.2817636507983181,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 0.28176140852151327,
+        "adjusted_scale": 0.29027481424283474
+      },
+      "shot_accuracy": {
+        "sample_column": "totalShots",
+        "raw_median": 0.3125,
+        "opportunity_prior_q25": 9.0,
+        "adjusted_median": 0.3125,
+        "adjusted_scale": 0.11354497409759357
+      },
+      "expected_goals_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 0.08287692151074005,
+        "opportunity_prior_q25": 979.0,
+        "adjusted_median": 0.08287348634831751,
+        "adjusted_scale": 0.08558827763923199
+      },
+      "expected_goals_per_shot": {
+        "sample_column": "totalShots",
+        "raw_median": 0.0857142857142857,
+        "opportunity_prior_q25": 9.0,
+        "adjusted_median": 0.0857142857142857,
+        "adjusted_scale": 0.03693253968253969
+      },
+      "goals_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 0.0727566693613581,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 0.0727566693613581,
+        "adjusted_scale": 0.10332892303618173
+      },
+      "non_penalty_goals_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 0.06679038928842415,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 0.06679038212964274,
+        "adjusted_scale": 0.09467801803242332
+      },
+      "goals_minus_xg_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": -0.0125247893870436,
+        "opportunity_prior_q25": 979.0,
+        "adjusted_median": -0.012524952648227693,
+        "adjusted_scale": 0.04332788575375998
+      },
+      "goal_conversion": {
+        "sample_column": "totalShots",
+        "raw_median": 0.0769230769230769,
+        "opportunity_prior_q25": 9.0,
+        "adjusted_median": 0.0769230769230769,
+        "adjusted_scale": 0.06661940210327308
+      },
+      "inside_box_shots_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 0.5680714916151809,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 0.5680731594013166,
+        "adjusted_scale": 0.5048021741663604
+      },
+      "outside_box_shots_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 0.3416864371845245,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 0.3416862447239872,
+        "adjusted_scale": 0.28830807726658003
+      },
+      "box_shot_share": {
+        "sample_column": "totalShots",
+        "raw_median": 0.6666666666666666,
+        "opportunity_prior_q25": 9.0,
+        "adjusted_median": 0.6666666666666666,
+        "adjusted_scale": 0.20999999999999996
+      },
+      "big_chances_missed_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 0.06500562907377475,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 0.06500557772703694,
+        "adjusted_scale": 0.09755735865337979
+      },
+      "headed_goals_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 0.0,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 0.0,
+        "adjusted_scale": 0.0
+      },
+      "penalties_won_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 0.0,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 0.0,
+        "adjusted_scale": 0.0
+      },
+      "offsides_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 0.09207163534294915,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 0.09207554919433332,
+        "adjusted_scale": 0.13056674869297233
+      },
+      "attacking_third_recoveries_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 0.3146853146853147,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 0.3146853146853147,
+        "adjusted_scale": 0.23423036979595316
+      },
+      "tackles_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 1.4516129032258065,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 1.4516129032258065,
+        "adjusted_scale": 0.5351362280594512
+      },
+      "tackle_success": {
+        "sample_column": "tackles",
+        "raw_median": 0.618369259606373,
+        "opportunity_prior_q25": 13.0,
+        "adjusted_median": 0.6183761007171891,
+        "adjusted_scale": 0.09598974752208111
+      },
+      "interceptions_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 0.7775971585356687,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 0.7776379348886358,
+        "adjusted_scale": 0.38818719535073376
+      },
+      "ball_recoveries_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 3.758897497455849,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 3.7588948908157853,
+        "adjusted_scale": 0.8992518480717377
+      },
+      "clearances_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 1.4640948263549922,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 1.4640900814992237,
+        "adjusted_scale": 1.3996830427617075
+      },
+      "clearance_reliance": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 0.2056197478991596,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 0.20559680651006945,
+        "adjusted_scale": 0.1190903025956136
+      },
+      "defensive_blocks_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 0.2114428684498991,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 0.21137981211863455,
+        "adjusted_scale": 0.208471528155307
+      },
+      "defensive_activity_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 8.454221955521216,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 8.454434158938184,
+        "adjusted_scale": 2.4016855421544614
+      },
+      "dribbled_past_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 0.6103764689648827,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 0.6103820104218346,
+        "adjusted_scale": 0.2878943842919801
+      },
+      "defensive_errors_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 0.03198300705429505,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 0.031982994735020115,
+        "adjusted_scale": 0.05257446335375687
+      },
+      "duels_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 9.145744715802248,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 9.146036701947498,
+        "adjusted_scale": 2.1347263918763435
+      },
+      "duel_win_rate": {
+        "sample_column": "_total_duels",
+        "raw_median": 0.5020413604625973,
+        "opportunity_prior_q25": 99.0,
+        "adjusted_median": 0.5020412489174629,
+        "adjusted_scale": 0.06665159686718608
+      },
+      "ground_duels_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 6.511566817716476,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 6.511626575801145,
+        "adjusted_scale": 1.9948843744142177
+      },
+      "ground_duel_win_rate": {
+        "sample_column": "_ground_duels",
+        "raw_median": 0.5038482031851281,
+        "opportunity_prior_q25": 67.0,
+        "adjusted_median": 0.5038477431402193,
+        "adjusted_scale": 0.07110945727564466
+      },
+      "aerial_duels_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 2.28550090686013,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 2.285464595020037,
+        "adjusted_scale": 1.187216846062412
+      },
+      "aerial_duel_win_rate": {
+        "sample_column": "_aerial_duels",
+        "raw_median": 0.4705882352941176,
+        "opportunity_prior_q25": 21.0,
+        "adjusted_median": 0.47058823529411753,
+        "adjusted_scale": 0.12063894523326579
+      },
+      "aerial_reliance": {
+        "sample_column": "_total_duels",
+        "raw_median": 0.2575303937579386,
+        "opportunity_prior_q25": 99.0,
+        "adjusted_median": 0.2575252263756833,
+        "adjusted_scale": 0.13636353916276905
+      },
+      "fouls_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 1.1538461538461535,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 1.1538461538461535,
+        "adjusted_scale": 0.3913771562895362
+      },
+      "yellow_cards_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 0.1736781424281424,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 0.1736765822660919,
+        "adjusted_scale": 0.10138922714961096
+      },
+      "dismissals_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 0.0,
+        "opportunity_prior_q25": 970.0,
+        "adjusted_median": 0.0,
+        "adjusted_scale": 0.0
+      },
+      "distance_covered_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 9.920382663022258,
+        "opportunity_prior_q25": 1001.0,
+        "adjusted_median": 9.920382663022258,
+        "adjusted_scale": 0.7974588975515609
+      },
+      "sprints_per90": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 15.205175600739372,
+        "opportunity_prior_q25": 1001.0,
+        "adjusted_median": 15.205175600739372,
+        "adjusted_scale": 4.222267831005102
+      },
+      "top_speed": {
+        "sample_column": "minutesPlayed",
+        "raw_median": 34.5,
+        "opportunity_prior_q25": 1001.0,
+        "adjusted_median": 34.5,
+        "adjusted_scale": 0.7835400077591856
+      }
+    }
+  }
+}

@@ -1,0 +1,503 @@
+team_source_id,team_name,player_source_id,player_name,player_position,jersey_number,market_value,contract_until,captured_at,team_slug,team_short_name,team_name_code,team_country,player_slug,player_short_name,player_first_name,player_last_name,player_date_of_birth,player_height_cm,player_preferred_foot,player_country
+2671,1. FC Köln,357584,Borna Sosa,D,3,2700000.0,2027-06-30,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,borna-sosa,B. Sosa,Borna,Sosa,1998-01-21,187,Left,Croatia
+2671,1. FC Köln,844942,Gideon Mensah,D,14,3700000.0,2028-06-30,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,gideon-mensah,G. Mensah,,,1998-07-18,177,Left,Ghana
+2671,1. FC Köln,1402924,Jahmai Simpson-Pusey,D,22,9300000.0,2030-06-30,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,jahmai-simpson-pusey,J. Simpson-Pusey,Jahmai Simpson-Pusey,,2005-11-04,187,Right,England
+2671,1. FC Köln,965950,Joel Schmied,D,2,2600000.0,2029-06-30,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,joel-schmied,J. Schmied,Joel,Schmied,1998-09-23,188,Right,Switzerland
+2671,1. FC Köln,827473,Luka Lochoshvili,D,24,4600000.0,2029-06-30,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,luka-lochoshvili,L. Lochoshvili,Luka,Lochoshvili,1998-05-29,191,Left,Georgia
+2671,1. FC Köln,1014493,Rav van den Berg,D,33,5200000.0,2030-06-30,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,rav-van-den-berg,R. v. d. Berg,,,2004-07-07,190,Right,Netherlands
+2671,1. FC Köln,1020206,Sebastian Sebulonsen,D,28,5100000.0,2028-06-30,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,sebastian-sebulonsen,S. Sebulonsen,,,2000-01-27,187,Right,Norway
+2671,1. FC Köln,387220,Timo Hübers,D,4,1400000.0,2027-06-30,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,timo-hubers,T. Hübers,,,1996-07-20,190,Right,Germany
+2671,1. FC Köln,858600,Imad Rondić,F,15,690000.0,2029-06-30,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,imad-rondic,I. Rondić,Imad,Rondic,1999-02-16,188,Right,Bosnia & Herzegovina
+2671,1. FC Köln,319861,Luca Waldschmidt,F,7,1800000.0,2027-06-30,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,luca-waldschmidt,L. Waldschmidt,Luca,Waldschmidt,1996-05-19,181,Left,Germany
+2671,1. FC Köln,1855407,Malek El Mala,F,19,240000.0,2031-06-30,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,el-mala-malek,M. E. Mala,,,2005-04-02,193,Right,Germany
+2671,1. FC Köln,378340,Marius Bülter,F,30,1900000.0,2027-06-30,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,marius-bulter,M. Bülter,,,1993-03-29,188,Right,Germany
+2671,1. FC Köln,1403192,Mikey Moore,F,47,18500000.0,2027-06-30,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,mikey-moore,M. Moore,,,2007-08-11,180,Right,England
+2671,1. FC Köln,877544,Ragnar Ache,F,9,9400000.0,2029-06-30,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,ragnar-ache,R. Ache,,,1998-07-28,182,Right,Germany
+2671,1. FC Köln,1601596,Reigan Heskey,F,11,2200000.0,2031-06-30,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,reigan-heskey,R. Heskey,Reigan,Heskey,2008-01-18,184,Right,England
+2671,1. FC Köln,905381,Thijs Dallinga,F,27,9800000.0,2027-06-30,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,thijs-dallinga,T. Dallinga,Thijs,Dallinga,2000-08-03,190,Right,Netherlands
+2671,1. FC Köln,187185,Marvin Schwäbe,G,1,3200000.0,2027-06-30,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,marvin-schwabe,M. Schwäbe,,,1995-04-25,189,Right,Germany
+2671,1. FC Köln,840352,Matthias Köbbing,G,44,97000.0,2027-06-30,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,matthias-kobbing,M. Köbbing,Matthias,Kobbing,1997-05-28,196,Both,Germany
+2671,1. FC Köln,41615,Ron-Robert Zieler,G,20,455000.0,2027-06-30,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,ron-robert-zieler,R. Zieler,,,1989-02-12,188,Right,Germany
+2671,1. FC Köln,839898,Alessio Castro-Montes,M,17,2700000.0,2028-06-30,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,alessio-castro-montes,A. Castro-Montes,Alessio,Castro-Montes,1997-05-17,175,Right,Belgium
+2671,1. FC Köln,591706,Ellyes Skhiri,M,15,2600000.0,2028-06-30,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,ellyes-skhiri,E. Skhiri,Ellyes,Skhiri,1995-05-10,185,Right,Tunisia
+2671,1. FC Köln,1010726,Jan Uwe Thielmann,M,29,2700000.0,2028-06-30,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,jan-uwe-thielmann,J. Thielmann,Jan Uwe,Thielmann,2002-05-26,178,Right,Germany
+2671,1. FC Köln,921033,Linton Maina,M,37,3300000.0,,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,linton-maina,L. Maina,Linton,Maina,1999-06-23,173,Right,Germany
+2671,1. FC Köln,1411105,Paul Okon-Engstler,M,23,1800000.0,2030-06-30,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,paul-okon-engstler,P. Okon-Engstler,Paul Okon-Engstler,,2005-01-24,186,Left,Australia
+2671,1. FC Köln,1800475,Said El Mala,M,10,52000000.0,2031-06-30,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,said-el-mala,S. El Mala,Said,El Mala,2006-08-26,185,Right,Germany
+2671,1. FC Köln,930272,Tom Krauß,M,5,4700000.0,2029-06-30,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,tom-krauss,T. Krauß,Tom,Krauss,2001-06-22,182,Right,Germany
+2671,1. FC Köln,1112327,Ísak Bergmann Jóhannesson,M,8,8400000.0,2030-06-30,2026-11-28T17:34:25+00:00,1-fc-koln,Köln,KOE,Germany,isak-bergmann-johannesson,Í. B. Jóhannesson,Isak,Johannesson,2003-03-23,180,Left,Iceland
+2547,1. FC Union Berlin,1534045,Andrik Markgraf,D,3,310000.0,,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,andrik-markgraf,A. Markgraf,Andrik Markgraf,,2006-09-07,172,Left,Germany
+2547,1. FC Union Berlin,792142,Felix Uduokhai,D,2,2300000.0,,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,felix-uduokhai,F. Uduokhai,Felix,Uduokhai,1997-09-09,193,Left,Germany
+2547,1. FC Union Berlin,791642,Josip Juranović,D,18,2200000.0,,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,josip-juranovic,J. Juranović,Josip,Juranovic,1995-08-16,173,Right,Croatia
+2547,1. FC Union Berlin,1086547,Leopold Querfeld,D,14,16000000.0,2027-06-30,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,leopold-querfeld,L. Querfeld,Leopold,Querfeld,2003-12-20,190,Right,Austria
+2547,1. FC Union Berlin,254449,Marvin Friedrich,D,5,1900000.0,,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,marvin-friedrich,M. Friedrich,Marvin,Friedrich,1995-12-13,193,Right,Germany
+2547,1. FC Union Berlin,904991,Stanley Nsoki,D,34,1800000.0,,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,stanley-nsoki,S. Nsoki,Stanley,Nsoki,1999-04-09,184,Left,France
+2547,1. FC Union Berlin,1210666,Tom Alexander Rothe,D,15,10300000.0,,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,tom-alexander-rothe,T. Rothe,Tom Alexander,Rothe,2004-10-29,192,Left,Germany
+2547,1. FC Union Berlin,1103765,Zeno Van Den Bosch,D,4,6300000.0,,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,zeno-van-den-bosch,Z. Van Den Bosch,Zeno,Van Den Bosch,2003-07-06,191,Right,Belgium
+2547,1. FC Union Berlin,953767,Andrej Ilić,F,23,8300000.0,,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,andrej-ilic,A. Ilić,Andrej,Ilic,2000-04-03,189,Right,Serbia
+2547,1. FC Union Berlin,848074,Emmanuel Latte Lath,F,29,10400000.0,2027-06-30,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,emmanuel-latte-lath,E. Latte Lath,Emmanuel,Latte Lath,1999-01-01,180,Right,Côte d'Ivoire
+2547,1. FC Union Berlin,1534058,Julien Friedrich,F,38,130000.0,,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,julien-friedrich,J. Friedrich,Julien Friedrich,,2006-11-12,176,Left,Germany
+2547,1. FC Union Berlin,2311163,Linus Güther,F,49,1000000.0,2028-06-30,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,linus-guther,L. Güther,Linus Güther,,2010-04-08,175,Right,Germany
+2547,1. FC Union Berlin,1513469,Livan Burcu,F,9,4200000.0,,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,burcu-livan,L. Burcu,Livan,Burcu,2004-09-28,178,Right,Türkiye
+2547,1. FC Union Berlin,1090010,Marin Ljubičić,F,27,1800000.0,,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,marin-ljubicic,M. Ljubičić,,,2002-02-28,183,Right,Croatia
+2547,1. FC Union Berlin,1989789,Mekhi Gray,F,32,450000.0,,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,mekhi-gray,M. Gray,,,2007-02-19,194,Right,Germany
+2547,1. FC Union Berlin,608362,Oliver Burke,F,7,2900000.0,2029-06-30,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,oliver-burke,O. Burke,Oliver,Burke,1997-04-07,188,Right,Scotland
+2547,1. FC Union Berlin,927405,Woo-Yeong Jeong,F,11,3700000.0,,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,woo-yeong-jeong,W. Jeong,,,1999-09-20,179,Right,South Korea
+2547,1. FC Union Berlin,148167,Carl Klaus,G,25,335000.0,,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,carl-klaus,C. Klaus,Carl,Klaus,1994-01-16,189,Right,Germany
+2547,1. FC Union Berlin,137692,Frederik Rønnow,G,1,2100000.0,,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,frederik-rnnow,F. Rønnow,,,1992-08-04,188,Right,Denmark
+2547,1. FC Union Berlin,842718,Matheo Raab,G,31,750000.0,,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,matheo-raab,M. Raab,Matheo,Raab,1998-12-18,186,Right,Germany
+2547,1. FC Union Berlin,1198074,Aljoscha Kemlein,M,6,11000000.0,2029-06-30,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,aljoscha-kemlein,A. Kemlein,Aljoscha Kemlein,,2004-08-02,185,Right,Germany
+2547,1. FC Union Berlin,877302,András Schäfer,M,13,4099999.0,2027-06-30,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,andras-schafer,A. Schäfer,Andras,Schafer,1999-04-13,179,Both,Hungary
+2547,1. FC Union Berlin,48557,Christopher Trimmel,M,28,555000.0,2027-06-30,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,christopher-trimmel,C. Trimmel,,,1987-02-24,189,Right,Austria
+2547,1. FC Union Berlin,886737,Derrick Köhn,M,17,4200000.0,2029-06-30,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,derrick-kohn,D. Köhn,Derrick,Kohn,1999-02-04,180,Left,Ghana
+2547,1. FC Union Berlin,168985,Janik Haberer,M,19,2100000.0,2027-06-30,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,janik-haberer,J. Haberer,Janik,Haberer,1994-04-02,187,Right,Germany
+2547,1. FC Union Berlin,865520,Kastriot Imeri,M,30,2100000.0,,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,kastriot-imeri,K. Imeri,Kastriot,Imeri,2000-06-27,173,Right,Switzerland
+2547,1. FC Union Berlin,850891,Michel Aebischer,M,20,4200000.0,,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,michel-aebischer,M. Aebischer,Michel,Aebischer,1997-01-06,182,Right,Switzerland
+2547,1. FC Union Berlin,149479,Rani Khedira,M,8,2100000.0,2027-06-30,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,rani-khedira,R. Khedira,Rani,Khedira,1994-01-27,188,Right,Tunisia
+2547,1. FC Union Berlin,327863,Robert Skov,M,24,1400000.0,,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,robert-skov,R. Skov,Robert,Skov,1996-05-20,183,Left,Denmark
+2547,1. FC Union Berlin,800252,Tim Skarke,M,21,1500000.0,,2026-11-28T17:34:28+00:00,1-fc-union-berlin,Union Berlin,FCU,Germany,tim-skarke,T. Skarke,Tim,Skarke,1996-09-07,179,Right,Germany
+2556,1. FSV Mainz 05,97926,Danny da Costa,D,21,1100000.0,2027-06-30,2026-11-28T17:34:31+00:00,1-fsv-mainz-05,Mainz 05,M05,Germany,danny-da-costa,D. Costa,,,1993-07-13,186,Right,Germany
+2556,1. FSV Mainz 05,152206,Dominik Kohr,D,31,1900000.0,2028-06-30,2026-11-28T17:34:31+00:00,1-fsv-mainz-05,Mainz 05,M05,Germany,dominik-kohr,D. Kohr,Dominik,Kohr,1994-01-31,183,Right,Germany
+2556,1. FSV Mainz 05,1130119,Fabio Gruber,D,3,4800000.0,2030-06-30,2026-11-28T17:34:31+00:00,1-fsv-mainz-05,Mainz 05,M05,Germany,fabio-gruber,F. Gruber,Fabio,Gruber,2002-09-03,188,Right,Peru
+2556,1. FSV Mainz 05,1548910,Kacper Potulski,D,48,16600000.0,2028-06-30,2026-11-28T17:34:31+00:00,1-fsv-mainz-05,Mainz 05,M05,Germany,kacper-potulski,K. Potulski,Kacper Potulski,,2007-10-19,195,Right,Poland
+2556,1. FSV Mainz 05,2650701,Rael Nakuzola,D,47,550000.0,,2026-11-28T17:34:31+00:00,1-fsv-mainz-05,Mainz 05,M05,Germany,rael-nakuzola,R. Nakuzola,Rael,Nakuzola,2007-04-28,191,Left,Germany
+2556,1. FSV Mainz 05,106662,Stefan Bell,D,16,620000.0,2027-06-30,2026-11-28T17:34:31+00:00,1-fsv-mainz-05,Mainz 05,M05,Germany,stefan-bell,S. Bell,Stefan,Bell,1991-08-24,192,Right,Germany
+2556,1. FSV Mainz 05,355486,Stefan Posch,D,4,6200000.0,,2026-11-28T17:34:31+00:00,1-fsv-mainz-05,Mainz 05,M05,Germany,stefan-posch,S. Posch,Stefan,Posch,1997-05-14,188,Right,Austria
+2556,1. FSV Mainz 05,975800,Benedict Hollerbach,F,17,7500000.0,2029-06-30,2026-11-28T17:34:31+00:00,1-fsv-mainz-05,Mainz 05,M05,Germany,benedict-hollerbach,B. Hollerbach,,,2001-05-17,181,Right,Germany
+2556,1. FSV Mainz 05,822340,Phillip Tietz,F,9,4800000.0,2028-06-30,2026-11-28T17:34:31+00:00,1-fsv-mainz-05,Mainz 05,M05,Germany,phillip-tietz,P. Tietz,Phillip,Tietz,1997-07-09,190,Right,Germany
+2556,1. FSV Mainz 05,1012235,Ransford Yeboah Königsdörffer,F,11,4700000.0,,2026-11-28T17:34:31+00:00,1-fsv-mainz-05,Mainz 05,M05,Germany,ransford-yeboah-konigsdorffer,R. Y. Königsdörffer,,,2001-09-13,182,Right,Ghana
+2556,1. FSV Mainz 05,352544,Sheraldo Becker,F,23,1900000.0,,2026-11-28T17:34:31+00:00,1-fsv-mainz-05,Mainz 05,M05,Germany,sheraldo-becker,S. Becker,Sheraldo,Becker,1995-02-09,180,Right,Suriname
+2556,1. FSV Mainz 05,134778,Alexander Schwolow,G,1,465000.0,,2026-11-28T17:34:31+00:00,1-fsv-mainz-05,Mainz 05,M05,Germany,alexander-schwolow,A. Schwolow,Alexander,Schwolow,1992-06-02,189,Both,Germany
+2556,1. FSV Mainz 05,1131885,Maximilian Kinzig,G,40,155000.0,,2026-11-28T17:34:31+00:00,1-fsv-mainz-05,Mainz 05,M05,Germany,maximilian-kinzig,M. Kinzig,Maximilian,Kinzig,2003-12-04,188,Right,Germany
+2556,1. FSV Mainz 05,174345,Robin Zentner,G,27,2400000.0,2028-06-30,2026-11-28T17:34:31+00:00,1-fsv-mainz-05,Mainz 05,M05,Germany,robin-zentner,R. Zentner,Robin,Zentner,1994-10-28,193,Right,Germany
+2556,1. FSV Mainz 05,846471,Anthony Caci,M,19,6800000.0,2028-06-30,2026-11-28T17:34:31+00:00,1-fsv-mainz-05,Mainz 05,M05,Germany,anthony-caci,A. Caci,Anthony,Caci,1997-07-01,184,Right,France
+2556,1. FSV Mainz 05,988639,Eric Martel,M,5,8199999.0,,2026-11-28T17:34:31+00:00,1-fsv-mainz-05,Mainz 05,M05,Germany,martel-eric,E. Martel,,,2002-04-29,186,Right,Germany
+2556,1. FSV Mainz 05,537552,Jae-sung Lee,M,7,2100000.0,,2026-11-28T17:34:31+00:00,1-fsv-mainz-05,Mainz 05,M05,Germany,jae-sung-lee,J. Lee,Jae-sung,Lee,1992-08-10,180,Left,South Korea
+2556,1. FSV Mainz 05,1028307,Kaishu Sano,M,6,42000000.0,2028-06-30,2026-11-28T17:34:31+00:00,1-fsv-mainz-05,Mainz 05,M05,Germany,kaishu-sano,K. Sano,,,2000-12-30,176,Right,Japan
+2556,1. FSV Mainz 05,893962,Lennard Maloney,M,15,2600000.0,2028-06-30,2026-11-28T17:34:31+00:00,1-fsv-mainz-05,Mainz 05,M05,Germany,lennard-maloney,L. Maloney,,,1999-10-08,187,Right,USA
+2556,1. FSV Mainz 05,327755,Nadiem Amiri,M,10,15500000.0,2028-06-30,2026-11-28T17:34:31+00:00,1-fsv-mainz-05,Mainz 05,M05,Germany,nadiem-amiri,N. Amiri,Nadiem,Amiri,1996-10-27,180,Right,Germany
+2556,1. FSV Mainz 05,1175898,Otto Ruoppi,M,20,2100000.0,2030-06-30,2026-11-28T17:34:31+00:00,1-fsv-mainz-05,Mainz 05,M05,Germany,otto-ruoppi,O. Ruoppi,Otto Ruoppi,,2006-01-31,180,Right,Finland
+2556,1. FSV Mainz 05,980621,Paul Nebel,M,8,17200000.0,,2026-11-28T17:34:31+00:00,1-fsv-mainz-05,Mainz 05,M05,Germany,paul-nebel,P. Nebel,Paul,Nebel,2002-10-10,169,Both,Germany
+2556,1. FSV Mainz 05,138126,Phillipp Mwene,M,2,1600000.0,,2026-11-28T17:34:31+00:00,1-fsv-mainz-05,Mainz 05,M05,Germany,phillipp-mwene,P. Mwene,Phillipp,Mwene,1994-01-29,170,Right,Austria
+2556,1. FSV Mainz 05,949062,Silas,M,26,2100000.0,,2026-11-28T17:34:31+00:00,1-fsv-mainz-05,Mainz 05,M05,Germany,silas-katompa-mvumpa,S. K. Mvumpa,,,1998-10-06,189,Right,DR Congo
+2556,1. FSV Mainz 05,157377,Silvan Widmer,M,30,730000.0,,2026-11-28T17:34:31+00:00,1-fsv-mainz-05,Mainz 05,M05,Germany,silvan-widmer,S. Widmer,Silvan,Widmer,1993-03-05,182,Right,Switzerland
+2556,1. FSV Mainz 05,1028306,Sota Kawasaki,M,24,1800000.0,,2026-11-28T17:34:31+00:00,1-fsv-mainz-05,Mainz 05,M05,Germany,sota-kawasaki,S. Kawasaki,,,2001-07-30,171,Right,Japan
+2681,Bayer 04 Leverkusen,883262,Edmond Tapsoba,D,12,37000000.0,2031-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,edmond-tapsoba,E. Tapsoba,Edmond,Tapsoba,1999-02-02,193,Right,Burkina Faso
+2681,Bayer 04 Leverkusen,860307,Facundo Medina,D,2,19900000.0,2031-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,facundo-medina,F. Medina,,,1999-05-28,184,Left,Argentina
+2681,Bayer 04 Leverkusen,1002033,Guéla Doué,D,20,31000000.0,2031-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,guela-doue,G. Doué,,,2002-10-17,187,Right,Côte d'Ivoire
+2681,Bayer 04 Leverkusen,1003339,Jarell Quansah,D,4,53000000.0,2030-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,jarell-quansah,J. Quansah,,,2003-01-29,190,Right,England
+2681,Bayer 04 Leverkusen,1006489,Loïc Badé,D,5,19400000.0,2030-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,loic-bade,L. Badé,,,2000-04-11,191,Right,France
+2681,Bayer 04 Leverkusen,908716,Miguel Gutiérrez,D,3,29000000.0,2031-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,miguel-gutierrez,M. Gutiérrez,Miguel,Gutierrez,2001-07-27,180,Left,Spain
+2681,Bayer 04 Leverkusen,168903,Robert Andrich,D,8,5200000.0,2028-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,robert-andrich,R. Andrich,Robert,Andrich,1994-09-22,189,Right,Germany
+2681,Bayer 04 Leverkusen,1138778,Tim Oermann,D,15,4099999.0,2029-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,tim-oermann,T. Oermann,,,2003-10-06,187,Right,Germany
+2681,Bayer 04 Leverkusen,1215906,Afonso Moreira,F,9,28000000.0,2031-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,afonso-moreira,A. Moreira,Afonso,Moreira,2005-03-19,175,Right,Portugal
+2681,Bayer 04 Leverkusen,2029648,Christian Kofane,F,35,41000000.0,2029-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,christian-kofane,C. Kofane,Christian,Kofane,2006-07-26,189,Right,Cameroon
+2681,Bayer 04 Leverkusen,1394353,Eliesse Ben Seghir,F,29,21000000.0,2030-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,eliesse-ben-seghir,E. Ben Seghir,Eliesse,Ben Seghir,2005-02-16,178,Right,Morocco
+2681,Bayer 04 Leverkusen,1407524,Ibrahim Maza,F,30,46000000.0,2030-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,ibrahim-maza,I. Maza,Ibrahim,Maza,2005-11-24,181,Right,Algeria
+2681,Bayer 04 Leverkusen,846445,Martin Terrier,F,11,7400000.0,2029-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,martin-terrier,M. Terrier,,,1997-03-04,184,Right,France
+2681,Bayer 04 Leverkusen,920379,Nathan Tella,F,23,15800000.0,2031-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,nathan-tella,N. Tella,,,1999-07-05,173,Right,Nigeria
+2681,Bayer 04 Leverkusen,2111739,Ndjicoura Bomba,F,9,1600000.0,2030-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,ndjicoura-bomba,N. Bomba,,,2008-03-12,188,Right,Mali
+2681,Bayer 04 Leverkusen,280609,Patrik Schick,F,14,16600000.0,2030-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,patrik-schick,P. Schick,Patrik,Schick,1996-01-24,191,Left,Czechia
+2681,Bayer 04 Leverkusen,978521,Victor Okoh Boniface,F,22,5500000.0,2028-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,victor-okoh-boniface,V. O. Boniface,,,2000-12-23,193,Right,Nigeria
+2681,Bayer 04 Leverkusen,96832,Janis Blaswich,G,28,650000.0,2027-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,janis-blaswich,J. Blaswich,,,1991-05-02,193,Right,Germany
+2681,Bayer 04 Leverkusen,171919,Mark Flekken,G,1,6400000.0,2028-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,mark-flekken,M. Flekken,Mark,Flekken,1993-06-13,194,Both,Netherlands
+2681,Bayer 04 Leverkusen,142471,Niklas Lomb,G,36,240000.0,2027-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,niklas-lomb,N. Lomb,Niklas,Lomb,1993-07-28,188,Right,Germany
+2681,Bayer 04 Leverkusen,796047,Aleix García,M,24,21000000.0,2029-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,aleix-garcia,A. García,Aleix,Garcia,1997-06-28,173,Right,Spain
+2681,Bayer 04 Leverkusen,1003012,Ezequiel Fernández,M,6,21000000.0,2030-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,ezequiel-fernandez,E. Fernández,Ezequiel,Fernandez,2002-07-25,178,Left,Argentina
+2681,Bayer 04 Leverkusen,2311153,Gabriel Minutillo,M,45,,2027-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,gabriel-minutillo,G. Minutillo,Gabriel Minutillo,,2010-01-11,177,Right,Germany
+2681,Bayer 04 Leverkusen,142390,Jonas Hofmann,M,7,1600000.0,2027-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,jonas-hofmann,J. Hofmann,Jonas,Hofmann,1992-07-14,176,Right,Germany
+2681,Bayer 04 Leverkusen,1961762,Kennet Eichhorn,M,18,21000000.0,2031-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,kennet-eichhorn,K. Eichhorn,Kennet Eichhorn,,2009-07-27,186,Right,Germany
+2681,Bayer 04 Leverkusen,255239,Lucas Vázquez,M,17,1600000.0,2027-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,lucas-vazquez,L. Vázquez,,,1991-07-01,173,Right,Spain
+2681,Bayer 04 Leverkusen,975798,Malik Tillman,M,10,27000000.0,2030-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,malik-tillman,M. Tillman,,,2002-05-28,186,Right,USA
+2681,Bayer 04 Leverkusen,1568522,Montrell Culbreath,M,42,15600000.0,2031-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,montrell-culbreath,M. Culbreath,Montrell Culbreath,,2007-08-29,172,Right,Germany
+2681,Bayer 04 Leverkusen,855817,Moussa Diaby,M,19,26000000.0,2031-06-30,2026-11-28T17:34:34+00:00,bayer-04-leverkusen,Leverkusen,B04,Germany,moussa-diaby,M. Diaby,Moussa,Diaby,1999-07-07,170,Left,France
+2673,Borussia Dortmund,138156,Emre Can,D,23,3200000.0,2027-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,emre-can,E. Can,Emre,Can,1994-01-12,186,Right,Germany
+2673,Borussia Dortmund,1137131,Filippo Mané,D,39,4900000.0,2028-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,filippo-calixte-mane,F. Mané,,,2005-03-08,188,Right,Italy
+2673,Borussia Dortmund,1471049,Joane Gadou,D,22,26000000.0,2031-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,joane-gadou,J. Gadou,,,2007-01-17,195,Right,France
+2673,Borussia Dortmund,1887796,Kauã Prates,D,36,10300000.0,2031-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,kaua-prates-de-almeida,K. Prates,,,2008-08-11,182,Left,Brazil
+2673,Borussia Dortmund,1937833,Luca Reggiani,D,49,9700000.0,2029-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,luca-reggiani,L. Reggiani,Luca Reggiani,,2008-01-09,192,Right,Italy
+2673,Borussia Dortmund,940871,Nico Schlotterbeck,D,4,57000000.0,2031-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,nico-schlotterbeck,N. Schlotterbeck,Nico,Schlotterbeck,1999-12-01,191,Left,Germany
+2673,Borussia Dortmund,577726,Ramy Bensebaini,D,5,7400000.0,2027-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,ramy-bensebaini,R. Bensebaini,Ramy,Bensebaini,1995-04-16,186,Left,Algeria
+2673,Borussia Dortmund,799046,Waldemar Anton,D,3,19700000.0,2028-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,waldemar-anton,W. Anton,Waldemar,Anton,1996-07-20,189,Right,Germany
+2673,Borussia Dortmund,954076,Fábio Silva,F,21,21000000.0,2030-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,fabio-silva,F. Silva,Fabio,Silva,2002-07-19,185,Right,Portugal
+2673,Borussia Dortmund,1937835,Mathis Albert,F,41,5200000.0,2027-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,mathis-albert,M. Albert,Mathis Albert,,2009-05-21,179,Right,USA
+2673,Borussia Dortmund,980628,Maximilian Beier,F,14,37000000.0,2029-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,maximilian-beier,M. Beier,Maximilian,Beier,2002-10-17,183,Right,Germany
+2673,Borussia Dortmund,1861666,Samuele Inacio,F,40,21000000.0,2029-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,samuele-inacio,S. Inacio,Samuele Inacio,,2008-04-02,175,Right,Italy
+2673,Borussia Dortmund,328027,Serhou Guirassy,F,9,34000000.0,2028-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,serhou-guirassy,S. Guirassy,Serhou,Guirassy,1996-03-12,187,Right,Guinea
+2673,Borussia Dortmund,138491,Alexander Meyer,G,33,475000.0,2027-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,alexander-meyer,A. Meyer,Alexander,Meyer,1991-04-13,196,Right,Germany
+2673,Borussia Dortmund,556866,Gregor Kobel,G,1,41000000.0,2028-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,gregor-kobel,G. Kobel,Gregor,Kobel,1997-12-06,193,Right,Switzerland
+2673,Borussia Dortmund,132607,Patrick Drewes,G,30,315000.0,2027-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,patrick-drewes,P. Drewes,Patrick,Drewes,1993-02-04,194,Right,Germany
+2673,Borussia Dortmund,994556,Carney Chukwuemeka,M,17,15400000.0,2030-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,carney-chukwuemeka,C. Chukwuemeka,,,2003-10-20,185,Right,Austria
+2673,Borussia Dortmund,1021272,Daniel Svensson,M,24,20000000.0,2029-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,daniel-svensson,D. Svensson,,,2002-02-12,183,Left,Sweden
+2673,Borussia Dortmund,1957706,Enzo dos Santos,M,44,1400000.0,2029-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,enzo-de-pina-duarte-dos-santos,E.Duarte,Enzo,dos Santos,2009-01-28,186,Right,Luxembourg
+2673,Borussia Dortmund,1401702,Ethan Nwaneri,M,18,34000000.0,2027-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,ethan-nwaneri,E. Nwaneri,,,2007-03-21,176,Left,England
+2673,Borussia Dortmund,907463,Felix Nmecha,M,8,63000000.0,2030-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,felix-nmecha,F. Nmecha,Felix,Nmecha,2000-10-10,190,Right,Germany
+2673,Borussia Dortmund,1002007,Giannis Konstantelias,M,45,20000000.0,2031-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,konstantelias-giannis,G. Konstantelias,,,2003-03-05,178,Both,Greece
+2673,Borussia Dortmund,1134083,Jobe Bellingham,M,7,38000000.0,2030-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,jobe-bellingham,J. Bellingham,Jobe Bellingham,,2005-09-23,191,Right,England
+2673,Borussia Dortmund,850816,Joey Veerman,M,25,26000000.0,2031-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,joey-veerman,J. Veerman,Joey,Veerman,1998-11-19,185,Right,Netherlands
+2673,Borussia Dortmund,800951,Julian Ryerson,M,26,24000000.0,2028-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,julian-ryerson,J. Ryerson,Julian,Ryerson,1997-11-17,183,Right,Norway
+2673,Borussia Dortmund,1836843,Justin Lerma,M,28,3100000.0,2031-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,lerma-justin,J. Lerma,Justin Lerma,,2008-05-05,176,Right,Ecuador
+2673,Borussia Dortmund,1468744,Konstantinos Karetsas,M,19,34000000.0,2031-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,konstantinos-karetsas,K. Karetsas,,,2007-11-19,171,Left,Greece
+2673,Borussia Dortmund,133908,Marcel Sabitzer,M,20,6200000.0,2027-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,marcel-sabitzer,M. Sabitzer,Marcel,Sabitzer,1994-03-17,177,Right,Austria
+2673,Borussia Dortmund,1931662,Mussa Kaba,M,48,215000.0,2031-06-30,2026-11-28T17:34:37+00:00,borussia-dortmund,Dortmund,BVB,Germany,mussa-kaba,M. Kaba,Mussa Kaba,,2008-11-17,194,Right,Germany
+2527,Borussia M'gladbach,897334,Daiki Hashioka,D,14,1500000.0,2027-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,daiki-hashioka,D. Hashioka,Daiki,Hashioka,1999-05-17,185,Right,Japan
+2527,Borussia M'gladbach,997178,David Herold,D,20,4300000.0,2030-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,david-herold,D. Herold,,,2003-02-20,185,Left,Germany
+2527,Borussia M'gladbach,1130067,Fabio Chiarodia,D,2,2900000.0,2028-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,fabio-chiarodia,F. Chiarodia,Fabio Chiarodia,,2005-06-05,186,Left,Italy
+2527,Borussia M'gladbach,1823942,Jan Leszczyński,D,5,3200000.0,2030-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,jan-leszczynski,J. Leszczyński,Jan Leszczynski,,2007-04-12,191,Both,Poland
+2527,Borussia M'gladbach,1002920,Joe Scally,D,29,4700000.0,2027-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,joe-scally,J. Scally,Joe,Scally,2002-12-31,184,Right,USA
+2527,Borussia M'gladbach,583806,Kevin Diks,D,4,4800000.0,2030-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,kevin-diks,K. Diks,Kevin,Diks,1996-10-06,186,Right,Indonesia
+2527,Borussia M'gladbach,790989,Ko Itakura,D,6,4200000.0,2030-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,kou-itakura,K. Itakura,Ko,Itakura,1997-01-27,189,Right,Japan
+2527,Borussia M'gladbach,1083382,Lukas Ullrich,D,26,6200000.0,2029-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,lukas-ullrich,L. Ullrich,Lukas Ullrich,,2004-03-16,177,Left,Germany
+2527,Borussia M'gladbach,939880,Philipp Sander,D,16,4200000.0,2028-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,philipp-sander,P. Sander,,,1998-02-21,185,Right,Germany
+2527,Borussia M'gladbach,904852,Yukhym Konoplya,D,22,5400000.0,2029-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,yukhym-konoplya,Y. Konoplya,Yukhym,Konoplya,1999-08-26,180,Right,Ukraine
+2527,Borussia M'gladbach,2276906,Iaia Manco Danfa,F,39,245000.0,2028-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,iaia-manco-danfa,I. M. Danfa,,,2007-04-06,188,Right,Guinea-Bissau
+2527,Borussia M'gladbach,798175,Isac Lidberg,F,3,5300000.0,2030-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,isac-lidberg,I. Lidberg,Isac,Lidberg,1998-09-08,185,Right,Sweden
+2527,Borussia M'gladbach,877835,Nicolas-Gerrit Kühn,F,19,9400000.0,2027-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,nicolas-gerrit-kuhn,N. Kühn,Nicolas,Kuhn,2000-01-01,174,Left,Germany
+2527,Borussia M'gladbach,925910,Shuto Machino,F,18,2900000.0,2029-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,shuto-machino,S. Machino,Shuto,Machino,1999-09-30,185,Both,Japan
+2527,Borussia M'gladbach,228981,Tim Kleindienst,F,11,7700000.0,2029-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,tim-kleindienst,T. Kleindienst,Tim,Kleindienst,1995-08-31,194,Right,Germany
+2527,Borussia M'gladbach,94312,Daniel Batz,G,33,370000.0,2029-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,daniel-batz,D. Batz,,,1991-01-12,189,Right,Germany
+2527,Borussia M'gladbach,972510,Jan Olschowsky,G,23,465000.0,2027-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,jan-olschowsky,J. Olschowsky,,,2001-11-18,182,Right,Germany
+2527,Borussia M'gladbach,578166,Moritz Nicolas,G,1,7700000.0,2029-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,moritz-nicolas,M. Nicolas,Moritz,Nicolas,1997-10-21,193,Right,Germany
+2527,Borussia M'gladbach,8772,Tobias Sippel,G,21,290000.0,2027-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,tobias-sippel,T. Sippel,,,1988-03-22,180,Right,Germany
+2527,Borussia M'gladbach,1009161,Enzo Leopold,M,8,4200000.0,2030-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,enzo-leopold,E. Leopold,Enzo,Leopold,2000-07-21,174,Right,Germany
+2527,Borussia M'gladbach,837205,Florian Neuhaus,M,10,2700000.0,2027-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,florian-neuhaus,F. Neuhaus,Florian,Neuhaus,1997-03-16,185,Right,Germany
+2527,Borussia M'gladbach,280453,Franck Honorat,M,9,6500000.0,2029-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,franck-honorat,F. Honorat,Franck,Honorat,1996-08-11,180,Right,France
+2527,Borussia M'gladbach,1925476,Fritz Fleck,M,27,280000.0,2028-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,fritz-fleck,F. Fleck,Fritz Fleck,,2007-05-30,170,Left,Germany
+2527,Borussia M'gladbach,1142210,Hugo Bolin,M,38,7800000.0,2030-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,bolin-hugo,H. Bolin,Hugo Bolin,,2003-07-24,179,Right,Sweden
+2527,Borussia M'gladbach,1019312,Jens Castrop,M,17,9300000.0,2029-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,jens-castrop,J. Castrop,,,2003-07-29,177,Right,South Korea
+2527,Borussia M'gladbach,95381,Kevin Stöger,M,7,1900000.0,2027-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,kevin-stoger,K. Stöger,,,1993-08-27,175,Left,Austria
+2527,Borussia M'gladbach,1861977,Mathieu Nguefack ,M,34,3200000.0,2029-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,mathieu-nguefack,M. Nguefack ,Mathieu Nguefack ,,2008-05-14,175,Both,Germany
+2527,Borussia M'gladbach,876858,Robin Hack,M,25,4600000.0,2029-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,robin-hack,R. Hack,Robin,Hack,1998-08-27,176,Right,Germany
+2527,Borussia M'gladbach,1995809,Wael Mohya,M,36,18700000.0,2028-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,wael-mohya,W. Mohya,Wael Mohya,,2008-12-31,176,Right,Germany
+2527,Borussia M'gladbach,1184035,Zento Uno,M,47,970000.0,2030-06-30,2026-11-28T17:34:40+00:00,borussia-mgladbach,M'gladbach,BMG,Germany,uno-zento,Z. Uno,Zento Uno,,2003-11-20,176,Right,Japan
+2674,Eintracht Frankfurt,1403018,Elias Baum,D,2,6800000.0,2028-06-30,2026-11-28T17:34:43+00:00,eintracht-frankfurt,Frankfurt,SGE,Germany,elias-baum,E. Baum,,,2005-10-26,180,Right,Germany
+2674,Eintracht Frankfurt,1886360,Jeremiaha Maluze,D,37,2600000.0,2031-06-30,2026-11-28T17:34:43+00:00,eintracht-frankfurt,Frankfurt,SGE,Germany,jeremiaha-maluze,J. Maluze,Jeremiaha Maluze,,2004-11-11,193,Right,Germany
+2674,Eintracht Frankfurt,1501641,Keita Kosugi,D,26,6800000.0,2031-06-30,2026-11-28T17:34:43+00:00,eintracht-frankfurt,Frankfurt,SGE,Germany,keita-kosugi,K. Kosugi,Keita,Kosugi,2006-03-18,172,Left,Japan
+2674,Eintracht Frankfurt,988907,Lilian Brassier,D,3,9000000.0,2031-06-30,2026-11-28T17:34:43+00:00,eintracht-frankfurt,Frankfurt,SGE,Germany,lilian-brassier,L. Brassier,,,1999-11-02,184,Left,Togo
+2674,Eintracht Frankfurt,1048569,Nnamdi Collins,D,34,18500000.0,2030-06-30,2026-11-28T17:34:43+00:00,eintracht-frankfurt,Frankfurt,SGE,Germany,nnamdi-collins,N. Collins,Nnamdi Collins,,2004-01-10,191,Right,Germany
+2674,Eintracht Frankfurt,2115909,Otavio,D,5,3200000.0,2031-06-30,2026-11-28T17:34:43+00:00,eintracht-frankfurt,Frankfurt,SGE,Germany,otavio,Otávio,,,2005-11-25,193,Left,Brazil
+2674,Eintracht Frankfurt,581302,Robin Koch,D,4,10800000.0,2030-06-30,2026-11-28T17:34:43+00:00,eintracht-frankfurt,Frankfurt,SGE,Germany,robin-koch,R. Koch,Robin,Koch,1996-07-17,190,Right,Germany
+2674,Eintracht Frankfurt,997012,Ansgar Knauff,F,7,15500000.0,2028-06-30,2026-11-28T17:34:43+00:00,eintracht-frankfurt,Frankfurt,SGE,Germany,ansgar-knauff,A. Knauff,,,2002-01-10,180,Right,Germany
+2674,Eintracht Frankfurt,1898148,Ayoube Amaimouni Echghouyab,F,29,10900000.0,2031-06-30,2026-11-28T17:34:43+00:00,eintracht-frankfurt,Frankfurt,SGE,Germany,ayoube-amaimouni-echghouyab,A. Amaimouni Echghouyab,Ayoube,Amaimouni Echghouyab,2004-11-30,178,Left,Morocco
+2674,Eintracht Frankfurt,906276,Jessic Ngankam,F,32,720000.0,2028-06-30,2026-11-28T17:34:43+00:00,eintracht-frankfurt,Frankfurt,SGE,Germany,jessic-ngankam,J. Ngankam,Jessic,Ngankam,2000-07-20,180,Right,Germany
+2674,Eintracht Frankfurt,939830,Jonathan Burkardt,F,9,29000000.0,2030-06-30,2026-11-28T17:34:43+00:00,eintracht-frankfurt,Frankfurt,SGE,Germany,jonathan-burkardt,J. Burkardt,,,2000-07-11,181,Right,Germany
+2674,Eintracht Frankfurt,1957761,Malik Pimpong,F,35,4300000.0,2031-06-30,2026-11-28T17:34:43+00:00,eintracht-frankfurt,Frankfurt,SGE,Germany,malik-pimpong,M. Pimpong,Malik Pimpong,,2008-01-01,190,Right,Denmark
+2674,Eintracht Frankfurt,1474296,Younes Ebnoutalib,F,11,19800000.0,2031-06-30,2026-11-28T17:34:43+00:00,eintracht-frankfurt,Frankfurt,SGE,Germany,ebnoutalib-younes,Y. Ebnoutalib,,,2003-09-13,191,Right,Germany
+2674,Eintracht Frankfurt,27214,Jens Grahl,G,33,210000.0,2027-06-30,2026-11-28T17:34:43+00:00,eintracht-frankfurt,Frankfurt,SGE,Germany,jens-grahl,J. Grahl,,,1988-09-22,193,Right,Germany
+2674,Eintracht Frankfurt,1134203,Kauã Santos,G,40,2800000.0,2030-06-30,2026-11-28T17:34:43+00:00,eintracht-frankfurt,Frankfurt,SGE,Germany,kaua-dos-santos,Kauã,,,2003-04-11,196,Right,Brazil
+2674,Eintracht Frankfurt,980626,Noah Atubolu,G,1,17500000.0,2027-06-30,2026-11-28T17:34:43+00:00,eintracht-frankfurt,Frankfurt,SGE,Germany,noah-atubolu,N. Atubolu,Noah,Atubolu,2002-05-25,190,Right,Germany
+2674,Eintracht Frankfurt,1440948,Can Uzun,M,42,44000000.0,2029-06-30,2026-11-28T17:34:43+00:00,eintracht-frankfurt,Frankfurt,SGE,Germany,can-uzun,C. Uzun,Can Uzun,,2005-11-11,186,Right,Türkiye
+2674,Eintracht Frankfurt,1192318,Farès Chaïbi,M,8,14500000.0,2028-06-30,2026-11-28T17:34:43+00:00,eintracht-frankfurt,Frankfurt,SGE,Germany,fares-chaibi,F. Chaïbi,Fares,Chaibi,2002-11-28,183,Right,Algeria
+2674,Eintracht Frankfurt,1977245,Love Arrhov,M,31,5200000.0,2028-06-30,2026-11-28T17:34:43+00:00,eintracht-frankfurt,Frankfurt,SGE,Germany,love-arrhov,L. Arrhov,,,2008-05-17,178,Right,Sweden
+2674,Eintracht Frankfurt,66518,Mario Götze,M,27,3100000.0,2028-06-30,2026-11-28T17:34:43+00:00,eintracht-frankfurt,Frankfurt,SGE,Germany,mario-gotze,M. Götze,,,1992-06-03,176,Right,Germany
+2674,Eintracht Frankfurt,2158927,Niko Iličević,M,23,5300000.0,2029-06-30,2026-11-28T17:34:43+00:00,eintracht-frankfurt,Frankfurt,SGE,Germany,niko-ilicevic,N. Iličević,Niko,Iličević,2010-10-31,180,Left,Germany
+2674,Eintracht Frankfurt,1410926,Noël Aséko,M,15,12400000.0,2031-06-30,2026-11-28T17:34:43+00:00,eintracht-frankfurt,Frankfurt,SGE,Germany,noel-aseko,N. Aséko,Noel,Aseko,2005-11-22,178,Right,Germany
+2674,Eintracht Frankfurt,1149113,Oscar Højlund,M,6,14600000.0,2029-06-30,2026-11-28T17:34:43+00:00,eintracht-frankfurt,Frankfurt,SGE,Germany,oscar-hojlund,O. Højlund,Oscar Höjlund,,2005-01-04,184,Right,Denmark
+2674,Eintracht Frankfurt,1129862,Raphael Onyedika,M,25,17600000.0,2031-06-30,2026-11-28T17:34:43+00:00,eintracht-frankfurt,Frankfurt,SGE,Germany,raphael-onyedika,R. Onyedika,Raphael,Onyedika,2001-04-19,184,Right,Nigeria
+2674,Eintracht Frankfurt,790965,Ritsu Doan,M,20,15600000.0,2030-06-30,2026-11-28T17:34:43+00:00,eintracht-frankfurt,Frankfurt,SGE,Germany,ritsu-doan,R. Doan,Ritsu,Doan,1998-06-16,172,Left,Japan
+2674,Eintracht Frankfurt,40239,Timothy Chandler,M,22,375000.0,2027-06-30,2026-11-28T17:34:43+00:00,eintracht-frankfurt,Frankfurt,SGE,Germany,timothy-chandler,T. Chandler,,,1990-03-29,186,Right,USA
+2600,FC Augsburg,1606792,Abdulai Juma Bah,D,35,10400000.0,2027-06-30,2026-11-28T17:34:46+00:00,fc-augsburg,Augsburg,FCA,Germany,abdulay-juma-bah,A. J. Bah,,,2006-04-11,195,Right,Sierra Leone
+2600,FC Augsburg,1128792,Calvin Brackelmann,D,2,4300000.0,2030-06-30,2026-11-28T17:34:46+00:00,fc-augsburg,Augsburg,FCA,Germany,calvin-brackelmann,C. Brackelmann,,,1999-08-22,196,Left,Germany
+2600,FC Augsburg,963198,Chrislain Matsima,D,5,24000000.0,2030-06-30,2026-11-28T17:34:46+00:00,fc-augsburg,Augsburg,FCA,Germany,chrislain-matsima,C. Matsima,Chrislain,Matsima,2002-05-15,192,Right,France
+2600,FC Augsburg,1864760,Hennes Behrens,D,16,8199999.0,2031-06-30,2026-11-28T17:34:46+00:00,fc-augsburg,Augsburg,FCA,Germany,hennes-behrens,H. Behrens,Hennes Behrens,,2005-01-19,174,Right,Germany
+2600,FC Augsburg,146853,Jeffrey Gouweleeuw,D,6,1000000.0,2027-06-30,2026-11-28T17:34:46+00:00,fc-augsburg,Augsburg,FCA,Germany,jeffrey-gouweleeuw,J. Gouweleeuw,Jeffrey,Gouweleeuw,1991-07-10,187,Right,Netherlands
+2600,FC Augsburg,1597260,Noahkai Banks,D,40,24000000.0,2029-06-30,2026-11-28T17:34:46+00:00,fc-augsburg,Augsburg,FCA,Germany,noahkai-banks,N. Banks,Noahkai,Banks,2006-12-01,193,Right,Germany
+2600,FC Augsburg,1019333,Young-woo Seol,D,7,6700000.0,2030-06-30,2026-11-28T17:34:46+00:00,fc-augsburg,Augsburg,FCA,Germany,young-woo-seol,Y. W. Seol,,,1998-12-05,181,Right,South Korea
+2600,FC Augsburg,822877,Alexis Claude-Maurice,F,20,12900000.0,2027-06-30,2026-11-28T17:34:46+00:00,fc-augsburg,Augsburg,FCA,Germany,alexis-claude-maurice,A. Claude-Maurice,Alexis,Claude-Maurice,1998-06-06,174,Right,France
+2600,FC Augsburg,111483,Michael Gregoritsch,F,11,1600000.0,2027-06-30,2026-11-28T17:34:46+00:00,fc-augsburg,Augsburg,FCA,Germany,michael-gregoritsch,M. Gregoritsch,Michael,Gregoritsch,1994-04-18,193,Left,Austria
+2600,FC Augsburg,1215904,Rodrigo Ribeiro,F,9,4900000.0,2031-06-30,2026-11-28T17:34:46+00:00,fc-augsburg,Augsburg,FCA,Germany,rodrigo-ribeiro,R. Ribeiro,Rodrigo,Ribeiro,2005-04-28,185,Right,Portugal
+2600,FC Augsburg,345035,Steve Mounié,F,15,1000000.0,2027-06-30,2026-11-28T17:34:46+00:00,fc-augsburg,Augsburg,FCA,Germany,steve-mounie,S. Mounié,,,1994-09-29,190,Right,Benin
+2600,FC Augsburg,1996846,Uchenna Ogundu,F,39,4200000.0,2031-06-30,2026-11-28T17:34:46+00:00,fc-augsburg,Augsburg,FCA,Germany,uchenna-ogundu,U. Ogundu,Uchenna Ogundu,,2006-05-12,188,Right,Nigeria
+2600,FC Augsburg,822564,Finn Dahmen,G,1,12500000.0,2027-06-30,2026-11-28T17:34:46+00:00,fc-augsburg,Augsburg,FCA,Germany,finn-dahmen,F. Dahmen,Finn,Dahmen,1998-03-27,188,Right,Germany
+2600,FC Augsburg,947986,Nediljko Labrović,G,22,2100000.0,2029-06-30,2026-11-28T17:34:46+00:00,fc-augsburg,Augsburg,FCA,Germany,nediljko-labrovic,N. Labrović,Nediljko,Labrovic,1999-10-10,196,Right,Croatia
+2600,FC Augsburg,1129365,Anton Kade,M,30,15500000.0,2029-06-30,2026-11-28T17:34:46+00:00,fc-augsburg,Augsburg,FCA,Germany,anton-kade,A. Kade,Anton,Kade,2004-01-17,179,Right,Germany
+2600,FC Augsburg,1142248,Arijon Ibrahimović,M,21,10500000.0,2027-06-30,2026-11-28T17:34:46+00:00,fc-augsburg,Augsburg,FCA,Germany,arijon-ibrahimovic,A. Ibrahimović,,,2005-12-11,176,Right,Germany
+2600,FC Augsburg,929620,Fabian Rieder,M,32,13800000.0,2030-06-30,2026-11-28T17:34:46+00:00,fc-augsburg,Augsburg,FCA,Germany,fabian-rieder,F. Rieder,Fabian,Rieder,2002-02-16,181,Left,Switzerland
+2600,FC Augsburg,927340,Han-Noah Massengo,M,4,10300000.0,2030-06-30,2026-11-28T17:34:46+00:00,fc-augsburg,Augsburg,FCA,Germany,han-noah-massengo,H. Massengo,Han-Noah,Massengo,2001-07-06,175,Right,Congo Republic
+2600,FC Augsburg,1929651,Loris Husic,M,38,190000.0,2030-06-30,2026-11-28T17:34:46+00:00,fc-augsburg,Augsburg,FCA,Germany,loris-husic,L. Husic,Loris Husic,,2008-01-17,188,Right,Austria
+2600,FC Augsburg,254119,Marius Wolf,M,27,2300000.0,2027-06-30,2026-11-28T17:34:46+00:00,fc-augsburg,Augsburg,FCA,Germany,marius-wolf,M. Wolf,Marius,Wolf,1995-05-27,187,Right,Germany
+2600,FC Augsburg,1390682,Mert Kömür,M,10,11600000.0,2029-06-30,2026-11-28T17:34:46+00:00,fc-augsburg,Augsburg,FCA,Germany,mert-komur,M. Kömür,,,2005-07-17,183,Both,Germany
+2600,FC Augsburg,860461,Robin Fellhauer,M,19,4200000.0,2029-06-30,2026-11-28T17:34:46+00:00,fc-augsburg,Augsburg,FCA,Germany,robin-fellhauer,R. Fellhauer,Robin,Fellhauer,1998-01-21,185,Right,Germany
+2600,FC Augsburg,1540234,Sima Suso,M,8,2700000.0,2031-06-30,2026-11-28T17:34:46+00:00,fc-augsburg,Augsburg,FCA,Germany,sima-suso,S. Suso,,,2005-05-28,189,Left,Germany
+2600,FC Augsburg,1049177,Tim Breithaupt,M,18,740000.0,2028-06-30,2026-11-28T17:34:46+00:00,fc-augsburg,Augsburg,FCA,Germany,tim-breithaupt,T. Breithaupt,,,2002-02-07,192,Right,Germany
+2600,FC Augsburg,1861987,Tim Schnitzer,M,37,525000.0,2029-06-30,2026-11-28T17:34:46+00:00,fc-augsburg,Augsburg,FCA,Germany,tim-schnitzer,T. Schnitzer,Tim Schnitzer,,2008-02-07,185,,Germany
+2600,FC Augsburg,877842,Yannik Keitel,M,14,1900000.0,2027-06-30,2026-11-28T17:34:46+00:00,fc-augsburg,Augsburg,FCA,Germany,yannik-keitel,Y. Keitel,Yannik,Keitel,2000-02-15,186,Both,Germany
+2672,FC Bayern München,843665,Alphonso Davies,D,19,44000000.0,2030-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,alphonso-davies,A. Davies,,,2000-11-02,185,Left,Canada
+2672,FC Bayern München,798583,Dayot Upamecano,D,2,69000000.0,2030-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,dayot-upamecano,D. Upamecano,Dayot,Upamecano,1998-10-27,185,Right,France
+2672,FC Bayern München,873106,Hiroki Itō,D,21,19800000.0,2028-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,hiroki-ito,H. Itō,,,1999-05-12,188,Left,Japan
+2672,FC Bayern München,227672,Jonathan Tah,D,4,26000000.0,2029-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,jonathan-tah,J. Tah,Jonathan,Tah,1996-02-11,194,Right,Germany
+2672,FC Bayern München,927407,Josip Stanišić,D,44,39000000.0,2029-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,josip-stanisic,J. Stanišić,,,2000-04-02,186,Right,Croatia
+2672,FC Bayern München,896569,Kim Min-jae,D,3,21000000.0,2028-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,kim-min-jae,K. Min-jae,Kim,Min-jae,1996-11-15,190,Right,South Korea
+2672,FC Bayern München,355492,Konrad Laimer,D,27,31000000.0,2029-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,konrad-laimer,K. Laimer,Konrad,Laimer,1997-05-27,180,Right,Austria
+2672,FC Bayern München,1159759,Nathaniel Brown,D,11,46000000.0,2031-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,nathaniel-brown,N. Brown,,,2003-06-16,179,Left,Germany
+2672,FC Bayern München,980418,Sacha Boey,D,23,6500000.0,2028-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,sacha-boey,S. Boey,Sacha,Boey,2000-09-13,178,Right,France
+2672,FC Bayern München,2361805,Bastian Assomo,F,33,1600000.0,2028-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,bastian-assomo,B. Assomo,Bastian Assomo,,2010-01-03,190,Right,Germany
+2672,FC Bayern München,108579,Harry Kane,F,9,65000000.0,2029-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,harry-kane,H. Kane,Harry,Kane,1993-07-28,188,Right,England
+2672,FC Bayern München,1925501,Noah Codjo-Evora,F,36,190000.0,2030-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,noah-codjo-evora,N. Codjo-Evora,Noah Codjo-Evora,,2007-08-16,193,Right,France
+2672,FC Bayern München,2311149,David Podar-Știube,G,1,,2028-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,david-podar-stiube,D. Podar-Stiube,David Podar-Stiube,,2010-05-16,190,Right,Germany
+2672,FC Bayern München,1130647,Jonas Urbig,G,40,19600000.0,2029-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,jonas-urbig,J. Urbig,Jonas Urbig,,2003-08-08,189,Both,Germany
+2672,FC Bayern München,8959,Manuel Neuer,G,1,4099999.0,2027-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,manuel-neuer,M. Neuer,,,1986-03-27,193,Right,Germany
+2672,FC Bayern München,26768,Sven Ulreich,G,26,515000.0,2027-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,sven-ulreich,S. Ulreich,,,1988-08-03,192,Right,Germany
+2672,FC Bayern München,1142251,Aleksandar Pavlović,M,45,96000000.0,2029-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,aleksandar-pavlovic,A. Pavlović,,,2004-05-03,186,Both,Germany
+2672,FC Bayern München,2427970,Bara Sapoko Ndiaye,M,39,7400000.0,2031-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,bara-sapoko-ndiaye,B. S. Ndiaye,Bara Sapoko Ndiaye,Ndiaye,2007-12-31,180,Right,Senegal
+2672,FC Bayern München,1063767,Ismael Saibari,M,34,60000000.0,2031-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,ismael-saibari,I. Saibari,Ismael,Saibari,2001-01-28,185,Right,Morocco
+2672,FC Bayern München,1010231,Jamal Musiala,M,10,78000000.0,2030-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,jamal-musiala,J. Musiala,,,2003-02-26,184,Right,Germany
+2672,FC Bayern München,259117,Joshua Kimmich,M,6,38000000.0,2029-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,joshua-kimmich,J. Kimmich,Joshua,Kimmich,1995-02-08,176,Right,Germany
+2672,FC Bayern München,1861975,Lennart Karl,M,42,63000000.0,2029-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,lennart-karl,L. Karl,Lennart Karl,,2008-02-22,168,Left,Germany
+2672,FC Bayern München,883537,Luis Díaz,M,14,76000000.0,2029-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,luis-diaz,L. Díaz,,,1997-01-13,178,Right,Colombia
+2672,FC Bayern München,2236502,Maycon Cardozo,M,49,2900000.0,2028-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,maycon-cardozo,M. Cardozo,Maycon Cardozo,,2008-10-10,165,Right,Brazil
+2672,FC Bayern München,978838,Michael Olise,M,17,173000000.0,2029-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,michael-olise,M. Olise,,,2001-12-12,184,Left,France
+2672,FC Bayern München,187433,Serge Gnabry,M,7,18900000.0,2028-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,serge-gnabry,S. Gnabry,Serge,Gnabry,1995-07-14,176,Right,Germany
+2672,FC Bayern München,1925507,Tim Binder,M,46,1500000.0,2030-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,tim-binder,T. Binder,Tim Binder,,2007-01-30,178,Left,Germany
+2672,FC Bayern München,1129935,Tom Bischof,M,8,44000000.0,2029-06-30,2026-11-28T17:34:49+00:00,fc-bayern-munchen,Bayern,FCB,Germany,tom-bischof,T. Bischof,,,2005-06-28,180,Left,Germany
+2530,FC Schalke 04,852096,Hasan Kuruçay,D,4,2600000.0,2027-06-30,2026-11-28T17:34:52+00:00,fc-schalke-04,Schalke,S04,Germany,kurucay-hassan,H. Kuruçay,Hasan,Kurucay,1997-08-31,187,Right,Türkiye
+2530,FC Schalke 04,794962,Maximilian Wöber,D,39,2700000.0,2027-06-30,2026-11-28T17:34:52+00:00,fc-schalke-04,Schalke,S04,Germany,maximilian-wober,M. Wöber,Maximilian,Wober,1998-02-04,188,Left,Austria
+2530,FC Schalke 04,1195798,Mertcan Ayhan,D,43,8199999.0,2030-06-30,2026-11-28T17:34:52+00:00,fc-schalke-04,Schalke,S04,Germany,mertcan-ayhan,M. Ayhan,Mertcan Ayhan,,2006-09-08,190,Right,Türkiye
+2530,FC Schalke 04,831488,Nikola Katić,D,25,2200000.0,2028-06-30,2026-11-28T17:34:52+00:00,fc-schalke-04,Schalke,S04,Germany,nikola-katic,N. Katić,Nikola,Katic,1996-10-10,194,Right,Bosnia & Herzegovina
+2530,FC Schalke 04,377118,Robin Gosens,D,8,4099999.0,2027-06-30,2026-11-28T17:34:52+00:00,fc-schalke-04,Schalke,S04,Germany,robin-gosens,R. Gosens,Robin,Gosens,1994-07-05,183,Left,Germany
+2530,FC Schalke 04,814735,Timo Becker,D,5,1500000.0,2029-06-30,2026-11-28T17:34:52+00:00,fc-schalke-04,Schalke,S04,Germany,timo-becker,T. Becker,Timo,Becker,1997-03-25,186,Right,Germany
+2530,FC Schalke 04,1195734,Vitalie Becker,D,33,3100000.0,2030-06-30,2026-11-28T17:34:52+00:00,fc-schalke-04,Schalke,S04,Germany,vitalie-becker,V. Becker,Vitalie Becker,,2005-03-03,179,Left,Germany
+2530,FC Schalke 04,862011,Bryan Lasme,F,11,565000.0,2027-06-30,2026-11-28T17:34:52+00:00,fc-schalke-04,Schalke,S04,Germany,bryan-lasme,B. Lasme,Bryan,Lasme,1998-11-14,194,Right,France
+2530,FC Schalke 04,14990,Edin Džeko,F,10,905000.0,2027-06-30,2026-11-28T17:34:52+00:00,fc-schalke-04,Schalke,S04,Germany,edin-dzeko,E. Džeko,,,1986-03-17,193,Both,Bosnia & Herzegovina
+2530,FC Schalke 04,1149078,Emil Højlund,F,15,530000.0,2028-06-30,2026-11-28T17:34:52+00:00,fc-schalke-04,Schalke,S04,Germany,emil-hojlund,E. Højlund,Emil Höjlund,,2005-01-04,185,Right,Denmark
+2530,FC Schalke 04,786186,Hwang Hee-chan,F,7,2700000.0,2027-06-30,2026-11-28T17:34:52+00:00,fc-schalke-04,Schalke,S04,Germany,hwang-hee-chan,H. Hee-chan,Hwang,Hee-chan,1996-01-26,177,Right,South Korea
+2530,FC Schalke 04,902381,Junior Adamu,F,20,1900000.0,2029-06-30,2026-11-28T17:34:52+00:00,fc-schalke-04,Schalke,S04,Germany,chukwubuike-adamu,J. Adamu,,,2001-06-06,183,Right,Austria
+2530,FC Schalke 04,168943,Kenan Karaman,F,19,1700000.0,2028-06-30,2026-11-28T17:34:52+00:00,fc-schalke-04,Schalke,S04,Germany,kenan-karaman,K. Karaman,Kenan,Karaman,1994-03-05,189,Right,Türkiye
+2530,FC Schalke 04,861980,Moussa Sylla,F,9,5200000.0,2028-06-30,2026-11-28T17:34:52+00:00,fc-schalke-04,Schalke,S04,Germany,moussa-sylla,M. Sylla,Moussa,Sylla,1999-11-25,181,Left,Mali
+2530,FC Schalke 04,121908,Kevin Müller,G,22,280000.0,,2026-11-28T17:34:52+00:00,fc-schalke-04,Schalke,S04,Germany,kevin-muller,K. Müller,,,1991-03-15,190,Right,Germany
+2530,FC Schalke 04,174135,Loris Karius,G,1,1200000.0,2028-06-30,2026-11-28T17:34:52+00:00,fc-schalke-04,Schalke,S04,Germany,loris-karius,L. Karius,Loris,Karius,1993-06-22,190,Right,Germany
+2530,FC Schalke 04,962877,Adil Aouchiche,M,24,7600000.0,2030-06-30,2026-11-28T17:34:52+00:00,fc-schalke-04,Schalke,S04,Germany,adil-aouchiche,A. Aouchiche,Adil,Aouchiche,2002-07-15,181,Right,Algeria
+2530,FC Schalke 04,1046188,Adrian Gantenbein,M,17,850000.0,2028-06-30,2026-11-28T17:34:52+00:00,fc-schalke-04,Schalke,S04,Germany,adrian-gantenbein,A. Gantenbein,Adrian,Gantenbein,2001-04-18,183,Right,Switzerland
+2530,FC Schalke 04,869883,Dejan Ljubičić,M,21,3300000.0,2028-06-30,2026-11-28T17:34:52+00:00,fc-schalke-04,Schalke,S04,Germany,dejan-ljubicic,D. Ljubičić,Dejan,Ljubicic,1997-10-08,186,Both,Austria
+2530,FC Schalke 04,904994,Eric Ebimbe,M,29,4300000.0,2028-06-30,2026-11-28T17:34:52+00:00,fc-schalke-04,Schalke,S04,Germany,eric-ebimbe,E. Ebimbe,Eric,Ebimbe,2000-11-21,183,Right,Cameroon
+2530,FC Schalke 04,789714,Finn Porath,M,27,855000.0,2027-06-30,2026-11-28T17:34:52+00:00,fc-schalke-04,Schalke,S04,Germany,finn-porath,F. Porath,Finn,Porath,1997-02-23,179,Right,Germany
+2530,FC Schalke 04,579254,Janik Bachmann,M,14,450000.0,2027-06-30,2026-11-28T17:34:52+00:00,fc-schalke-04,Schalke,S04,Germany,janik-bachmann,J. Bachmann,Janik,Bachmann,1996-05-06,196,Right,Germany
+2530,FC Schalke 04,2255221,Luca Vozar,M,38,825000.0,2029-06-30,2026-11-28T17:34:52+00:00,fc-schalke-04,Schalke,S04,Germany,luca-vozar,L. Vozar,,,2007-05-06,173,Left,Germany
+2530,FC Schalke 04,872358,Ron Schallenberg,M,6,1900000.0,2027-06-30,2026-11-28T17:34:52+00:00,fc-schalke-04,Schalke,S04,Germany,ron-schallenberg,R. Schallenberg,Ron,Schallenberg,1998-10-06,183,Right,Germany
+2530,FC Schalke 04,981067,Satoshi Tanaka,M,13,4200000.0,2030-06-30,2026-11-28T17:34:52+00:00,fc-schalke-04,Schalke,S04,Germany,satoshi-tanaka,S. Tanaka,Satoshi,Tanaka,2002-08-13,175,Left,Japan
+2530,FC Schalke 04,1083338,Soufiane El-Faouzi,M,23,13000000.0,2030-06-30,2026-11-28T17:34:52+00:00,fc-schalke-04,Schalke,S04,Germany,soufian-el-faouzi,S. El-Faouzi,,,2002-07-13,178,Both,Morocco
+2676,Hamburger SV,1031283,David Møller Wolfe,D,3,11000000.0,2027-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,david-moller-wolfe,D. M. Wolfe,,,2002-04-23,185,Left,Norway
+2676,Hamburger SV,2524633,Jason Dean Bissi Mouelle,D,48,280000.0,2028-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,bissi-mouelle-jason-dean,J. D. B. Mouelle,,,2008-02-21,201,Right,Germany
+2676,Hamburger SV,801003,Jordan Torunarigha,D,23,4099999.0,2028-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,jordan-torunarigha,J. Torunarigha,Jordan,Torunarigha,1997-08-07,189,Left,Nigeria
+2676,Hamburger SV,1995000,Louis Lemke,D,37,5300000.0,2028-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,louis-lemke,L. Lemke,Louis Lemke,,2009-10-08,182,Left,Germany
+2676,Hamburger SV,880748,Mario Vušković,D,44,520000.0,2027-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,mario-vuskovic,M. Vušković,,,2001-11-16,189,Right,Croatia
+2676,Hamburger SV,973564,Nicolás Capaldo,D,24,8400000.0,2028-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,nicolas-capaldo,N. Capaldo,,,1998-09-14,178,Right,Argentina
+2676,Hamburger SV,826167,Sebastiaan Bornauw,D,33,5800000.0,2027-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,sebastiaan-bornauw,S. Bornauw,Sebastiaan,Bornauw,1999-03-22,190,Right,Belgium
+2676,Hamburger SV,2204961,Shafiq Nandja,D,43,1600000.0,2030-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,shafiq-nandja,S. Nandja,Shafiq,Nandja,2007-01-15,195,Right,Germany
+2676,Hamburger SV,999030,Warmed Omari,D,17,3900000.0,2030-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,omari-warmed,W. Omari,,,2000-04-23,185,Right,Comoros
+2676,Hamburger SV,1134470,Zakaria El Ouahdi,D,7,13000000.0,2031-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,zakaria-el-ouahdi,Z. E. Ouahdi,,,2001-12-31,172,Right,Morocco
+2676,Hamburger SV,1862226,Alexander Røssing-Lelesiit,F,38,4700000.0,2030-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,alexander-rossing-lelesiit,A. Røssing-Lelesiit,Alexander Røssing-Lelesiit,,2007-01-20,184,Right,Norway
+2676,Hamburger SV,2437638,Jannes von Diczelski,F,47,82000.0,2029-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,jannes-von-diczelski,J. v. Diczelski,Jannes von Diczelski,,2009-01-06,,,Germany
+2676,Hamburger SV,1568535,Otto Stange,F,19,5300000.0,2028-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,stange-otto,O. Stange,Otto Stange,,2007-02-09,185,Right,Germany
+2676,Hamburger SV,865057,Patson Daka,F,27,2900000.0,2027-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,patson-daka,P. Daka,,,1998-10-09,185,Right,Zambia
+2676,Hamburger SV,894396,Terem Moffi,F,9,5200000.0,2029-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,terem-moffi,T. Moffi,Terem,Moffi,1999-05-25,188,Left,Nigeria
+2676,Hamburger SV,135264,Yussuf Poulsen,F,15,935000.0,2027-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,yussuf-poulsen,Y. Poulsen,Yussuf,Poulsen,1994-06-15,193,Right,Denmark
+2676,Hamburger SV,113442,Daniel Fernandes,G,1,1300000.0,2028-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,daniel-fernandes,D. Fernandes,Daniel,Fernandes,1992-11-13,188,Right,Portugal
+2676,Hamburger SV,1030355,Sander Tangvik,G,12,2300000.0,2030-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,sander-tangvik,S. Tangvik,,,2002-11-29,193,Right,Norway
+2676,Hamburger SV,1000263,Albert Grønbæk,M,11,7400000.0,2030-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,albert-gronbaek,A. Grønbæk,,,2001-05-23,176,Right,Denmark
+2676,Hamburger SV,901892,Albert Sambi Lokonga,M,6,12400000.0,2028-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,albert-sambi-lokonga,A. Sambi Lokonga,Albert,Sambi Lokonga,1999-10-22,183,Right,Belgium
+2676,Hamburger SV,842526,Bakery Jatta,M,18,1000000.0,2029-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,bakery-jatta,B. Jatta,,,1998-06-06,184,Right,Gambia
+2676,Hamburger SV,1129527,Bilal Nadir,M,4,8300000.0,2029-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,bilal-nadir,B. Nadir,Bilal,Nadir,2003-11-27,178,Right,Morocco
+2676,Hamburger SV,904835,Fábio Vieira,M,20,13900000.0,2030-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,fabio-vieira,F. Vieira,Fabio,Vieira,2000-05-30,170,Left,Portugal
+2676,Hamburger SV,989203,Immanuel Pherai,M,10,1300000.0,2027-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,immanuel-pherai,I. Pherai,,,2001-04-25,175,Right,Suriname
+2676,Hamburger SV,1467703,Kofi Jeremy Amoako,M,22,3800000.0,2030-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,amoako-kofi-jeremy,K. J. Amoako,,,2005-05-06,186,Right,Germany
+2676,Hamburger SV,1158529,Martin Adeline,M,5,7400000.0,2030-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,martin-adeline,M. Adeline,Martin Adeline,,2003-12-02,180,Right,France
+2676,Hamburger SV,798303,Miro Muheim,M,28,4200000.0,2027-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,miro-muheim,M. Muheim,Miro,Muheim,1998-03-24,182,Left,Switzerland
+2676,Hamburger SV,1064305,Nicolai Remberg,M,21,8400000.0,2028-06-30,2026-11-28T17:34:55+00:00,hamburger-sv,HSV,HSV,Germany,nicolai-remberg,N. Remberg,Nicolai,Remberg,2000-06-19,187,Right,Germany
+36360,RB Leipzig,1859949,Abdoul Kone,D,2,13800000.0,2031-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,abdoul-kone,A. Koné,Abdoul Koné,,2005-04-22,191,Right,France
+36360,RB Leipzig,319857,Benjamin Henrichs,D,39,7600000.0,2028-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,benjamin-henrichs,B. Henrichs,Benjamin,Henrichs,1997-02-23,182,Both,Germany
+36360,RB Leipzig,976421,Castello Lukeba,D,23,49000000.0,2029-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,castello-lukeba,C. Lukeba,,,2002-12-17,184,Left,France
+36360,RB Leipzig,856076,David Raum,D,22,27000000.0,2027-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,david-raum,D. Raum,David,Raum,1998-04-22,180,Left,Germany
+36360,RB Leipzig,1994993,Jordy Sebastian,D,16,,,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,jordy-sebastian,J. Sebastian,Jordy Sebastian,,2009-01-16,184,Right,Germany
+36360,RB Leipzig,319853,Lukas Klostermann,D,16,3400000.0,2028-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,lukas-klostermann,L. Klostermann,Lukas,Klostermann,1996-06-03,188,Right,Germany
+36360,RB Leipzig,1146250,Max Finkgräfe,D,35,5400000.0,2030-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,finkgrafe-max,M. Finkgräfe,Max Finkgräfe,,2004-03-27,183,Left,Germany
+36360,RB Leipzig,1117223,Maxime Estève,D,3,26000000.0,2031-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,maxime-esteve,M. Estève,Maxime Estève,,2002-05-26,192,Left,France
+36360,RB Leipzig,856553,Ridle Baku,D,17,12800000.0,2027-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,ridle-baku,R. Baku,Ridle,Baku,1998-04-08,176,Right,Germany
+36360,RB Leipzig,136924,Willi Orbán,D,4,5500000.0,2027-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,willi-orban,W. Orbán,,,1992-11-03,186,Right,Hungary
+36360,RB Leipzig,1121923,Antonio Nusa,F,7,43000000.0,2029-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,antonio-nusa,A. Nusa,Antonio,Nusa,2005-04-17,180,Right,Norway
+36360,RB Leipzig,769333,Christopher Nkunku,F,28,26000000.0,2027-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,christopher-nkunku,C. Nkunku,Christopher,Nkunku,1997-11-14,177,Right,France
+36360,RB Leipzig,2420273,Israel Ogette,F,9,,,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,israel-ogette,I. Ogette,Israel,Ogette,2009-11-24,,,Germany
+36360,RB Leipzig,1088896,Johan Bakayoko,F,11,18600000.0,2030-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,johan-bakayoko,J. Bakayoko,Johan Bakayoko,,2003-04-20,179,Left,Belgium
+36360,RB Leipzig,1414933,Marc Guiu,F,9,11200000.0,2031-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,guiu-marc,M. Guiu,,,2006-01-04,187,Right,Spain
+36360,RB Leipzig,1133743,Rômulo,F,40,32000000.0,2030-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,romulo,Rômulo,Rômulo,,2002-02-08,193,Right,Brazil
+36360,RB Leipzig,2269705,Samba Konaté,F,45,4900000.0,2028-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,samba-konate,S. Konaté,,,2009-02-27,190,Right,France
+36360,RB Leipzig,1426577,Tidiam Gomis,F,27,16000000.0,2029-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,gomis-tidiam,T. Gomis,Tidiam Gomis,,2006-08-08,183,Right,France
+36360,RB Leipzig,148263,Leopold Zingerle,G,25,280000.0,2028-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,leopold-zingerle,L. Zingerle,Leopold,Zingerle,1994-04-10,182,Right,Germany
+36360,RB Leipzig,934385,Maarten Vandevoordt,G,26,16399999.0,2030-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,maarten-vandevoordt,M. Vandevoordt,Maarten,Vandevoordt,2002-02-26,192,Right,Belgium
+36360,RB Leipzig,22209,Ørjan Nyland,G,1,825000.0,2028-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,rjan-nyland,Ø. Nyland,,,1990-09-10,192,Right,Norway
+36360,RB Leipzig,1406171,Andrija Maksimović,M,30,8600000.0,2030-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,andrija-maksimovic,A. Maksimović,,,2007-06-05,182,Both,Serbia
+36360,RB Leipzig,1418623,Assan Ouédraogo,M,8,20000000.0,2029-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,assan-ouedraogo,A. Ouédraogo,Assan Ouédraogo,,2006-05-09,192,Right,Germany
+36360,RB Leipzig,1925472,Benno Kaltefleiter,M,37,,2029-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,benno-kaltefleiter,B. Kaltefleiter,Benno Kaltefleiter,,2008-02-14,189,Right,Germany
+36360,RB Leipzig,1198075,Brajan Gruda,M,10,29000000.0,2027-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,gruda-brajan,B. Gruda,Brajan Gruda,,2004-05-31,178,Left,Germany
+36360,RB Leipzig,825956,Christoph Baumgartner,M,14,42000000.0,2028-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,christoph-baumgartner,C. Baumgartner,Christoph,Baumgartner,1999-08-01,180,Right,Austria
+36360,RB Leipzig,1155383,Ezechiel Banzuzi,M,6,23000000.0,2030-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,ezechiel-banzuzi,E. Banzuzi,Ezechiel Banzuzi,,2005-02-16,191,Right,DR Congo
+36360,RB Leipzig,1128530,Neil El Aynaoui,M,21,29000000.0,2027-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,neil-el-aynaoui,N. El Aynaoui,Neil,El Aynaoui,2001-07-02,186,Right,Morocco
+36360,RB Leipzig,976575,Nicolas Seiwald,M,13,24000000.0,2028-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,nicolas-seiwald,N. Seiwald,Nicolas,Seiwald,2001-05-04,179,Right,Austria
+36360,RB Leipzig,1048650,Rocco Reitz,M,20,22000000.0,2031-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,rocco-reitz,R. Reitz,,,2002-05-29,175,Both,Germany
+36360,RB Leipzig,2002254,Toni Langsteiner,M,31,,,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,toni-langsteiner,T. Langsteiner,Toni Langsteiner,,2008-08-04,183,,Germany
+36360,RB Leipzig,1900995,Viggo Gebel,M,24,340000.0,2028-06-30,2026-11-28T17:34:58+00:00,rb-leipzig,Leipzig,RBL,Germany,viggo-gebel,V. Gebel,,,2007-11-22,175,Right,Germany
+2538,SC Freiburg,103442,Anthony Jung,D,5,580000.0,2027-06-30,2026-11-28T17:35:01+00:00,sc-freiburg,Freiburg,SCF,Germany,anthony-jung,A. Jung,Anthony,Jung,1991-11-03,186,Left,Germany
+2538,SC Freiburg,1195724,Berkay Yılmaz,D,27,6300000.0,,2026-11-28T17:35:01+00:00,sc-freiburg,Freiburg,SCF,Germany,yilmaz-berkay,B. Yılmaz,,,2005-02-25,182,Left,Türkiye
+2538,SC Freiburg,142231,Christian Günter,D,30,1900000.0,,2026-11-28T17:35:01+00:00,sc-freiburg,Freiburg,SCF,Germany,christian-gunter,C. Günter,,,1993-02-28,184,Left,Germany
+2538,SC Freiburg,1131339,Jordy Makengo,D,33,9700000.0,2028-06-30,2026-11-28T17:35:01+00:00,sc-freiburg,Freiburg,SCF,Germany,jordy-makengo,J. Makengo,Jordy,Makengo,2001-08-02,191,Left,DR Congo
+2538,SC Freiburg,142525,Lukas Kübler,D,17,1500000.0,,2026-11-28T17:35:01+00:00,sc-freiburg,Freiburg,SCF,Germany,lukas-kubler,L. Kübler,,,1992-08-30,183,Right,Germany
+2538,SC Freiburg,142259,Matthias Ginter,D,28,4800000.0,,2026-11-28T17:35:01+00:00,sc-freiburg,Freiburg,SCF,Germany,matthias-ginter,M. Ginter,Matthias,Ginter,1994-01-19,189,Right,Germany
+2538,SC Freiburg,1131337,Maximilian Rosenfelder,D,37,8400000.0,,2026-11-28T17:35:01+00:00,sc-freiburg,Freiburg,SCF,Germany,maximilian-rosenfelder,M. Rosenfelder,Maximilian,Rosenfelder,2003-02-10,186,Right,Germany
+2538,SC Freiburg,576266,Philipp Lienhart,D,3,9600000.0,,2026-11-28T17:35:01+00:00,sc-freiburg,Freiburg,SCF,Germany,philipp-lienhart,P. Lienhart,Philipp,Lienhart,1996-07-11,189,Right,Austria
+2538,SC Freiburg,979820,Philipp Treu,D,29,19100000.0,,2026-11-28T17:35:01+00:00,sc-freiburg,Freiburg,SCF,Germany,treu-philipp,P. Treu,,,2000-12-03,172,Right,Germany
+2538,SC Freiburg,1019321,Igor Matanović,F,31,29000000.0,,2026-11-28T17:35:01+00:00,sc-freiburg,Freiburg,SCF,Germany,igor-matanovic,I. Matanović,,,2003-03-31,197,Right,Croatia
+2538,SC Freiburg,1391315,Keisuke Goto,F,42,9300000.0,,2026-11-28T17:35:01+00:00,sc-freiburg,Freiburg,SCF,Germany,goto-keisuke,K. Goto,,,2005-06-03,191,Right,Japan
+2538,SC Freiburg,280009,Lucas Höler,F,9,2900000.0,,2026-11-28T17:35:01+00:00,sc-freiburg,Freiburg,SCF,Germany,lucas-holer,L. Höler,,,1994-07-10,184,Right,Germany
+2538,SC Freiburg,842858,Florian Müller,G,21,1200000.0,,2026-11-28T17:35:01+00:00,sc-freiburg,Freiburg,SCF,Germany,florian-muller,F. Müller,,,1997-11-13,190,Left,Germany
+2538,SC Freiburg,174341,Jannik Huth,G,24,435000.0,,2026-11-28T17:35:01+00:00,sc-freiburg,Freiburg,SCF,Germany,jannik-huth,J. Huth,Jannik,Huth,1994-04-15,185,Right,Germany
+2538,SC Freiburg,1083390,Mio Backhaus,G,1,14400000.0,,2026-11-28T17:35:01+00:00,sc-freiburg,Freiburg,SCF,Germany,mio-backhaus,M. Backhaus,Mio Backhaus,,2004-04-16,194,Right,Germany
+2538,SC Freiburg,1508537,Cyriaque Irié,M,22,8199999.0,,2026-11-28T17:35:01+00:00,sc-freiburg,Freiburg,SCF,Germany,cyriaque-irie,C. Irié,Cyriaque Irié,,2005-06-20,184,Left,Burkina Faso
+2538,SC Freiburg,1131002,Derry Scherhant,M,7,19400000.0,,2026-11-28T17:35:01+00:00,sc-freiburg,Freiburg,SCF,Germany,derry-scherhant,D. Scherhant,Derry,Scherhant,2002-11-10,184,Right,Germany
+2538,SC Freiburg,882019,Florent Muslija,M,23,1000000.0,2028-06-30,2026-11-28T17:35:01+00:00,sc-freiburg,Freiburg,SCF,Germany,florent-muslija,F. Muslija,,,1998-07-06,172,Right,Kosovo
+2538,SC Freiburg,836711,Jan-Niklas Beste,M,19,10800000.0,2030-06-30,2026-11-28T17:35:01+00:00,sc-freiburg,Freiburg,SCF,Germany,jan-niklas-beste,J. Beste,Jan-Niklas,Beste,1999-01-04,177,Left,Germany
+2538,SC Freiburg,569784,Maximilian Eggestein,M,8,10500000.0,,2026-11-28T17:35:01+00:00,sc-freiburg,Freiburg,SCF,Germany,maximilian-eggestein,M. Eggestein,Maximilian,Eggestein,1996-12-08,181,Right,Germany
+2538,SC Freiburg,914755,Patrick Osterhage,M,6,9700000.0,,2026-11-28T17:35:01+00:00,sc-freiburg,Freiburg,SCF,Germany,patrick-osterhage,P. Osterhage,Patrick,Osterhage,2000-02-01,183,Left,Germany
+2538,SC Freiburg,1030211,Rihito Yamamoto,M,20,7400000.0,2028-06-30,2026-11-28T17:35:01+00:00,sc-freiburg,Freiburg,SCF,Germany,rihito-yamamoto,R. Yamamoto,,,2001-12-12,179,Left,Japan
+2538,SC Freiburg,171961,Vincenzo Grifo,M,32,3700000.0,,2026-11-28T17:35:01+00:00,sc-freiburg,Freiburg,SCF,Germany,vincenzo-grifo,V. Grifo,Vincenzo,Grifo,1993-04-07,181,Right,Italy
+2538,SC Freiburg,990209,Yannick Engelhardt,M,16,11100000.0,,2026-11-28T17:35:01+00:00,sc-freiburg,Freiburg,SCF,Germany,yannick-engelhardt,Y. Engelhardt,Yannick,Engelhardt,2001-02-07,184,Right,Germany
+2538,SC Freiburg,1020422,Yuito Suzuki,M,14,29000000.0,,2026-11-28T17:35:01+00:00,sc-freiburg,Freiburg,SCF,Germany,yuito-suzuki,Y. Suzuki,,,2001-10-25,175,Right,Japan
+2561,SC Paderborn 07,844131,Felix Götze,D,20,2100000.0,,2026-11-28T17:35:04+00:00,sc-paderborn-07,Paderborn,PAD,Germany,felix-gotze,F. Götze,Felix,Gotze,1998-02-11,185,Right,Germany
+2561,SC Paderborn 07,1152342,Jano Ter-Horst,D,21,1900000.0,,2026-11-28T17:35:04+00:00,sc-paderborn-07,Paderborn,PAD,Germany,jano-ter-horst,J. Ter-Horst,Jano,Ter-Horst,2002-06-19,181,Right,Germany
+2561,SC Paderborn 07,1517850,Jonah Sticker,D,3,700000.0,,2026-11-28T17:35:04+00:00,sc-paderborn-07,Paderborn,PAD,Germany,sticker-jonah,J. Sticker,Jonah Sticker,,2004-05-08,180,Right,Germany
+2561,SC Paderborn 07,930702,Marcel Hoffmeier,D,33,860000.0,2028-06-30,2026-11-28T17:35:04+00:00,sc-paderborn-07,Paderborn,PAD,Germany,marcel-hoffmeier,M. Hoffmeier,Marcel,Hoffmeier,1999-07-15,180,Right,Germany
+2561,SC Paderborn 07,1083387,Mattes Hansen,D,22,2700000.0,,2026-11-28T17:35:04+00:00,sc-paderborn-07,Paderborn,PAD,Germany,mattes-hansen,M. Hansen,Mattes Hansen,,2004-05-15,183,Right,Germany
+2561,SC Paderborn 07,1137717,Tjark Lasse Scheller,D,25,2700000.0,,2026-11-28T17:35:04+00:00,sc-paderborn-07,Paderborn,PAD,Germany,tjark-lasse-scheller,T. L. Scheller,Tjark Lasse,Scheller,2002-01-12,192,Both,Germany
+2561,SC Paderborn 07,909485,Marvin Pieringer,F,18,2700000.0,,2026-11-28T17:35:04+00:00,sc-paderborn-07,Paderborn,PAD,Germany,marvin-pieringer,M. Pieringer,Marvin,Pieringer,1999-10-04,189,Right,Germany
+2561,SC Paderborn 07,907685,Oliver Batista Meier,F,7,1500000.0,,2026-11-28T17:35:04+00:00,sc-paderborn-07,Paderborn,PAD,Germany,oliver-batista-meier,O. Batista Meier,Oliver,Batista Meier,2001-02-16,178,Right,Germany
+2561,SC Paderborn 07,991824,Rayan Philippe,F,9,4099999.0,2027-06-30,2026-11-28T17:35:04+00:00,sc-paderborn-07,Paderborn,PAD,Germany,rayan-philippe,R. Philippe,,,2000-10-20,177,Left,France
+2561,SC Paderborn 07,1864750,Ruben Müller,F,2,1100000.0,,2026-11-28T17:35:04+00:00,sc-paderborn-07,Paderborn,PAD,Germany,ruben-muller,R. Müller,Ruben Müller,,2005-08-24,179,Right,Germany
+2561,SC Paderborn 07,1167764,Stefano Marino,F,30,1400000.0,,2026-11-28T17:35:04+00:00,sc-paderborn-07,Paderborn,PAD,Germany,stefano-marino,S. Marino,Stefano,Marino,2004-03-12,186,Right,Germany
+2561,SC Paderborn 07,826884,Steffen Tigges,F,27,680000.0,2027-06-30,2026-11-28T17:35:04+00:00,sc-paderborn-07,Paderborn,PAD,Germany,steffen-tigges,S. Tigges,Steffen,Tigges,1998-07-31,195,Left,Germany
+2561,SC Paderborn 07,246431,Sven Michel,F,11,310000.0,2027-06-30,2026-11-28T17:35:04+00:00,sc-paderborn-07,Paderborn,PAD,Germany,sven-michel,S. Michel,Sven,Michel,1990-07-15,178,Left,Germany
+2561,SC Paderborn 07,795006,Markus Schubert,G,1,515000.0,2028-06-30,2026-11-28T17:35:04+00:00,sc-paderborn-07,Paderborn,PAD,Germany,markus-schubert,M. Schubert,Markus,Schubert,1998-06-12,186,Right,Germany
+2561,SC Paderborn 07,1048651,Nahuel Noll,G,15,2300000.0,2027-06-30,2026-11-28T17:35:04+00:00,sc-paderborn-07,Paderborn,PAD,Germany,nahuel-noll,N. Noll,,,2003-03-17,188,Both,Germany
+2561,SC Paderborn 07,2020672,Clemens Lippmann,M,29,1100000.0,,2026-11-28T17:35:04+00:00,sc-paderborn-07,Paderborn,PAD,Germany,clemens-lippmann,C. Lippmann,Clemens,Lippmann,2006-06-29,183,Right,Germany
+2561,SC Paderborn 07,1604187,Deniz Zeitler,M,38,4099999.0,2027-06-30,2026-11-28T17:35:04+00:00,sc-paderborn-07,Paderborn,PAD,Germany,deniz-zeitler,D. Zeitler,Deniz,Zeitler,2006-12-13,181,Both,Germany
+2561,SC Paderborn 07,1129940,Gabriel Vidović,M,40,3100000.0,,2026-11-28T17:35:04+00:00,sc-paderborn-07,Paderborn,PAD,Germany,gabriel-vidovic,G. Vidović,,,2003-12-01,180,Right,Croatia
+2561,SC Paderborn 07,981788,Laurin Curda,M,17,4700000.0,,2026-11-28T17:35:04+00:00,sc-paderborn-07,Paderborn,PAD,Germany,laurin-curda,L. Curda,,,2001-10-30,181,Right,Germany
+2561,SC Paderborn 07,1152486,Laurin Ulrich,M,28,3700000.0,2027-06-30,2026-11-28T17:35:04+00:00,sc-paderborn-07,Paderborn,PAD,Germany,laurin-ulrich,L. Ulrich,Laurin Ulrich,,2005-01-31,180,Right,Germany
+2561,SC Paderborn 07,2076815,Niklas Mohr,M,24,465000.0,2030-06-30,2026-11-28T17:35:04+00:00,sc-paderborn-07,Paderborn,PAD,Germany,niklas-mohr,N. Mohr,Niklas,Mohr,2004-07-23,179,Left,Germany
+2561,SC Paderborn 07,820465,Raphael Obermair,M,23,1300000.0,2027-06-30,2026-11-28T17:35:04+00:00,sc-paderborn-07,Paderborn,PAD,Germany,raphael-obermair,R. Obermair,Raphael,Obermair,1996-04-01,182,Right,Philippines
+2561,SC Paderborn 07,1199101,Santiago Castañeda,M,5,6200000.0,,2026-11-28T17:35:04+00:00,sc-paderborn-07,Paderborn,PAD,Germany,castaneda-santiago,S. Castaneda,Santiago Castaneda,,2004-11-13,188,Right,USA
+2561,SC Paderborn 07,940567,Timur Gayret,M,44,410000.0,2029-06-30,2026-11-28T17:35:04+00:00,sc-paderborn-07,Paderborn,PAD,Germany,timur-gayret,T. Gayret,Timur,Gayret,1998-08-08,176,Left,Germany
+2561,SC Paderborn 07,800448,Tom Baack,M,6,565000.0,,2026-11-28T17:35:04+00:00,sc-paderborn-07,Paderborn,PAD,Germany,tom-baack,T. Baack,Tom,Baack,1999-03-13,180,Right,Germany
+2598,SV 07 Elversberg,1215028,Felix Keidel,D,43,4900000.0,2028-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,felix-keidel,F. Keidel,Felix Keidel,,2003-06-14,178,Right,Germany
+2598,SV 07 Elversberg,787816,Florian Yves Le Joncour,D,3,480000.0,2027-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,florian-yves-le-joncour,F. Le Joncour,Florian Yves,Le Joncour,1995-02-03,192,Left,France
+2598,SV 07 Elversberg,254411,Jan Gyamerah,D,30,980000.0,2027-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,jan-gyamerah,J. Gyamerah,Jan,Gyamerah,1995-06-18,184,Right,Ghana
+2598,SV 07 Elversberg,997175,Lasse Günther,D,21,3600000.0,2030-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,lasse-gunther,L. Günther,,,2003-03-21,183,Left,Germany
+2598,SV 07 Elversberg,964603,Luca Sirch,D,26,2300000.0,2029-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,luca-sirch,L. Sirch,Luca,Sirch,1999-06-14,185,Both,Germany
+2598,SV 07 Elversberg,1393424,Luis Seifert,D,4,205000.0,2028-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,luis-seifert,L. Seifert,Luis,Seifert,2004-01-26,185,Right,Germany
+2598,SV 07 Elversberg,990105,Lukas Finn Pinckert,D,19,2300000.0,2028-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,lukas-finn-pinckert,L. Pinckert,Lukas Finn,Pinckert,2000-01-22,189,Right,Germany
+2598,SV 07 Elversberg,846398,Maximilian Rohr,D,31,960000.0,2028-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,maximilian-rohr,M. Rohr,Maximilian,Rohr,1995-06-27,195,Both,Germany
+2598,SV 07 Elversberg,900264,Nicholas Mickelson,D,2,970000.0,2027-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,nicholas-mickelson,N. Mickelson,Nicholas,Mickelson,1999-07-24,179,Right,Thailand
+2598,SV 07 Elversberg,1432398,David Mokwa,F,42,6600000.0,2029-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,david-mokwa,D. Mokwa,David Mokwa,,2004-05-03,181,Left,France
+2598,SV 07 Elversberg,842212,Luca Pfeiffer,F,16,480000.0,2028-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,luca-pfeiffer,L. Pfeiffer,Luca,Pfeiffer,1996-08-20,196,Right,Germany
+2598,SV 07 Elversberg,254133,Luca Schnellbacher,F,24,480000.0,2028-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,luca-schnellbacher,L. Schnellbacher,Luca,Schnellbacher,1994-05-06,183,Right,Germany
+2598,SV 07 Elversberg,1017574,Noel Futkeu,F,9,5800000.0,2027-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,noel-futkeu,N. Futkeu,Noel,Futkeu,2002-12-06,183,Right,Germany
+2598,SV 07 Elversberg,2069061,Raif Adam,F,15,480000.0,2029-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,raif-adam,R. Adam,,,2005-09-07,188,Left,Germany
+2598,SV 07 Elversberg,2478053,Elias Etringer,G,12,,2029-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,elias-etringer,E. Etringer,Elias,Etringer,2007-11-24,191,Right,Germany
+2598,SV 07 Elversberg,26767,Frank Lehmann,G,1,97000.0,2027-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,frank-lehmann,F. Lehmann,,,1989-04-29,192,Right,Germany
+2598,SV 07 Elversberg,1131080,Nicolas Kristof,G,20,2300000.0,2029-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,nicolas-kristof,N. Kristof,Nicolas Kristof,,1999-12-20,186,Both,Austria
+2598,SV 07 Elversberg,142470,Tim Boss,G,28,215000.0,2027-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,tim-boss,T. Boss,Tim,Boss,1993-06-28,185,Both,Germany
+2598,SV 07 Elversberg,817978,Amara Condé,M,6,830000.0,2028-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,amara-conde,A. Condé,Amara,Conde,1997-01-06,173,Right,Germany
+2598,SV 07 Elversberg,1134578,Cole Campbell,M,39,5700000.0,2030-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,cole-campbell,C. Campbell,,,2006-02-20,170,Left,USA
+2598,SV 07 Elversberg,1414916,Francis Onyeka,M,40,12800000.0,2027-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,onyeka-francis,F. Onyeka,,,2007-04-29,186,Left,Germany
+2598,SV 07 Elversberg,1131347,Frederik Schmahl,M,17,820000.0,2027-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,frederik-schmahl,F. Schmahl,Frederik,Schmahl,2002-12-21,183,Right,Germany
+2598,SV 07 Elversberg,960017,Lukas Petkov,M,25,4700000.0,2027-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,lukas-petkov,L. Petkov,Lukas,Petkov,2000-11-01,183,Both,Bulgaria
+2598,SV 07 Elversberg,1153365,Maurice Krattenmacher,M,7,5300000.0,2030-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,maurice-krattenmacher,M. Krattenmacher,,,2005-08-11,180,Both,Germany
+2598,SV 07 Elversberg,1469995,Noah Darvich,M,10,4800000.0,2027-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,darvich-noah,N. Darvich,Noah Darvich,,2006-09-25,184,Left,Germany
+2598,SV 07 Elversberg,887457,Tom Zimmerschied,M,29,1600000.0,2029-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,tom-zimmerschied,T. Zimmerschied,Tom,Zimmerschied,1998-09-22,180,Right,Germany
+2598,SV 07 Elversberg,942336,Łukasz Poręba,M,8,4099999.0,2029-06-30,2026-11-28T17:35:07+00:00,sv-07-elversberg,Elversberg,ELV,Germany,lukasz-poreba,Ł. Poręba,Lukasz,Poreba,2000-03-13,179,Right,Poland
+2534,SV Werder Bremen,851254,Amos Pieper,D,5,3900000.0,,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,amos-pieper,A. Pieper,Amos,Pieper,1998-01-17,191,Right,Germany
+2534,SV Werder Bremen,933398,Felix Agu,D,27,3700000.0,2027-06-30,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,felix-agu,F. Agu,Felix,Agu,1999-09-27,180,Right,Nigeria
+2534,SV Werder Bremen,825771,Marco Friedl,D,32,10600000.0,2028-06-30,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,marco-friedl,M. Friedl,Marco,Friedl,1998-03-16,187,Left,Austria
+2534,SV Werder Bremen,1568521,Mick Schmetgens,D,33,3300000.0,2029-06-30,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,mick-schmetgens,M. Schmetgens,Mick Schmetgens,,2007-09-09,190,Right,Germany
+2534,SV Werder Bremen,982315,Moussa Ndiaye,D,16,3900000.0,2027-06-30,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,moussa-ndiaye,M. Ndiaye,,,2002-06-18,181,Left,Senegal
+2534,SV Werder Bremen,229544,Niklas Stark,D,4,1800000.0,,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,niklas-stark,N. Stark,Niklas,Stark,1995-04-14,190,Right,Germany
+2534,SV Werder Bremen,960114,Olivier Deman,D,2,4800000.0,2028-06-30,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,olivier-deman,O. Deman,Olivier,Deman,2000-04-06,181,Left,Belgium
+2534,SV Werder Bremen,1173623,Oskar Wójcik,D,3,5400000.0,2031-06-30,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,oskar-wojcik,O. Wojcik,,,2003-07-21,191,Right,Poland
+2534,SV Werder Bremen,352290,Cédric Itten,F,26,1600000.0,2029-06-30,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,cedric-itten,C. Itten,,,1996-12-27,189,Right,Switzerland
+2534,SV Werder Bremen,1067120,Eren Dinkçi,F,18,5400000.0,2027-06-30,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,eren-dinkci,E. Dinkçi,Eren,Dinkci,2001-12-13,188,Right,Türkiye
+2534,SV Werder Bremen,1005343,Justin Njinmah,F,11,5300000.0,2028-06-30,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,justin-njinmah,J. Njinmah,Justin,Njinmah,2000-11-15,185,Right,Germany
+2534,SV Werder Bremen,1166832,Keke Topp,F,9,3100000.0,2028-06-30,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,keke-topp,K. Topp,Keke,Topp,2004-03-25,192,Right,Germany
+2534,SV Werder Bremen,2198657,Kenny Quetant,F,19,3100000.0,2030-06-30,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,kenny-quetant,K. Quetant,Kenny,Quetant,2006-07-17,187,Right,Haiti
+2534,SV Werder Bremen,815612,Marco Grüll,F,17,5400000.0,,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,marco-grull,M. Grüll,Marco,Grull,1998-07-06,182,Both,Austria
+2534,SV Werder Bremen,132645,Niclas Füllkrug,F,10,3700000.0,2027-06-30,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,niclas-fullkrug,N. Füllkrug,,,1993-02-09,188,Right,Germany
+2534,SV Werder Bremen,2160258,Paul Erevbenagie,F,38,1500000.0,,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,paul-erevbenagie,P. Erevbenagie,Paul Erevbenagie,,2007-08-19,182,Both,Germany
+2534,SV Werder Bremen,1864786,Salim Musah,F,29,2100000.0,2028-06-30,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,salim-musah,S. Musah,,,2006-02-22,198,Right,Germany
+2534,SV Werder Bremen,282073,Alexander Schlager,G,30,1400000.0,2029-06-30,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,alexander-schlager,A. Schlager,Alexander,Schlager,1996-02-01,184,Right,Austria
+2534,SV Werder Bremen,991591,Karl Hein,G,1,3900000.0,2030-06-30,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,karl-hein,K. Hein,,,2002-04-13,193,Right,Estonia
+2534,SV Werder Bremen,94411,Markus Kolke,G,25,330000.0,,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,markus-kolke,M. Kolke,,,1990-08-18,187,Right,Germany
+2534,SV Werder Bremen,1174761,Arthur,M,13,7400000.0,2027-06-30,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,arthur,Arthur,Arthur,,2003-03-17,173,Right,Brazil
+2534,SV Werder Bremen,1137584,Chuki,M,20,10900000.0,2030-06-30,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,chuky,Chuki,,,2004-04-29,176,Left,Spain
+2534,SV Werder Bremen,1141977,Dariusz Stalmach,M,23,2700000.0,,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,dariusz-stalmach,D. Stalmach,Dariusz Stalmach,,2005-12-08,182,Both,Poland
+2534,SV Werder Bremen,1823917,Darwin Soylu,M,34,470000.0,,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,darwin-soylu,D. Soylu,Darwin Soylu,,2007-03-23,176,Left,Türkiye
+2534,SV Werder Bremen,830142,Jens Stage,M,6,10300000.0,2028-06-30,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,jens-stage,J. Stage,Jens,Stage,1996-11-08,187,Right,Denmark
+2534,SV Werder Bremen,893586,Ludovit Reis,M,15,3100000.0,2029-06-30,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,ludovit-reis,L. Reis,,,2000-06-01,178,Right,Slovakia
+2534,SV Werder Bremen,138150,Mitchell Weiser,M,8,2700000.0,2027-06-30,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,mitchell-weiser,M. Weiser,Mitchell,Weiser,1994-04-21,176,Right,Germany
+2534,SV Werder Bremen,826171,Senne Lynen,M,14,7300000.0,2030-06-30,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,senne-lynen,S. Lynen,Senne,Lynen,1999-02-19,182,Right,Belgium
+2534,SV Werder Bremen,1165722,Skelly Alvero,M,28,970000.0,2028-06-30,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,skelly-alvero,S. Alvero,Skelly Alvero,,2002-05-04,202,Right,France
+2534,SV Werder Bremen,996940,Youri Regeer,M,44,4700000.0,2027-06-30,2026-11-28T17:35:10+00:00,sv-werder-bremen,Bremen,SVW,Germany,youri-regeer,Y. Regeer,,,2003-08-18,177,Right,Netherlands
+2569,TSG Hoffenheim,1000269,Albian Hajdari,D,21,24000000.0,2031-06-30,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,albian-hajdari,A. Hajdari,,,2003-05-18,189,Left,Kosovo
+2569,TSG Hoffenheim,828571,Bernardo,D,13,3700000.0,2027-06-30,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,bernardo,Bernardo,Bernardo Fernandes,Bernardo,1995-05-14,186,Left,Brazil
+2569,TSG Hoffenheim,790977,Koki Machida,D,28,5800000.0,2029-06-30,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,koki-machida,K. Machida,Koki,Machida,1997-08-25,190,Left,Japan
+2569,TSG Hoffenheim,1387012,Mats Rots,D,39,14900000.0,2031-06-30,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,mats-rots,M. Rots,,,2006-03-11,190,Left,Netherlands
+2569,TSG Hoffenheim,1861981,Natnael Abraha,D,29,1100000.0,,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,natnael-abraha,N. Abraha,Natnael Abraha,,2008-03-14,179,Right,Germany
+2569,TSG Hoffenheim,857740,Ozan Kabak,D,5,14600000.0,2030-06-30,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,ozan-kabak,O. Kabak,Ozan,Kabak,2000-03-25,185,Right,Türkiye
+2569,TSG Hoffenheim,957615,Robin Hranáč,D,2,10900000.0,2028-06-30,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,robin-hranac,R. Hranáč,,,2000-01-29,189,Right,Czechia
+2569,TSG Hoffenheim,1885630,Sean Dulic,D,4,1200000.0,2030-06-30,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,sean-dulic,S. Dulic,Sean,Dulic,2005-01-05,187,Both,Germany
+2569,TSG Hoffenheim,944899,Valentin Gendrey,D,15,6300000.0,2028-06-30,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,valentin-gendrey,V. Gendrey,,,2000-06-21,179,Right,France
+2569,TSG Hoffenheim,1150373,Valentin Lässig,D,47,775000.0,,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,valentin-lassig,V. Lässig,Valentin,Lassig,2003-03-03,177,Left,Germany
+2569,TSG Hoffenheim,138024,Vladimír Coufal,D,34,2400000.0,2028-06-30,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,vladimir-coufal,V. Coufal,,,1992-08-22,179,Right,Czechia
+2569,TSG Hoffenheim,1180758,Adam Daghim,F,14,14100000.0,2031-06-30,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,adam-daghim,A. Daghim,,,2005-09-28,186,Left,Denmark
+2569,TSG Hoffenheim,963801,Adam Hložek,F,10,10300000.0,2029-06-30,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,adam-hlozek,A. Hložek,Adam,Hlozek,2002-07-25,186,Right,Czechia
+2569,TSG Hoffenheim,67647,Andrej Kramarić,F,27,2700000.0,2028-06-30,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,andrej-kramaric,A. Kramarić,,,1991-06-19,177,Right,Croatia
+2569,TSG Hoffenheim,1010117,Fisnik Asllani,F,11,31000000.0,2029-06-30,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,fisnik-asllani,F. Asllani,,,2002-08-08,191,Both,Kosovo
+2569,TSG Hoffenheim,1418703,Max Moerstedt,F,9,7600000.0,2030-06-30,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,max-moerstedt,M. Moerstedt,Max Moerstedt,,2006-01-15,194,Right,Germany
+2569,TSG Hoffenheim,1014290,Tim Lemperle,F,19,15300000.0,2031-06-30,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,tim-lemperle,T. Lemperle,,,2002-02-05,186,Right,Germany
+2569,TSG Hoffenheim,943550,Luca Philipp,G,37,705000.0,,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,luca-philipp,L. Philipp,Luca,Philipp,2000-11-28,192,Right,Germany
+2569,TSG Hoffenheim,1196091,Lukas Petersson,G,36,570000.0,,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,lukas-petersson,L. Petersson,Lukas,Petersson,2004-02-09,193,Right,Iceland
+2569,TSG Hoffenheim,40244,Oliver Baumann,G,1,2700000.0,2028-06-30,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,oliver-baumann,O. Baumann,,,1990-06-02,185,Right,Germany
+2569,TSG Hoffenheim,978062,Alexander Prass,M,22,8700000.0,2028-06-30,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,alexander-prass,A. Prass,,,2001-05-26,180,Left,Austria
+2569,TSG Hoffenheim,1185359,Bambasé Conté,M,20,6600000.0,,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,bambase-conte,B. Conté,Bambase,Conte,2003-07-07,178,Left,Germany
+2569,TSG Hoffenheim,2077300,Cajetan Lenz,M,32,9600000.0,2031-06-30,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,cajetan-lenz,C. Lenz,,,2006-06-16,190,Right,Germany
+2569,TSG Hoffenheim,1493305,Leon Avdullahu,M,7,33000000.0,2031-06-30,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,leon-avdullahu,L. Avdullahu,Leon,Avdullahu,2004-02-23,185,Right,Kosovo
+2569,TSG Hoffenheim,1838178,Luis Engelns,M,16,2700000.0,,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,engelns-luis,L. Engelns,Luis Engelns,,2007-03-11,188,Right,Germany
+2569,TSG Hoffenheim,1637689,Nathan De Cat,M,17,25000000.0,2031-06-30,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,nathan-de-cat,N. D. Cat,Nathan De Cat,,2008-07-19,192,Right,Belgium
+2569,TSG Hoffenheim,987504,Patrick Wimmer,M,8,11100000.0,2031-06-30,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,patrick-wimmer,P. Wimmer,,,2001-05-30,182,Right,Austria
+2569,TSG Hoffenheim,916946,Wouter Burger,M,18,21000000.0,,2026-11-28T17:35:13+00:00,tsg-hoffenheim,Hoffenheim,TSG,Germany,wouter-burger,W. Burger,Wouter,Burger,2001-02-16,190,Left,Netherlands
+2677,VfB Stuttgart,1979970,Ameen Al-Dakhil,D,2,3100000.0,2028-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,al-dhakil,A. Al-Dakhil,Ameen,Al-Dakhil,2002-03-06,185,Right,Belgium
+2677,VfB Stuttgart,826205,Dan Zagadou,D,23,1900000.0,2027-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,dan-zagadou,D. Zagadou,Dan,Zagadou,1999-06-03,196,Left,France
+2677,VfB Stuttgart,1418649,Finn Jeltsch,D,29,32000000.0,2030-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,jeltsch-finn,F. Jeltsch,Finn Jeltsch,,2006-07-17,188,Both,Germany
+2677,VfB Stuttgart,863271,Jeff Chabot,D,24,15500000.0,2028-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,julian-chabot,J. Chabot,,,1998-02-12,194,Left,Germany
+2677,VfB Stuttgart,906278,Josha Vagnoman,D,4,12400000.0,2028-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,josha-vagnoman,J. Vagnoman,Josha,Vagnoman,2000-12-11,186,Right,Germany
+2677,VfB Stuttgart,962898,Leonidas Stergiou,D,20,2100000.0,2028-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,leonidas-stergiou,L. Stergiou,Leonidas,Stergiou,2002-03-03,180,Right,Switzerland
+2677,VfB Stuttgart,1009334,Lorenz Assignon,D,22,8700000.0,2029-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,lorenz-assignon,L. Assignon,,,2000-06-22,179,Right,France
+2677,VfB Stuttgart,1127823,Luca Jaquez,D,14,10700000.0,2029-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,luca-jaquez,L. Jaquez,,,2003-06-02,187,Right,Switzerland
+2677,VfB Stuttgart,788949,Maximilian Mittelstädt,D,7,19800000.0,2028-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,maximilian-mittelstadt,M. Mittelstädt,Maximilian,Mittelstadt,1997-03-18,178,Left,Germany
+2677,VfB Stuttgart,916943,Ramon Hendriks,D,3,24000000.0,2028-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,ramon-hendriks,R. Hendriks,Ramon,Hendriks,2001-07-18,189,Left,Netherlands
+2677,VfB Stuttgart,794298,Deniz Undav,F,26,20000000.0,2029-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,deniz-undav,D. Undav,Deniz,Undav,1996-07-19,179,Both,Germany
+2677,VfB Stuttgart,1127790,Dženan Pejčinović,F,17,27000000.0,2031-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,dzenan-pejcinovic,D. Pejčinović,,,2005-02-15,188,Left,Germany
+2677,VfB Stuttgart,878081,Ermedin Demirović,F,9,20000000.0,2028-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,ermedin-demirovic,E. Demirović,Ermedin,Demirovic,1998-03-25,184,Right,Bosnia & Herzegovina
+2677,VfB Stuttgart,1150938,Leo Sauer,F,44,14000000.0,2031-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,sauer-leo,L. Sauer,Leo Sauer,,2005-12-16,184,Right,Slovakia
+2677,VfB Stuttgart,983540,Tiago Tomás,F,8,14600000.0,2029-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,tiago-tomas,T. Tomás,,,2002-06-16,180,Right,Portugal
+2677,VfB Stuttgart,1195736,Dennis Seimen,G,41,9500000.0,2029-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,seimen-dennis,D. Seimen,Dennis Seimen,,2005-12-01,191,Left,Germany
+2677,VfB Stuttgart,152463,Fabian Bredlow,G,1,1000000.0,2027-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,fabian-bredlow,F. Bredlow,Fabian,Bredlow,1995-03-02,191,Right,Germany
+2677,VfB Stuttgart,222770,Marius Funk,G,33,290000.0,2028-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,marius-funk,M. Funk,Marius,Funk,1996-01-01,187,Right,Germany
+2677,VfB Stuttgart,930339,Stefan Drljača,G,46,280000.0,2027-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,stefan-drljaca,S. Drljača,Stefan,Drljaca,1999-04-20,191,Right,Germany
+2677,VfB Stuttgart,901882,Angelo Stiller,M,6,46000000.0,2028-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,angelo-stiller,A. Stiller,Angelo,Stiller,2001-04-04,183,Left,Germany
+2677,VfB Stuttgart,801030,Atakan Karazor,M,16,5500000.0,2028-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,atakan-karazor,A. Karazor,Atakan,Karazor,1996-10-13,190,Right,Türkiye
+2677,VfB Stuttgart,1126569,Bilal El Khannouss,M,11,32000000.0,2030-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,bilal-el-khannouss,B. E. Khannouss,Bilal,El Khannouss,2004-05-10,180,Right,Morocco
+2677,VfB Stuttgart,891510,Chris Führich,M,10,11600000.0,2028-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,chris-fuhrich,C. Führich,Chris,Fuhrich,1998-01-09,178,Right,Germany
+2677,VfB Stuttgart,1961772,Ertugrul Yigit,M,10,775000.0,2029-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,ertugrul-yigit,E. Yigit,Ertugrul Yigit,,2009-01-08,180,Right,Germany
+2677,VfB Stuttgart,253993,Grischa Prömel,M,21,3600000.0,2029-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,grischa-promel,G. Prömel,,,1995-01-09,182,Both,Germany
+2677,VfB Stuttgart,990201,Jamie Leweling,M,18,37000000.0,2029-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,jamie-leweling,J. Leweling,Jamie,Leweling,2001-02-26,184,Both,Germany
+2677,VfB Stuttgart,1418665,Jarzinho Malanga,M,43,1300000.0,2028-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,jarzinho-malanga,J. Malanga,Jarzinho Malanga,,2006-07-10,179,Right,Germany
+2677,VfB Stuttgart,1146132,Justin Diehl,M,31,1100000.0,2029-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,diehl-justin,J. Diehl,Justin Diehl,,2004-11-27,174,Right,Germany
+2677,VfB Stuttgart,861981,Nikolas Nartey,M,28,10300000.0,2028-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,nikolas-nartey,N. Nartey,Nikolas,Nartey,2000-02-22,185,Left,Denmark
+2677,VfB Stuttgart,1566307,Yanik Spalt,M,47,3900000.0,2028-06-30,2026-11-28T17:35:16+00:00,vfb-stuttgart,Stuttgart,VFB,Germany,yanik-spalt,Y. Spalt,Yanik Spalt,,2007-09-03,176,Left,Austria

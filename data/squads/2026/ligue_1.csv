@@ -1,0 +1,511 @@
+team_source_id,team_name,player_source_id,player_name,player_position,jersey_number,market_value,contract_until,captured_at,team_slug,team_short_name,team_name_code,team_country,player_slug,player_short_name,player_first_name,player_last_name,player_date_of_birth,player_height_cm,player_preferred_foot,player_country
+1646,AJ Auxerre,2270624,Ackah-Tidiane Thiongane-Zoukrou,D,15,,2029-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,ackah-tidiane-thiongane-zoukrou,A. Thiongane-Zoukrou,Ackah-Tidiane Thiongane-Zoukrou,,2008-09-13,,Right,France
+1646,AJ Auxerre,1974202,Alvin Petit Dol,D,38,,,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,alvin-petit-dol,A. P. Dol,Alvin Petit Dol,,2006-11-05,175,Right,France
+1646,AJ Auxerre,817979,Axel Tuanzebe,D,4,4600000.0,2027-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,axel-tuanzebe,A. Tuanzebe,Axel,Tuanzebe,1997-11-14,185,Right,DR Congo
+1646,AJ Auxerre,987491,Bryan Okoh,D,24,4099999.0,2029-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,bryan-okoh,B. Okoh,,,2003-05-16,191,Left,Switzerland
+1646,AJ Auxerre,1492311,Christ Makosso,D,15,2100000.0,2030-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,christ-makosso,C. Makosso,Christ Makosso,,2004-05-09,192,Right,Congo Republic
+1646,AJ Auxerre,1387156,Clement Akpa,D,92,8700000.0,2028-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,akpa-clement,C. Akpa,Clément Akpa,,2001-11-24,183,Left,Côte d'Ivoire
+1646,AJ Auxerre,1974210,Elikya Legros,D,35,2100000.0,2030-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,elikya-legros,E. Legros,Elikya Legros,,2008-06-06,188,Right,France
+1646,AJ Auxerre,1005648,Fredrik Oppegård,D,22,1600000.0,2028-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,fredrik-oppegard,F. Oppegård,,,2002-08-07,175,Left,Norway
+1646,AJ Auxerre,1177351,Lamine Sy,D,27,2700000.0,2030-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,lamine-sy,L. Sy,Lamine Sy,,2002-08-10,171,Right,Senegal
+1646,AJ Auxerre,1087805,Marvin Senaya,D,29,3100000.0,2029-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,marvin-senaya,M. Senaya,Marvin Senaya,,2001-01-28,179,Right,Ghana
+1646,AJ Auxerre,2661513,Mohamed Coulibaly,D,,,2029-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,mohamed-coulibaly,M. Coulibaly,Mohamed,Coulibaly,2008-11-11,190,Both,France
+1646,AJ Auxerre,1510503,Sekou Fofana,D,93,1300000.0,2030-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,sekou-fofana,S. Fofana,,,2003-03-25,178,Left,Côte d'Ivoire
+1646,AJ Auxerre,996951,Sinaly Diomandé,D,20,6600000.0,2027-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,sinaly-diomande,S. Diomandé,,,2001-04-09,184,Right,Côte d'Ivoire
+1646,AJ Auxerre,1897492,Telli Siwe,D,13,,2027-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,telli-siwe,T. Siwe,Telli,Siwe,2004-12-13,185,Right,France
+1646,AJ Auxerre,993451,Cameron Archer,F,9,6300000.0,2027-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,cameron-archer,C. Archer,,,2001-12-08,181,Right,England
+1646,AJ Auxerre,867440,Danny Namaso,F,10,5700000.0,2029-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,danny-namaso,D. Namaso,Danny,Namaso,2000-08-28,182,Right,Cameroon
+1646,AJ Auxerre,2409356,Mamoudou Cissokho,F,44,210000.0,2029-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,mamoudou-cissokho,M. Cissokho,Mamoudou Cissokho,,2007-12-20,181,Right,France
+1646,AJ Auxerre,1401005,Remy Labeau Lascary,F,3,3900000.0,2027-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,remy-labeau-lascary,R. Lascary,Remy Labeau,Lascary,2003-03-03,184,Right,Guadeloupe
+1646,AJ Auxerre,1927696,Ryan Rodin,F,31,,,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,ryan-rodin,R. Rodin,Ryan Rodin,,2006-03-01,194,Right,France
+1646,AJ Auxerre,1974226,Yvan Zaddy,F,41,,,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,yvan-zaddy,Y. Zaddy,Yvan Zaddy,,2006-05-01,,Right,Côte d'Ivoire
+1646,AJ Auxerre,2221903,Louis Mezerette,G,37,,,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,louis-mezerette,L. Mezerette,Louis Mezerette,,2006-08-28,184,Right,France
+1646,AJ Auxerre,1440545,Mamadou Diop,G,23,1800000.0,2030-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,diop-mamadou,M. Diop,Mamadou Diop,,2000-01-03,204,Right,Mauritania
+1646,AJ Auxerre,155717,Paul Nardi,G,1,1300000.0,2028-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,paul-nardi,P. Nardi,Paul,Nardi,1994-05-18,187,Right,France
+1646,AJ Auxerre,1936455,Aristide Zossou,M,77,2700000.0,2030-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,aristide-zossou,A. Zossou,Aristide,Zossou,2005-06-14,178,Right,Côte d'Ivoire
+1646,AJ Auxerre,1149123,Arthur Piedfort,M,46,4700000.0,2030-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,arthur-piedfort,A. Piedfort,Arthur Piedfort,,2005-02-01,186,Right,Belgium
+1646,AJ Auxerre,782240,Assane Dioussé,M,18,530000.0,2027-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,assane-diousse,A. Dioussé,Assane,Diousse,1997-09-20,175,Left,Senegal
+1646,AJ Auxerre,1151803,Kévin Danois,M,5,21000000.0,2029-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,kevin-danois,K. Danois,Kévin Danois,,2004-06-28,183,Right,France
+1646,AJ Auxerre,1974223,Lamfia Dioubaté,M,34,,2029-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,lamfia-dioubate,L. Dioubaté,Lamfia Dioubaté,,2007-07-18,,,France
+1646,AJ Auxerre,997104,Naouirou Ahamada,M,8,2900000.0,2027-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,naouirou-ahamada,N. Ahamada,,,2002-03-29,183,Right,France
+1646,AJ Auxerre,996908,Pierre Ekwah,M,17,1900000.0,2027-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,pierre-ekwah,P. Ekwah,,,2002-01-15,187,Right,France
+1646,AJ Auxerre,1634397,Rayan Mandengue,M,32,430000.0,2028-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,rayan-mandengue,R. Mandengue,Rayan Mandengue,,2006-01-06,179,Left,Cameroon
+1646,AJ Auxerre,913942,Romain Faivre,M,21,4300000.0,2027-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,romain-faivre,R. Faivre,,,1998-07-14,180,Left,France
+1646,AJ Auxerre,1927719,Tidiane Devernois,M,36,290000.0,2030-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,tidiane-devernois,T. Devernois,Tidiane Devernois,,2007-10-18,187,Right,France
+1646,AJ Auxerre,2052700,Xiangxin Wei,M,49,325000.0,2031-06-30,2026-11-28T17:36:27+00:00,auxerre,Auxerre,AJA,France,wei-xiangxin,X. Wei,Wei Xiangxin,,2008-03-05,188,Right,China
+1653,AS Monaco,1407848,Christian Mawissa,D,13,13700000.0,2029-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,christian-mawissa,C. Mawissa,Christian,Mawissa,2005-04-18,184,Left,France
+1653,AS Monaco,146101,Eric Dier,D,15,3600000.0,2028-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,eric-dier,E. Dier,Eric,Dier,1994-01-15,191,Both,England
+1653,AS Monaco,1925480,Ilane Touré,D,49,280000.0,2028-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,ilane-toure,I. Touré,Ilane Touré,,2006-08-04,180,Right,France
+1653,AS Monaco,2270648,Melvin Gomes,D,52,,2029-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,melvin-gomes,M. Gomes,Melvin Gomes,,2008-03-26,,Right,France
+1653,AS Monaco,946158,Mohammed Salisu,D,22,9200000.0,2028-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,mohammed-salisu,M. Salisu,,,1999-04-17,188,Left,Ghana
+1653,AS Monaco,1006113,Nazinho,D,20,10900000.0,2030-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,nazinho-flavio,F. Nazinho,,,2003-07-20,180,Left,Portugal
+1653,AS Monaco,1471683,Sadibou Sané,D,72,11600000.0,2031-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,sane-sadibou,S. Sané,Sadibou Sané,,2004-06-10,185,Right,Senegal
+1653,AS Monaco,1566349,Samuel Nibombe,D,44,965000.0,2027-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,samuel-nibombe,S. Nibombe,Samuel Nibombe,,2007-08-15,198,Right,Belgium
+1653,AS Monaco,1090694,Vanderson,D,2,17100000.0,2028-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,vanderson,Vanderson,Vanderson,,2001-06-21,173,Right,Brazil
+1653,AS Monaco,962883,Ansu Fati,F,31,15600000.0,2030-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,ansu-fati,A. Fati,,,2002-10-31,178,Right,Spain
+1653,AS Monaco,934237,Folarin Balogun,F,9,45000000.0,2028-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,folarin-balogun,F. Balogun,Folarin,Balogun,2001-07-03,179,Right,USA
+1653,AS Monaco,1931579,Ilies Belmokhtar,F,48,,,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,ilies-belmokhtar,I. Belmokhtar,Ilies Belmokhtar,,2008-05-12,175,Right,Morocco
+1653,AS Monaco,999070,Matthis Abline,F,11,26000000.0,2031-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,abline-matthis,M. Abline,,,2003-03-28,182,Right,France
+1653,AS Monaco,1083007,Mika Biereth,F,14,15900000.0,2030-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,mika-biereth,M. Biereth,Mika Biereth,,2003-02-08,187,Right,Denmark
+1653,AS Monaco,1403216,Paris Brunner,F,29,15600000.0,2028-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,paris-brunner,P. Brunner,,,2006-02-15,185,Right,Germany
+1653,AS Monaco,2270569,Safouane Benzahra,F,47,145000.0,2029-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,safouane-benzahra,S. Benzahra,Safouane Benzahra,,2008-08-18,186,Right,Morocco
+1653,AS Monaco,1606621,Jules Stawiecki,G,40,135000.0,2029-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,jules-stawiecki,J. Stawiecki,,,2007-04-10,186,Left,France
+1653,AS Monaco,1925491,Loïc Tiamuna Lubaki,G,60,,,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,loic-tiamuna-lubaki,L. T. Lubaki,Loïc Tiamuna Lubaki,,2007-03-19,186,Right,France
+1653,AS Monaco,15219,Lukáš Hrádecký,G,1,1600000.0,2027-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,lukas-hradecky,L. Hrádecký,,,1989-11-24,190,Right,Finland
+1653,AS Monaco,868964,Philipp Köhn,G,16,3100000.0,2028-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,philipp-kohn,P. Köhn,Philipp,Kohn,1998-04-02,191,Right,Switzerland
+1653,AS Monaco,318963,Aleksandr Golovin,M,10,17500000.0,2029-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,aleksandr-golovin,A. Golovin,Aleksandr,Golovin,1996-05-30,180,Right,Russia
+1653,AS Monaco,2676521,Anis Soubeir,M,46,1800000.0,2028-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,anis-soubeir,A. Soubeir,Anis,Soubeir,2007-05-30,186,Left,Morocco
+1653,AS Monaco,770677,Denis Zakaria,M,6,26000000.0,2028-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,denis-zakaria,D. Zakaria,Denis,Zakaria,1996-11-20,191,Right,Switzerland
+1653,AS Monaco,1390575,Edan Diop,M,37,2800000.0,2028-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,diop-edan,E. Diop,Edan Diop,,2004-08-28,173,Right,France
+1653,AS Monaco,825846,Jordan Teze,M,4,16399999.0,2029-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,jordan-teze,J. Teze,Jordan,Teze,1999-09-30,183,Right,Netherlands
+1653,AS Monaco,1389846,Lamine Camara,M,8,57000000.0,2029-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,camara-lamine,L. Camara,Lamine Camara,,2004-01-01,174,Right,Senegal
+1653,AS Monaco,1410148,Mamadou Coulibaly,M,28,18800000.0,2028-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,mamadou-coulibaly,M. Coulibaly,,,2004-04-21,179,Left,France
+1653,AS Monaco,1823956,Mathys Detourbet,M,7,19400000.0,2027-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,mathys-detourbet,M. Detourbet,Mathys Detourbet,,2007-04-29,178,Both,France
+1653,AS Monaco,1606641,Pape Cabral,M,19,5200000.0,2031-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,pape-cabral,P. Cabral,,,2007-01-20,181,Right,France
+1653,AS Monaco,1149152,Stanis Idumbo Muzambo,M,17,9400000.0,2030-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,stanis-idumbo-muzambo,S. I. Muzambo,Stanis Idumbo Muzambo,,2005-06-29,170,Right,DR Congo
+1653,AS Monaco,155818,Takumi Minamino,M,18,9700000.0,2027-06-30,2026-11-28T17:36:33+00:00,as-monaco,Monaco,ASM,Monaco,takumi-minamino,T. Minamino,Takumi,Minamino,1995-01-16,174,Right,Japan
+1684,Angers,794373,Carlens Arcus,D,2,1900000.0,2027-06-30,2026-11-28T17:36:30+00:00,angers,Angers,ANG,France,carlens-arcus,C. Arcus,Carlens,Arcus,1996-06-28,180,Right,Haiti
+1684,Angers,1442036,Emmanuel Biumla,D,24,2700000.0,2028-06-30,2026-11-28T17:36:30+00:00,angers,Angers,ANG,France,emmanuel-biumla,E. Biumla,,,2005-05-08,185,Right,France
+1684,Angers,363042,Jordan Lefort,D,21,1000000.0,2029-06-30,2026-11-28T17:36:30+00:00,angers,Angers,ANG,France,jordan-lefort,J. Lefort,Jordan,Lefort,1993-06-28,184,Left,Mauritania
+1684,Angers,1621193,Joseph Kalulu,D,17,1900000.0,2030-06-30,2026-11-28T17:36:30+00:00,angers,Angers,ANG,France,joseph-kalulu-kyatengwa,J. Kalulu,Joseph Kalulu Kyatengwa,,2004-11-29,180,Left,France
+1684,Angers,1462778,Lilian Raolisoa,D,27,4099999.0,2028-06-30,2026-11-28T17:36:30+00:00,angers,Angers,ANG,France,lilian-raolisoa,L. Raolisoa,Lilian Raolisoa,,2000-06-16,178,Right,France
+1684,Angers,1862843,Marius Louër,D,20,1900000.0,2028-06-30,2026-11-28T17:36:30+00:00,angers,Angers,ANG,France,marius-louer,M. Louer,Marius Louer,,2007-03-11,181,Right,France
+1684,Angers,2302511,Maël Gernigon,D,34,,2028-06-30,2026-11-28T17:36:30+00:00,angers,Angers,ANG,France,mael-gernigon,M. Gernigon,,,2009-09-29,184,Left,France
+1684,Angers,1049538,Ousmane Camara,D,4,8199999.0,2029-06-30,2026-11-28T17:36:30+00:00,angers,Angers,ANG,France,ousmane-camara,O. Camara,Ousmane Camara,,2003-03-06,197,Right,Mali
+1684,Angers,1014048,Amine El Ouazzani,F,19,2400000.0,2027-06-30,2026-11-28T17:36:30+00:00,angers,Angers,ANG,France,el-ouazzani-amine,A. E. Ouazzani,,,2001-07-15,188,Left,Morocco
+1684,Angers,2318284,Harouna Djibirin,F,11,,,2026-11-28T17:36:30+00:00,angers,Angers,ANG,France,djibirin-harouna,D. Harouna,Djibirin Harouna,,2006-11-05,175,Left,Cameroon
+1684,Angers,1046671,Mamadou Usman Simbakoli,F,7,740000.0,2029-06-30,2026-11-28T17:36:30+00:00,angers,Angers,ANG,France,mamadou-usman-simbakoli,M. U. Simbakoli,,,2001-04-19,190,Left,France
+1684,Angers,2137784,Prosper Peter,F,9,12500000.0,2028-06-30,2026-11-28T17:36:30+00:00,angers,Angers,ANG,France,prosper-peter,P. Peter,Prosper Peter,,2007-08-09,177,Right,France
+1684,Angers,48535,Anthony Lopes,G,1,930000.0,2028-06-30,2026-11-28T17:36:30+00:00,angers,Angers,ANG,France,anthony-lopes,A. Lopes,,,1990-10-01,184,Left,Portugal
+1684,Angers,2111596,Ianis Sacko,G,50,,,2026-11-28T17:36:30+00:00,angers,Angers,ANG,France,ianis-sacko,I. Sacko,,,2009-07-30,186,,Mali
+1684,Angers,963201,Melvin Zinga,G,16,290000.0,2027-06-30,2026-11-28T17:36:30+00:00,angers,Angers,ANG,France,melvin-zinga,M. Zinga,Melvin,Zinga,2002-03-16,187,Left,Congo Republic
+1684,Angers,1651830,Oumar Pona,G,40,195000.0,2027-06-30,2026-11-28T17:36:30+00:00,angers,Angers,ANG,France,oumar-pona,O. Pona,Oumar Pona,,2006-06-21,189,Right,Mali
+1684,Angers,1392829,Amine Sbai,M,10,5600000.0,2027-06-30,2026-11-28T17:36:30+00:00,angers,Angers,ANG,France,amine-sbai,A. Sbai,Amine,Sbai,2000-11-05,175,Right,Morocco
+1684,Angers,1545297,Anthony Bermont,M,26,3300000.0,2027-06-30,2026-11-28T17:36:30+00:00,angers,Angers,ANG,France,anthony-bermont,A. Bermont,Anthony Bermont,,2005-02-10,187,Right,France
+1684,Angers,2557443,Bané Diatta,M,36,875000.0,2030-06-30,2026-11-28T17:36:30+00:00,angers,Angers,ANG,France,bane-diatta,B. Diatta,Bané Diatta,,2008-06-27,190,Right,France
+1684,Angers,190883,Branco Van den Boomen,M,8,2400000.0,2029-06-30,2026-11-28T17:36:30+00:00,angers,Angers,ANG,France,branco-van-den-boomen,B. Van den Boomen,Branco,Van den Boomen,1995-07-21,190,Right,Netherlands
+1684,Angers,580642,Haris Belkebla,M,93,1900000.0,2028-06-30,2026-11-28T17:36:30+00:00,angers,Angers,ANG,France,haris-belkebla,H. Belkebla,Haris,Belkebla,1994-01-28,177,Right,Algeria
+1684,Angers,988632,Jim Allevinah,M,18,905000.0,2027-06-30,2026-11-28T17:36:30+00:00,angers,Angers,ANG,France,jim-allevinah,J. Allevinah,,,1995-02-27,172,Right,Gabon
+1684,Angers,2702570,Jules Bouffandeau,M,37,,2030-06-30,2026-11-28T17:36:30+00:00,angers,Angers,ANG,France,jules-bouffandeau,J. Bouffandeau,Jules Bouffandeau,,2009-06-24,170,Right,France
+1684,Angers,1172936,Louis Mouton,M,6,4099999.0,2028-06-30,2026-11-28T17:36:30+00:00,angers,Angers,ANG,France,louis-mouton,L. Mouton,Louis Mouton,,2002-06-03,180,Right,France
+1684,Angers,1195241,Yassin Belkhdim,M,14,6800000.0,2028-06-30,2026-11-28T17:36:30+00:00,angers,Angers,ANG,France,yassin-belkhdim,Y. Belkhdim,Yassin,Belkhdim,2002-02-14,175,Right,Morocco
+1643,LOSC Lille,1049775,Alexsandro Ribeiro,D,4,15500000.0,2028-06-30,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,alexsandro-ribeiro,A. Ribeiro,Alexsandro Ribeiro,,1999-08-09,192,Right,Brazil
+1643,LOSC Lille,361780,Calvin Verdonk,D,24,2600000.0,2028-06-30,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,calvin-verdonk,C. Verdonk,Calvin,Verdonk,1997-04-26,174,Left,Indonesia
+1643,LOSC Lille,1936804,Isaac Cossier,D,26,2700000.0,2030-06-30,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,isaac-cossier,I. Cossier,Isaac Cossier,,2006-11-30,186,Left,France
+1643,LOSC Lille,1417059,Loun Srdanovic,D,2,3200000.0,2030-06-30,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,loun-srdanovic,L. Srdanovic,Loun Srdanovic,,2006-08-04,180,Right,Switzerland
+1643,LOSC Lille,1937040,Maxima Goffi,D,38,970000.0,2028-06-30,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,maxima-goffi,M. Goffi,Maxima Goffi,,2008-01-23,185,Right,France
+1643,LOSC Lille,1119487,Nathan Ngoy,D,3,24000000.0,2029-06-30,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,nathan-ngoy,N. Ngoy,Nathan,Ngoy,2003-06-10,183,Right,Belgium
+1643,LOSC Lille,827519,Romain Perraud,D,15,6800000.0,2028-06-30,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,romain-perraud,R. Perraud,Romain,Perraud,1997-09-22,173,Left,France
+1643,LOSC Lille,1003007,Tanguy Nianzou,D,23,1200000.0,2029-06-30,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,tanguy-nianzou,T. Nianzou,,,2002-06-07,192,Right,France
+1643,LOSC Lille,1087364,Tiago Santos,D,22,10600000.0,2029-06-30,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,tiago-santos,T. Santos,,,2002-07-23,175,Right,Portugal
+1643,LOSC Lille,985823,Ayase Ueda,F,18,19400000.0,2030-06-30,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,ueda-ayase,A. Ueda,,,1998-08-28,182,Right,Japan
+1643,LOSC Lille,1140859,Hamza Igamane,F,29,16600000.0,2031-06-30,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,hamza-igamane,H. Igamane,Hamza Igamane,,2002-11-02,181,Right,Morocco
+1643,LOSC Lille,39070,Olivier Giroud,F,9,930000.0,2027-06-30,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,olivier-giroud,O. Giroud,,,1986-09-30,192,Left,France
+1643,LOSC Lille,1936816,Soriba Diaoune,F,35,,,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,soriba-diaoune,S. Diaoune,Soriba Diaoune,,2007-08-14,180,Right,France
+1643,LOSC Lille,1067284,Tiago Morais,F,19,1200000.0,2028-06-30,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,tiago-morais,T. Morais,Tiago,Morais,2003-09-03,168,Both,Portugal
+1643,LOSC Lille,1937080,Yéli Traoré,F,11,,,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,yeli-traore,Y. Traoré,Yéli Traoré,,2007-06-02,179,Right,France
+1643,LOSC Lille,847494,Berke Özer,G,1,12700000.0,2029-06-30,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,berke-ozer,B. Özer,Berke,Ozer,2000-05-25,191,Right,Türkiye
+1643,LOSC Lille,991709,Orlando Gill,G,12,7000000.0,2031-06-30,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,orlando-gil,O. Gill,,,2000-06-11,198,Left,Paraguay
+1643,LOSC Lille,1939216,Thomas Sajous,G,50,,,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,thomas-sajous,T. Sajous,,,2008-05-14,185,Right,France
+1643,LOSC Lille,1193676,Başar Önal,M,19,11000000.0,2030-06-30,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,basar-onal,B. Önal,Basar Onal,,2004-07-06,173,Right,Türkiye
+1643,LOSC Lille,51665,Benjamin André,M,21,3100000.0,2028-06-30,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,benjamin-andre,B. André,,,1990-08-03,180,Right,France
+1643,LOSC Lille,963298,Dilane Bakwa,M,7,26000000.0,2027-06-30,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,dilane-bakwa,D. Bakwa,Dilane,Bakwa,2002-08-26,179,Left,France
+1643,LOSC Lille,1402698,Ethan Mbappé,M,8,11600000.0,2027-06-30,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,ethan-mbappe,E. Mbappé,Ethan Mbappé,,2006-12-29,180,Left,France
+1643,LOSC Lille,827506,Gaëtan Perrin,M,28,5200000.0,2028-06-30,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,gaetan-perrin,G. Perrin,Gaetan,Perrin,1996-06-07,169,Right,France
+1643,LOSC Lille,1138804,Hakon Arnar Haraldsson,M,10,31000000.0,2030-06-30,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,hakon-arnar-haraldsson,H. Haraldsson,Hakon Arnar,Haraldsson,2003-04-10,180,Right,Iceland
+1643,LOSC Lille,987818,Maurits Kjaergaard,M,14,7400000.0,2031-06-30,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,maurits-kjaergaard,M. Kjaergaard,,,2003-06-26,192,Left,Denmark
+1643,LOSC Lille,368120,Nabil Bentaleb,M,6,4900000.0,2028-06-30,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,nabil-bentaleb,N. Bentaleb,Nabil,Bentaleb,1994-11-24,187,Left,Algeria
+1643,LOSC Lille,1391541,Ngal'ayel Mukau,M,17,14200000.0,2028-06-30,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,ngalayel-mukau,N. Mukau,Ngal'ayel Mukau,,2004-11-03,188,Left,DR Congo
+1643,LOSC Lille,965357,Osame Sahraoui,M,11,6800000.0,2029-06-30,2026-11-28T17:36:45+00:00,lille,Lille,LIL,France,osame-sahraoui,O. Sahraoui,,,2001-06-11,170,Right,Morocco
+1662,Le Havre,856216,Ahmed Touba,D,5,2600000.0,2027-06-30,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,ahmed-touba,A. Touba,Ahmed,Touba,1998-03-13,190,Left,Algeria
+1662,Le Havre,873221,Ayumu Seko,D,15,4700000.0,2028-06-30,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,ayumu-seko,A. Seko,Ayumu,Seko,2000-06-07,186,Right,Japan
+1662,Le Havre,2683592,Djibril Ouziad,D,20,545000.0,2030-06-30,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,djibril-ouziad,D. Ouziad,,,2009-04-27,180,Right,France
+1662,Le Havre,1126433,Elias Jelert,D,12,5400000.0,2027-06-30,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,elias-jelert,E. Jelert,Elias,Jelert,2003-06-11,178,Right,Denmark
+1662,Le Havre,2290338,Mouhamed Lamine N'Diaye,D,,,,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,mouhamed-lamine-ndiaye,M. N'Diaye,Mouhamed Lamine,N'Diaye,2005-07-16,187,Left,Senegal
+1662,Le Havre,2201824,Mouhamed N'Diaye,D,97,82000.0,,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,mouhamed-ndiaye,M. N'Diaye,Mouhamed,N'Diaye,2005-07-16,190,Right,Senegal
+1662,Le Havre,2073555,Stephan Zagadou,D,29,97000.0,,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,stephan-zagadou,S. Zagadou,Stephan Zagadou,,2008-10-24,186,Right,France
+1662,Le Havre,1824137,Timothee Pembele,D,32,1700000.0,2029-06-30,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,timothee-pembele,T. Pembele,,,2002-09-09,182,Right,France
+1662,Le Havre,74071,Vincent Sasso,D,23,145000.0,,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,vincent-sasso,V. Sasso,,,1991-02-16,190,Right,France
+1662,Le Havre,825088,Ally Samatta,F,25,770000.0,2027-06-30,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,ally-samatta,A. Samatta,Ally,Samatta,1992-12-23,183,Right,Tanzania
+1662,Le Havre,1494855,Elysée Logbo,F,20,195000.0,2027-06-30,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,logbo-andy,A. Logbo,Andy Logbo,,2004-05-06,188,Left,France
+1662,Le Havre,2277165,Enzo Koffi,F,27,,,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,enzo-koffi,E. Koffi,Enzo Koffi,,2006-03-04,183,Left,France
+1662,Le Havre,910076,Felix Mambimbi,F,10,470000.0,2027-06-30,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,felix-mambimbi,F. Mambimbi,Felix,Mambimbi,2001-01-18,170,Right,Switzerland
+1662,Le Havre,1493489,Joan Tincres,F,19,105000.0,2030-06-30,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,joan-tincres,J. Tincres,Joan Tincres,,2006-06-17,188,Right,France
+1662,Le Havre,852145,Josh Maja,F,9,4400000.0,2027-06-30,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,josh-maja,J. Maja,,,1998-12-27,180,Right,Nigeria
+1662,Le Havre,1545376,Rayan Fofana,F,38,8300000.0,2027-06-30,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,rayan-fofana,R. Fofana,Rayan Fofana,,2006-02-12,180,Right,Côte d'Ivoire
+1662,Le Havre,2039286,Sota Nakamura,F,30,945000.0,2027-06-30,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,sota-nakamura,S. Nakamura,Sota Nakamura,,2002-10-15,168,Right,Japan
+1662,Le Havre,878898,Arnaud Bodart,G,16,1400000.0,2027-06-30,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,arnaud-bodart,A. Bodart,Arnaud,Bodart,1998-03-11,184,Right,Belgium
+1662,Le Havre,340561,Gauthier Gallon,G,93,640000.0,2027-06-30,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,gauthier-gallon,G. Gallon,Gauthier,Gallon,1993-04-23,186,Right,France
+1662,Le Havre,599192,Lionel Mpasi Nzau,G,77,650000.0,2027-06-30,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,lionel-mpasi-nzau,L. Mpasi Nzau,Lionel,Mpasi Nzau,1994-08-01,182,Right,DR Congo
+1662,Le Havre,1121333,Amir Richardson,M,7,3900000.0,2027-06-30,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,amir-richardson,A. Richardson,Amir Richardson,,2002-01-24,195,Left,Morocco
+1662,Le Havre,1895829,Daren Mosengo,M,78,310000.0,2027-06-30,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,daren-nbenbege-mosengo,D. N. Mosengo,Daren,Nbenbege Mosengo,2006-08-11,188,Right,France
+1662,Le Havre,1895830,Guy-Noël Zohouri,M,24,,,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,guy-zohouri,G. Zohouri,Guy-Noël,Zohouri,2007-02-01,187,Right,Côte d'Ivoire
+1662,Le Havre,1426243,Ismail Bouneb,M,44,365000.0,2028-06-30,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,bouneb-ismail,I. Bouneb,,,2006-06-07,182,Right,France
+1662,Le Havre,1197153,Junior Mwanga,M,6,6400000.0,2030-06-30,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,junior-mwanga,J. Mwanga,,,2003-05-11,184,Right,France
+1662,Le Havre,1066020,Kaito Mizuta,M,17,555000.0,2029-06-30,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,kaito-mizuta,K. Mizuta,Kaito,Mizuta,2000-04-08,182,Right,Japan
+1662,Le Havre,1121330,Mathéo Bodmer,M,21,285000.0,,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,matheo-bodmer,M. Bodmer,Mathéo Bodmer,,2004-05-06,179,Right,France
+1662,Le Havre,992026,Rassoul Ndiaye,M,14,8700000.0,2028-06-30,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,rassoul-ndiaye,R. Ndiaye,,,2001-12-11,179,Right,Senegal
+1662,Le Havre,1490783,Simon Ebonog,M,26,4200000.0,2029-06-30,2026-11-28T17:36:36+00:00,le-havre,Le Havre,HAC,France,simon-ebonog,S. Ebonog,Simon,Ebonog,2004-08-16,180,Right,France
+1672,Le Mans,1389742,Harold Voyer,D,5,855000.0,2028-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,harold-voyer,H. Voyer,,,1997-03-26,186,Left,Martinique
+1672,Le Mans,1588318,João Almeida,D,16,360000.0,2027-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,joao-vitor-da-silva-almeida,J. Almeida,João Vitor da Silva,Almeida,2006-01-16,178,Left,Brazil
+1672,Le Mans,1089895,Lucas Calodat,D,22,2900000.0,2028-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,lucas-calodat,L. Calodat,,,2002-02-06,173,Left,France
+1672,Le Mans,2009974,Noa Boissé,D,15,2800000.0,2029-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,noa-boisse,N. Boissé,Noa Boissé,,2006-01-20,181,Right,France
+1672,Le Mans,1134758,Raúl Torrente,D,16,2400000.0,2027-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,raul-torrente,R. Torrente,Raul,Torrente,2001-09-10,193,Left,Spain
+1672,Le Mans,805130,Samuel Yohou,D,17,205000.0,2028-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,samuel-yohou,S. Yohou,Samuel,Yohou,1991-08-06,190,Right,France
+1672,Le Mans,1048890,Théo Eyoum,D,21,1300000.0,2028-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,theo-eyoum,T. Eyoum,,,2002-01-07,181,Right,France
+1672,Le Mans,927360,Yasser Larouci,D,76,1500000.0,2029-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,yasser-larouci,Y. Larouci,Yasser,Larouci,2001-01-01,175,Left,Algeria
+1672,Le Mans,2359810,Adil Bourabaa,F,11,3600000.0,2029-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,adil-bourabaa,A. Bourabaa,,,2005-03-09,183,Right,Algeria
+1672,Le Mans,369392,Antoine Rabillard,F,9,635000.0,2027-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,antoine-rabillard,A. Rabillard,Antoine,Rabillard,1995-09-22,175,Right,France
+1672,Le Mans,948250,Billal Brahimi,F,21,970000.0,2028-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,billal-brahimi,B. Brahimi,,,2000-03-14,183,Both,Algeria
+1672,Le Mans,945635,Dame Gueye,F,25,870000.0,2027-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,dame-gueye,D. Gueye,Dame,Gueye,1995-08-12,176,Right,Senegal
+1672,Le Mans,2444672,Enzo,F,14,,,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,enzo-vagner,Enzo,Enzo Vágner,,2006-07-28,188,Right,Brazil
+1672,Le Mans,1461961,Erwan Colas,F,28,550000.0,2029-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,erwan-colas,E. Colas,,,1997-04-22,179,Right,France
+1672,Le Mans,802159,Habibou Diallo,F,13,3300000.0,2029-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,habibou-diallo,H. Diallo,Habibou,Diallo,1995-06-18,186,Right,Senegal
+1672,Le Mans,857002,Louis Mafouta,F,14,1100000.0,2028-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,louis-mafouta,L. Mafouta,Louis,Mafouta,1994-07-02,186,Right,Central African Republic
+1672,Le Mans,2112373,William Harhouz,F,20,375000.0,2028-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,william-harhouz,W. Harhouz,,,1999-12-29,191,Right,France
+1672,Le Mans,1387155,Augustin Delbecque,G,55,24000.0,2027-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,augustin-delbecque,A. Delbecque,Augustin Delbecque,,2002-02-03,187,Right,France
+1672,Le Mans,1007935,Ewan Hatfout,G,1,280000.0,2029-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,ewan-hatfout,E. Hatfout,,,2000-04-01,180,Right,France
+1672,Le Mans,802148,Nicolas Kocik,G,98,1400000.0,2027-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,nicolas-kocik,N. Kocik,Nicolas,Kocik,1998-08-04,185,Right,France
+1672,Le Mans,981280,Alexandre Lauray,M,8,825000.0,2027-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,alexandre-lauray,A. Lauray,Alexandre,Lauray,1997-03-18,178,Right,France
+1672,Le Mans,1390279,Daouda Traore,M,23,430000.0,2027-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,daouda-traore,D. Traore,,,2006-07-22,186,Right,France
+1672,Le Mans,123388,Djibril Sidibé,M,19,1100000.0,2028-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,djibril-sidibe,D. Sidibé,,,1992-07-29,182,Right,France
+1672,Le Mans,945943,Edwin Quarshie,M,6,530000.0,2027-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,edwin-quarshie,E. Quarshie,Edwin,Quarshie,1995-10-25,179,Right,Central African Republic
+1672,Le Mans,976404,Jean Vercruysse,M,10,680000.0,2028-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,jean-vercruysse,J. Vercruysse,,,2000-07-03,183,Right,France
+1672,Le Mans,1389913,Lucas Bretelle,M,29,1300000.0,2029-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,lucas-bretelle,L. Bretelle,,,2002-04-17,165,Right,France
+1672,Le Mans,895306,Lucas Buades,M,18,1600000.0,2028-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,lucas-buades,L. Buades,,,1997-12-28,181,Right,France
+1672,Le Mans,1389779,Martin Rossignol,M,27,390000.0,,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,martin-rossignol,M. Rossignol,,,2003-11-03,171,Right,France
+1672,Le Mans,1835732,Rayan Bamba,M,26,1500000.0,2027-06-30,2026-11-28T17:36:39+00:00,le-mans,Le Mans,MAN,France,rayan-bamba,R. Bamba,Rayan Bamba,,2004-05-14,185,Right,France
+1656,Lorient,802134,Alec Georgen,D,2,1600000.0,2029-06-30,2026-11-28T17:36:42+00:00,lorient,Lorient,FCL,France,alec-georgen,A. Georgen,Alec,Georgen,1998-09-17,172,Right,France
+1656,Lorient,982316,Formose Mendy,D,5,1600000.0,2028-06-30,2026-11-28T17:36:42+00:00,lorient,Lorient,FCL,France,formose-mendy,F. Mendy,Formose,Mendy,2001-01-02,191,Right,Senegal
+1656,Lorient,1012650,Isaak Touré,D,95,1300000.0,2028-06-30,2026-11-28T17:36:42+00:00,lorient,Lorient,FCL,France,souleymane-isaak-toure,S. I. Touré,Isaak,Toure,2003-03-28,206,Left,France
+1656,Lorient,879618,Montassar Talbi,D,3,7600000.0,2027-06-30,2026-11-28T17:36:42+00:00,lorient,Lorient,FCL,France,montassar-talbi,M. Talbi,Montassar,Talbi,1998-05-26,190,Right,Tunisia
+1656,Lorient,1103079,Nathaniel Adjei,D,32,1600000.0,2028-06-30,2026-11-28T17:36:42+00:00,lorient,Lorient,FCL,France,nathaniel-adjei,N. Adjei,Nathaniel Adjei,,2002-08-21,191,Right,Ghana
+1656,Lorient,1068241,Nosa Edward Obaretin,D,55,1400000.0,2027-06-30,2026-11-28T17:36:42+00:00,lorient,Lorient,FCL,France,obaretin-nosa-edward,N. E. Obaretin,,,2003-01-26,193,Left,Italy
+1656,Lorient,1139788,Srđan Kuzmić,D,30,2800000.0,2030-06-30,2026-11-28T17:36:42+00:00,lorient,Lorient,FCL,France,srdjan-kuzmic,S. Kuzmić,Srdjan Kuzmic,,2004-01-16,183,Right,Slovenia
+1656,Lorient,875548,Aiyegun Tosin,F,15,1700000.0,2027-06-30,2026-11-28T17:36:42+00:00,lorient,Lorient,FCL,France,aiyegun-tosin,A. Tosin,Aiyegun,Tosin,1998-06-26,179,Right,Benin
+1656,Lorient,1893993,Gabin Bernardeau,F,33,1300000.0,2030-06-30,2026-11-28T17:36:42+00:00,lorient,Lorient,FCL,France,gabin-bernardeau,G. Bernardeau,,,2006-01-24,181,Left,France
+1656,Lorient,1130573,Ibrahima Baldé,F,18,3200000.0,2027-06-30,2026-11-28T17:36:42+00:00,lorient,Lorient,FCL,France,ibrahima-balde,I. Baldé,Ibrahima Baldé,,2003-01-17,185,Right,France
+1656,Lorient,1087931,Isak Jensen,F,10,4900000.0,2027-06-30,2026-11-28T17:36:42+00:00,lorient,Lorient,FCL,France,isak-steiner-jensen,I. S. Jensen,Isak Jensen,,2003-12-23,185,Right,Denmark
+1656,Lorient,802138,Jean Victor Makengo,F,17,5600000.0,2027-06-30,2026-11-28T17:36:42+00:00,lorient,Lorient,FCL,France,jean-victor-makengo,J. Makengo,Jean Victor,Makengo,1998-06-12,177,Left,France
+1656,Lorient,2359766,Mamadou Koné,F,42,2100000.0,2030-06-30,2026-11-28T17:36:42+00:00,lorient,Lorient,FCL,France,mamadou-kone,M. Koné,Mamadou,Koné,2006-11-20,186,Right,Côte d'Ivoire
+1656,Lorient,1405239,Mohamed Bamba,F,9,1800000.0,2028-06-30,2026-11-28T17:36:42+00:00,lorient,Lorient,FCL,France,mohamed-bamba,M. Bamba,,,2001-12-10,185,Right,Côte d'Ivoire
+1656,Lorient,1002343,Souleymane Faye,F,19,3200000.0,2027-06-30,2026-11-28T17:36:42+00:00,lorient,Lorient,FCL,France,souleymane-faye,S. Faye,,,2003-02-08,179,Right,Senegal
+1656,Lorient,80392,Benjamin Leroy,G,1,96000.0,2027-06-30,2026-11-28T17:36:42+00:00,lorient,Lorient,FCL,France,benjamin-leroy,B. Leroy,,,1989-04-07,184,Right,France
+1656,Lorient,583312,Bingourou Kamara,G,21,625000.0,2027-06-30,2026-11-28T17:36:42+00:00,lorient,Lorient,FCL,France,bingourou-kamara,B. Kamara,Bingourou,Kamara,1996-10-21,193,Right,Senegal
+1656,Lorient,149656,Yvon Mvogo,G,38,2600000.0,2027-06-30,2026-11-28T17:36:42+00:00,lorient,Lorient,FCL,France,yvon-mvogo,Y. Mvogo,Yvon,Mvogo,1994-06-06,190,Right,Switzerland
+1656,Lorient,1855502,Arsène Kouassi,M,43,16399999.0,2029-06-30,2026-11-28T17:36:42+00:00,lorient,Lorient,FCL,France,kan-guy-arsene-kouassi,A. Kouassi,Kan Guy Arsène Kouassi,,2004-09-11,178,Left,Burkina Faso
+1656,Lorient,1465307,Arthur Avom Ebong,M,62,19400000.0,2027-06-30,2026-11-28T17:36:42+00:00,lorient,Lorient,FCL,France,ebong-arthur-avom,A. A. Ebong,Arthur Ebong,,2004-12-15,173,Right,Cameroon
+1656,Lorient,954059,Bandiougou Fadiga,M,7,145000.0,2028-06-30,2026-11-28T17:36:42+00:00,lorient,Lorient,FCL,France,bandiougou-fadiga,B. Fadiga,,,2001-01-15,178,Right,France
+1656,Lorient,1397569,Dembo Sylla,M,20,1600000.0,2028-06-30,2026-11-28T17:36:42+00:00,lorient,Lorient,FCL,France,dembo-sylla,D. Sylla,Dembo Sylla,,2002-11-10,175,Right,Guinea
+1656,Lorient,993952,Noah Cadiou,M,8,7300000.0,2029-06-30,2026-11-28T17:36:42+00:00,lorient,Lorient,FCL,France,noah-cadiou,N. Cadiou,Noah,Cadiou,1998-10-26,191,Right,Guadeloupe
+1656,Lorient,1100321,Noah Mbamba,M,72,1800000.0,2027-06-30,2026-11-28T17:36:42+00:00,lorient,Lorient,FCL,France,noah-mbamba,N. Mbamba,,,2005-01-05,187,Right,DR Congo
+1656,Lorient,1402217,Panos Katseris,M,77,3300000.0,2028-06-30,2026-11-28T17:36:42+00:00,lorient,Lorient,FCL,France,panos-katseris,P. Katseris,,,2001-07-05,175,Right,Greece
+1656,Lorient,1131540,Théo Le Bris,M,11,5300000.0,2029-06-30,2026-11-28T17:36:42+00:00,lorient,Lorient,FCL,France,theo-le-bris,T. L. Bris,,,2002-10-01,170,Right,France
+1661,OGC Nice,919027,Ali Abdi,D,2,1900000.0,2027-06-30,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,ali-abdi,A. Abdi,,,1993-12-20,183,Left,Tunisia
+1661,OGC Nice,1049515,Alidu Seidu,D,36,5200000.0,2027-06-30,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,alidu-seidu,A. Seidu,Alidu Seidu,,2000-06-04,173,Right,Ghana
+1661,OGC Nice,1120615,Antoine Mendy,D,33,9700000.0,2028-06-30,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,antoine-mendy,A. Mendy,Antoine,Mendy,2004-05-26,186,Right,Senegal
+1661,OGC Nice,1597141,Hamza Koutoune,D,84,315000.0,2028-06-30,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,hamza-koutoune,H. Koutoune,Hamza Koutoune,,2006-09-17,177,Right,Morocco
+1661,OGC Nice,926506,Mohamed Abdelmonem,D,5,2700000.0,2028-06-30,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,mohamed-abdelmonem,M. Abdelmonem,,,1999-02-01,184,Right,Egypt
+1661,OGC Nice,1469180,Moise Bombito,D,64,6800000.0,2028-06-30,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,bombito-moise,M. Bombito,Moise Bombito,,2000-03-30,190,Right,Canada
+1661,OGC Nice,985934,Youssouf Ndayishimiye,D,55,7300000.0,2027-06-30,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,youssouf-ndayishimiye,Y. Ndayishimiye,,,1998-10-27,183,Right,Burundi
+1661,OGC Nice,2723024,Djelan Morana,F,41,155000.0,2029-06-30,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,djelan-morana,D. Morana,Djelan Morana,,2008-08-05,178,Right,France
+1661,OGC Nice,979315,Elye Wahi,F,11,19400000.0,2027-06-30,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,elye-wahi,E. Wahi,,,2003-01-02,184,Right,Côte d'Ivoire
+1661,OGC Nice,962064,Isak Jansson,F,21,3200000.0,,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,isak-jansson,I. Jansson,Isak,Jansson,2002-01-31,176,Right,Sweden
+1661,OGC Nice,1107591,Mohamed Amoura,F,9,22000000.0,2027-06-30,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,mohamed-el-amine-amoura,M. E. A. Amoura,Mohamed El Amine Amoura,,2000-05-09,169,Right,Algeria
+1661,OGC Nice,1214843,Zoumana Diallo,F,44,765000.0,,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,zoumana-diallo,Z. Diallo,Zoumana Diallo,,2005-02-02,185,Right,Mali
+1661,OGC Nice,2662246,Martin Ponsot,G,60,,,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,martin-ponsot,M. Ponsot,,,2009-01-30,170,Right,France
+1661,OGC Nice,1035770,Teddy Boulhendi,G,77,290000.0,2027-06-30,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,teddy-boulhendi,T. Boulhendi,,,2001-04-08,185,Right,Algeria
+1661,OGC Nice,845183,Yehvann Diouf,G,23,6600000.0,2030-06-30,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,yehvann-diouf,Y. Diouf,Yehvann,Diouf,1999-11-16,188,Right,Senegal
+1661,OGC Nice,2706970,Aboulaye Camara,M,38,160000.0,,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,aboulaye-camara,A. Camara,Aboulaye Camara,,2008-02-10,,,Mauritania
+1661,OGC Nice,35612,Axel Witsel,M,28,1300000.0,2027-06-30,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,axel-witsel,A. Witsel,,,1989-01-12,186,Right,Belgium
+1661,OGC Nice,2020789,Djibril Coulibaly,M,39,7800000.0,2028-06-30,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,djibril-coulibaly,D. Coulibaly,Djibril Coulibaly,,2008-11-18,189,Right,France
+1661,OGC Nice,1551242,Everton Pereira,M,87,2100000.0,2029-06-30,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,everton-pereira,E. Pereira,,,2007-04-11,181,Right,France
+1661,OGC Nice,842391,Gauthier Hein,M,7,5200000.0,2029-06-30,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,gauthier-hein,G. Hein,Gauthier,Hein,1996-08-07,170,Left,France
+1661,OGC Nice,985923,Hicham Boudaoui,M,6,11300000.0,2027-06-30,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,hicham-boudaoui,H. Boudaoui,,,1999-09-23,176,Right,Algeria
+1661,OGC Nice,1518668,Issiaga Camara,M,22,240000.0,2027-06-30,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,issiaga-camara,I. Camara,,,2005-02-02,178,Right,Guinea
+1661,OGC Nice,821728,Jonathan Clauss,M,92,3600000.0,2028-06-30,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,jonathan-clauss,J. Clauss,Jonathan,Clauss,1992-09-25,178,Right,France
+1661,OGC Nice,296434,Laurent Abergel,M,19,1900000.0,2029-06-30,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,laurent-abergel,L. Abergel,Laurent,Abergel,1993-02-01,170,Right,France
+1661,OGC Nice,250133,Morgan Sanson,M,8,3100000.0,2027-06-30,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,morgan-sanson,M. Sanson,Morgan,Sanson,1994-08-18,182,Right,France
+1661,OGC Nice,2456508,Nassim Laarej,M,46,,2029-06-30,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,laarej-nassim,N. Laarej,,,2009-03-22,178,Right,Morocco
+1661,OGC Nice,962409,Nathan N'Goumou,M,29,3600000.0,,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,nathan-ngoumou,N. Ngoumou,,,2000-03-14,182,Right,Cameroon
+1661,OGC Nice,941179,Niels Nkounkou,M,27,2800000.0,2027-06-30,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,niels-nkounkou,N. Nkounkou,Niels,Nkounkou,2000-11-01,184,Left,France
+1661,OGC Nice,993455,Salis Abdul Samed,M,99,4300000.0,2028-06-30,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,salis-abdul-samed,S. Abdul Samed,Salis,Abdul Samed,2000-03-26,180,Right,Ghana
+1661,OGC Nice,944164,Sofiane Diop,M,10,13900000.0,2027-06-30,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,sofiane-diop,S. Diop,,,2000-06-09,175,Right,Morocco
+1661,OGC Nice,2456506,Xavier Mandza,M,35,5500000.0,2029-06-30,2026-11-28T17:36:48+00:00,nice,Nice,OGC,France,mandza-xavier,X. Mandza,,,2009-04-06,182,Left,France
+1649,Olympique Lyonnais,973838,Abner Vinícius,D,16,9200000.0,2029-06-30,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,abner-vinicius,Abner Vinícius,,,2000-05-27,181,Left,Brazil
+1649,Olympique Lyonnais,152813,Clinton Mata,D,22,2600000.0,2028-06-30,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,clinton-mata,C. Mata,Clinton,Mata,1992-11-07,180,Right,Angola
+1649,Olympique Lyonnais,943525,Felix Bacher,D,20,6500000.0,2031-06-30,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,felix-bacher,F. Bacher,,,2000-10-25,190,Right,Austria
+1649,Olympique Lyonnais,758168,Moussa Niakhaté,D,19,14600000.0,2028-06-30,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,moussa-niakhate,M. Niakhaté,Moussa,Niakhate,1996-03-08,190,Left,Senegal
+1649,Olympique Lyonnais,158243,Nicolás Tagliafico,D,3,3800000.0,2027-06-30,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,nicolas-tagliafico,N. Tagliafico,,,1992-08-31,172,Left,Argentina
+1649,Olympique Lyonnais,1937750,Noham Kamara,D,85,2900000.0,2030-06-30,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,noham-kamara,N. Kamara,Noham Kamara,,2007-01-22,183,Right,France
+1649,Olympique Lyonnais,1014540,Ruben Kluivert,D,21,7500000.0,2030-06-30,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,ruben-kluivert,R. Kluivert,,,2001-05-21,187,Right,Netherlands
+1649,Olympique Lyonnais,1627804,Steeve Kango,D,37,,,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,steeve-kango,S. Kango,Steeve,Kango,2006-12-09,188,Right,France
+1649,Olympique Lyonnais,1409700,Zachary Athekame,D,13,15500000.0,2027-06-30,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,zachary-athekame,Z. Athekame,,,2004-12-13,180,Right,Switzerland
+1649,Olympique Lyonnais,2369898,Adil Hamdani,F,44,970000.0,,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,adil-hamdani,A. Hamdani,Adil Hamdani,,2009-01-18,174,Right,France
+1649,Olympique Lyonnais,1614474,Alejandro Gomes Rodriguez,F,32,745000.0,2028-06-30,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,alejandro-gomes-rodriguez,A. G. Rodriguez,Alejandro,Gomes Rodriguez,2008-03-11,176,Right,England
+1649,Olympique Lyonnais,1171540,Julien Duranville,F,24,6500000.0,2031-06-30,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,julien-duranville,J. Duranville,,,2006-05-05,170,Right,Belgium
+1649,Olympique Lyonnais,1518669,Kaïl Boudache,F,26,8199999.0,2031-06-30,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,kail-boudache,K. Boudache,Kaïl,Boudache,2006-06-15,175,Left,Algeria
+1649,Olympique Lyonnais,835480,Loïs Openda,F,17,27000000.0,2027-06-30,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,lois-openda,L. Openda,Lois,Openda,2000-02-16,177,Right,Belgium
+1649,Olympique Lyonnais,957604,Pavel Šulc,F,10,21000000.0,2029-06-30,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,pavel-sulc,P. Šulc,,,2000-12-29,177,Right,Czechia
+1649,Olympique Lyonnais,1961628,Rémi Himbert,F,45,,,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,remi-himbert,R. Himbert,Rémi,Himbert,2008-02-29,178,Right,France
+1649,Olympique Lyonnais,791046,Dominik Greif,G,1,8600000.0,2029-06-30,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,dominik-greif,D. Greif,Dominik,Greif,1997-04-06,197,Right,Slovakia
+1649,Olympique Lyonnais,1049184,Justin Bengui,G,25,260000.0,2028-06-30,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,justin-bengui,J. Bengui,,,2005-07-09,190,Right,France
+1649,Olympique Lyonnais,1481174,Lassine Diarra,G,50,23000.0,,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,lassine-diarra,L. Diarra,Lassine Diarra,,2002-11-11,195,Right,Mali
+1649,Olympique Lyonnais,788180,Rémy Descamps,G,40,1500000.0,2029-06-30,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,remy-descamps,R. Descamps,Remy,Descamps,1996-06-25,194,Left,France
+1649,Olympique Lyonnais,343067,Corentin Tolisso,M,8,11000000.0,2029-06-30,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,corentin-tolisso,C. Tolisso,Corentin,Tolisso,1994-08-03,181,Right,France
+1649,Olympique Lyonnais,1202024,Ernest Nuamah,M,7,11500000.0,2028-06-30,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,ernest-nuamah,E. Nuamah,Ernest Nuamah,,2003-11-01,178,Left,Ghana
+1649,Olympique Lyonnais,905352,Keito Nakamura,M,11,12900000.0,2030-06-30,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,keito-nakamura,K. Nakamura,Keito,Nakamura,2000-07-28,180,Right,Japan
+1649,Olympique Lyonnais,2127096,Khalis Merah,M,18,,,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,khalis-merah,K. Merah,Khalis,Merah,2007-02-24,178,Right,France
+1649,Olympique Lyonnais,918429,Mads Bidstrup,M,2,14600000.0,2031-06-30,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,mads-bidstrup,M. Bidstrup,Mads,Bidstrup,2001-02-25,175,Right,Denmark
+1649,Olympique Lyonnais,1506773,Mohamed Ouédraogo,M,76,2100000.0,2031-06-30,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,mohamed-ouedraogo,M. Ouédraogo,Mohamed Ouédraogo,,2003-01-02,183,Left,Burkina Faso
+1649,Olympique Lyonnais,1195782,Noah Nartey,M,99,14000000.0,2030-06-30,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,noah-nartey,N. Nartey,Noah Nartey,,2005-10-05,180,Right,Denmark
+1649,Olympique Lyonnais,839309,Paul Akouokou,M,4,410000.0,2027-06-30,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,paul-akouokou,P. Akouokou,Paul,Akouokou,1997-12-20,190,Right,Côte d'Ivoire
+1649,Olympique Lyonnais,1022084,Tanner Tessmann,M,6,9500000.0,2029-06-30,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,tanner-tessmann,T. Tessmann,Tanner,Tessmann,2001-09-24,187,Right,USA
+1649,Olympique Lyonnais,1961884,Tiago Goncalves,M,46,47000.0,2027-06-30,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,tiago-goncalves,T. Gonçalves,Tiago Gonçalves,,2007-02-18,178,Right,Portugal
+1649,Olympique Lyonnais,979118,Tyler Morton,M,23,31000000.0,2030-06-30,2026-11-28T17:36:54+00:00,olympique-lyonnais,Lyon,OL,France,tyler-morton,T. Morton,,,2002-10-31,185,Right,England
+1641,Olympique de Marseille,1913447,Alexi Koum,D,46,,2027-06-30,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,alexi-koum,A. Koum,Alexi Koum,,2006-02-05,180,Left,Cameroon
+1641,Olympique de Marseille,1131541,Bamo Meïté,D,18,6800000.0,2028-06-30,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,bamo-meite,B. Meïté,,,2001-06-20,183,Right,Côte d'Ivoire
+1641,Olympique de Marseille,1131448,CJ Egan-Riley,D,4,9400000.0,2029-06-30,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,cj-egan-riley,C. Egan-Riley,,,2003-01-02,183,Right,England
+1641,Olympique de Marseille,801411,Derek Cornelius,D,13,2300000.0,2028-06-30,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,derek-cornelius,D. Cornelius,Derek,Cornelius,1997-11-25,188,Left,Canada
+1641,Olympique de Marseille,155997,Emerson,D,33,8199999.0,2027-06-30,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,emerson,Emerson,Emerson,Emerson,1994-08-03,176,Left,Italy
+1641,Olympique de Marseille,1831803,Kelyann Bezahaf,D,74,,,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,kelyann-bezahaf,K. Bezahaf,Kelyann Bezahaf,,2006-05-15,179,Right,Algeria
+1641,Olympique de Marseille,877102,Nayef Aguerd,D,21,15900000.0,2030-06-30,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,nayef-aguerd,N. Aguerd,Nayef,Aguerd,1996-03-30,188,Left,Morocco
+1641,Olympique de Marseille,558320,Ulisses Garcia,D,25,2900000.0,2028-06-30,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,ulisses-garcia,U. Garcia,Ulisses,Garcia,1996-01-11,185,Left,Switzerland
+1641,Olympique de Marseille,859026,Amine Gouiri,F,9,32000000.0,2029-06-30,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,amine-gouiri,A. Gouiri,Amine,Gouiri,2000-02-16,180,Right,Algeria
+1641,Olympique de Marseille,2245566,Antoine Valero,F,44,,2028-06-30,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,antoine-valero,A. Valero,Antoine Valero,,2008-07-08,184,Left,France
+1641,Olympique de Marseille,1029456,Faris Moumbagna,F,29,3600000.0,2028-06-30,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,faris-pemi-moumbagna,F. P. Moumbagna,,,2000-07-01,185,Left,Cameroon
+1641,Olympique de Marseille,268903,Neal Maupay,F,11,4099999.0,2028-06-30,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,neal-maupay,N. Maupay,Neal,Maupay,1996-08-14,171,Right,France
+1641,Olympique de Marseille,2250107,Tadjidine Mmadi,F,43,,,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,tadjidine-mmadi,T. Mmadi,Tadjidine Mmadi,,2007-03-03,180,Both,France
+1641,Olympique de Marseille,2077063,Ibrahim Gomis,G,41,,,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,ibrahim-gomis,I. Gomis,,,2005-03-17,200,Right,Morocco
+1641,Olympique de Marseille,803034,Jeffrey De Lange,G,12,2700000.0,2027-06-30,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,jeffrey-de-lange,J. De Lange,Jeffrey,De Lange,1998-04-01,188,Right,Netherlands
+1641,Olympique de Marseille,1142668,Jelle Van Neck,G,40,155000.0,2027-06-30,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,jelle-van-neck,J. V. Neck,,,2004-03-06,191,Right,Belgium
+1641,Olympique de Marseille,952626,Théo Vermot,G,92,94000.0,,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,theo-vermot,T. Vermot,Théo,Vermot,1997-01-26,190,Right,France
+1641,Olympique de Marseille,827522,Amine Harit,M,77,5300000.0,2027-06-30,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,amine-harit,A. Harit,Amine,Harit,1997-06-18,179,Right,Morocco
+1641,Olympique de Marseille,867441,Angel Gomes,M,7,10800000.0,2028-06-30,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,angel-gomes,A. Gomes,Angel,Gomes,2000-08-31,168,Right,England
+1641,Olympique de Marseille,96544,Geoffrey Kondogbia,M,19,2400000.0,2027-06-30,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,geoffrey-kondogbia,G. Kondogbia,,,1993-02-15,188,Left,Central African Republic
+1641,Olympique de Marseille,945830,Himad Abdelli,M,8,4600000.0,2030-06-30,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,himad-abdelli,H. Abdelli,,,1999-11-17,185,Right,Algeria
+1641,Olympique de Marseille,981815,Igor Paixão,M,14,33000000.0,2030-06-30,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,igor-paixao,I. Paixão,,,2000-06-28,168,Right,Brazil
+1641,Olympique de Marseille,1844117,Keyliane Abdallah,M,48,46000.0,2028-06-30,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,keyliane-abdallah,K. Abdallah,Keyliane Abdallah,,2006-04-05,185,Left,France
+1641,Olympique de Marseille,2011326,Nouhoum Kamissoko,M,42,70000.0,,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,nouhoum-kamissoko,N. Kamissoko,Nouhoum,Kamissoko,2004-12-22,183,Right,Mali
+1641,Olympique de Marseille,149593,Pierre-Emile Højbjerg,M,23,13600000.0,2028-06-30,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,pierre-emile-hjbjerg,P. Højbjerg,,,1995-08-05,185,Right,Denmark
+1641,Olympique de Marseille,855810,Timothy Weah,M,22,18200000.0,2030-06-30,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,tim-weah,T. Weah,Timothy,Weah,2000-02-22,185,Right,USA
+1641,Olympique de Marseille,1191892,Tochukwu Nnadi,M,6,4800000.0,2030-06-30,2026-11-28T17:36:51+00:00,olympique-de-marseille,Marseille,OM,France,tochukwu-nadi,T. Nnadi,,,2003-06-30,176,Right,Nigeria
+6070,Paris FC,1050692,Diego Coppola,D,42,22000000.0,2031-06-30,2026-11-28T17:36:57+00:00,paris-fc,Paris,PFC,France,diego-coppola,D. Coppola,,,2003-12-28,192,Right,Italy
+6070,Paris FC,1937848,Emmanuel Mbemba,D,3,1800000.0,2030-06-30,2026-11-28T17:36:57+00:00,paris-fc,Paris,PFC,France,emmanuel-mbemba,E. Mbemba,Emmanuel Mbemba,,2008-03-20,179,Left,France
+6070,Paris FC,362014,Hamari Traoré,D,14,1500000.0,2027-06-30,2026-11-28T17:36:57+00:00,paris-fc,Paris,PFC,France,hamari-traore,H. Traoré,,,1992-01-27,175,Right,Mali
+6070,Paris FC,982319,Moustapha Mbow,D,5,10900000.0,2028-06-30,2026-11-28T17:36:57+00:00,paris-fc,Paris,PFC,France,moustapha-mbow,M. Mbow,Moustapha,Mbow,2000-03-08,187,Right,Senegal
+6070,Paris FC,1426221,Nhoa Sangui,D,19,10400000.0,2030-06-30,2026-11-28T17:36:57+00:00,paris-fc,Paris,PFC,France,nhoa-sangui,N. Sangui,,,2006-02-27,178,Left,France
+6070,Paris FC,1069159,Otávio,D,6,9600000.0,2030-06-30,2026-11-28T17:36:57+00:00,paris-fc,Paris,PFC,France,otavio,Otávio,Otavio,Otavio,2002-04-21,188,Left,Brazil
+6070,Paris FC,981168,Samir Chergui,D,31,3700000.0,2027-06-30,2026-11-28T17:36:57+00:00,paris-fc,Paris,PFC,France,samir-sophian-chergui,S. S. Chergui,,,1999-02-06,185,Right,Algeria
+6070,Paris FC,844744,Thibault De Smet,D,28,1200000.0,2027-06-30,2026-11-28T17:36:57+00:00,paris-fc,Paris,PFC,France,thibault-de-smet,T. De Smet,Thibault,De Smet,1998-06-05,182,Left,Belgium
+6070,Paris FC,1131803,Yoan Koré,D,25,580000.0,2027-06-30,2026-11-28T17:36:57+00:00,paris-fc,Paris,PFC,France,yoan-kore,Y. Koré,Yoan Koré,,2004-11-16,187,Right,France
+6070,Paris FC,940328,Jean-Philippe Krasso,F,11,3300000.0,2028-06-30,2026-11-28T17:36:57+00:00,paris-fc,Paris,PFC,France,jean-philippe-krasso,J. Krasso,Jean-Philippe,Krasso,1997-07-17,189,Left,Côte d'Ivoire
+6070,Paris FC,802142,Jonathan Ikoné,F,93,3800000.0,2027-06-30,2026-11-28T17:36:57+00:00,paris-fc,Paris,PFC,France,jonathan-ikone,J. Ikoné,Jonathan,Ikone,1998-05-02,180,Left,France
+6070,Paris FC,927005,Lassine Sinayoko,F,9,15800000.0,2029-06-30,2026-11-28T17:36:57+00:00,paris-fc,Paris,PFC,France,lassine-sinayoko,L. Sinayoko,Lassine,Sinayoko,1999-12-08,186,Right,Mali
+6070,Paris FC,1216282,Luca Koleosho,F,15,9700000.0,2031-06-30,2026-11-28T17:36:57+00:00,paris-fc,Paris,PFC,France,luca-koleosho,L. Koleosho,Luca Koleosho,,2004-09-15,175,Right,Italy
+6070,Paris FC,330051,Moses Simon,F,27,7700000.0,2028-06-30,2026-11-28T17:36:57+00:00,paris-fc,Paris,PFC,France,moses-simon,M. Simon,Moses,Simon,1995-07-12,168,Both,Nigeria
+6070,Paris FC,1523625,Omar Sissoko,F,18,1000000.0,2027-06-30,2026-11-28T17:36:57+00:00,paris-fc,Paris,PFC,France,omar-sissoko,O. Sissoko,Omar Sissoko,,2006-08-18,175,Right,France
+6070,Paris FC,1174462,Pablo Pagis,F,7,18400000.0,2031-06-30,2026-11-28T17:36:57+00:00,paris-fc,Paris,PFC,France,pablo-pagis,P. Pagis,Pablo Pagis,,2002-12-29,181,Right,France
+6070,Paris FC,38440,Kevin Trapp,G,1,1900000.0,2028-06-30,2026-11-28T17:36:57+00:00,paris-fc,Paris,PFC,France,kevin-trapp,K. Trapp,,,1990-07-08,189,Right,Germany
+6070,Paris FC,1015872,Obed Nkambadio,G,16,4700000.0,2027-06-30,2026-11-28T17:36:57+00:00,paris-fc,Paris,PFC,France,obed-nkambadio,O. Nkambadio,,,2003-02-07,190,Right,France
+6070,Paris FC,1507384,Adama Camara,M,17,4200000.0,2028-06-30,2026-11-28T17:36:57+00:00,paris-fc,Paris,PFC,France,camara-adama,A. Camara,Adama Camara,,1996-10-18,180,Right,Mali
+6070,Paris FC,1049442,Ilan Kebbal,M,10,11200000.0,2028-06-30,2026-11-28T17:36:57+00:00,paris-fc,Paris,PFC,France,ilan-kebbal,I. Kebbal,Ilan Kebbal,,1998-07-10,169,Left,Algeria
+6070,Paris FC,352802,Maxime López,M,20,5200000.0,2027-06-30,2026-11-28T17:36:57+00:00,paris-fc,Paris,PFC,France,maxime-lopez,M. López,,,1997-12-04,167,Right,France
+6070,Paris FC,2041113,Patrick Zabi,M,8,21000000.0,,2026-11-28T17:36:57+00:00,paris-fc,Paris,PFC,France,zabi,Zabi,Eloge Patrick,Zabi,2006-09-23,191,Right,Côte d'Ivoire
+6070,Paris FC,801306,Pierre Lees Melou,M,33,4200000.0,2027-06-30,2026-11-28T17:36:57+00:00,paris-fc,Paris,PFC,France,pierre-lees-melou,P. Lees Melou,Pierre,Lees Melou,1993-05-25,185,Right,France
+6070,Paris FC,1961626,Rudy Matondo,M,23,19100000.0,2030-06-30,2026-11-28T17:36:57+00:00,paris-fc,Paris,PFC,France,rudy-matondo,R. Matondo,Rudy Matondo,,2008-03-13,180,Left,France
+6070,Paris FC,795508,Vincent Marchetti,M,4,1600000.0,2027-06-30,2026-11-28T17:36:57+00:00,paris-fc,Paris,PFC,France,vincent-marchetti,V. Marchetti,Vincent,Marchetti,1997-07-04,181,Left,France
+1644,Paris Saint-Germain,814594,Achraf Hakimi,D,2,82000000.0,2029-06-30,2026-11-28T17:37:00+00:00,paris-saint-germain,PSG,PSG,France,achraf-hakimi,A. Hakimi,Achraf,Hakimi,1998-11-04,181,Right,Morocco
+1644,Paris Saint-Germain,1937846,David Boly,D,42,,2027-06-30,2026-11-28T17:37:00+00:00,paris-saint-germain,PSG,PSG,France,david-boly,D. Boly,David Boly,,2009-01-21,181,Right,France
+1644,Paris Saint-Germain,1023567,Ilya Zabarnyi,D,6,37000000.0,2030-06-30,2026-11-28T17:37:00+00:00,paris-saint-germain,PSG,PSG,France,illia-zabarnyi,I. Zabarnyi,,,2002-09-01,189,Right,Ukraine
+1644,Paris Saint-Germain,1108441,Lucas Beraldo,D,4,20000000.0,2031-06-30,2026-11-28T17:37:00+00:00,paris-saint-germain,PSG,PSG,France,lucas-beraldo,L. Beraldo,Lucas Beraldo,,2003-11-24,186,Left,Brazil
+1644,Paris Saint-Germain,96538,Lucas Digne,D,12,5500000.0,2029-06-30,2026-11-28T17:37:00+00:00,paris-saint-germain,PSG,PSG,France,lucas-digne,L. Digne,,,1993-07-20,178,Left,France
+1644,Paris Saint-Germain,352370,Lucas Hernández,D,21,18600000.0,2028-06-30,2026-11-28T17:37:00+00:00,paris-saint-germain,PSG,PSG,France,lucas-hernandez,L. Hernández,,,1996-02-14,183,Left,France
+1644,Paris Saint-Germain,155995,Marquinhos,D,5,27000000.0,2028-06-30,2026-11-28T17:37:00+00:00,paris-saint-germain,PSG,PSG,France,marquinhos,Marquinhos,Marcos,Marquinhos,1994-05-14,183,Right,Brazil
+1644,Paris Saint-Germain,989768,Nuno Mendes,D,25,77000000.0,2029-06-30,2026-11-28T17:37:00+00:00,paris-saint-germain,PSG,PSG,France,nuno-mendes,N. Mendes,,,2002-06-19,180,Left,Portugal
+1644,Paris Saint-Germain,979480,Willian Pacho,D,51,76000000.0,2031-06-30,2026-11-28T17:37:00+00:00,paris-saint-germain,PSG,PSG,France,willian-pacho,W. Pacho,Willian,Pacho,2001-10-16,187,Left,Ecuador
+1644,Paris Saint-Germain,1154605,Désiré Doué,F,14,124000000.0,2029-06-30,2026-11-28T17:37:00+00:00,paris-saint-germain,PSG,PSG,France,desire-doue,D. Doué,Désiré Doué,,2005-06-03,181,Right,France
+1644,Paris Saint-Germain,855833,Ferran Torres,F,9,59000000.0,2031-06-30,2026-11-28T17:37:00+00:00,paris-saint-germain,PSG,PSG,France,ferran-torres,F. Torres,Ferran,Torres,2000-02-29,183,Right,Spain
+1644,Paris Saint-Germain,889259,Khvicha Kvaratskhelia,F,7,144000000.0,2029-06-30,2026-11-28T17:37:00+00:00,paris-saint-germain,PSG,PSG,France,khvicha-kvaratskhelia,K. Kvaratskhelia,Khvicha,Kvaratskhelia,2001-02-12,183,Both,Georgia
+1644,Paris Saint-Germain,1149146,Mika Godts,F,22,36000000.0,2031-06-30,2026-11-28T17:37:00+00:00,paris-saint-germain,PSG,PSG,France,mika-godts,M. Godts,Mika Godts,,2005-06-07,176,Right,Belgium
+1644,Paris Saint-Germain,818244,Ousmane Dembélé,F,10,97000000.0,2028-06-30,2026-11-28T17:37:00+00:00,paris-saint-germain,PSG,PSG,France,ousmane-dembele,O. Dembélé,Ousmane,Dembele,1997-05-15,178,Both,France
+1644,Paris Saint-Germain,1861665,Quentin Ndjantou,F,47,6300000.0,2028-06-30,2026-11-28T17:37:00+00:00,paris-saint-germain,PSG,PSG,France,quentin-ndjantou,Q. Ndjantou,Quentin Ndjantou,,2007-07-22,182,Right,France
+1644,Paris Saint-Germain,1823902,Alessandro Longoni,G,16,275000.0,2031-06-30,2026-11-28T17:37:00+00:00,paris-saint-germain,PSG,PSG,France,alessandro-longoni,A. Longoni,Alessandro Longoni,,2008-01-31,192,Left,Italy
+1644,Paris Saint-Germain,2152902,Arthur Bar,G,90,,,2026-11-28T17:37:00+00:00,paris-saint-germain,PSG,PSG,France,arthur-bar,A. Bar,,,2010-01-25,200,Right,France
+1644,Paris Saint-Germain,996953,Lucas Chevalier,G,30,23000000.0,2030-06-30,2026-11-28T17:37:00+00:00,paris-saint-germain,PSG,PSG,France,chevalier-lucas,L. Chevalier,,,2001-11-06,188,Right,France
+1644,Paris Saint-Germain,800749,Matvey Safonov,G,39,32000000.0,2029-06-30,2026-11-28T17:37:00+00:00,paris-saint-germain,PSG,PSG,France,matvey-safonov,M. Safonov,Matvey,Safonov,1999-02-25,191,Right,Russia
+1644,Paris Saint-Germain,1926085,Dro Fernández,M,27,14600000.0,2030-06-30,2026-11-28T17:37:00+00:00,paris-saint-germain,PSG,PSG,France,pedro-fernandez,D. Fernández,Pedro,Fernández Sarmiento,2008-01-12,182,Right,Spain
+1644,Paris Saint-Germain,784655,Fabián Ruiz,M,8,29000000.0,2028-06-30,2026-11-28T17:37:00+00:00,paris-saint-germain,PSG,PSG,France,fabian-ruiz,F. Ruiz,Fabian,Ruiz,1996-04-03,189,Left,Spain
+1644,Paris Saint-Germain,1190933,João Neves,M,87,148000000.0,2031-06-30,2026-11-28T17:37:00+00:00,paris-saint-germain,PSG,PSG,France,joao-neves,J. Neves,Joao,Neves,2004-09-27,174,Right,Portugal
+1644,Paris Saint-Germain,1130939,Maghnes Akliouche,M,11,49000000.0,2031-06-30,2026-11-28T17:37:00+00:00,paris-saint-germain,PSG,PSG,France,maghnes-akliouche,M. Akliouche,,,2002-02-25,183,Left,France
+1644,Paris Saint-Germain,1473491,Senny Mayulu,M,24,38000000.0,2031-06-30,2026-11-28T17:37:00+00:00,paris-saint-germain,PSG,PSG,France,mayulu-senny,S. Mayulu,,,2006-05-17,183,Both,France
+1644,Paris Saint-Germain,902029,Vitinha,M,17,130000000.0,2029-06-30,2026-11-28T17:37:00+00:00,paris-saint-germain,PSG,PSG,France,vitinha,Vitinha,Vitor,Vitinha,2000-02-13,172,Right,Portugal
+1644,Paris Saint-Germain,1142672,Warren Zaïre-Emery,M,33,78000000.0,2029-06-30,2026-11-28T17:37:00+00:00,paris-saint-germain,PSG,PSG,France,warren-zaire-emery,W. Zaïre-Emery,,,2006-03-08,178,Right,France
+1648,RC Lens,1408080,Ismaelo Ganiou,D,25,29000000.0,2030-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,ismaelo-ganiou,I. Ganiou,Ismaelo,Ganiou,2005-03-14,182,Right,France
+1648,RC Lens,945217,Jean-Clair Todibo,D,20,24000000.0,2027-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,jean-clair-todibo,J. Todibo,Jean-Clair,Todibo,1999-12-30,189,Right,France
+1648,RC Lens,369650,Jonathan Gradit,D,24,2400000.0,2028-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,jonathan-gradit,J. Gradit,Jonathan,Gradit,1992-11-24,180,Right,France
+1648,RC Lens,1546405,Kyllian Antonio,D,32,9300000.0,2028-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,kyllian-antonio,K. Antonio,,,2008-01-04,183,Right,France
+1648,RC Lens,984183,Maik Nawrocki,D,3,2300000.0,2030-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,maik-nawrocki,M. Nawrocki,Maik,Nawrocki,2001-02-07,190,Both,Poland
+1648,RC Lens,1399503,Nidal Čelik,D,4,6400000.0,2029-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,nidal-celik,N. Čelik,,,2006-07-17,192,Right,Bosnia & Herzegovina
+1648,RC Lens,1099117,Samson Baidoo,D,6,26000000.0,2030-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,samson-baidoo,S. Baidoo,,,2004-03-31,190,Right,Austria
+1648,RC Lens,1545381,Souleymane Sagnan,D,31,,,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,souleymane-sagnan,S. Sagnan,Souleymane Sagnan,,2005-05-06,187,Left,Mali
+1648,RC Lens,1029018,Abdallah Sima,F,19,6800000.0,2029-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,abdallah-sima,A.Sima,,,2001-06-17,188,Right,Senegal
+1648,RC Lens,788921,Florian Sotoca,F,7,1300000.0,2027-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,florian-sotoca,F. Sotoca,Florian,Sotoca,1990-10-25,187,Right,France
+1648,RC Lens,148824,Florian Thauvin,F,10,5200000.0,2028-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,florian-thauvin,F. Thauvin,Florian,Thauvin,1993-01-26,179,Left,France
+1648,RC Lens,1103333,Franjo Ivanović,F,29,14600000.0,2027-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,franjo-ivanovic,F. Ivanović,,,2003-10-01,185,Right,Croatia
+1648,RC Lens,795228,Odsonne Édouard,F,11,11300000.0,2028-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,odsonne-edouard,O. Édouard,Odsonne,Edouard,1998-01-16,187,Right,France
+1648,RC Lens,1961639,Ilan Jourdren,G,1,,2029-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,ilan-jourdren,I. Jourdren,Ilan Jourdren,,2008-07-16,185,Right,France
+1648,RC Lens,123226,Mathieu Gorgelin,G,16,210000.0,2027-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,mathieu-gorgelin,M. Gorgelin,Mathieu,Gorgelin,1990-08-05,187,Left,France
+1648,RC Lens,1387161,Robin Risser,G,40,31000000.0,2030-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,robin-risser,R. Risser,Robin Risser,,2004-12-02,193,Right,France
+1648,RC Lens,14841,Régis Gurtner,G,1,95000.0,2027-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,regis-gurtner,R. Gurtner,,,1986-12-08,183,Right,France
+1648,RC Lens,822708,Amadou Haidara,M,21,4900000.0,2029-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,amadou-haidara,A. Haidara,Amadou,Haidara,1998-01-31,174,Right,Mali
+1648,RC Lens,1423504,Andrija Bulatović,M,5,7300000.0,2030-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,andrija-bulatovic,A. Bulatović,,,2006-12-27,180,Right,Montenegro
+1648,RC Lens,1002458,Jhoanner Chávez,M,13,2100000.0,2028-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,jhoanner-chavez,Jhoanner Chávez,,,2002-04-24,182,Left,Ecuador
+1648,RC Lens,999033,Junior Kadile,M,28,5500000.0,2027-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,kadile-junior,J. Kadile,,,2002-12-16,182,Right,DR Congo
+1648,RC Lens,2747240,Léopold Joursky,M,34,,,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,leopold-joursky,L. Joursky,,,2008-10-03,180,,France
+1648,RC Lens,787827,Matthieu Udol,M,14,7700000.0,2028-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,matthieu-udol,M. Udol,Matthieu,Udol,1996-03-20,178,Left,France
+1648,RC Lens,2199216,Mezian Mesloub,M,38,8300000.0,2030-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,mezian-mesloub,M. Mesloub,Mezian Mesloub,,2009-11-08,180,Left,Portugal
+1648,RC Lens,826208,Michaël Cuisance,M,27,6200000.0,2030-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,michael-cuisance,M. Cuisance,Michael,Cuisance,1999-08-16,181,Left,France
+1648,RC Lens,942479,Michał Skóraś,M,22,6300000.0,2031-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,michal-skoras,M. Skóraś,Michal,Skoras,2000-02-15,172,Right,Poland
+1648,RC Lens,579576,Ruben Aguilar,M,2,2700000.0,2028-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,ruben-aguilar,R. Aguilar,Ruben,Aguilar,1993-04-26,172,Right,France
+1648,RC Lens,966849,Saud Abdulhamid,M,23,8400000.0,2029-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,saud-abdulhamid,S. Abdulhamid,Saud,Abdulhamid,1999-07-18,178,Right,Saudi Arabia
+1648,RC Lens,94286,Thorgan Hazard,M,9,1800000.0,2028-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,thorgan-hazard,T. Hazard,,,1993-03-29,174,Right,Belgium
+1648,RC Lens,1094538,Yassine Titraoui,M,8,9300000.0,2031-06-30,2026-11-28T17:37:03+00:00,rc-lens,Lens,RCL,France,yassine-titraoui,Y. Titraoui,Yacine Titraoui,,2003-07-26,170,Both,Algeria
+1659,RC Strasbourg,1402709,Genesis Antwi,D,16,3100000.0,2027-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,genesis-antwi,G. Antwi,Genesis Antwi,,2007-05-11,189,Right,Sweden
+1659,RC Strasbourg,1937849,Hermann Diandaga,D,,,2031-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,hermann-diandaga,H. Diandaga,Hermann Diandaga,,2008-01-08,175,Right,France
+1659,RC Strasbourg,1049517,Ismael Doukouré,D,6,19400000.0,2028-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,ismael-doukoure,I. Doukouré,Ismael Doukoure,,2003-07-24,183,Right,France
+1659,RC Strasbourg,1099285,Jeyland Mitchell,D,4,7800000.0,2031-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,jeyland-mitchell,J. Mitchell,,,2004-09-29,187,Right,Costa Rica
+1659,RC Strasbourg,1797852,Karim Coulibaly,D,31,26000000.0,2031-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,karim-coulibaly,K. Coulibaly,,,2007-05-23,191,Left,Germany
+1659,RC Strasbourg,1426597,Lucas Høgsberg,D,24,17400000.0,2030-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,lucas-hogsberg,L. Høgsberg,,,2006-06-23,187,Right,Denmark
+1659,RC Strasbourg,1183059,Mateo Del Blanco,D,15,4700000.0,2031-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,mateo-del-blanco,M. D. Blanco,Mateo,Del Blanco,2003-10-31,170,Left,Argentina
+1659,RC Strasbourg,1494826,Conrad Harder,F,40,18600000.0,2027-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,conrad-harder,C. Harder,Conrad,Harder,2005-04-07,186,Left,Denmark
+1659,RC Strasbourg,1485371,Deivid Washington,F,36,5200000.0,2031-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,deivid-washington,D. Washington,Deivid Washington,,2005-06-05,186,Right,Brazil
+1659,RC Strasbourg,1546267,Fabio Baldé,F,19,4600000.0,2031-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,balde-fabio,F. Baldé,,,2005-07-20,182,Right,Portugal
+1659,RC Strasbourg,1935902,Ghianny Kodia,F,37,,,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,ghianny-kodia,G. Kodia,Ghianny,Kodia,2007-09-01,,Right,France
+1659,RC Strasbourg,1949522,Jacobo Ortega,F,30,6800000.0,2031-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,jacobo-ortega-conde,J. Ortega,Jacobo,Ortega Conde,2006-05-29,184,Right,Spain
+1659,RC Strasbourg,1410925,Joaquin Panichelli,F,9,32000000.0,2030-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,panichelli-joaquin,J. Panichelli,Joaquín Panichelli,,2002-10-07,190,Right,Argentina
+1659,RC Strasbourg,1407484,Samuel Amo-Ameyaw,F,7,8500000.0,2029-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,amo-ameyaw-samuel,S. Amo-Ameyaw,,,2006-07-18,174,Left,England
+1659,RC Strasbourg,1047484,Sékou Mara,F,14,3600000.0,2029-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,sekou-mara,S. Mara,,,2002-07-30,184,Right,France
+1659,RC Strasbourg,1542818,Yaya Diémé,F,35,310000.0,2030-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,yaya-dieme,Y. Diémé,Yaya Diémé,,2007-10-16,180,Left,Senegal
+1659,RC Strasbourg,962053,Filip Jørgensen,G,1,14600000.0,2027-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,filip-jorgensen,F. Jørgensen,Filip,Jorgensen,2002-04-16,190,Both,Denmark
+1659,RC Strasbourg,1390323,Miłosz Piekutowski,G,12,620000.0,2031-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,milosz-piekutowski,M. Piekutowski,Milosz Piekutowski,,2006-05-08,188,Both,Poland
+1659,RC Strasbourg,1650623,Benjamin Brantlind,M,45,2100000.0,2031-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,benjamin-brantlind,B. Brantlind,,,2008-08-15,183,Right,Sweden
+1659,RC Strasbourg,1434543,Diogo Sousa,M,23,10700000.0,2031-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,diogo-lobao,D. Lobao,,,2006-01-20,176,Right,Portugal
+1659,RC Strasbourg,1110006,Dário Essugo,M,14,13900000.0,2027-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,dario-essugo,D. Essugo,Dario,Essugo,2005-03-14,178,Right,Portugal
+1659,RC Strasbourg,1638338,Gessime Yassine,M,80,22000000.0,2030-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,yassine-gessime,G. Yassine,Gessime Yassine,,2005-11-22,172,Left,Morocco
+1659,RC Strasbourg,989056,Giovanni Reyna,M,10,7500000.0,2031-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,giovanni-reyna,G. Reyna,,,2002-11-13,185,Right,USA
+1659,RC Strasbourg,1944828,Idrissa Sabaly,M,21,,,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,idrissa-sabaly,I. Sabaly,Idrissa,Sabaly,2007-11-19,190,Left,France
+1659,RC Strasbourg,1190938,Martial Godo,M,20,23000000.0,2030-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,martial-godo,M. Godo,,,2003-03-14,177,Right,Côte d'Ivoire
+1659,RC Strasbourg,1153355,Maxi Oyedele,M,8,5200000.0,2030-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,maxi-oyedele,M. Oyedele,,,2004-11-07,183,Right,Poland
+1659,RC Strasbourg,1162083,Omari Kellyman,M,26,3700000.0,2031-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,omari-kellyman,O. Kellyman,Omari Kellyman,,2005-09-25,191,Left,England
+1659,RC Strasbourg,1534422,Oso,M,36,10500000.0,2031-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,oso,Oso,,,2003-07-09,183,Left,Spain
+1659,RC Strasbourg,1410217,Pape Diop,M,21,8199999.0,2030-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,pape-diop,P. Diop,Pape Diop,,2003-09-04,182,Right,Senegal
+1659,RC Strasbourg,1605921,Samir El Mourabet,M,29,21000000.0,2031-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,el-mourabet-samir,S. E. Mourabet,Samir El Mourabet,,2005-10-06,186,Left,Morocco
+1659,RC Strasbourg,962068,Sebastian Nanasi,M,11,15500000.0,2029-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,sebastian-nanasi,S. Nanasi,Sebastian,Nanasi,2002-05-16,178,Right,Sweden
+1659,RC Strasbourg,1861695,Tyrese Noubissie,M,28,,2028-06-30,2026-11-28T17:37:06+00:00,rc-strasbourg,Strasbourg,STR,France,tyrese-noubissie,T. Noubissie,Tyrese Noubissie,,2009-05-13,188,Left,England
+1715,Stade Brestois,1129382,Bradley Locko,D,2,6200000.0,2028-06-30,2026-11-28T17:37:09+00:00,stade-brestois,Brest,BRE,France,bradley-locko,B. Locko,,,2002-05-06,180,Left,France
+1715,Stade Brestois,328035,Brendan Chardonnet,D,5,4099999.0,2027-06-30,2026-11-28T17:37:09+00:00,stade-brestois,Brest,BRE,France,brendan-chardonnet,B. Chardonnet,Brendan,Chardonnet,1994-12-22,181,Right,France
+1715,Stade Brestois,2236470,Evan Mailly,D,34,,,2026-11-28T17:37:09+00:00,stade-brestois,Brest,BRE,France,evan-mailly,E. Mailly,Evan Mailly,,2007-11-09,179,Left,France
+1715,Stade Brestois,287887,Gautier Lloris,D,4,3100000.0,2028-06-30,2026-11-28T17:37:09+00:00,stade-brestois,Brest,BRE,France,gautier-lloris,G. Lloris,Gautier,Lloris,1995-07-18,188,Left,France
+1715,Stade Brestois,1891025,Justin Bourgault,D,18,1100000.0,2029-06-30,2026-11-28T17:37:09+00:00,stade-brestois,Brest,BRE,France,justin-bourgault,J. Bourgault,,,2005-09-14,185,Left,France
+1715,Stade Brestois,141080,Kenny Lala,D,70,1400000.0,2027-06-30,2026-11-28T17:37:09+00:00,stade-brestois,Brest,BRE,France,kenny-lala,K. Lala,Kenny,Lala,1991-10-03,178,Right,Martinique
+1715,Stade Brestois,1499870,Luc Zogbé,D,20,1300000.0,2029-06-30,2026-11-28T17:37:09+00:00,stade-brestois,Brest,BRE,France,luc-zogbe,L. Zogbé,,,2005-03-24,178,Right,Côte d'Ivoire
+1715,Stade Brestois,1894085,Raphaël Le Guen,D,71,15500000.0,2029-06-30,2026-11-28T17:37:09+00:00,stade-brestois,Brest,BRE,France,raphael-le-guen,R. L. Guen,Raphaël,Le Guen,2006-08-31,196,Right,France
+1715,Stade Brestois,1958607,Djylian N'Guessan,F,39,,,2026-11-28T17:37:09+00:00,stade-brestois,Brest,BRE,France,djylian-nguessan,D. N'Guessan,Djylian,N'Guessan,2008-08-25,180,Right,France
+1715,Stade Brestois,2548311,Enzo Monchatre,F,33,,2028-06-30,2026-11-28T17:37:09+00:00,stade-brestois,Brest,BRE,France,enzo-monchatre,E. Monchatre,,,2008-02-01,,,France
+1715,Stade Brestois,343971,Ludovic Ajorque,F,19,3200000.0,2027-06-30,2026-11-28T17:37:09+00:00,stade-brestois,Brest,BRE,France,ludovic-ajorque,L. Ajorque,Ludovic,Ajorque,1994-02-25,196,Left,France
+1715,Stade Brestois,557166,Mama Baldé,F,17,2900000.0,2027-06-30,2026-11-28T17:37:09+00:00,stade-brestois,Brest,BRE,France,mama-balde,M. Baldé,Mama,Balde,1995-11-06,183,Right,Guinea-Bissau
+1715,Stade Brestois,1512354,Noah Edjouma,F,11,4800000.0,2027-06-30,2026-11-28T17:37:09+00:00,stade-brestois,Brest,BRE,France,noah-edjouma,N. Edjouma,Noah,Edjouma,2005-10-04,182,Left,France
+1715,Stade Brestois,798176,Egil Selvik,G,1,1600000.0,2027-06-30,2026-11-28T17:37:09+00:00,stade-brestois,Brest,BRE,France,egil-selvik,E. Selvik,Egil,Selvik,1997-07-30,191,Left,Norway
+1715,Stade Brestois,1019661,Mathieu Patouillet,G,30,655000.0,2029-06-30,2026-11-28T17:37:09+00:00,stade-brestois,Brest,BRE,France,mathieu-patouillet,M. Patouillet,,,2004-02-20,188,Left,France
+1715,Stade Brestois,1945268,Noé Poillion,G,16,,2029-06-30,2026-11-28T17:37:09+00:00,stade-brestois,Brest,BRE,France,noe-poillion,N. Poillion,Noé,Poillion,2007-07-20,200,Right,France
+1715,Stade Brestois,873421,Romain Cagnon,G,49,97000.0,2027-06-30,2026-11-28T17:37:09+00:00,stade-brestois,Brest,BRE,France,romain-cagnon,R. Cagnon,,,1997-05-12,190,Right,France
+1715,Stade Brestois,1471104,Giovani Versini,M,10,4600000.0,2030-06-30,2026-11-28T17:37:09+00:00,stade-brestois,Brest,BRE,France,giovani-versini,G. Versini,Giovani,Versini,2004-03-18,167,Left,France
+1715,Stade Brestois,861324,Hugo Magnetti,M,8,5500000.0,2029-06-30,2026-11-28T17:37:09+00:00,stade-brestois,Brest,BRE,France,hugo-magnetti,H. Magnetti,,,1998-05-30,173,Left,France
+1715,Stade Brestois,976396,Joris Chotard,M,13,6700000.0,2029-06-30,2026-11-28T17:37:09+00:00,stade-brestois,Brest,BRE,France,joris-chotard,J. Chotard,,,2001-09-24,179,Right,France
+1715,Stade Brestois,1149138,Joseph Nonge,M,7,2100000.0,2029-06-30,2026-11-28T17:37:09+00:00,stade-brestois,Brest,BRE,France,joseph-nonge-boende,J. Nonge,Joseph Nonge Boende,,2005-05-15,184,Left,Belgium
+1715,Stade Brestois,1156353,Kamory Doumbia,M,23,13000000.0,2029-06-30,2026-11-28T17:37:09+00:00,stade-brestois,Brest,BRE,France,kamory-doumbia,K. Doumbia,Kamory Doumbia,,2003-02-18,170,Right,Mali
+1715,Stade Brestois,787889,Lucas Tousart,M,29,2100000.0,2027-06-30,2026-11-28T17:37:09+00:00,stade-brestois,Brest,BRE,France,lucas-tousart,L. Tousart,Lucas,Tousart,1997-04-29,185,Right,France
+1715,Stade Brestois,1135854,Mamady Diambou,M,6,1400000.0,2028-06-30,2026-11-28T17:37:09+00:00,stade-brestois,Brest,BRE,France,mamady-diambou,M. Diambou,Mamady,Diambou,2002-11-11,176,Right,Mali
+1715,Stade Brestois,1410231,Pathé Mboup,M,9,2600000.0,2030-06-30,2026-11-28T17:37:09+00:00,stade-brestois,Brest,BRE,France,pathe-mboup,P. Mboup,Pathé Mboup,,2003-10-19,175,Right,Senegal
+1658,Stade Rennais,1597145,Abdelhamid Ait Boudlal,D,48,21000000.0,2028-06-30,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,abdelhamid-ait-boudlal,A. A. Boudlal,Abdelhamid Ait Boudlal,,2006-04-16,190,Right,Morocco
+1658,Stade Rennais,991479,Anthony Rouault,D,24,13000000.0,2029-06-30,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,anthony-rouault,A. Rouault,,,2001-05-29,186,Right,France
+1658,Stade Rennais,862075,Bryan Reynolds,D,14,4200000.0,2030-06-30,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,bryan-reynolds,B. Reynolds,Bryan,Reynolds,2001-06-28,185,Right,USA
+1658,Stade Rennais,1020744,Charlie Cresswell,D,4,24000000.0,2027-06-30,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,charlie-cresswell,C. Cresswell,,,2002-08-16,190,Right,England
+1658,Stade Rennais,1432417,Gonçalo Oliveira,D,5,3200000.0,2031-06-30,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,goncalo-oliveira,G. Oliveira,Gonçalo Oliveira,,2006-07-04,180,Left,Portugal
+1658,Stade Rennais,1545409,Mahamadou Nagida,D,18,145000.0,2028-06-30,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,nagida-mahamadou,M. Nagida,Mahamadou Nagida,,2005-06-27,176,Left,Cameroon
+1658,Stade Rennais,1102502,Quentin Merlin,D,26,14600000.0,2029-06-30,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,quentin-merlin,Q. Merlin,Quentin Merlin,,2002-05-16,173,Left,France
+1658,Stade Rennais,848458,Arnaud Nordin,F,70,4099999.0,2029-06-30,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,arnaud-nordin,A. Nordin,Arnaud,Nordin,1998-07-17,170,Left,France
+1658,Stade Rennais,960080,Boulaye Dia,F,22,4900000.0,2027-06-30,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,boulaye-dia,B. Dia,Boulaye,Dia,1996-11-16,180,Both,Senegal
+1658,Stade Rennais,1168588,Eliezer Mayenda,F,12,18600000.0,2031-06-30,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,eliezer-mayenda,E. Mayenda,Eliezer Mayenda,,2005-05-08,179,Left,Spain
+1658,Stade Rennais,2111258,Elías Legendre Quiñónez,F,35,105000.0,2029-06-30,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,elias-legendre-quinonez,E. L. Quiñonez,Elias Legendre Quiñonez,,2008-04-20,179,Right,Ecuador
+1658,Stade Rennais,966621,Esteban Lepaul,F,9,41000000.0,2030-06-30,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,lepaul-esteban,E. Lepaul,,,2000-04-18,177,Right,France
+1658,Stade Rennais,1001458,Issa Soumaré,F,90,8400000.0,2030-06-30,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,issa-soumare,I. Soumaré,,,2000-10-10,182,Right,Senegal
+1658,Stade Rennais,164055,Brice Samba,G,30,6500000.0,2029-06-30,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,brice-samba,B. Samba,Brice,Samba,1994-04-25,186,Left,France
+1658,Stade Rennais,2334320,Kilian Belazzoug,G,60,,2028-06-30,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,kilian-belazzoug,K. Belazzoug,Kilian,Belazzoug,2006-07-18,198,Right,Algeria
+1658,Stade Rennais,792630,Nicolas Lemaitre,G,16,450000.0,2028-06-30,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,nicolas-lemaitre,N. Lemaitre,Nicolas,Lemaitre,1997-01-12,188,Right,France
+1658,Stade Rennais,231946,Adrien Thomasson,M,28,4300000.0,2029-06-30,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,adrien-thomasson,A. Thomasson,Adrien,Thomasson,1993-12-10,177,Right,France
+1658,Stade Rennais,1514294,Ayanda Sishuba,M,28,555000.0,2029-06-30,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,sishuba-ayanda,A. Sishuba,,,2005-02-02,169,Right,Belgium
+1658,Stade Rennais,1445628,Djaoui Cissé,M,6,9300000.0,2030-06-30,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,djaoui-cisse,D. Cissé,,,2004-01-31,188,Right,France
+1658,Stade Rennais,2033811,Henrick Do Marcolino,M,65,,,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,henrick-do-marcolino,H. D. Marcolino,Henrick Do Marcolino,,2006-03-20,179,Right,Gabon
+1658,Stade Rennais,806076,Ludovic Blas,M,10,9300000.0,2027-06-30,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,ludovic-blas,L. Blas,Ludovic,Blas,1997-12-31,180,Left,Martinique
+1658,Stade Rennais,916041,Mahdi Camara,M,45,12900000.0,2029-06-30,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,mahdi-camara,M. Camara,Mahdi,Camara,1998-06-30,178,Right,France
+1658,Stade Rennais,876600,Mousa Al-Tamari,M,11,10800000.0,2028-06-30,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,mousa-al-taamari,M. Tamari,,,1997-06-10,175,Left,Jordan
+1658,Stade Rennais,1891021,Nordan Mukiele,M,19,,,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,nordan-mukiele,N. Mukiele,Nordan,Mukiele,2006-02-12,184,Right,France
+1658,Stade Rennais,286909,Przemysław Frankowski,M,95,6500000.0,2027-06-30,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,przemysaw-frankowski,P. Frankowski,,,1995-04-12,176,Right,Poland
+1658,Stade Rennais,847983,Sebastian Szymański,M,17,15800000.0,2029-06-30,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,sebastian-szymanski,S. Szymański,Sebastian,Szymanski,1999-05-10,174,Left,Poland
+1658,Stade Rennais,581314,Valentin Rongier,M,21,7700000.0,2028-06-30,2026-11-28T17:37:12+00:00,stade-rennais,Rennes,SR,France,valentin-rongier,V. Rongier,Valentin,Rongier,1994-12-07,172,Right,France
+1681,Toulouse,1869973,Christ Tapé,D,12,3800000.0,2030-06-30,2026-11-28T17:37:15+00:00,toulouse,Toulouse,TFC,France,christ-tape,C. Tapé,,,2006-03-02,188,Left,Côte d'Ivoire
+1681,Toulouse,1424191,David Odogu,D,19,4600000.0,2027-06-30,2026-11-28T17:37:15+00:00,toulouse,Toulouse,TFC,France,odogu-david,D. Odogu,,,2006-06-03,190,Right,Germany
+1681,Toulouse,1912469,Ismail Diallo,D,94,815000.0,2030-06-30,2026-11-28T17:37:15+00:00,toulouse,Toulouse,TFC,France,ismail-diallo,I. Diallo,,,2003-08-23,182,Right,France
+1681,Toulouse,922759,Mark McKenzie,D,3,7300000.0,2027-06-30,2026-11-28T17:37:15+00:00,toulouse,Toulouse,TFC,France,mark-mckenzie,M. McKenzie,Mark,McKenzie,1999-02-25,183,Right,USA
+1681,Toulouse,1411145,Niko Sigur,D,14,3800000.0,,2026-11-28T17:37:15+00:00,toulouse,Toulouse,TFC,France,niko-sigur,N. Sigur,,,2003-09-09,180,Right,Canada
+1681,Toulouse,798124,Rasmus Nicolaisen,D,2,5200000.0,2029-06-30,2026-11-28T17:37:15+00:00,toulouse,Toulouse,TFC,France,rasmus-nicolaisen,R. Nicolaisen,Rasmus,Nicolaisen,1997-03-16,190,Left,Denmark
+1681,Toulouse,2077075,Seny Koumbassa,D,5,4700000.0,2030-06-30,2026-11-28T17:37:15+00:00,toulouse,Toulouse,TFC,France,seny-koumbassa,S. Koumbassa,Seny Koumbassa,,2007-06-20,194,Right,France
+1681,Toulouse,1444623,Ylies Aradj,D,21,55000.0,,2026-11-28T17:37:15+00:00,toulouse,Toulouse,TFC,France,aradj-ylies,Y. Aradj,Ylies,Aradj,2005-06-04,179,Left,Algeria
+1681,Toulouse,957937,Casper Tengstedt,F,20,3400000.0,2029-06-30,2026-11-28T17:37:15+00:00,toulouse,Toulouse,TFC,France,casper-tengstedt,C. Tengstedt,Casper,Tengstedt,2000-06-01,184,Right,Denmark
+1681,Toulouse,1961638,Ilyas Azizi,F,37,,,2026-11-28T17:37:15+00:00,toulouse,Toulouse,TFC,France,ilyas-azizi,I. Azizi,Ilyas Azizi,,2008-04-11,173,Right,France
+1681,Toulouse,1002267,Jacen Russell Rowe,F,13,2900000.0,2029-06-30,2026-11-28T17:37:15+00:00,toulouse,Toulouse,TFC,France,jacen-russell-rowe,J. Russell Rowe,Jacen,Russell Rowe,2002-09-13,184,Both,Canada
+1681,Toulouse,1657108,Julian Vignolo,F,7,1600000.0,2029-06-30,2026-11-28T17:37:15+00:00,toulouse,Toulouse,TFC,France,julian-vignolo,J. Vignolo,,,2006-12-07,185,Right,Argentina
+1681,Toulouse,1199247,Santiago Hidalgo,F,9,5800000.0,2029-06-30,2026-11-28T17:37:15+00:00,toulouse,Toulouse,TFC,France,santiago-hidalgo,S. Hidalgo,Santiago Hidalgo,,2005-02-17,174,Left,Argentina
+1681,Toulouse,1154630,Guillaume Restes,G,16,16200000.0,2028-06-30,2026-11-28T17:37:15+00:00,toulouse,Toulouse,TFC,France,guillaume-restes,G. Restes,Guillaume,Restes,2005-03-11,188,Left,France
+1681,Toulouse,1479500,Mathys Niflore,G,60,2400000.0,2029-06-30,2026-11-28T17:37:15+00:00,toulouse,Toulouse,TFC,France,mathys-niflore,M. Niflore,,,2007-03-02,188,Right,France
+1681,Toulouse,988801,Abu Francis,M,17,2100000.0,2029-06-30,2026-11-28T17:37:15+00:00,toulouse,Toulouse,TFC,France,abu-francis,A. Francis,Abu,Francis,2001-04-27,182,Right,Ghana
+1681,Toulouse,2193194,Alexis Vossah,M,6,13900000.0,2030-06-30,2026-11-28T17:37:15+00:00,toulouse,Toulouse,TFC,France,alexis-vossah,A. Vossah,,,2008-03-11,181,Both,France
+1681,Toulouse,863133,Aron Dønnum,M,15,5400000.0,2027-06-30,2026-11-28T17:37:15+00:00,toulouse,Toulouse,TFC,France,aron-donnum,A. Dønnum,Aron,Donnum,1998-04-20,179,Left,Norway
+1681,Toulouse,2302581,Aymen Amaaouch,M,49,,2029-06-30,2026-11-28T17:37:15+00:00,toulouse,Toulouse,TFC,France,aymen-amaaouch,A. Amaaouch,,,2009-09-30,174,Left,France
+1681,Toulouse,878938,Cristian Cásseres Jr.,M,23,10900000.0,2028-06-30,2026-11-28T17:37:15+00:00,toulouse,Toulouse,TFC,France,cristian-casseres-jr,C. Cásseres Jr.,Cristian,Casseres Jr,2000-01-20,174,Right,Venezuela
+1681,Toulouse,1426224,Mathis Amougou,M,18,9500000.0,2027-06-30,2026-11-28T17:37:15+00:00,toulouse,Toulouse,TFC,France,mathis-amougou,M. Amougou,,,2006-01-18,177,Right,France
+1681,Toulouse,795002,Niklas Schmidt,M,31,1600000.0,2027-06-30,2026-11-28T17:37:15+00:00,toulouse,Toulouse,TFC,France,niklas-schmidt,N. Schmidt,Niklas,Schmidt,1998-03-01,183,Left,Germany
+1681,Toulouse,1198264,Rafik Messali,M,22,1500000.0,2028-06-30,2026-11-28T17:37:15+00:00,toulouse,Toulouse,TFC,France,rafik-messali,R. Messali,Rafik Messali,,2003-04-28,177,Right,Algeria
+1681,Toulouse,2039287,Sion Oppong,M,11,3400000.0,2030-06-30,2026-11-28T17:37:15+00:00,toulouse,Toulouse,TFC,France,sion-oppong,S. Oppong,Sion Oppong,,2007-09-25,186,Right,Sweden
+1681,Toulouse,1403186,Thomas Jørgensen,M,8,6800000.0,2030-06-30,2026-11-28T17:37:15+00:00,toulouse,Toulouse,TFC,France,jorgensen-thomas,T. Jørgensen,,,2005-09-30,184,Left,Denmark
+1652,Troyes,305338,Adrien Monfray,D,6,210000.0,2027-06-30,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,adrien-monfray,A. Monfray,Adrien,Monfray,1990-12-20,186,Right,France
+1652,Troyes,1930179,Anis Ouzenadji,D,3,2400000.0,,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,anis-ouzenadji,A. Ouzenadji,Anis Ouzenadji,,2006-11-04,177,Left,Algeria
+1652,Troyes,1047364,Ismaël Boura,D,14,3900000.0,2027-06-30,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,ismael-boura,I. Boura,,,2000-08-14,173,Left,Comoros
+1652,Troyes,2702438,Lassana Simakha,D,34,,,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,lassana-simakha,L. Simakha,Lassana Simakha,,2007-04-12,189,Left,France
+1652,Troyes,1174292,Lucas Maronnier,D,2,750000.0,2027-06-30,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,lucas-maronnier,L. Maronnier,Lucas Maronnier,,2000-03-09,172,Right,France
+1652,Troyes,1400993,Michel Diaz,D,4,5800000.0,2029-06-30,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,michel-diaz,M. Diaz,Michel Diaz,,2003-07-23,193,Right,Côte d'Ivoire
+1652,Troyes,2341238,Noah Donkor,D,31,290000.0,2029-06-30,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,noah-donkor,N. Donkor,Noah Donkor,,2006-11-25,178,Right,France
+1652,Troyes,918869,Paolo Gozzi,D,5,1300000.0,2027-06-30,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,paolo-gozzi,P. Gozzi,Paolo,Gozzi,2001-04-25,180,Left,Italy
+1652,Troyes,1426219,Yvann Titi,D,44,2400000.0,2029-06-30,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,titi-yvann,Y. Titi,,,2006-05-05,188,Right,France
+1652,Troyes,2188484,Amadou Diakité,F,36,46000.0,,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,amadou-diakite,A. Diakité,Amadou Diakité,,2005-05-31,177,Left,France
+1652,Troyes,2151434,Christ Batola,F,37,1100000.0,2029-06-30,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,christ-batola,C. Batola,Christ Batola,,2009-06-02,187,Right,France
+1652,Troyes,1831195,Ibrahim Traore,F,34,54000.0,,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,ibrahim-traore,I. Traore,Ibrahim,Traore,2006-03-12,180,Right,France
+1652,Troyes,1047296,Jérémy Le Douaron,F,9,3100000.0,2027-06-30,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,jeremy-le-douaron,J. Le Douaron,,,1998-04-21,189,Left,France
+1652,Troyes,1130307,Karim Dermane,F,29,2600000.0,2029-06-30,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,karim-dermane,K. Dermane,Karim Dermane,,2003-12-26,178,Right,Togo
+1652,Troyes,247445,Renaud Ripart,F,20,320000.0,2027-06-30,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,renaud-ripart,R. Ripart,Renaud,Ripart,1993-03-14,181,Right,France
+1652,Troyes,981053,Timothé Nkada,F,23,1800000.0,2027-06-30,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,timothee-nkada,T. Nkada,Timothee,Nkada,1999-07-20,177,Right,France
+1652,Troyes,2669860,Yacouba Kone,F,39,310000.0,2029-06-30,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,yacouba-kone,Y. Koné,,,2007-06-21,191,Right,Côte d'Ivoire
+1652,Troyes,580180,Hillel Konaté,G,40,415000.0,2028-06-30,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,hillel-konate,H. Konaté,Hillel,Konate,1994-12-28,182,Right,Burkina Faso
+1652,Troyes,1177240,Patrick Beach,G,33,1900000.0,2031-06-30,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,patrick-beach,P. Beach,Patrick Beach,,2003-08-06,190,Right,Australia
+1652,Troyes,122797,Zacharie Boucher,G,1,110000.0,2027-06-30,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,zacharie-boucher,Z. Boucher,Zacharie,Boucher,1992-07-03,182,Right,France
+1652,Troyes,941172,Alexandre Phliponeau,M,26,330000.0,2028-06-30,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,alexandre-phliponeau,A. Phliponeau,Alexandre,Phliponeau,2000-01-26,180,Right,France
+1652,Troyes,1129045,Antoine Mille,M,17,2600000.0,2028-06-30,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,antoine-mille,A. Mille,,,1997-08-14,181,Right,France
+1652,Troyes,1415014,Hugo Picard,M,22,2800000.0,2027-06-30,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,hugo-picard,H. Picard,Hugo Picard,,2003-05-09,168,Right,France
+1652,Troyes,2669978,Idrissa Soukouna,M,36,94000.0,2029-06-30,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,idrissa-soukouna,I. Soukouna,,,2008-08-10,182,Right,France
+1652,Troyes,979593,Iron Gomis,M,11,1500000.0,2028-06-30,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,iron-gomis,I. Gomis,,,1999-11-08,182,Right,France
+1652,Troyes,1003316,Kandet Diawara,M,7,1200000.0,2027-06-30,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,kandet-diawara,K. Diawara,,,2000-02-10,177,Right,Guinea
+1652,Troyes,1528107,Merwan Ifnaoui,M,10,2400000.0,2027-06-30,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,merwan-ifnaoui,M. Ifnaoui,,,1998-10-22,180,Left,France
+1652,Troyes,1141091,Mouhamed Diop,M,8,4200000.0,2028-06-30,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,mouhamed-diop,M. Diop,Mouhamed Diop,,2000-09-30,182,Right,Senegal
+1652,Troyes,2216557,Roman Murcy,M,35,55000.0,2029-06-30,2026-11-28T17:37:18+00:00,troyes,Troyes,EST,France,roman-murcy,R. Murcy,Roman Murcy,,2006-02-23,183,Right,France

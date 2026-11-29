@@ -1,0 +1,581 @@
+team_source_id,team_name,player_source_id,player_name,player_position,jersey_number,market_value,contract_until,captured_at,team_slug,team_short_name,team_name_code,team_country,player_slug,player_short_name,player_first_name,player_last_name,player_date_of_birth,player_height_cm,player_preferred_foot,player_country
+168090,Abha,280435,Abdou Diallo,D,22,3700000.0,,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,abdou-diallo,A. Diallo,Abdou,Diallo,1996-05-04,188,Left,Senegal
+168090,Abha,949218,Abdulbaset Hindi,D,37,475000.0,,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,abdulbaset-hindi,A. Hindi,,,1997-02-02,181,Left,Saudi Arabia
+168090,Abha,817947,Abdullah Al-Fahad,D,19,190000.0,2027-06-30,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,al-fahad-abdullah,A. Al-Fahad,Abdullah,Al-Fahad,1994-06-15,177,Right,Saudi Arabia
+168090,Abha,884944,Jurien Gaari,D,3,360000.0,,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,jurien-gaari,J. Gaari,,,1993-12-23,181,Right,Curacao
+168090,Abha,1549091,Khaled Al Shamrani,D,12,96000.0,2027-06-30,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,khaled-al-shamrani,K. A. Shamrani,Khaled Al Shamrani,,1999-09-14,175,Left,Saudi Arabia
+168090,Abha,2280724,Moayad Mohammed,D,17,,,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,moayad-mohammed,M. Mohammed,Moayad Mohammed,,2007-08-25,183,,Saudi Arabia
+168090,Abha,970908,Mohammed Al-Dosari,D,23,265000.0,,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,mohammed-al-dosari,M. Al-Dosari,,,1999-07-11,168,Both,Saudi Arabia
+168090,Abha,1630170,Nawaf Al Ghulaimish,D,66,190000.0,2028-06-30,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,nawaf-al-ghulaimish,N. A. Ghulaimish,Nawaf Al Ghulaimish,,2005-05-02,178,Right,Saudi Arabia
+168090,Abha,1476792,Safwan Aljohani,D,80,180000.0,,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,safwan-aljohani,S. Aljohani,,,2003-06-28,,Left,Saudi Arabia
+168090,Abha,1548394,Abdulkarim Darisi,F,17,245000.0,2027-06-30,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,abdulkarim-darisi,A. Darisi,,,2003-04-17,184,Right,Saudi Arabia
+168090,Abha,842399,Alimami Gory,F,11,1500000.0,,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,alimami-gory,A. Gory,Alimami,Gory,1996-08-30,182,Right,Mali
+168090,Abha,2412919,Kamil Boumedmed,F,9,53000.0,,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,kamil-boumedmed,K. Boumedmed,Kamil Boumedmed,,2007-07-17,,,France
+168090,Abha,1549138,Keshim Al-Qahtani,F,20,115000.0,2027-06-30,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,koshaim-al-karani,K. A. Karani,Keshim Al-Qahtani,,2000-05-03,188,Right,Saudi Arabia
+168090,Abha,147745,Michy Batshuayi,F,44,2200000.0,2028-06-30,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,michy-batshuayi,M. Batshuayi,Michy,Batshuayi,1993-10-02,185,Right,Belgium
+168090,Abha,1474489,Abdulrahman Al Bouq,G,21,24000.0,,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,abdulrahman-al-bouq,A. A. Bouq,Abdulrahman Al Bouq,,1999-09-09,,Left,Saudi Arabia
+168090,Abha,159837,Donovan Léon,G,16,720000.0,,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,donovan-leon,D. Léon,,,1992-11-03,186,Right,French Guiana
+168090,Abha,818855,Mustafa Malaika,G,26,47000.0,,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,mustafa-malaika,M. Malaika,,,1986-05-20,184,Right,Saudi Arabia
+168090,Abha,2270761,Ali Mubarki,M,95,,,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,ali-mubarki,A. Mubarki,Ali,Mubarki,2006-03-06,,,Saudi Arabia
+168090,Abha,1502015,Amar Hamed Al Yuhaybi,M,90,110000.0,2027-06-30,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,al-yuhaybi-amar-hamed,A. H. A. Yuhaybi,,,2006-03-03,175,Left,Saudi Arabia
+168090,Abha,1521955,Bader Al Mutairi,M,28,135000.0,,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,bader-al-mutairi,B. A. Mutairi,Bader Al Mutairi,,2003-12-19,200,Both,Saudi Arabia
+168090,Abha,1066584,Basil Yousef Al-Sayyali,M,4,335000.0,2027-06-30,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,basil-yousef-al-sayyali,B. Y. Al-Sayyali,Basil Yousef Al-Sayyali,,2001-06-22,171,Right,Saudi Arabia
+168090,Abha,1217924,Faisal Al-Sibyani,M,6,290000.0,2027-06-30,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,faisal-al-sibyani,F. Al-Sibyani,,,2003-07-07,172,Right,Saudi Arabia
+168090,Abha,963214,Firas Al-Ghamdi,M,7,215000.0,,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,firas-al-ghamdi,F. Al-Ghamdi,,,1999-12-03,168,Right,Saudi Arabia
+168090,Abha,342909,Georges-Kévin N'Koudou,M,14,2700000.0,2027-06-30,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,georges-kevin-nkoudou,G. N'Koudou,,,1995-02-13,172,Right,Cameroon
+168090,Abha,954812,Loreintz Rosier,M,32,965000.0,,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,loreintz-rosier,L. Rosier,Loreintz,Rosier,1998-08-14,190,Right,France
+168090,Abha,1547401,Majed Dawran,M,29,190000.0,,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,majed-dawran,M. Dawran,Majed Dawran,,2003-08-16,184,Right,Saudi Arabia
+168090,Abha,1980451,Mateo Borrell,M,55,180000.0,2027-06-30,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,mateo-borrell,M. Borrell,Mateo Borrell,,2006-01-01,174,Right,Argentina
+168090,Abha,2273264,Mohammed Al-Hamsal,M,18,,,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,mohammed-al-hamsal,M. Al-Hamsal,Mohammed Al-Hamsal,,2007-09-18,,Right,Saudi Arabia
+168090,Abha,1632979,Mohammed Al-Zaid,M,39,46000.0,,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,al-zaid-mohammed,M. Al-Zaid,,,2004-01-08,174,,Saudi Arabia
+168090,Abha,337671,Nabil Fekir,M,10,5400000.0,,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,nabil-fekir,N. Fekir,,,1993-07-18,173,Left,France
+168090,Abha,974524,Nasser Al-Daajani,M,8,240000.0,,2026-11-28T17:38:42+00:00,abha,Abha,ABH,Saudi Arabia,al-daajani-nasser,N. Al-Daajani,Nasser,Al-Daajani,1997-02-13,171,Right,Saudi Arabia
+56035,Al Faisaly,583896,Abdoulaye Seck,D,4,430000.0,,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,abdoulaye-seck,A. Seck,Abdoulaye,Seck,1992-06-04,192,Right,Senegal
+56035,Al Faisaly,1914738,Abdullah Bin Subayt,D,87,230000.0,2028-06-30,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,abdullah-al-sabeat,A. Bin Subayt,Abdullah Bin Subayt,,2004-05-08,182,Right,Saudi Arabia
+56035,Al Faisaly,990187,Abdulrahman Al-Safri,D,18,145000.0,,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,abdulrahman-al-safri,A. Al-Safri,,,1993-03-31,176,Right,Saudi Arabia
+56035,Al Faisaly,794836,Andrei Girotto,D,5,1900000.0,,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,andrei-girotto,A. Girotto,Andrei,Girotto,1992-02-17,186,Right,Brazil
+56035,Al Faisaly,1917051,Hussain Al Zarie,D,82,270000.0,2027-06-30,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,hussain-al-zarie,H. A. Zarie,Hussain Al Zarie,,2004-12-13,178,Left,Saudi Arabia
+56035,Al Faisaly,1548477,Khalid Al-Harbi,D,3,235000.0,,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,khalid-al-harbi,K. Al-Harbi,Khalid Al-Harbi,,2002-09-01,179,Right,Saudi Arabia
+56035,Al Faisaly,976206,Mohammed Al-Shanqiti,D,50,55000.0,,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,mohammed-al-shanqiti,M. Al-Shanqiti,,,1999-05-15,168,Right,Saudi Arabia
+56035,Al Faisaly,966093,Mohammed Alshenquiti,D,50,,,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,alshenquiti-mohammed,M. Alshenquiti,,,1999-05-15,168,,Saudi Arabia
+56035,Al Faisaly,791561,Mohammed Jahfali,D,70,79000.0,,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,mohammed-jahfali,M. Jahfali,,,1990-10-24,185,Right,Saudi Arabia
+56035,Al Faisaly,2726342,Saud Thamer Haddad,D,88,,,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,haddad-saud-thamer,S. T. Haddad,,,2006-08-14,,,Saudi Arabia
+56035,Al Faisaly,818127,Yaseen Barnawi,D,2,105000.0,,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,yaseen-barnawi,Y. Barnawi,,,1993-10-01,178,Right,Saudi Arabia
+56035,Al Faisaly,791417,Abdulaziz Al Bishi,F,24,330000.0,2028-06-30,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,abdulaziz-al-bishi,A. Al Bishi,Abdulaziz,Al Bishi,1994-03-11,172,Right,Saudi Arabia
+56035,Al Faisaly,1517638,Abdullah Al-Mogren,F,14,,,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,al-mogren-abdullah,A. Al-Mogren,,,1996-11-16,173,Right,Saudi Arabia
+56035,Al Faisaly,873363,Ahmed Abdu,F,71,270000.0,,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,ahmed-abdoh-jaber,A. Abdu,,,1996-01-25,183,Right,Saudi Arabia
+56035,Al Faisaly,609226,Alexandre Mendy,F,19,850000.0,,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,alexandre-mendy,A. Mendy,Alexandre,Mendy,1994-03-20,184,Right,Guinea-Bissau
+56035,Al Faisaly,2841222,Faisal Al Fahad,F,47,,,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,faisal-al-fahad,F. A. Fahad,Faisal Al Fahad,,2001-01-24,,,Saudi Arabia
+56035,Al Faisaly,917232,Yousef Al-Shammari,F,7,170000.0,,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,yousef-al-shammari,Y. Al-Shammari,,,1997-12-09,170,Right,Saudi Arabia
+56035,Al Faisaly,2274336,Abdulelah Nassief,G,21,,2027-06-30,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,abdulelah-nassief,A. Nassief,Abdulelah Nassief,,2006-06-27,192,Left,Saudi Arabia
+56035,Al Faisaly,144501,Fernando Pacheco,G,1,640000.0,,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,fernando-pacheco,F. Pacheco,Fernando,Pacheco,1992-05-18,186,Left,Spain
+56035,Al Faisaly,2035809,Mohammed Al Shammari,G,16,,,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,mohammed-al-shammari,M. A. Shammari,Mohammed Al Shammari,,2006-08-02,180,Right,Saudi Arabia
+56035,Al Faisaly,1471418,Mohammed Al-Hasawi,G,26,49000.0,,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,mohammed-al-hasawi,M. Al-Hasawi,,,1988-11-24,183,Right,Saudi Arabia
+56035,Al Faisaly,948593,Abdullah Almogren,M,14,135000.0,2028-06-30,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,abdullah-almogren,A. Almogren,,,1996-11-26,173,Right,Saudi Arabia
+56035,Al Faisaly,2221217,Abdulrahman Al-Shereaf,M,77,130000.0,,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,abdulrahman-al-shereaf,A. Al-Shereaf,Abdulrahman Al-Shereaf,,1996-11-25,173,Right,Saudi Arabia
+56035,Al Faisaly,1503662,André Jordy Ella,M,11,185000.0,2027-06-30,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,andre-jordy-ella,A. J. Ella,,,2005-06-24,170,Right,Gabon
+56035,Al Faisaly,1517641,Ayman Fallatah,M,95,230000.0,2027-06-30,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,ayman-fallatah,A. Fallatah,Ayman,Fallatah,2003-10-02,190,Right,Saudi Arabia
+56035,Al Faisaly,818218,Christian Bassogog,M,13,945000.0,2027-06-30,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,christian-bassogog,C. Bassogog,Christian,Bassogog,1995-10-18,173,Left,Cameroon
+56035,Al Faisaly,1521467,Eid Al Muwallad,M,6,360000.0,2027-06-30,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,eid-al-muwallad,E. A. Muwallad,Eid Al Muwallad,,2001-12-14,175,Right,Saudi Arabia
+56035,Al Faisaly,839521,Flávio,M,8,2100000.0,,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,flavio,Flávio,Flavio,Flavio,1996-02-10,177,Both,Brazil
+56035,Al Faisaly,838636,Jaime Seoane,M,20,580000.0,,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,jaime-seoane,J. Seoane,Jaime,Seoane,1997-01-22,175,Right,Spain
+56035,Al Faisaly,1521957,Mohamed Al Oqil,M,18,23000.0,2027-06-30,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,mohamed-al-oqil,M. A. Oqil,Mohamed Al Oqil,,1997-07-29,177,Right,Saudi Arabia
+56035,Al Faisaly,344953,Théo Bongonda,M,10,3100000.0,,2026-11-28T17:38:45+00:00,al-faisaly,Al Faisaly,FAI,Saudi Arabia,theo-bongonda,T. Bongonda,,,1995-11-20,177,Left,DR Congo
+34469,Al-Ahli,2064678,Abubacarr Kinteh,D,24,6500000.0,2031-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,abubacarr-kinteh,A. Kinteh,Abubacarr Kinteh,,2006-11-30,186,Left,Gambia
+34469,Al-Ahli,917035,Ali Majrashi,D,27,1500000.0,2029-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,ali-majrashi,A. Majrashi,,,1999-10-01,177,Right,Saudi Arabia
+34469,Al-Ahli,806968,Merih Demiral,D,28,11600000.0,2029-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,merih-demiral,M. Demiral,Merih,Demiral,1998-03-05,190,Right,Türkiye
+34469,Al-Ahli,1133141,Mohammed Abdulrahman,D,29,490000.0,2028-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,mohammed-abdulrahman,M. Abdulrahman,Mohammed Abdulrahman,,2003-01-14,170,Right,Saudi Arabia
+34469,Al-Ahli,1854314,Mohammed Sulaiman Bakor,D,5,600000.0,2028-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,mohammed-sulaiman-bakor,M. Bakor,Mohammed Sulaiman,Bakor,2004-04-08,180,Right,Saudi Arabia
+34469,Al-Ahli,1429251,Rayan Hamed,D,46,775000.0,2027-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,rayan-hamed,R. Hamed,Rayan Hamed,,2002-04-13,176,Right,Saudi Arabia
+34469,Al-Ahli,888949,Roger Ibañez,D,3,17500000.0,2030-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,roger-ibanez,R. Ibañez,,,1998-11-23,185,Right,Brazil
+34469,Al-Ahli,1066588,Saad Yaslam Balobaid,D,31,740000.0,2028-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,saad-yaslam-balobaid,S. Y. Balobaid,Saad Yaslam Balobaid,,2000-01-27,168,Left,Saudi Arabia
+34469,Al-Ahli,1521953,Saeed Baattia,D,15,290000.0,2029-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,saeed-baattia,S. Baattia,Saeed Baattia,,2000-09-23,172,Right,Saudi Arabia
+34469,Al-Ahli,1398854,Zakaria Hawsawi,D,2,1100000.0,2027-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,zakaria-al-hawsawi,Z. Hawsawi,Zakaria Al Hawsawi,,2001-01-11,175,Left,Saudi Arabia
+34469,Al-Ahli,1101759,Abdullah Radif,F,21,340000.0,2030-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,abdullah-radif,A. H. Radif,Abdullah Radif,,2003-01-21,185,Right,Saudi Arabia
+34469,Al-Ahli,893307,Firas Al-Buraikan,F,9,3300000.0,2028-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,firas-al-buraikan,F. Al-Buraikan,Firas,Al-Buraikan,2000-05-14,181,Left,Saudi Arabia
+34469,Al-Ahli,290927,Ivan Toney,F,17,22000000.0,2028-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,ivan-toney,I. Toney,Ivan,Toney,1996-03-16,185,Right,England
+34469,Al-Ahli,2111225,Osama Al-Daghmah,F,35,,,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,osama-al-daghmah,O. Al-Daghmah,Osama Al-Daghmah,,2008-06-25,182,,Saudi Arabia
+34469,Al-Ahli,1429250,Saleh Abu Al-Shamat,F,47,440000.0,2028-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,saleh-aboulshamat,S. Aboulshamat,Saleh Aboulshamat,,2002-08-11,171,Right,Saudi Arabia
+34469,Al-Ahli,1522211,Abdullah Abdo,G,62,73000.0,2028-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,abdullah-abdo,A. Abdo,Abdullah Abdo,,2002-06-25,189,Right,Saudi Arabia
+34469,Al-Ahli,1066728,Abdulrahman Al Sanbi,G,1,310000.0,2028-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,abdulrahman-al-sanbi,A. A. Sanbi,Abdulrahman Al Sanbi,,2001-02-02,181,Right,Saudi Arabia
+34469,Al-Ahli,845074,Edouard Mendy,G,16,3900000.0,2028-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,edouard-mendy,E. Mendy,Edouard,Mendy,1992-03-01,195,Right,Senegal
+34469,Al-Ahli,2234559,Salman Al-Jadani,G,72,,,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,salman-al-jadani,S. Al-Jadani,Salman Al-Jadani,,2004-06-18,178,,Saudi Arabia
+34469,Al-Ahli,1842133,Salman Al-Jadani,G,,,,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,salman-al-dajany,S. Al-Dajani,Salman Al-Dajani,,2004-06-18,180,Right,Saudi Arabia
+34469,Al-Ahli,958923,Artem Bondarenko,M,19,8600000.0,2027-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,artem-bondarenko,A. Bondarenko,Artem,Bondarenko,2000-08-21,187,Left,Ukraine
+34469,Al-Ahli,939492,Eduard Spertsyan,M,8,26000000.0,2030-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,eduard-spertsyan,E. Spertsyan,Eduard,Spertsyan,2000-06-07,178,Right,Armenia
+34469,Al-Ahli,2797181,Faisal Fallatah,M,25,,,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,fallatah-faisal,F. Fallatah,Faisal,Fallatah,2006-01-12,176,,Saudi Arabia
+34469,Al-Ahli,830431,Francisco Trincão,M,7,42000000.0,2030-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,francisco-trincao,F. Trincão,Francisco,Trincão,1999-12-29,184,Left,Portugal
+34469,Al-Ahli,1473492,Makaya Ibrahima Diaby,M,4,1500000.0,2030-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,makaya-ibrahima-diaby,M. I. Diaby,,,2007-03-17,189,Left,Guinea
+34469,Al-Ahli,1175553,Matheus Gonçalves,M,20,8199999.0,2027-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,matheus-goncalves,M. Gonçalves,Matheus Gonçalves,,2005-08-18,175,Left,Brazil
+34469,Al-Ahli,1522212,Meshal Al Mutairi,M,11,270000.0,2029-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,meshal-al-mutairi,M. A. Mutairi,Meshal Al Mutairi,,1999-03-25,170,Right,Saudi Arabia
+34469,Al-Ahli,1798265,Naif Masoud,M,66,360000.0,2030-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,naif-masoud,N. Masoud,Naif Masoud,,2001-03-08,177,Right,Saudi Arabia
+34469,Al-Ahli,1154611,Valentin Atangana Edoa,M,6,19000000.0,2029-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,atangana-edoa-valentin,V. A. Edoa,Valentin Atangana Edoa,,2005-08-25,173,Right,France
+34469,Al-Ahli,845754,Wenderson Galeno,M,13,22000000.0,2028-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,wenderson-galeno,W. Galeno,Wenderson,Galeno,1997-10-22,178,Right,Brazil
+34469,Al-Ahli,1048372,Ziyad Aljohani,M,30,775000.0,2030-06-30,2026-11-28T17:38:48+00:00,al-ahli,Al-Ahli,AAS,Saudi Arabia,ziyad-aljohani,Z. Aljohani,Ziyad Aljohani,,2001-11-11,180,Left,Saudi Arabia
+34318,Al-Ettifaq,920498,Abdullah Khateeb,D,70,325000.0,,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,abdullah-khateeb,A. Khateeb,Abdullah,Khateeb,1995-03-12,173,Right,Saudi Arabia
+34318,Al-Ettifaq,794347,Abdullah Madu,D,3,430000.0,2028-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,abdullah-madu,A. Madu,Abdullah,Madu,1993-07-15,186,Left,Saudi Arabia
+34318,Al-Ettifaq,795696,Jack Hendry,D,4,2400000.0,2028-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,jack-hendry,J. Hendry,Jack,Hendry,1995-05-07,195,Right,Scotland
+34318,Al-Ettifaq,818813,Madallah Al-Olayan,D,33,340000.0,2028-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,madallah-al-olayan,M. Al-Olayan,,,1994-08-25,170,Right,Saudi Arabia
+34318,Al-Ettifaq,1544937,Marzouq Tambakti,D,78,205000.0,2028-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,marzouq-tambakti,M. Tambakti,Marzouq Tambakti,,2003-02-11,187,Right,Saudi Arabia
+34318,Al-Ettifaq,1156413,Meshal Al-Sibyani,D,87,115000.0,2027-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,meshal-ali-khayrallah,M. Al-Sibyani,Meshal Al-Sibyani,,2001-04-11,177,Right,Saudi Arabia
+34318,Al-Ettifaq,1495868,Meshal Alaeli,D,13,195000.0,2028-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,meshal-alaeli,M. Alaeli,Meshal Alaeli,,2004-06-17,176,Left,Saudi Arabia
+34318,Al-Ettifaq,551774,Pedro Henrique,D,5,3800000.0,2028-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,pedro-henrique,P. Henrique,Pedro Henrique,Pedro Henrique,1995-10-02,188,Right,Brazil
+34318,Al-Ettifaq,948029,Radhi Al Otaibi,D,61,335000.0,2027-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,radhi-al-otaibi,R. Al Otaibi,Radhi,Al Otaibi,1999-05-18,170,Right,Saudi Arabia
+34318,Al-Ettifaq,1935099,Turki Al Madani,D,39,,2028-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,turki-al-madani,T. A. Madani,Turki Al Madani,,2007-11-05,169,Left,Saudi Arabia
+34318,Al-Ettifaq,1797652,Jalal Adel Al-Salem,F,24,165000.0,2028-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,jalal-adel-al-salem,J. A. Al-Salem,Jalal Adel Al-Salem,,2005-06-12,180,,Saudi Arabia
+34318,Al-Ettifaq,976538,Khalid Al-Ghannam,F,7,2300000.0,2028-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,khalid-al-ghannam,K. Al-Ghannam,,,2000-11-08,171,Right,Saudi Arabia
+34318,Al-Ettifaq,318653,Moussa Dembélé,F,9,7300000.0,2027-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,moussa-dembele,M. Dembélé,,,1996-07-12,183,Right,France
+34318,Al-Ettifaq,2446702,Sultan Harun,F,99,185000.0,2027-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,sultan-harun,S. Harun,Sultan Harun,,2006-03-13,185,Right,Saudi Arabia
+34318,Al-Ettifaq,1501473,Talal Haji,F,90,930000.0,,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,talal-haji,T. Haji,Talal,Haji,2007-09-16,175,Right,Saudi Arabia
+34318,Al-Ettifaq,1797657,Ziyad Al-Ghamdi,F,29,115000.0,2028-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,zayed-al-ghamdi,Z. Al-Ghamdi,Ziyad Al-Ghamdi,,2005-02-16,161,,Saudi Arabia
+34318,Al-Ettifaq,948594,Abdulbasit Hawsawi,G,23,77000.0,2028-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,abdulbasit-hawsawi,A. Hawsawi,,,1996-12-21,186,Right,Saudi Arabia
+34318,Al-Ettifaq,2425600,Abdulbasit Hawsawy,G,22,,,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,abdulbasit-hawsawy,A. Hawsawy,Abdulbasit,Hawsawy,2000-12-12,186,,Saudi Arabia
+34318,Al-Ettifaq,828527,Ahmad Al Harbi,G,23,78000.0,2028-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,ahmad-al-harbi,A. Al Harbi,Ahmad,Al Harbi,1994-10-06,183,Right,Saudi Arabia
+34318,Al-Ettifaq,358694,Marek Rodák,G,1,2900000.0,2027-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,marek-rodak,M. Rodák,,,1996-12-13,188,Right,Slovakia
+34318,Al-Ettifaq,1434208,Turki Ba Al-Jawsh,G,92,170000.0,,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,turki-ba-al-jawsh,T. B. Al-Jawsh,Turki Ba Al-Jawsh,,2003-11-24,189,Right,Saudi Arabia
+34318,Al-Ettifaq,2716811,Abdalellah Hawsawi,M,77,,,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,abdalellah-hawsawi,A. Hawsawi,Abdalellah Hawsawi,,2005-01-01,,,Saudi Arabia
+34318,Al-Ettifaq,1512625,Abdoulaye Kanté,M,42,4700000.0,2030-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,abdoulaye-kante,A. Kanté,Abdoulaye Kante,,2005-07-09,180,Right,Côte d'Ivoire
+34318,Al-Ettifaq,1533745,Abduleallah Hawsawi,M,77,260000.0,2027-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,abduleallah-hawsawi,A. Hawsawi,Abduleallah Hawsawi,,2001-06-02,170,Left,Saudi Arabia
+34318,Al-Ettifaq,1935201,Abdulhakim Maghfori,M,20,,,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,abdulhakim-maghfori,A. Maghfori,Abdulhakim Maghfori,,2006-03-18,177,,Saudi Arabia
+34318,Al-Ettifaq,281013,Bersant Celina,M,43,1800000.0,2029-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,bersant-celina,B. Celina,Bersant,Celina,1996-09-09,181,Right,Kosovo
+34318,Al-Ettifaq,578380,Jordan Larsson,M,17,3800000.0,2029-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,jordan-larsson,J. Larsson,Jordan,Larsson,1997-06-20,175,Left,Sweden
+34318,Al-Ettifaq,1147561,Matija Glušćević,M,71,630000.0,2028-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,matija-gluscevic,M. Glušćević,Matija Gluscevic,,2004-06-13,186,Right,Serbia
+34318,Al-Ettifaq,246319,Ondrej Duda,M,11,2800000.0,2027-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,ondrej-duda,O. Duda,Ondrej,Duda,1994-12-05,181,Right,Slovakia
+34318,Al-Ettifaq,1606632,Rayane Messi,M,80,2600000.0,2027-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,rayane-messi-tanfouri,R. M. Tanfouri,,,2007-05-23,175,Right,France
+34318,Al-Ettifaq,818624,Riyadh Sharahili,M,26,155000.0,2027-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,riyadh-sharahili,R. Sharahili,,,1993-04-28,185,Right,Saudi Arabia
+34318,Al-Ettifaq,2932639,Wafi Sharif,M,36,,,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,wafi-sharif,W. Sharif,Wafi Sharif,,,,,Saudi Arabia
+34318,Al-Ettifaq,1955901,Yassir Al-Shammari,M,58,140000.0,2028-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,yasir-shammari,Y. Shammari,Yasir,Al-Shammari,2004-06-22,175,Right,Saudi Arabia
+34318,Al-Ettifaq,537018,Álvaro Medrán,M,10,2900000.0,2027-06-30,2026-11-28T17:38:51+00:00,al-ettifaq,Al-Ettifaq,ITT,Saudi Arabia,alvaro-medran,Á. Medrán,,,1994-03-15,176,Right,Spain
+56023,Al-Fateh,1549073,Abdul Rahman Al Khaibari,D,22,155000.0,2028-06-30,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,abdul-rahman-al-khaibari,A. R. A. Khaibari,,,2000-03-18,180,Right,Saudi Arabia
+56023,Al-Fateh,2596931,Abdulaziz Al Suwailem,D,78,290000.0,,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,abdulaziz-al-suwailem,A. A. Suwailem,Abdulaziz Al Suwailem,,2006-04-24,175,Left,Saudi Arabia
+56023,Al-Fateh,966751,Abdulaziz Al-Swealem,D,78,,,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,abdulaziz-alswealem,A. Alswealem,,,2006-01-01,177,Left,Saudi Arabia
+56023,Al-Fateh,1519328,Abdulelah Al Khaibari,D,16,370000.0,2027-06-30,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,abdulelah-al-khaibari,A. A. Khaibari,Abdulelah Al Khaibari,,1997-05-22,174,Left,Saudi Arabia
+56023,Al-Fateh,1545021,Ali Alamine,D,27,,,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,ali-alamine,A. Alamine,Ali,Alamine,2005-05-05,,Right,France
+56023,Al-Fateh,2797287,Ali Alamine Ali,D,27,,,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,alamine-ali-ali,A. A. Ali,Ali,Alamine Ali,2005-05-08,,,France
+56023,Al-Fateh,925919,Faisal Darisi,D,5,115000.0,2028-06-30,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,faisal-darisi,F. Darisi,,,1997-02-11,178,Left,Saudi Arabia
+56023,Al-Fateh,845884,Kennedy Boateng,D,3,1100000.0,2028-06-30,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,kennedy-boateng,K. Boateng,,,1996-11-29,191,Right,Togo
+56023,Al-Fateh,847714,Marwane Saadane,D,17,360000.0,2027-06-30,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,marwane-saadane,M. Saadane,Marwane,Saadane,1992-01-17,185,Right,Morocco
+56023,Al-Fateh,1917053,Muntathir Al Shaqaq,D,63,,,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,muntathir-al-shaqaq,M. A. Shaqaq,Muntathir Al Shaqaq,,2005-04-17,180,Right,Saudi Arabia
+56023,Al-Fateh,2197961,Robin Kelder,D,19,,2029-06-30,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,robin-kelder,R. Kelder,Robin,Kelder,2005-03-25,183,Right,Netherlands
+56023,Al-Fateh,1472755,Sattam Al Tumbukti,D,87,145000.0,2028-06-30,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,sattam-al-tumbukti,S. A. Tumbukti,Sattam Al Tumbukti,,2001-09-04,173,Right,Saudi Arabia
+56023,Al-Fateh,1049202,Ziyad Aljari,D,4,245000.0,2029-06-30,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,ziyad-aljari,Z. Aljari,Ziyad Aljari,,2001-11-15,182,Right,Saudi Arabia
+56023,Al-Fateh,1170500,Ali Al Masoud,F,29,120000.0,,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,ali-al-masoud,A. A. Masoud,Ali Al Masoud,,2004-01-03,,Right,Saudi Arabia
+56023,Al-Fateh,1445997,Fahad Zubaidi,F,7,180000.0,2028-06-30,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,fahad-zubaidi,F. Zubaidi,Fahad Zubaidi,,2002-01-13,175,Right,Saudi Arabia
+56023,Al-Fateh,1475445,Faisal Al-Abdulwahed,F,80,,,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,faisal-al-abdulwahed,F. Al-Abdulwahed,Faisal,Al-Abdulwahed,,,,Saudi Arabia
+56023,Al-Fateh,2278322,Jefferson Ramos,F,21,94000.0,,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,jefferson-ramos,J. Ramos,Jefferson Ramos,,2005-05-13,187,Right,Cape Verde
+56023,Al-Fateh,325121,Lukáš Haraslín,F,10,6200000.0,2029-06-30,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,lukas-haraslin,L. Haraslín,,,1996-05-26,182,Right,Slovakia
+56023,Al-Fateh,880790,Mourad Batna,F,11,430000.0,2027-06-30,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,mourad-batna,M. Batna,Mourad,Batna,1990-06-27,185,Left,Morocco
+56023,Al-Fateh,1494819,Saad Al-Shurafa,F,49,,,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,saad-al-shurafa,S. Al-Shurafa,Saad Al-Shurafa,,2004-10-23,179,,Saudi Arabia
+56023,Al-Fateh,838640,Wilfried Kanga,F,9,2800000.0,,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,wilfried-kanga,W. Kanga,Wilfried,Kanga,1998-02-21,189,Right,Côte d'Ivoire
+56023,Al-Fateh,814876,Adrian Šemper,G,1,1700000.0,2029-06-30,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,adrian-semper,A. Šemper,Adrian,Semper,1998-01-12,192,Right,Croatia
+56023,Al-Fateh,818596,Habib Al-Wutaian,G,31,26000.0,2028-06-30,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,habib-al-wutaian,H. Al-Wutaian,,,1996-08-08,183,Right,Saudi Arabia
+56023,Al-Fateh,2695952,Ibrahim Al Abood,G,38,,,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,ibrahim-al-abood,I. A. Abood,Ibrahim Al Abood,,2007-08-22,,,Saudi Arabia
+56023,Al-Fateh,818123,Waled Al Enazi,G,94,77000.0,2028-06-30,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,waled-al-enazi,W. A. Enazi,,,1996-07-06,191,Right,Saudi Arabia
+56023,Al-Fateh,1915858,Abdulaziz Al Fawaz,M,18,275000.0,,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,abdulaziz-al-fawaz,A. A. Fawaz,Abdulaziz Al Fawaz,,2008-03-28,183,Right,Saudi Arabia
+56023,Al-Fateh,925947,Ali Al-Hassan,M,6,465000.0,2029-06-30,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,ali-al-hassan,A. Al-Hassan,,,1997-03-04,183,Right,Saudi Arabia
+56023,Al-Fateh,1170502,Faisal Al Abdulwahed,M,80,70000.0,,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,faisal-al-abdulwahed,F. A. Abdulwahed,Faisal Al Abdulwahed,,2004-12-29,177,Right,Saudi Arabia
+56023,Al-Fateh,1606003,Hossam Essadak,M,20,1000000.0,2027-06-30,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,hossam-essadak,H. Essadak,Hossam Essadak,,2005-07-30,180,Left,Morocco
+56023,Al-Fateh,2295582,Houssam Essadak,M,20,,,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,essadak-houssam,H. Essadak,,,2005-07-22,180,Left,Morocco
+56023,Al-Fateh,1917052,Mahdi Al Obod,M,24,,,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,mahdi-al-obod,M. A. Obod,Mahdi Al Obod,,2005-11-15,,,Saudi Arabia
+56023,Al-Fateh,1797656,Mehdi Al-Aboud,M,,110000.0,,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,mehdi-al-aboud,M. Al-Aboud,Mehdi Al-Aboud,,2005-11-15,171,Right,Saudi Arabia
+56023,Al-Fateh,1129974,Mihai Lixandru,M,8,865000.0,2028-06-30,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,mihai-lixandru,M. Lixandru,Mihai,Lixandru,2001-06-05,184,Right,Romania
+56023,Al-Fateh,2290452,Mohammed Hussain Al-Sahihi,M,25,120000.0,,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,mohammed-hussain-al-sahihi,M. Hussain Al-Sahihi,Mohammed,Hussain Al-Sahihi,2006-05-24,,,Saudi Arabia
+56023,Al-Fateh,1096521,Othman Al-Othman,M,88,120000.0,2028-06-30,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,othman-al-othman,O. Al-Othman,Othman Alothma,,2003-04-15,167,Left,Saudi Arabia
+56023,Al-Fateh,1897879,Sorriso,M,23,310000.0,2027-06-30,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,sorriso,Sorriso,,,2005-02-23,165,Right,Brazil
+56023,Al-Fateh,862194,Zaydou Youssouf,M,28,6500000.0,2028-06-30,2026-11-28T17:38:54+00:00,al-fateh,Al-Fateh,FAT,Saudi Arabia,zaydou-youssouf,Z. Youssef,,,1999-07-11,183,Left,Comoros
+168094,Al-Fayha,893197,Ahmed Bamasud,D,24,580000.0,2028-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,ahmed-bamasud,A. Bamasud,,,1995-11-22,175,Left,Saudi Arabia
+168094,Al-Fayha,2694448,Ali Dhafer Al Harshan,D,42,,,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,ali-dhafer-al-harshan,A. D. A. Harshan,Ali Dhafer Al Harshan,,2006-03-12,,,Saudi Arabia
+168094,Al-Fayha,893199,Mohammed Al Baqawi,D,22,300000.0,2028-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,mohammed-al-baqawi,M. A. Baqawi,,,1995-07-12,170,Right,Saudi Arabia
+168094,Al-Fayha,1542652,Mohammed Al Dowaish,D,47,49000.0,2027-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,mohammed-al-dowaish,M. A. Dowaish,Mohammed Al Dowaish,,2004-05-28,177,Right,Saudi Arabia
+168094,Al-Fayha,921767,Mokher Al-Rashidi,D,2,260000.0,2028-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,mokher-al-rashidi,M. Al-Rashidi,,,1999-05-20,170,Right,Saudi Arabia
+168094,Al-Fayha,2797297,Omar Al-Fahham,D,,,,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,al-fahham-omar,O. Al-Fahham,Omar,Al-Fahham,,,,Saudi Arabia
+168094,Al-Fayha,238408,Omar Colley,D,25,1300000.0,2027-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,omar-colley,O. Colley,,,1992-10-23,190,Both,Gambia
+168094,Al-Fayha,106751,Paulo Oliveira,D,15,370000.0,2027-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,paulo-oliveira,P. Oliveira,Paulo,Oliveira,1992-01-08,187,Right,Portugal
+168094,Al-Fayha,1542114,Turki Al-Jaadi,D,12,195000.0,2027-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,turki-al-jaadi,T. Al-Jaadi,Turki Al Jaadi,,2003-03-30,170,Left,Saudi Arabia
+168094,Al-Fayha,831259,Ziyad Al-Sahafi,D,21,260000.0,2027-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,ziyad-al-sahafi,Z. Al-Sahafi,Ziyad,Al-Sahafi,1994-10-17,182,Right,Saudi Arabia
+168094,Al-Fayha,330677,Jason,F,23,2200000.0,2027-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,jason,Jason,David,Jason,1994-07-06,179,Right,Spain
+168094,Al-Fayha,1002556,Lázaro,F,17,1900000.0,2027-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,lazaro,Lázaro,,,2002-03-12,181,Right,Brazil
+168094,Al-Fayha,1017888,Malek Al Abdulmonam,F,9,54000.0,2027-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,malek-al-abdulmonam,M. A. Abdulmonam,,,1998-03-08,174,Right,Saudi Arabia
+168094,Al-Fayha,2713595,Mohammed Ahmed Hakami,F,72,,,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,mohammed-ahmed-hakami,M. A. Hakami,Mohammed Ahmed Hakami,,2008-09-25,173,Right,Saudi Arabia
+168094,Al-Fayha,1914884,Sultan Al-Jabri,F,27,105000.0,2028-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,sultan-al-jabri,S. Al-Jabri,Sultan Al-Jabri,,1999-11-10,169,Right,Saudi Arabia
+168094,Al-Fayha,1633038,Abdulraouf Al-Duqayl,G,1,79000.0,2028-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,abdulraouf-al-duqayl,A. Al-Duqayl,Abdulraouf,Al-Duqayl,1995-08-04,180,Right,Saudi Arabia
+168094,Al-Fayha,886041,Orlando Mosquera,G,52,725000.0,2028-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,orlando-mosquera,O. Mosquera,Orlando,Mosquera,1994-12-25,191,Right,Panama
+168094,Al-Fayha,1521075,Osama Al Thumairy,G,31,,2027-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,osama-al-thumairy,O. A. Thumairy,,,2005-09-26,175,Left,Saudi Arabia
+168094,Al-Fayha,1911637,Sattam Al Shammari,G,13,,2029-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,sattam-al-shammari,S. A. Shammari,,,2004-08-31,185,,Saudi Arabia
+168094,Al-Fayha,818887,Abdulhadi Al-Harajin,M,8,110000.0,2027-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,abdulhadi-al-harajin,A. Al-Harajin,,,1994-11-20,171,Right,Saudi Arabia
+168094,Al-Fayha,974064,Abdullah Al-Qahtani,M,20,165000.0,2029-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,abdullah-al-qahtani,A. Al-Qahtani,,,1999-01-31,172,Right,Saudi Arabia
+168094,Al-Fayha,1477341,Albaraa Addawi,M,29,,,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,albaraa-addawi,A. Addawi,Albaraa Addawi,,2004-01-19,172,Right,Saudi Arabia
+168094,Al-Fayha,887343,Alfa Semedo,M,30,875000.0,2028-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,alfa-semedo,A. Semedo,Alfa,Semedo,1997-08-30,190,Right,Guinea-Bissau
+168094,Al-Fayha,1916420,Ali Al Hussain,M,6,160000.0,2029-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,ali-al-hussain,A. A. Hussain,Ali Al Hussain,,2005-06-04,170,Right,Saudi Arabia
+168094,Al-Fayha,1473386,Ammar Al-Khaibari,M,41,110000.0,2028-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,ammar-al-khaibari,A. Al-Khaibari,Ammar Al-Khaibari,,2004-09-03,,Right,Saudi Arabia
+168094,Al-Fayha,2426803,Danyal Al Habeeb,M,67,,,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,danyal-al-habeeb,D. A. Habeeb,Danyal Al Habeeb,,2006-04-28,,Right,Saudi Arabia
+168094,Al-Fayha,2694450,Fahad Majed Alhubayshi,M,43,,,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,fahad-majed-alhubayshi,F. M. Alhubayshi,Fahad Majed Alhubayshi,,2006-01-03,173,Left,Saudi Arabia
+168094,Al-Fayha,876626,Fashion Sakala,M,10,3600000.0,2029-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,fashion-sakala,F. Sakala,Fashion,Sakala,1997-03-14,178,Right,Zambia
+168094,Al-Fayha,973293,Hugo Moura,M,5,955000.0,2028-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,hugo-moura,H. Moura,,,1998-01-03,177,Right,Brazil
+168094,Al-Fayha,982351,Mansor Al-Beshe,M,14,205000.0,2027-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,mansor-al-beshe,M. Al-Beshe,Mansor,Al-Beshe,2000-04-24,168,Right,Saudi Arabia
+168094,Al-Fayha,948046,Nawaf Al-Harthi,M,7,185000.0,2030-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,nawaf-al-harthi,N. Al-Harthi,Nawaf,Al-Harthi,1998-10-12,169,Right,Saudi Arabia
+168094,Al-Fayha,1549104,Rayan Enad,M,77,160000.0,2028-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,rayan-enad,R. Enad,Rayan Enad,,2000-12-25,170,Right,Saudi Arabia
+168094,Al-Fayha,1485488,Yago Souza,M,40,830000.0,2027-06-30,2026-11-28T17:38:57+00:00,al-fayha,Al-Fayha,FAY,Saudi Arabia,yago-souza,Y. Souza,Yago Souza,,2006-02-11,173,Right,Brazil
+168086,Al-Hazem,1216091,Abdulaziz Al-Harbi,D,82,160000.0,,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,abdulaziz-al-harbi,A. Al-Harbi,Abdulaziz Al-Harbi,,2003-08-13,173,Right,Saudi Arabia
+168086,Al-Hazem,1085896,Abdullah Al-Shanqiti,D,13,170000.0,2027-06-30,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,abdullah-al-shanqiti,A. Al-Shanqiti,Abdullah Alshenqiti,,1998-12-22,179,Right,Saudi Arabia
+168086,Al-Hazem,948601,Abdurahman Al-Dakheel,D,34,330000.0,,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,abdurahman-al-dakheel,A. Al-Dakheel,,,1996-05-26,184,Right,Saudi Arabia
+168086,Al-Hazem,1048834,Ahmed Al-Nakhli,D,27,240000.0,2027-06-30,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,ahmed-al-nakhli,A. Al-Nakhli,Ahmed Al-Nakhli,,2002-06-22,173,Left,Saudi Arabia
+168086,Al-Hazem,1068350,Ahmed Al-Nakhli,D,27,26000.0,,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,ahmed-al-nakhli,A. Al-Nakhli,Ahmed,Al-Nakhli,2002-03-22,,,Saudi Arabia
+168086,Al-Hazem,1000809,Amine Ben Hmida,D,20,1000000.0,2028-06-30,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,amine-ben-hamida,M. Ben Hmida,,,1995-12-15,181,Left,Tunisia
+168086,Al-Hazem,1127129,Farhan Al-Azmi,D,12,49000.0,,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,farhan-al-azmi,F. Al-Azmi,Farhan Al-Azmi,,1994-07-31,175,Left,Saudi Arabia
+168086,Al-Hazem,2726332,Jasem Ateeq,D,95,,,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,ateeq-jasem,J. Ateeq,Jasem,Ateeq,,,,Kuwait
+168086,Al-Hazem,1398871,Mohammed Al-Yami,D,5,145000.0,2027-06-30,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,mohammed-issa,M. Al-Yami,Mohammed Issa,,2002-04-02,181,Right,Saudi Arabia
+168086,Al-Hazem,889927,Mory Konate,D,8,460000.0,,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,mory-konate,M. Konate,,,1993-11-15,191,Both,Guinea
+168086,Al-Hazem,1549236,Saud Al Rashed,D,2,235000.0,2027-06-30,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,saud-al-rashed,S. A. Rashed,Saud Al Rashed,,1998-05-17,180,Right,Saudi Arabia
+168086,Al-Hazem,1520833,Sultan Tanker,D,4,330000.0,2027-06-30,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,sultan-tanker,S. Tanker,Sultan Tanker,,1998-09-01,184,Right,Saudi Arabia
+168086,Al-Hazem,2002208,Aboubacar Diakite,F,29,215000.0,,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,aboubacar-diakite,A. Diakite,Aboubacar Diakite,,2006-12-31,180,Right,Mali
+168086,Al-Hazem,886127,Afimico Pululu,F,9,4300000.0,2029-06-30,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,afimico-pululu,A. Pululu,Afimico,Pululu,1999-03-23,175,Left,DR Congo
+168086,Al-Hazem,893190,Walead Alshangeati,F,11,120000.0,,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,walead-alshangeati,W. Alshangeati,,,1994-01-09,178,Right,Saudi Arabia
+168086,Al-Hazem,328745,Ibrahim Zaied,G,23,155000.0,2027-06-30,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,ibrahim-zaied,I. Zaied,Ibrahim,Zaied,1990-01-22,190,Right,Saudi Arabia
+168086,Al-Hazem,280601,Jindřich Staněk,G,36,1800000.0,2027-06-30,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,jindrich-stanek,J. Staněk,,,1996-04-27,192,Right,Czechia
+168086,Al-Hazem,1633331,Majed Al-Ghamdi,G,33,105000.0,2027-06-30,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,majed-al-ghamdi,M. Al-Ghamdi,Majed,Al-Ghamdi,1998-06-02,,Right,Saudi Arabia
+168086,Al-Hazem,1797653,Yazan Abdullah Al-Ruwaili,G,1,,2027-06-30,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,yazan-abdullah-al-ruwaili,Y. A. Al-Ruwaili,Yazan Abdullah Al-Ruwaili,,2005-05-19,180,Right,Saudi Arabia
+168086,Al-Hazem,982352,Abdulaziz Al-Dwehe,M,22,155000.0,2027-06-30,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,abdulaziz-al-duwaihi,A. Al-Dwehe,,,2000-05-03,175,Right,Saudi Arabia
+168086,Al-Hazem,2256370,Abdulrazzaq Awaji,M,30,,,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,abdulrazzaq-awaji,A. Awaji,Abdulrazzaq Awaji,,2007-08-21,171,,Saudi Arabia
+168086,Al-Hazem,2018134,Aboubacar Bah,M,24,765000.0,2028-06-30,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,aboubacar-bah,A. Bah,Aboubacar Bah,,2005-09-30,170,Both,Guinea
+168086,Al-Hazem,1134206,Ahmed Al-Shamrani,M,70,205000.0,2027-06-30,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,ahmed-al-shamrani,A. Al-Shamrani,Ahmed Al-Shamrani,,2002-03-13,,Left,Saudi Arabia
+168086,Al-Hazem,309154,Amir Saâyoud,M,10,390000.0,2027-06-30,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,amir-saayoud,A. Saâyoud,,,1990-09-30,170,Left,Algeria
+168086,Al-Hazem,990188,Ayman Al-Hujaili,M,98,145000.0,2028-06-30,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,ayman-al-hujaili,A. Al-Hujaili,,,1998-07-15,165,Right,Saudi Arabia
+168086,Al-Hazem,1170963,Bonheur Mugisha,M,17,525000.0,,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,bonheur-mugisha,B. Mugisha,,,2000-01-01,190,Right,Rwanda
+168086,Al-Hazem,227198,Elton Acolatse,M,7,650000.0,,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,elton-acolatse,E. Acolatse,Elton,Acolatse,1995-07-24,182,Right,Netherlands
+168086,Al-Hazem,2267086,Mohammed Al Hamdani,M,77,155000.0,2029-06-30,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,mohammed-al-hamdani,M. A. Hamdani,,,2001-08-03,,Right,Saudi Arabia
+168086,Al-Hazem,2689734,Mohammed Al-Darwish,M,,,,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,mohammed-al-darwish,M. Al-Darwish,Mohammed Al-Darwish,,2006-01-20,,,
+168086,Al-Hazem,845609,Sofiane Bendebka,M,28,640000.0,2028-06-30,2026-11-28T17:39:00+00:00,al-hazem,Al-Hazem,HAZ,Saudi Arabia,sofiane-bendebka,S. Bendebka,Sofiane,Bendebka,1992-08-09,180,Right,Algeria
+21895,Al-Hilal,818667,Ali Lajami,D,78,775000.0,2028-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,ali-lajami,A. Lajami,,,1996-04-25,175,Right,Saudi Arabia
+21895,Al-Hilal,981158,Hamad Al Yami,D,88,520000.0,2029-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,hamad-al-yami,H. Al Yami,Hamad,Al Yami,1999-05-17,170,Right,Saudi Arabia
+21895,Al-Hilal,881837,Hassan Tambakti,D,87,1900000.0,2027-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,hassan-altambakti,H. Altambakti,Hassan,Tambakti,1999-02-09,182,Right,Saudi Arabia
+21895,Al-Hilal,126071,Kalidou Koulibaly,D,3,4400000.0,2027-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,kalidou-koulibaly,K. Koulibaly,Kalidou,Koulibaly,1991-06-20,187,Right,Senegal
+21895,Al-Hilal,2185488,Meshal Al Dawood,D,55,,,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,meshal-al-dawood,M. Al Dawood,Meshal,Al Dawood,2008-08-02,180,Right,Saudi Arabia
+21895,Al-Hilal,2729016,Mohamed Al-Sarnukh,D,,130000.0,2031-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,mohamed-al-sarnukh,M. Al-Sarnukh,Mohamed Al-Sarnukh,,2007-05-18,,Right,Saudi Arabia
+21895,Al-Hilal,2421993,Mohammed Al-Sarnoukh,D,73,,,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,mohammed-al-sarnoukh,M. Al-Sarnoukh,Mohammed Al-Sarnoukh,,2004-01-01,173,Right,Saudi Arabia
+21895,Al-Hilal,1092809,Mohammed Mahzari,D,2,635000.0,2029-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,mohammed-mahzari,M. Mahzari,Mohammed Mahzari,,2002-05-19,178,Right,Saudi Arabia
+21895,Al-Hilal,1022679,Moteb Al-Harbi,D,24,1400000.0,2029-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,moteb-al-harbi,M. Al-Harbi,,,2000-02-19,171,Left,Saudi Arabia
+21895,Al-Hilal,788027,Theo Hernández,D,19,21000000.0,2028-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,theo-hernandez,T. Hernández,Theo,Hernandez,1997-10-06,184,Left,France
+21895,Al-Hilal,1479523,Yusuf Akçiçek,D,4,13600000.0,2029-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,akcicek-yusuf,Y. Akçiçek,,,2006-01-25,193,Left,Türkiye
+21895,Al-Hilal,922573,Gabriel Martinelli,F,7,42000000.0,2030-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,gabriel-martinelli,G. Martinelli,,,2001-06-18,180,Right,Brazil
+21895,Al-Hilal,1606642,Mohamed Kader Meite,F,75,16399999.0,2029-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,mohamed-kader-meite,M. K. Meite,,,2007-10-11,191,Right,France
+21895,Al-Hilal,555386,Ollie Watkins,F,11,26000000.0,2029-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,ollie-watkins,O. Watkins,Ollie,Watkins,1995-12-30,179,Right,England
+21895,Al-Hilal,818568,Sultan Mandash,F,27,340000.0,2028-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,sultan-mandash,S. Mandash,,,1994-10-17,172,Left,Saudi Arabia
+21895,Al-Hilal,791416,Mohammed Al-Owais,G,33,270000.0,2028-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,mohammed-al-owais,M. Al-Owais,,,1991-10-10,185,Left,Saudi Arabia
+21895,Al-Hilal,920497,Mohammed Al-Yami,G,17,335000.0,2027-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,mohammed-al-rubaie,M. Al-Yami,,,1997-08-14,190,Right,Saudi Arabia
+21895,Al-Hilal,1653041,Rayan Khalid Al-Dossary,G,35,3800000.0,2031-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,rayan-khalid-al-dossary,R. Al-Dossary,Rayan Khalid,Al-Dossary,2004-07-01,182,Right,Saudi Arabia
+21895,Al-Hilal,360938,Yassine Bounou,G,37,2900000.0,2028-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,bono,Bono,Yassine,Bounou,1991-04-05,195,Left,Morocco
+21895,Al-Hilal,1434206,Abdullah Al-Anazi,M,93,140000.0,2031-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,abdullah-al-anazi,A. Al-Anazi,Abdullah Al-Anazi,,2003-01-19,179,Right,Saudi Arabia
+21895,Al-Hilal,917005,Crysencio Summerville,M,38,49000000.0,2030-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,crysencio-summerville,C. Summerville,Crysencio,Summerville,2001-10-30,174,Right,Netherlands
+21895,Al-Hilal,828524,Mohamed Kanno,M,28,825000.0,2027-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,mohamed-kanno,M. Kanno,Mohamed,Kanno,1994-09-22,191,Right,Saudi Arabia
+21895,Al-Hilal,1549082,Murad Al Hawsawi,M,18,1400000.0,2031-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,murad-al-hawsawi,M. A. Hawsawi,Murad Al Hawsawi,,2001-06-03,180,Left,Saudi Arabia
+21895,Al-Hilal,872607,Nasser Al-Dawsari,M,6,875000.0,2027-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,nasser-al-dawsari,N. Al-Dawsari,,,1998-12-19,178,Left,Saudi Arabia
+21895,Al-Hilal,954528,Nawaf Al-Habashi,M,77,285000.0,2029-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,nawaf-al-habashi,N. Al-Habashi,,,1998-06-23,184,Right,Saudi Arabia
+21895,Al-Hilal,961939,Nawaf Al-Habashi,M,77,,,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,nawaf-al-habashi,N. Al-Habashi,Nawaf,Al-Habashi,1998-06-22,184,Left,Saudi Arabia
+21895,Al-Hilal,280955,Rúben Neves,M,8,24000000.0,2029-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,ruben-neves,R. Neves,,,1997-03-13,181,Right,Portugal
+21895,Al-Hilal,1935210,Sabri Abdu Dahal,M,72,2300000.0,2031-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,sabri-abdu-dahal,S. A. Dahal,Sabri Abdu Dahal,,2008-02-29,172,Right,Saudi Arabia
+21895,Al-Hilal,1426581,Saimon Bouabre,M,70,15500000.0,2029-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,bouabre-saimon,S. Bouabré,Saïmon Bouabré,,2006-06-01,174,Right,France
+21895,Al-Hilal,160893,Salem Al-Dawsari,M,29,1200000.0,2027-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,salem-al-dawsari,S. Al-Dawsari,Salem,Al-Dawsari,1991-08-19,171,Right,Saudi Arabia
+21895,Al-Hilal,331447,Sergej Milinković-Savić,M,22,12400000.0,2028-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,sergej-milinkovic-savic,S. Milinković-Savić,,,1995-02-27,191,Right,Serbia
+21895,Al-Hilal,1652171,Suhayb Al-Zaid,M,96,155000.0,2029-06-30,2026-11-28T17:39:03+00:00,al-hilal,Al-Hilal,HIL,Saudi Arabia,suhayb-al-zaid,S. Al-Zaid,Suhayb,Al-Zaid,2004-08-12,175,Right,Saudi Arabia
+34315,Al-Ittihad,1475443,Ahmed Al-Julaydan,D,32,640000.0,2030-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,ahmed-al-julaydan,A. Al-Julaydan,Ahmed,Al-Julaydan,2004-03-08,170,Right,Saudi Arabia
+34315,Al-Ittihad,794331,Ahmed Sharahili,D,20,480000.0,2028-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,ahmed-sharahili,A. Sharahili,Ahmed,Sharahili,1994-05-08,184,Left,Saudi Arabia
+34315,Al-Ittihad,99545,Danilo Pereira,D,2,3400000.0,2027-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,danilo-pereira,D. Pereira,,,1991-09-09,187,Right,Portugal
+34315,Al-Ittihad,983833,Faris Abdi,D,25,485000.0,2030-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,abdi-faris,A. Faris,,,1999-05-09,180,Left,Saudi Arabia
+34315,Al-Ittihad,847235,Hassan Kadesh,D,15,250000.0,2028-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,hassan-kadesh,H. Kadesh,,,1992-09-26,179,Left,Saudi Arabia
+34315,Al-Ittihad,1214992,Jan-Carlo Simić,D,4,10900000.0,2029-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,jan-carlo-simic,J. Simić,Jan-Carlo Simić,,2005-05-02,185,Right,Serbia
+34315,Al-Ittihad,1475444,Mohammed Barnawi,D,66,205000.0,2028-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,mohammed-barnawi,M. Barnawi,Mohammed,Barnawi,2005-08-07,179,Right,Saudi Arabia
+34315,Al-Ittihad,1457521,Muath Faqeehi,D,42,360000.0,2028-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,muath-faqeehi,M. Faqeehi,Muath Muath,,2002-05-30,188,Left,Saudi Arabia
+34315,Al-Ittihad,894437,Muhannad Shanqeeti,D,13,950000.0,2029-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,muhannad-shanqeeti,M. Shanqeeti,,,1999-03-12,173,Right,Saudi Arabia
+34315,Al-Ittihad,1134250,Saad Al-Mousa,D,6,1100000.0,2027-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,saad-al-mousa,S. Al-Mousa,Saad Al-Mousa,,2002-12-10,182,Right,Saudi Arabia
+34315,Al-Ittihad,984415,Ahmed Al-Ghamdi,F,27,525000.0,2027-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,ahmed-al-ghamdi,A. Al-Ghamdi,,,2001-09-20,178,Right,Saudi Arabia
+34315,Al-Ittihad,1462434,George Ilenikhena,F,9,9200000.0,2029-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,george-ilenikhena,G. Ilenikhena,George,Ilenikhena,2006-08-16,185,Left,Nigeria
+34315,Al-Ittihad,869274,Maan Alhudifi,F,9,,,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,maan-alhudifi,M. Alhudifi,Maan,Alhudifi,1998-01-26,181,Both,Saudi Arabia
+34315,Al-Ittihad,1474689,Marwan Al-Sahafi,F,22,930000.0,2029-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,marwan-al-sahafi,M. Al-Sahafi,Marwan,Al-Sahafi,2004-02-17,179,Right,Saudi Arabia
+34315,Al-Ittihad,818779,Saleh Al-Shehri,F,11,485000.0,2027-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,saleh-al-shehri,S. Al-Shehri,,,1993-11-01,184,Right,Saudi Arabia
+34315,Al-Ittihad,2875414,Suhaib Al-Hawsawi,F,38,,,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,suhaib-al-hawsawi,S. Al-Hawsawi,,,2007-05-06,,Left,Saudi Arabia
+34315,Al-Ittihad,846470,Youssef En-Nesyri,F,21,17600000.0,2028-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,youssef-en-nesyri,Y. En-Nesyri,Youssef,En-Nesyri,1997-06-01,190,Left,Morocco
+34315,Al-Ittihad,1168640,Mohammed Al-Absi,G,50,185000.0,2029-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,mohammed-al-absi,M. Al-Absi,Mohammed Alabsi,,2002-09-24,180,Right,Saudi Arabia
+34315,Al-Ittihad,1168604,Osama Al-Mermesh,G,88,49000.0,2027-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,al-mermesh-osama,O. A. Mermesh,Osama Al-Mermesh,,2003-07-06,182,Right,Saudi Arabia
+34315,Al-Ittihad,188107,Predrag Rajković,G,1,6800000.0,2028-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,predrag-rajkovic,P. Rajković,,,1995-10-31,192,Right,Serbia
+34315,Al-Ittihad,982327,Dion Lopy,M,30,16300000.0,2030-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,dion-lopy,D. Lopy,Dion,Lopy,2002-02-02,186,Right,Senegal
+34315,Al-Ittihad,1501453,Farhah Ali Alshamrani,M,29,430000.0,2028-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,farhah-ali-alshamrani,F. Alshamrani,Farhah Ali,Alshamrani,2006-02-27,166,Right,Saudi Arabia
+34315,Al-Ittihad,22126,Georginio Wijnaldum,M,23,2100000.0,2027-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,georginio-wijnaldum,G. Wijnaldum,,,1990-11-11,175,Right,Netherlands
+34315,Al-Ittihad,985140,Hamed Al-Ghamdi,M,80,165000.0,2030-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,hamed-al-ghamdi,H. Al-Ghamdi,,,1999-04-02,162,Right,Saudi Arabia
+34315,Al-Ittihad,846081,Houssem Aouar,M,10,7300000.0,2028-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,houssem-aouar,H. Aouar,Houssem,Aouar,1998-06-30,175,Right,Algeria
+34315,Al-Ittihad,1400846,Mahamadou Doumbia,M,17,9800000.0,2030-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,mahamadou-doumbia,M. Doumbia,Mahamadou Doumbia,,2004-05-15,186,Right,Mali
+34315,Al-Ittihad,2827686,Mohammed Al-Buladi,M,13,,,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,mohammed-al-beladi,M. Al-Beladi,Mohammed,Al-Buladi,1994-05-15,180,Right,Saudi Arabia
+34315,Al-Ittihad,1916738,Mohammed Fallatah,M,,240000.0,2029-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,mohammed-fallatah,M. Fallatah,Mohammed Fallatah,,2007-07-13,184,Right,Saudi Arabia
+34315,Al-Ittihad,788258,Mukhtar Ali,M,8,715000.0,2029-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,ali-mukhtar,A. Mukhtar,,,1997-10-30,185,Right,Saudi Arabia
+34315,Al-Ittihad,1171233,Rakan Kaabi,M,60,560000.0,2030-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,rakan-kaabi,R. Kaabi,Rakan Kaabi,,2002-12-02,170,Right,Saudi Arabia
+34315,Al-Ittihad,1015292,Richard Ríos,M,8,27000000.0,2027-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,richard-rios,R. Ríos,,,2000-06-02,185,Right,Colombia
+34315,Al-Ittihad,1128560,Roger Fernandes,M,7,19400000.0,2029-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,roger-fernandes,R. Fernandes,,,2005-11-21,170,Left,Portugal
+34315,Al-Ittihad,361798,Steven Bergwijn,M,34,10600000.0,2027-06-30,2026-11-28T17:39:06+00:00,al-ittihad,Al-Ittihad,ITJ,Saudi Arabia,steven-bergwijn,S. Bergwijn,Steven,Bergwijn,1997-10-08,178,Right,Netherlands
+167228,Al-Khaleej,817911,Abdullah Al-Amar,D,89,300000.0,2028-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,abdullah-al-amar,A. Al-Amar,,,1994-03-01,177,Left,Saudi Arabia
+167228,Al-Khaleej,160901,Abdullah Al-Hafith,D,17,135000.0,2028-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,abdullah-al-hafith,A. Al-Hafith,Abdullah,Al-Hafith,1992-12-25,188,Right,Saudi Arabia
+167228,Al-Khaleej,350060,Ahmad Asiri,D,13,77000.0,2027-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,ahmad-asiri,A. Asiri,,,1991-11-14,179,Right,Saudi Arabia
+167228,Al-Khaleej,1019503,Ahmed Asiri,D,13,,,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,ahmed-asiri,A. Asiri,Ahmed,Asiri,,,,Saudi Arabia
+167228,Al-Khaleej,1521166,Ali Al Shaafi,D,14,130000.0,2027-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,ali-al-shaafi,A. A. Shaafi,Ali Al Shaafi,,2002-01-12,178,Left,Saudi Arabia
+167228,Al-Khaleej,848537,Boubakar Kouyaté,D,4,1600000.0,2028-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,boubakar-kouyate,B. Kouyaté,Kiki,Kouyate,1997-04-15,192,Right,Mali
+167228,Al-Khaleej,818572,Fawaz Al-Sagour,D,27,430000.0,2027-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,fawaz-al-sagour,F. Al-Sagour,,,1996-04-23,176,Right,Saudi Arabia
+167228,Al-Khaleej,975270,Fawaz Al-Sqoor,D,27,,,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,fawaz-al-sqoor,F. Al-Sqoor,Fawaz,Al-Sqoor,2001-09-07,177,Right,Saudi Arabia
+167228,Al-Khaleej,802975,Hamad Al-Jayzani,D,2,130000.0,2027-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,hamad-al-jayzani,H. Al-Jayzani,Hamad,Al-Jayzani,1993-03-04,176,Right,Saudi Arabia
+167228,Al-Khaleej,818696,Mohammed Al-Khabrani,D,3,260000.0,2028-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,mohammed-al-khabrani,M. Al-Khabrani,,,1993-10-14,178,Right,Saudi Arabia
+167228,Al-Khaleej,2456786,Raed Firas Al-Shanqiti,D,29,,,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,raed-firas-al-shanqiti,R. F. Al-Shanqiti,Raed Firas,Al-Shanqiti,2006-05-23,170,Right,Saudi Arabia
+167228,Al-Khaleej,190139,Rebocho,D,5,680000.0,2027-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,rebocho,Rebocho,Pedro Miguel,Rebocho,1995-01-23,172,Left,Portugal
+167228,Al-Khaleej,818563,Saeed Al Hamsal,D,39,220000.0,2027-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,saeed-al-hamsal,S. A. Hamsal,,,1996-04-18,176,Right,Saudi Arabia
+167228,Al-Khaleej,974517,Fahad Al-Rashidi,F,97,220000.0,2027-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,fahad-al-rashidi,F. Al-Rashidi,Fahad,Al-Rashidi,1997-05-16,175,Left,Saudi Arabia
+167228,Al-Khaleej,989764,Hussain Ahmed Al Issa,F,28,90000.0,2027-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,hussain-ahmed-al-issa,H. A. A. Issa,,,2000-12-29,173,Right,Saudi Arabia
+167228,Al-Khaleej,100621,Joshua King,F,7,1200000.0,2027-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,joshua-king,J. King,,,1992-01-15,180,Right,Norway
+167228,Al-Khaleej,1958683,Mateo Benegas,F,9,300000.0,2027-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,mateo-benegas,M. Benegas,,,2006-01-02,190,Right,Argentina
+167228,Al-Khaleej,916680,Musa Barrow,F,99,5800000.0,2027-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,musa-barrow,M. Barrow,,,1998-11-14,183,Right,Gambia
+167228,Al-Khaleej,791578,Saleh Al-Amri,F,11,385000.0,2028-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,saleh-al-amri,S. Al-Amri,Saleh,Al-Amri,1993-10-14,176,Right,Saudi Arabia
+167228,Al-Khaleej,1536875,Thamer Al Khaibri,F,90,260000.0,2027-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,thamer-al-khaibri,T. A. Khaibri,Thamer Al Khaibri,,2005-12-03,187,Left,Saudi Arabia
+167228,Al-Khaleej,2695927,Wilson Diogo,F,20,,,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,wilson-diogo,W. Diogo,Wilson Diogo,,2007-11-18,,,Cape Verde
+167228,Al-Khaleej,39457,Anthony Moris,G,49,1200000.0,2027-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,anthony-moris,A. Moris,,,1990-04-29,184,Right,Luxembourg
+167228,Al-Khaleej,832497,Marwan Al-Haidari,G,96,115000.0,2028-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,marwan-al-haidari,M. Al-Haidari,,,1996-04-12,191,Right,Saudi Arabia
+167228,Al-Khaleej,1926324,Mohammed Al Ibrahim,G,1,,,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,mohammed-ibrahim,M. Al Ibrahim,Mohammed,Al Ibrahim,2005-01-07,183,,Saudi Arabia
+167228,Al-Khaleej,2370113,Abdoulie Mboge,M,88,52000.0,,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,abdoulie-mboge,A. Mboge,Abdoulie Mboge,,2007-01-10,188,,Gambia
+167228,Al-Khaleej,2040371,Ali Abdoulraouf Alabdrabalnabi,M,24,,,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,ali-abdoulraouf-alabdrabalnabi,A. A. Alabdrabalnabi,Ali Abdoulraouf Alabdrabalnabi,,2004-01-01,,,Saudi Arabia
+167228,Al-Khaleej,2654512,Ali Abdulraouf,M,,46000.0,2028-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,ali-abdulraouf,A. Abdulraouf,Ali ,Abdulraouf,2004-02-01,,,Saudi Arabia
+167228,Al-Khaleej,787540,Angelo Fulgini,M,10,5300000.0,2028-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,angelo-fulgini,A. Fulgini,Angelo,Fulgini,1996-08-20,183,Right,New Caledonia
+167228,Al-Khaleej,1102071,Bader Munshi,M,16,155000.0,2027-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,bader-munshi,B. Munshi,Bader Munshi,,1999-06-20,178,Right,Saudi Arabia
+167228,Al-Khaleej,828444,Majed Omar Kanabah,M,12,135000.0,2027-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,majed-omar-kanabah,M. Kanabah,Majed Omar,Kanabah,1993-02-27,172,Left,Saudi Arabia
+167228,Al-Khaleej,818581,Mansour Hamzi,M,15,92000.0,2027-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,mansour-hamzi,M. Hamzi,,,1993-06-01,170,Right,Saudi Arabia
+167228,Al-Khaleej,949074,Mansour Hamzi,M,15,,,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,mansour-hamzi,M. Hamzi,Mansour,Hamzi,,,,
+167228,Al-Khaleej,972410,Miguel Crespo,M,19,1900000.0,2028-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,miguel-crespo,M. Crespo,,,1996-09-11,187,Right,Portugal
+167228,Al-Khaleej,1115888,Nawaf Al Sadi,M,18,215000.0,2028-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,nawaf-alsadi,N. A. Sadi,Nawaf Alsadi,,2000-10-21,172,Left,Saudi Arabia
+167228,Al-Khaleej,255999,Omar Mascarell,M,8,730000.0,2027-06-30,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,omar-mascarell,O. Mascarell,Omar,Mascarell,1993-02-02,181,Right,Equatorial Guinea
+167228,Al-Khaleej,2875479,Sultan Salem Al-Dossary,M,97,,,2026-11-28T17:39:09+00:00,al-khaleej,Al-Khaleej,KHA,Saudi Arabia,sultan-salem-al-dossary,S. S. Al-Dossary,,,,,,Saudi Arabia
+269199,Al-Kholood,1945815,Abdulrahman Al Obaid,D,47,82000.0,2029-06-30,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,abdulrahman-al-obaid,A. A. Obaid,Abdulrahman Al Obaid,,2004-07-02,185,Right,Saudi Arabia
+269199,Al-Kholood,921180,Edgaras Utkus,D,5,1500000.0,2029-06-30,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,edgaras-utkus,E. Utkus,Edgaras,Utkus,2000-06-22,190,Right,Lithuania
+269199,Al-Kholood,2442170,Mansour Camara,D,25,310000.0,,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,mansour-camara,M. Camara,Mansour Camara,,2007-08-20,185,Left,Guinea
+269199,Al-Kholood,2456787,Mohamed Mansour Camara,D,25,,,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,mohamed-mansour-camara,M. Camara,Mohamed Mansour,Camara,,,,
+269199,Al-Kholood,965309,Ramzi Sawlan,D,15,240000.0,,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,sawlan-ramzi,R. Sawlan,Ramzi,Sawlan,1998-04-18,169,Right,Saudi Arabia
+269199,Al-Kholood,867530,Shaquille Riley Pinas,D,38,1900000.0,2028-06-30,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,shaquille-riley-pinas,S. Pinas,Shaquille Riley Graciano,Pinas,1998-03-19,182,Left,Suriname
+269199,Al-Kholood,1549237,Sultan Al Shehri,D,7,165000.0,,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,sultan-al-shehri,S. A. Shehri,Sultan Al Shehri,,1995-07-03,179,Left,Saudi Arabia
+269199,Al-Kholood,1928081,Yazan Madani,D,23,155000.0,2027-06-30,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,yazan-madani,Y. Madani,Yazan,Madani,2005-02-07,,Left,Saudi Arabia
+269199,Al-Kholood,1941943,Abdullah Al Ajyan,F,27,27000.0,2029-06-30,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,abdullah-al-ajyan,A. A. Ajyan,Abdullah,Al Ajyan,2004-10-07,172,Right,Saudi Arabia
+269199,Al-Kholood,1410230,Adam Berry,F,17,91000.0,2028-06-30,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,adam-berry,A. Berry,Adam Berry,,2006-01-09,180,Right,England
+269199,Al-Kholood,1469476,Antoin Loic Essomba,F,77,430000.0,,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,antoin-loic-essomba,A. L. Essomba,,,2003-12-01,177,Both,Cameroon
+269199,Al-Kholood,1907743,Guga,F,99,410000.0,,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,guga,Guga,Guga,,2006-09-28,174,Right,Brazil
+269199,Al-Kholood,1170369,Julien Domingues,F,22,430000.0,,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,julien-domingues,J. Domingues,Julien Domingues,,1995-12-22,181,Right,France
+269199,Al-Kholood,1087010,Ramiro Enrique,F,18,4099999.0,2028-06-30,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,ramiro-enrique,R. Enrique,Ramiro Enrique,,2001-05-04,171,Right,Argentina
+269199,Al-Kholood,1857290,Hamed Al-Shanqity,G,1,220000.0,2027-06-30,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,hamed-al-shanqity,H. Al-Shanqity,Hamed,Al-Shanqity,2005-04-26,195,Left,Saudi Arabia
+269199,Al-Kholood,873364,Mohammed Mazyad Alshammari,G,30,73000.0,,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,mohammed-mazyad-alshammari,M. M. Alshammari,,,1991-12-10,184,Right,Saudi Arabia
+269199,Al-Kholood,1473399,Muhannad Al-Yahya,G,48,,2028-06-30,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,muhannad-al-yahya,M. Al-Yahya,Muhannad Al-Yahya,,2004-09-19,181,Right,Saudi Arabia
+269199,Al-Kholood,832313,Abdulrahman Al-Dosari,M,39,245000.0,2028-06-30,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,abdulrahman-al-dosari,A. Al-Dosari,Abdulrahman,Al-Dosari,1997-09-25,178,Left,Saudi Arabia
+269199,Al-Kholood,1392054,Coba Da Costa,M,11,1500000.0,,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,coba-da-costa,C. Da Costa,Coba,Da Costa,2002-07-26,182,Right,Guinea-Bissau
+269199,Al-Kholood,2278473,Ibrahem Barabaa,M,41,,,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,ibrahem-barabaa,I. Barabaa,Ibrahem Barabaa,,2006-05-21,,,Saudi Arabia
+269199,Al-Kholood,1130805,Iker Kortajarena,M,10,825000.0,2029-06-30,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,iker-kortajarena,I. Kortajarena,,,2000-06-21,182,Left,Spain
+269199,Al-Kholood,970441,John Buckley,M,6,2200000.0,,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,john-buckley,J. Buckley,,,1999-10-13,173,Right,England
+269199,Al-Kholood,1393076,Mohammed Al-Rashidi,M,67,53000.0,,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,mohammed-al-rashdi,M. Al-Rashdi,Mohammed Al-Rashdi,,2002-05-06,169,,Saudi Arabia
+269199,Al-Kholood,1549247,Muhammad Sawan,M,70,,,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,muhammad-sawan,M. Sawan,Muhammad Sawan,,2000-08-09,170,Right,Saudi Arabia
+269199,Al-Kholood,2337515,Odai Slimani,M,24,,,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,odai-slimani,O. Slimani,Odai,Slimani,,,,Saudi Arabia
+269199,Al-Kholood,2271072,Samer Al-Marwani,M,88,,,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,samer-al-marwani,S. Al-Marwani,Samer Al-Marwani,,2006-06-13,,,Saudi Arabia
+269199,Al-Kholood,906065,Seydouba Cisse,M,8,2100000.0,2029-06-30,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,seydouba-cisse,S. Cisse,Seydouba,Cisse,2001-02-10,172,Right,Guinea
+269199,Al-Kholood,1434209,Yaseen Al-Zubaidi,M,26,97000.0,2027-06-30,2026-11-28T17:39:12+00:00,al-kholood,Al-Kholood,AKH,Saudi Arabia,al-zubaidi-yaseen,Y. Al-Zubaidi,Yaseen Al-Zubaidi,,2003-04-26,176,Left,Saudi Arabia
+23400,Al-Nassr,881831,Abdulelah Al-Amri,D,5,1500000.0,2028-06-30,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,abdulelah-al-amri,A. Al-Amri,Abdulelah,Al-Amri,1997-01-15,185,Right,Saudi Arabia
+23400,Al-Nassr,1923497,Asser Housawi,D,58,23000.0,,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,asser-housawi,A. Housawi,Asser,Housawi,2002-05-23,185,Right,Saudi Arabia
+23400,Al-Nassr,1653551,Awad Aman,D,70,82000.0,2029-06-30,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,awad-aman,A. Aman,Awad Aman,,2005-01-16,170,Left,Saudi Arabia
+23400,Al-Nassr,173883,Iñigo Martínez,D,26,4099999.0,2027-06-30,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,inigo-martinez,I. Martínez,,,1991-05-17,181,Left,Spain
+23400,Al-Nassr,1429249,Majed Qasheesh,D,50,250000.0,,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,majed-qasheesh,M. Qasheesh,Majed Qasheesh,,2001-12-04,169,Left,Saudi Arabia
+23400,Al-Nassr,945063,Mohamed Simakan,D,3,22000000.0,2029-06-30,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,mohamed-simakan,M. Simakan,,,2000-05-02,187,Right,France
+23400,Al-Nassr,923040,Nader Al Sharari,D,4,380000.0,2028-06-30,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,nader-abdullah-al-sharari,N. A. Sharari,,,1996-05-08,184,Right,Saudi Arabia
+23400,Al-Nassr,986400,Nawaf Boushal,D,12,1500000.0,2027-06-30,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,nawaf-boushal,N. Boushal,,,1999-09-16,178,Right,Saudi Arabia
+23400,Al-Nassr,1118494,Saad Al-Nasser,D,6,535000.0,2028-06-30,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,saad-al-nasser,S. Al-Nasser,Saad,Al-Nasser,2001-01-08,172,Left,Saudi Arabia
+23400,Al-Nassr,1475427,Salem Alnajdi,D,83,470000.0,2029-06-30,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,salem-alnajdi,S. Alnajdi,Salem,Alnajdi,2003-01-27,178,Left,Saudi Arabia
+23400,Al-Nassr,830126,Sultan Al-Ghannam,D,2,1500000.0,2028-06-30,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,sultan-al-ghannam,S. Al-Ghannam,,,1994-05-06,173,Right,Saudi Arabia
+23400,Al-Nassr,2851721,Yassine Sallem,D,46,,,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,yassine-sallem,Y. Sallem,Yassine Sallem,,2007-02-09,190,Left,Tunisia
+23400,Al-Nassr,915991,Abdullah Al-Hamdan,F,9,360000.0,,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,abdullah-al-hamdan,A. Al-Hamdan,,,1999-09-12,185,Both,Saudi Arabia
+23400,Al-Nassr,750,Cristiano Ronaldo,F,7,10400000.0,2027-06-30,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,cristiano-ronaldo,C. Ronaldo,,,1985-02-05,187,Right,Portugal
+23400,Al-Nassr,851671,João Félix,F,79,27000000.0,2027-06-30,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,joao-felix,J. Félix,Joao Felix,Joao Felix,1999-11-10,181,Right,Portugal
+23400,Al-Nassr,1115775,Mohammed Marran,F,16,160000.0,2029-06-30,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,mohammed-marran,M. Marran,Mohammed,Marran,2001-02-15,180,Left,Saudi Arabia
+23400,Al-Nassr,1797660,Rakan Al-Ghamdi,F,56,105000.0,,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,rakan-al-ghamdi,R. Al-Ghamdi,Rakan Al-Ghamdi,,2005-09-06,179,Right,Saudi Arabia
+23400,Al-Nassr,1797651,Saad Haqawi,F,60,130000.0,2029-06-30,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,saad-haqawi,S. Haqawi,Saad Haqawi,,2005-10-08,179,Right,Saudi Arabia
+23400,Al-Nassr,2234795,Abdulhadi Al-Alwan,G,22,,2027-06-30,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,abdulhadi-al-alwan,A. Al-Alwan,Abdulhadi Al-Alwan,,2006-06-10,175,Right,Saudi Arabia
+23400,Al-Nassr,2875412,Abdulhadi Ali Al-Alwan,G,22,,,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,abdulhadi-ali-al-alwan,A. A. Al-Alwan,,,,,,Saudi Arabia
+23400,Al-Nassr,2111193,Abdulrahman Al-Otaibi,G,53,,,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,abdulrahman-al-otaibi,A. Al-Otaibi,Abdulrahman Al-Otaibi,,2008-02-04,186,Right,Saudi Arabia
+23400,Al-Nassr,1016104,Bento,G,24,7700000.0,2028-06-30,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,bento,Bento,,,1999-06-10,190,Right,Brazil
+23400,Al-Nassr,1014518,Nawaf Al-Aqidi,G,1,700000.0,2028-06-30,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,nawaf-al-aqidi,N. Al-Aqidi,,,2000-05-10,188,Right,Saudi Arabia
+23400,Al-Nassr,2760726,Sultan Al Mas,G,66,,,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,sultan-al-mas,S. A. Mas,Sultan Al Mas,,2008-02-18,198,Right,Saudi Arabia
+23400,Al-Nassr,867179,Abdullah Al-Khaibari,M,17,680000.0,2029-06-30,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,abdullah-alkhaibari,A. Al-Khaibari,,,1996-08-16,178,Right,Saudi Arabia
+23400,Al-Nassr,1014447,Abdulrahman Ghareeb,M,29,860000.0,2028-06-30,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,abdulrahman-ghareeb,A. Ghareeb,Abdulrahman,Ghareeb,1997-03-31,164,Right,Saudi Arabia
+23400,Al-Nassr,1130539,Ayman Yahya,M,23,1200000.0,2028-06-30,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,ayman-yahya,A. Yahya,Ayman,Yahya,2001-05-14,168,Both,Saudi Arabia
+23400,Al-Nassr,1391735,Hayder Abdulkareem,M,8,260000.0,2028-06-30,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,hayder-abdulkareem,H. Abdulkareem,Hayder Abdulkareem,,2004-08-07,190,Left,Iraq
+23400,Al-Nassr,280441,Kingsley Coman,M,21,21000000.0,2028-06-30,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,kingsley-coman,K. Coman,Kingsley,Coman,1996-06-13,178,Right,France
+23400,Al-Nassr,217704,Sadio Mané,M,10,5600000.0,2027-06-30,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,sadio-mane,S. Mané,,,1992-04-10,175,Right,Senegal
+23400,Al-Nassr,832312,Sami Al Naji,M,14,325000.0,2028-06-30,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,sami-al-naji,S. Al Naji,Sami,Al Naji,1997-02-07,181,Right,Saudi Arabia
+23400,Al-Nassr,988351,Samú Costa,M,11,14600000.0,,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,samuel-costa,S. Costa,,,2000-11-27,183,Left,Portugal
+23400,Al-Nassr,1086455,Ângelo,M,20,16200000.0,2029-06-30,2026-11-28T17:39:15+00:00,al-nassr,Al-Nassr,ALN,Saudi Arabia,angelo,Ângelo,Ângelo,,2004-12-21,182,Left,Brazil
+56027,Al-Qadsiah,2847283,Abdulaziz Al Qarawi,D,42,,,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,abdulaziz-al-qarawi,A. A. Qarawi,Abdulaziz Al Qarawi,,2007-02-28,,,Saudi Arabia
+56027,Al-Qadsiah,2430541,Ali Diabaté,D,26,1100000.0,2030-06-30,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,ali-diabate,A. Diabaté,Ali Diabaté,,2006-12-05,190,Left,Côte d'Ivoire
+56027,Al-Qadsiah,980578,Gastón Álvarez,D,17,9300000.0,2028-06-30,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,gaston-alvarez,G. Álvarez,,,2000-03-24,184,Left,Uruguay
+56027,Al-Qadsiah,1845169,Jehad Thakri,D,4,1300000.0,2031-06-30,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,jehad-thakri,J. Thakri,Jehad,Thakri,2001-07-21,184,Right,Saudi Arabia
+56027,Al-Qadsiah,540426,Mohammed Qassim,D,24,120000.0,2027-06-30,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,mohammed-qasem,M. Qassim,Mohammed Qasem,Mohammed Qasem,1995-01-19,176,Left,Saudi Arabia
+56027,Al-Qadsiah,69404,Nacho Fernández,D,6,1600000.0,2027-06-30,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,nacho-fernandez,N. Fernández,,,1990-01-18,180,Right,Spain
+56027,Al-Qadsiah,978400,Waleed Al-Ahmed,D,23,1300000.0,2029-06-30,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,waleed-al-ahmed,W. Al-Ahmed,,,1999-05-03,189,Right,Saudi Arabia
+56027,Al-Qadsiah,160923,Yasser Al-Shahrani,D,12,520000.0,2027-06-30,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,yasser-al-shahrani,Y. Al-Shahrani,Yasser,Al-Shahrani,1992-05-25,171,Right,Saudi Arabia
+56027,Al-Qadsiah,818674,Abdullah Al-Salem,F,9,240000.0,2027-06-30,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,abdullah-al-salem,A. Al-Salem,,,1992-12-19,183,Right,Saudi Arabia
+56027,Al-Qadsiah,2031048,Anas Al-Ahmadi,F,,26000.0,,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,anas-al-ahmadi,A. Al-Ahmadi,Anas Al-Ahmadi,,2005-02-14,,Right,Saudi Arabia
+56027,Al-Qadsiah,1118489,Haitham Asiri,F,19,190000.0,2028-06-30,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,haitham-asiri,H. Asiri,Haitham,Asiri,2001-07-01,173,Right,Saudi Arabia
+56027,Al-Qadsiah,843114,Julián Quiñones,F,33,12900000.0,2029-06-30,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,julian-quinones,J. Quiñones,Julian,Quinones,1997-03-24,180,Right,Mexico
+56027,Al-Qadsiah,1544537,Mahamadou Sangare,F,30,1900000.0,2029-06-30,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,mahamadou-sangare,M. Sangaré,Mahamadou Sangaré,,2007-03-06,177,Left,France
+56027,Al-Qadsiah,914501,Mateo Retegui,F,32,29000000.0,2028-06-30,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,mateo-retegui,M. Retegui,,,1999-04-29,186,Right,Italy
+56027,Al-Qadsiah,1210554,Mohammed Hamad Al-Qahtani,F,15,265000.0,2030-06-30,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,alqahtani-mohammed-hamad,M. H. Alqahtani,,,2002-07-23,167,Left,Saudi Arabia
+56027,Al-Qadsiah,1894870,Sani Suleiman,F,70,5400000.0,,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,sani-suleiman,S. Suleiman,Sani Suleiman,,2006-09-01,175,Both,Nigeria
+56027,Al-Qadsiah,818749,Ahmed Al-Kassar,G,28,185000.0,2029-06-30,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,ahmed-al-kassar,A. Al-Kassar,,,1991-05-08,187,Right,Saudi Arabia
+56027,Al-Qadsiah,70987,Koen Casteels,G,1,3200000.0,2027-06-30,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,koen-casteels,K. Casteels,,,1992-06-25,197,Left,Belgium
+56027,Al-Qadsiah,972698,Mshari Sanyoor,G,50,370000.0,2029-06-30,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,mshari-sanyoor,M. Sanyoor,,,2001-12-05,181,Right,Saudi Arabia
+56027,Al-Qadsiah,1067777,Abdulaziz Al-Aliwa,M,46,485000.0,2029-06-30,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,abdulaziz-al-aliwa,A. Al-Aliwa,Abdulaziz,Al-Aliwa,2004-02-11,182,Both,Saudi Arabia
+56027,Al-Qadsiah,1217926,Abdulmalik Al-Jaber,M,18,825000.0,2027-06-30,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,abdulmalik-al-jaber,A. Al-Jaber,,,2004-01-07,178,Right,Saudi Arabia
+56027,Al-Qadsiah,2449685,Ahmed Al Siyahi,M,35,195000.0,2030-06-30,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,ahmed-al-siyahi,A. A. Siyahi,Ahmed Al Siyahi,,2005-02-20,183,Right,Saudi Arabia
+56027,Al-Qadsiah,818699,Ali Hazazi,M,11,370000.0,2027-06-30,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,ali-hazazi,A. Hazazi,,,1994-02-18,185,Right,Saudi Arabia
+56027,Al-Qadsiah,1477662,Christopher Baah,M,22,12700000.0,2029-06-30,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,christopher-baah,C. Baah,Christopher Baah,,2004-12-14,172,Left,Ghana
+56027,Al-Qadsiah,2875415,Elias Abu Bakr Sheikh,M,86,,,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,elias-abu-bakr-sheikh,E. A. B. Sheikh,,,2007-01-01,,,Saudi Arabia
+56027,Al-Qadsiah,2172397,Eyad Houssa,M,27,195000.0,,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,eyad-houssa,E. Houssa,,,2006-11-21,172,Right,Saudi Arabia
+56027,Al-Qadsiah,237068,Julian Weigl,M,5,4200000.0,2027-06-30,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,julian-weigl,J. Weigl,Julian,Weigl,1995-09-08,186,Right,Germany
+56027,Al-Qadsiah,1804369,Mohammed Abu Al-Shamat,M,2,1900000.0,2031-06-30,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,mohammed-waheeb-abu-al-shamat,M. A. Al-Shamat,Mohammed Waheeb Abu Al-Shamat,,2002-08-11,170,Right,Saudi Arabia
+56027,Al-Qadsiah,1106234,Musab Al Juwayr,M,10,6300000.0,2030-06-30,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,musab-fahd-aljuwayr,M. A. Juwayr,Musab Fahz Aljuwayr,,2003-06-20,178,Right,Saudi Arabia
+56027,Al-Qadsiah,589620,Nahitan Nández,M,8,4400000.0,2027-06-30,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,nahitan-nandez,N. Nandez,Nahitan,Nandez,1995-12-28,175,Right,Uruguay
+56027,Al-Qadsiah,893549,Tijjani Reijnders,M,14,48000000.0,,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,tijjani-reijnders,T. Reijnders,,,1998-07-29,185,Right,Netherlands
+56027,Al-Qadsiah,965177,Turki Al Ammar,M,7,825000.0,2029-06-30,2026-11-28T17:39:18+00:00,al-qadisiyah,Al-Qadsiah,QAD,Saudi Arabia,turki-alammar,T. Alammar,Turki,Alammar,1999-09-23,170,Right,Saudi Arabia
+168088,Al-Riyadh,1015199,Abdullah Hassoun Tarmin,D,17,94000.0,,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,abdullah-hassoun-tarmin,A. H. Tarmin,,,1997-03-19,177,Right,Saudi Arabia
+168088,Al-Riyadh,1797647,Awad Abdu Dahal,D,32,165000.0,2027-06-30,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,awad-abdu-dahal,A. A. Dahal,Awad Abdu Dahal,,2005-02-23,180,Right,Saudi Arabia
+168088,Al-Riyadh,948595,Hussain Qasim,D,23,155000.0,2027-06-30,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,hussain-qasim,H. Qasim,,,1997-09-21,179,Left,Saudi Arabia
+168088,Al-Riyadh,1542649,Hussam Majrashi,D,5,155000.0,2029-06-30,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,hossam-majrashi,H. Majrashi,Hussam  Majrashi,,2003-11-03,175,,Saudi Arabia
+168088,Al-Riyadh,1048753,Mohammed Al-Khaibari,D,67,270000.0,2028-06-30,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,mohammed-alkhaibari,M. Al-Khaibari,Mohammed Al-Khaibari,,2002-04-18,184,Right,Saudi Arabia
+168088,Al-Riyadh,2797288,Mohammed Mulawwah Al-Shammari,D,,,,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,al-shammari-mohammed-mulawwah,M. M. Al-Shammari,Mohammed Mulawwah,Al-Shammari,,,,Saudi Arabia
+168088,Al-Riyadh,1914902,Osama Al-Boardi,D,13,220000.0,2027-06-30,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,osama-al-boardi,O. Al-Boardi,Osama Al-Boardi,,1999-04-09,166,Right,Saudi Arabia
+168088,Al-Riyadh,846416,Rodrigo Abascal,D,26,380000.0,,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,rodrigo-abascal,R. Abascal,Rodrigo,Abascal,1994-01-14,190,Left,Uruguay
+168088,Al-Riyadh,1102741,Sulaiman Hahya Hazazi,D,12,180000.0,2028-06-30,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,hazazi-yahya,S. H. Hazazi,Hazazi Yahya,,2003-02-01,178,Left,Saudi Arabia
+168088,Al-Riyadh,1804597,Sultan Alessa,D,2,72000.0,,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,sultan-alessa,S. Alessa,Sultan Alessa,,2005-06-30,170,Right,Saudi Arabia
+168088,Al-Riyadh,2272916,Yasser Al-Mousa,D,3,73000.0,2027-06-30,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,yasser-al-mousa,Y. Al-Mousa,,,2002-12-10,170,Left,Saudi Arabia
+168088,Al-Riyadh,1942133,Battal Al Harthi,F,20,,,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,battal-al-harthi,B. A. Harthi,Battal,Al Harthi,2005-04-14,,Right,Saudi Arabia
+168088,Al-Riyadh,2726329,Cheikh Fall,F,96,,,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,fall-cheikh,C. Fall,,,,,,Senegal
+168088,Al-Riyadh,1643618,Hassan Al-Ali,F,11,185000.0,2027-06-30,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,hassan-al-ali,H. Al-Ali,Hassan Al-Ali,,2001-07-01,171,Right,Saudi Arabia
+168088,Al-Riyadh,845793,Leandro Antunes,F,77,1500000.0,,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,leandro-antunes,L. Antunes,Leandro,Antunes,1997-07-28,183,Right,Portugal
+168088,Al-Riyadh,2158886,Luca Ramirez,F,32,52000.0,,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,luca-ramirez,L. Ramirez,Luca Ramirez,,2006-03-31,,Right,Argentina
+168088,Al-Riyadh,2203119,Salman Matar,F,29,,,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,salman-matar,S. Matar,Salman Matar,,2005-09-06,,,Saudi Arabia
+168088,Al-Riyadh,2042141,Emad Al-Feda,G,97,,,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,emad-al-feda,E. Al-Feda,Emad Al-Feda,,1997-06-19,181,,Saudi Arabia
+168088,Al-Riyadh,79413,Milan Borjan,G,82,275000.0,2027-06-30,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,milan-borjan,M. Borjan,,,1987-10-23,193,Right,Canada
+168088,Al-Riyadh,2726333,Abdul-Ilah Al-Tale',M,24,,,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,al-tale-abdul-ilah,A. Al-Tale',,,,185,Left,Saudi Arabia
+168088,Al-Riyadh,546220,Bernard Mensah,M,43,1700000.0,2028-06-30,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,bernard-mensah,B. Mensah,,,1994-10-17,180,Right,Ghana
+168088,Al-Riyadh,1942895,Fahad Al Jayzani,M,79,220000.0,2028-06-30,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,fahad-al-jayzani,F. A. Jayzani,Fahad Al Jayzani,,2004-02-04,,,Saudi Arabia
+168088,Al-Riyadh,1914789,Faisal Al-Sobhi,M,16,80000.0,,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,faisal-al-sobhi,F. Al-Sobhi,Faisal Al-Sobhi,,1999-05-22,187,Right,Saudi Arabia
+168088,Al-Riyadh,1943268,Hussain Al-Shurafa,M,19,165000.0,2029-06-30,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,hussain-al-shurafaa,H. Al-Shurafa,Hussain Al-Shurafa,,2001-12-25,174,Right,Saudi Arabia
+168088,Al-Riyadh,991653,Kader Keïta,M,6,1500000.0,,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,kader-keita,K. Keïta,,,2000-11-06,178,Right,Côte d'Ivoire
+168088,Al-Riyadh,295361,Mahmoud Trézéguet,M,7,4099999.0,2028-06-30,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,mahmoud-trezeguet,M. Trézéguet,,,1994-10-01,181,Right,Egypt
+168088,Al-Riyadh,1017097,Saud Zidan,M,6,,,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,saud-zidan,S. Zidan,Saud,Zidan,,,,
+168088,Al-Riyadh,878821,Teddy Okou,M,10,915000.0,2027-06-30,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,teddy-okou,T. Okou,,,1998-05-15,165,Left,France
+168088,Al-Riyadh,321625,Victor Lekhal,M,22,740000.0,,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,victor-lekhal,V. Lekhal,Victor,Lekhal,1994-02-27,187,Right,Algeria
+168088,Al-Riyadh,196396,Yahya Al Shehri,M,88,73000.0,,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,yahya-al-shehri,Y. Al Shehri,Yahya,Al Shehri,1990-06-26,164,Left,Saudi Arabia
+168088,Al-Riyadh,2875481,A Al Anazi,,76,,,2026-11-28T17:39:21+00:00,al-riyadh,Al-Riyadh,RIY,Saudi Arabia,a-al-anazi,A A. Anazi,,,,,,
+34313,Al-Shabab,1127819,Abdullah Al-Hawsawi,D,27,145000.0,2027-06-30,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,abdullah-al-hawsawi,A. Al-Hawsawi,Abdullah Al-Hawsawi,,1996-02-01,176,Right,Saudi Arabia
+34313,Al-Shabab,1138857,Ali Al-Bulaihi,D,55,240000.0,2027-06-30,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,ali-al-bulaihi,A. Al-Bulaihi,Ali,Al-Bulaihi,1989-11-21,182,Left,Saudi Arabia
+34313,Al-Shabab,1399144,Ali Makki,D,5,170000.0,2028-06-30,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,ali-makki,A. Makki,Ali Makki,,1999-04-20,174,Right,Saudi Arabia
+34313,Al-Shabab,1633369,Dhari Sayyar Al-Anazi,D,21,270000.0,2028-06-30,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,dhari-sayyar-al-anazi,D. Al-Anazi,Dhari Sayyar,Al-Anazi,2000-05-06,168,Left,Saudi Arabia
+34313,Al-Shabab,1464578,Lazar Stojanović,D,15,640000.0,2027-06-30,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,lazar-stojanovic,L. Stojanović,,,2005-04-22,187,Right,Serbia
+34313,Al-Shabab,1839317,Mamadou Barry,D,3,1100000.0,2027-06-30,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,mamadou-barry,M. Barry,Mamadou Barry,,2005-03-20,195,Right,Senegal
+34313,Al-Shabab,1519331,Mohammed Al Shwirekh,D,2,485000.0,2027-06-30,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,mohammed-al-shwirekh,M. A. Shwirekh,Mohammed Al Shwirekh,,1998-01-01,179,Right,Saudi Arabia
+34313,Al-Shabab,954643,Mohammed Al-Thani,D,17,890000.0,2028-06-30,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,mohammed-al-thain,M. Al-Thani,,,1997-02-10,174,Left,Saudi Arabia
+34313,Al-Shabab,1201501,Mohammed Essa Harbush,D,38,160000.0,,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,mohammed-essa-harbush,M. E. Harbush,Mohammed Essa Harbush,,2003-04-24,170,Right,Saudi Arabia
+34313,Al-Shabab,2234431,Sultan Al Anzi,D,12,52000.0,2028-06-30,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,sultan,Sultan,Sultan,,2003-08-07,175,Left,Saudi Arabia
+34313,Al-Shabab,190421,Tin Jedvaj,D,4,1900000.0,2027-06-30,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,tin-jedvaj,T. Jedvaj,Tin,Jedvaj,1995-11-28,184,Right,Croatia
+34313,Al-Shabab,2031044,Abdullah Matuq,F,37,140000.0,2028-06-30,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,abdullah-matuq,A. Matuq,Abdullah Matuq,,2003-04-02,172,Right,Saudi Arabia
+34313,Al-Shabab,872275,Abdulrahman Alobud,F,24,750000.0,2028-06-30,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,abdulrahman-alobud,A. Alobud,,,1995-06-01,174,Right,Saudi Arabia
+34313,Al-Shabab,1895562,Hamad Al-Khorayef,F,99,,,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,hamad-al-khorayef,H. Al-Khorayef,Hamad Al-Khorayef,,2005-11-25,,,Saudi Arabia
+34313,Al-Shabab,1517639,Mourad Khodari,F,97,91000.0,2028-06-30,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,murad-khadhari,M. Khodari,,,2003-03-12,171,Left,Saudi Arabia
+34313,Al-Shabab,1483340,Ricardo Mathias,F,49,7100000.0,2027-06-30,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,ricardo-mathias,R. Mathias,Ricardo Mathias,,2006-07-25,192,Right,Brazil
+34313,Al-Shabab,344243,Roger Martínez,F,9,1600000.0,2027-06-30,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,roger-martinez,R. Martínez,,,1994-06-23,180,Right,Colombia
+34313,Al-Shabab,1862587,Abdulaziz Al-Awairdhi,G,23,110000.0,,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,abdulaziz-al-awairdhi,A. Al-Awairdhi,Abdulaziz Al-Awairdhi,,2002-04-05,182,Left,Saudi Arabia
+34313,Al-Shabab,1018709,Mohammed Al-Mahasneh,G,33,140000.0,,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,mohammed-al-mahasneh,M. Al-Mahasneh,,,1997-04-28,180,Right,Saudi Arabia
+34313,Al-Shabab,580226,Mory Diaw,G,1,950000.0,,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,mory-diaw,M. Diaw,Mory,Diaw,1993-06-22,197,Both,Senegal
+34313,Al-Shabab,1935115,Abdulaziz Hadhood,M,74,,2029-06-30,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,abdulaziz-hadhood,A. Hadhood,Abdulaziz Hadhood,,2005-03-10,165,Right,Saudi Arabia
+34313,Al-Shabab,881838,Ali Al Asmari,M,40,305000.0,2027-06-30,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,ali-al-asmari,A. Al Asmari,Ali,Al Asmari,1997-01-12,185,Right,Saudi Arabia
+34313,Al-Shabab,1048371,Awad Al-Nashri,M,6,270000.0,2028-06-30,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,awad-al-nashri,A. Al-Nashri,Awad Al Nashri,,2002-03-15,176,Right,Saudi Arabia
+34313,Al-Shabab,308764,Daniel Podence,M,11,4099999.0,2027-06-30,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,daniel-podence,D. Podence,Daniel,Podence,1995-10-21,165,Right,Portugal
+34313,Al-Shabab,1836904,Hammam Al-Hammami,M,22,450000.0,2027-06-30,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,al-hammami-hammam,H. Al-Hammami,Hammam Al-Hammami,,2004-01-30,169,Right,Saudi Arabia
+34313,Al-Shabab,358394,Josh Brownhill,M,8,7200000.0,2027-06-30,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,josh-brownhill,J. Brownhill,Josh,Brownhill,1995-12-19,179,Right,England
+34313,Al-Shabab,316148,Thomas Partey,M,18,1900000.0,2027-06-30,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,thomas-partey,T. Partey,Thomas,Partey,1993-06-13,185,Right,Ghana
+34313,Al-Shabab,859024,Yacine Adli,M,29,7700000.0,2028-06-30,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,yacine-adli,Y. Adli,Yacine,Adli,2000-07-29,187,Right,France
+34313,Al-Shabab,182001,Yannick Carrasco,M,10,4800000.0,2027-06-30,2026-11-28T17:39:24+00:00,al-shabab,Al-Shabab,SHA,Saudi Arabia,yannick-carrasco,Y. Carrasco,Yannick,Carrasco,1993-09-04,180,Right,Belgium
+56021,Al-Taawoun,1874681,Abdulrahman Hendi,D,70,300000.0,2029-06-30,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,abdulrahman-hendi,A. Hendi,Abdulrahman Hendi,,2003-04-28,178,Right,Saudi Arabia
+56021,Al-Taawoun,1942368,Adeeb Al Hassan,D,27,,2029-06-30,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,adeeb-al-hassan,A. A. Hassan,Adeeb Al Hassan,,2004-11-15,,,Saudi Arabia
+56021,Al-Taawoun,1935205,Ali Sharahili,D,87,,,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,ali-sharahili,A. Sharahili,Ali Sharahili,,2005-12-22,,,Saudi Arabia
+56021,Al-Taawoun,881830,Awn Al-Saluli,D,93,215000.0,2027-06-30,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,awn-al-saluli,A. Al-Saluli,Awn,Al-Saluli,1998-09-02,194,Right,Saudi Arabia
+56021,Al-Taawoun,1085357,Bassam Al-Hurayji,D,6,330000.0,2028-06-30,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,bassam-al-hurayji,B. Al-Hurayji,Mohammed Bassam Alhurayji,,2000-03-29,175,Right,Saudi Arabia
+56021,Al-Taawoun,966289,Ibrahim Mahnashi,D,40,320000.0,2029-06-30,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,ibrahim-mohannashi,I. Mahnashi,Ibrahim,Mohannashi,1999-11-18,171,Right,Saudi Arabia
+56021,Al-Taawoun,1470459,Jair Collahuazo,D,55,235000.0,2027-06-30,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,jair-collahuazo,J. Collahuazo,Jair Collahuazo,,2006-01-21,188,Left,Ecuador
+56021,Al-Taawoun,847379,Muteb Al-Mufarrij,D,32,430000.0,2029-06-30,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,muteb-almufarrij,M. Al-Mufarrij,,,1996-08-19,181,Left,Saudi Arabia
+56021,Al-Taawoun,1549093,Nasser Al Haleel,D,44,135000.0,2029-06-30,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,nasser-al-haleel,N. A. Haleel,Nasser Al Haleel,,2000-02-06,182,Right,Saudi Arabia
+56021,Al-Taawoun,1018822,Zineddine Belaid,D,5,1600000.0,2029-06-30,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,zineddine-belaid,Z. Belaid,,,1999-03-20,187,Right,Algeria
+56021,Al-Taawoun,826961,Abderazak Hamdallah,F,9,1000000.0,2027-06-30,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,abderazak-hamdallah,A. Hamdallah,Abderazak,Hamdallah,1990-12-17,182,Right,Morocco
+56021,Al-Taawoun,1927664,Bassem Al-Arini,F,20,105000.0,2028-06-30,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,bassem-al-arini,B. Al-Arini,Bassem Al-Arini,,2004-01-18,,Right,Saudi Arabia
+56021,Al-Taawoun,2163365,Ibrahim Alzahrani,F,85,,,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,ibrahim-alzahrani,I. Alzahrani,Ibrahim Alzahrani,,2006-04-01,,,Saudi Arabia
+56021,Al-Taawoun,2763133,Luay Almohameed,F,94,,,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,almohameed-luay,L. Almohameed,Luay,Almohameed,,,,
+56021,Al-Taawoun,1127133,Mohammed Al Aqal,F,17,96000.0,,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,mohammed-al-aqal,M. A. Aqal,Mohammed Al Aqal,,2000-02-07,182,Right,Saudi Arabia
+56021,Al-Taawoun,847233,Mohammed Al-Kuwaykibi,F,7,435000.0,2027-06-30,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,mohammed-al-kuwaykibi,M. Al-Kuwaykibi,,,1994-12-02,168,Left,Saudi Arabia
+56021,Al-Taawoun,1548483,Saif Rashad Mohamed,F,14,165000.0,2029-06-30,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,saif-rashad-mohamed,S. R. Mohamed,Saif Rashad Mohamed,,2004-10-31,,Right,Saudi Arabia
+56021,Al-Taawoun,2169554,Younes El Bahraoui,F,47,580000.0,2029-06-30,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,younes-el-bahraoui,Y. E. Bahraoui,Younes,El Bahraoui,2005-01-03,180,Right,Morocco
+56021,Al-Taawoun,948125,Abdullah Al Jadaani,G,30,,,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,abdullah-al-jadaani,A. A. Jadaani,,,1991-03-06,180,,Saudi Arabia
+56021,Al-Taawoun,818618,Abdullah Al-Jadani,G,30,52000.0,2028-06-30,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,abdullah-al-jadani,A. Al-Jadani,,,1991-10-06,183,Right,Saudi Arabia
+56021,Al-Taawoun,2875434,Abdulrahman Al Senaid,G,25,,,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,abdulrahman-al-senaid,A. A. Senaid,,,2006-07-08,,,Saudi Arabia
+56021,Al-Taawoun,1935203,Abdulrahman Al-Ghamdi,G,39,135000.0,2029-06-30,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,abdul-rahman-al-ghamdi,A. Al-Ghamdi,Abdul Rahman Al Ghamdi,,2006-02-13,184,Right,Saudi Arabia
+56021,Al-Taawoun,883367,Mailson,G,1,3500000.0,2028-06-30,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,mailson,Mailson,,,1996-08-20,198,Right,Brazil
+56021,Al-Taawoun,2701692,Abdulrahman Ghazzai Al Harbi,M,31,,,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,abdulrahman-ghazzai-al-harbi,A. G. A. Harbi,Abdulrahman Ghazzai Al Harbi,,2005-06-19,175,,Saudi Arabia
+56021,Al-Taawoun,788348,Ashraf El Mahdioui,M,18,3300000.0,2028-06-30,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,ashraf-el-mahdioui,A. El Mahdioui,Ashraf,El Mahdioui,1996-05-24,183,Right,Morocco
+56021,Al-Taawoun,1547371,Faris Al Ghamdi,M,16,240000.0,2029-06-30,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,faris-al-ghamdi,F. A. Ghamdi,Faris Al Ghamdi,,2003-07-05,182,Right,Saudi Arabia
+56021,Al-Taawoun,985186,Marin Petkov,M,88,3100000.0,2028-06-30,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,marin-petkov,M. Petkov,Marin,Petkov,2003-10-02,178,Left,Bulgaria
+56021,Al-Taawoun,1941480,Mohammed Al Saedi,M,45,24000.0,2029-06-30,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,mohammed-al-saedi,M. A. Saedi,Mohammed Al Saedi,,2005-11-17,,Right,Saudi Arabia
+56021,Al-Taawoun,2018337,Mustapha Samb,M,4,145000.0,2028-06-30,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,mustapha-samb,M. Samb,Mustapha Samb,,2005-06-25,192,Right,Senegal
+56021,Al-Taawoun,825861,Nedim Bajrami,M,10,2400000.0,2027-06-30,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,nedim-bajrami,N. Bajrami,Nedim,Bajrami,1999-02-28,179,Right,Albania
+56021,Al-Taawoun,845721,Oscar Dorley,M,19,6200000.0,2028-06-30,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,oscar-dorley,O. Dorley,Oscar,Dorley,1998-07-19,172,Left,Liberia
+56021,Al-Taawoun,2797222,Pape Samb,M,4,,,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,samb-pape,P. Samb,Pape,Samb,,,,
+56021,Al-Taawoun,1030459,Parfait Guiagon,M,8,4500000.0,2029-06-30,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,parfait-guiagon,P. Guiagon,,,2001-02-22,169,Right,Côte d'Ivoire
+56021,Al-Taawoun,1862895,Rakan Al-Tulayhi,M,23,170000.0,,2026-11-28T17:39:27+00:00,al-taawoun,Al-Taawoun,ALT,Saudi Arabia,rakan-al-tulayhi,R. Al-Tulayhi,Rakan Al-Tulayhi,,2002-11-20,173,Left,Saudi Arabia
+853574,Diriyah,1217915,Abdulaziz Al-Faraj,D,2,235000.0,,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,al-faraj-abdulaziz,A. Al-Faraj,,,2003-06-23,172,Right,Saudi Arabia
+853574,Diriyah,1941613,Abdulelah Al Jaaferi,D,20,77000.0,2028-06-30,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,abdulelah-al-jaaferi,A. A. Jaaferi,Abdulelah Al Jaaferi,,2005-01-27,185,Right,Saudi Arabia
+853574,Diriyah,151003,Berat Djimsiti,D,19,4300000.0,2028-06-30,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,berat-djimsiti,B. Djimsiti,Berat,Djimsiti,1993-02-19,190,Right,Albania
+853574,Diriyah,238612,Chancel Mbemba,D,99,1800000.0,,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,chancel-mbemba,C. Mbemba,Chancel,Mbemba,1994-08-08,182,Right,DR Congo
+853574,Diriyah,1633347,Fahad Al-Obaid,D,24,78000.0,,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,al-obaid-fahad,F. Al-Obaid,Fahad,Al-Obaid,1992-11-03,178,Left,Saudi Arabia
+853574,Diriyah,1152012,Hussain Al-Sebyani,D,16,210000.0,2027-06-30,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,hussain-alsebyani,H. Alsebyani,Hussain Alsebyani,,2001-06-24,168,Left,Saudi Arabia
+853574,Diriyah,1473395,Khalid Al-Asiri,D,78,105000.0,,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,khalid-al-asiri,K. Al-Asiri,Khalid Al-Asiri,,2004-11-27,185,Left,Saudi Arabia
+853574,Diriyah,919319,Mohamed Amine Ben Ismail,D,,23000.0,,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,mohamed-amine-ben-ismail,M. A. B. Ismail,,,1987-04-08,,Left,Tunisia
+853574,Diriyah,2221211,Mohamed Hameran,D,21,240000.0,,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,mohamed-hameran,M. Hameran,Mohamed Hameran,,1997-09-09,168,Left,Saudi Arabia
+853574,Diriyah,2828575,Mohammed Dheban,D,21,,,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,mohammed-dheban,M. Dheban,Mohammed Dheban,,,,,Saudi Arabia
+853574,Diriyah,889186,Qasem Al-Oujami,D,87,,,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,qasem-al-oujami,Q. Al-Oujami,Qasem,Al-Oujami,1996-04-25,,,Saudi Arabia
+853574,Diriyah,818668,Qasim Lajami,D,87,320000.0,,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,qasim-al-oujami,Q. Lajami,,,1996-04-25,178,Right,Saudi Arabia
+853574,Diriyah,851264,Saeed Al-Rubaie,D,4,180000.0,,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,saeed-al-rubaie,S. Al-Rubaie,,,1993-09-01,187,Right,Saudi Arabia
+853574,Diriyah,1548486,Taher Wadi,D,12,120000.0,,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,taher-wadi,T. Wadi,Taher Wadi,,2002-07-31,173,Right,Saudi Arabia
+853574,Diriyah,924871,Darwin Núñez,F,29,18200000.0,2027-06-30,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,darwin-nunez,D. Núñez,Darwin,Nunez,1999-06-24,188,Right,Uruguay
+853574,Diriyah,149730,Gaëtan Laborde,F,9,3100000.0,2028-06-30,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,gaetan-laborde,G. Laborde,,,1994-05-03,181,Left,France
+853574,Diriyah,803052,Hattan Bahebri,F,11,330000.0,,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,hattan-bahebri,H. Bahebri,Hattan,Bahebri,1992-07-16,168,Right,Saudi Arabia
+853574,Diriyah,1474690,Meshari Fahad Al-Nemer,F,75,145000.0,2028-06-30,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,meshari-fahad-al-nemer,M. F. Al-Nemer,,,2003-08-05,180,Right,Saudi Arabia
+853574,Diriyah,818493,Amin Al-Bukhari,G,97,120000.0,,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,amin-al-bukhari,A. Al-Bukhari,,,1997-05-02,194,Right,Saudi Arabia
+853574,Diriyah,2828574,Mansour Al Sibyani,G,34,,,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,mansour-al-sibyani,M. A. Sibyani,Mansour Al Sibyani,,2006-01-01,,,Saudi Arabia
+853574,Diriyah,325061,Nikola Vasilj,G,22,4099999.0,,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,nikola-vasilj,N. Vasilj,Nikola,Vasilj,1995-12-02,194,Right,Bosnia & Herzegovina
+853574,Diriyah,118139,Waleed Abdullah,G,33,26000.0,2027-06-30,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,waleed-abdullah,W. Abdullah,,,1986-04-19,196,Right,Saudi Arabia
+853574,Diriyah,818840,Abdulelah Al-Malki,M,88,360000.0,2027-06-30,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,abdulelah-al-malki,A. Al-Malki,,,1994-10-11,170,Right,Saudi Arabia
+853574,Diriyah,1632967,Abdullah Zaid,M,32,120000.0,2027-06-30,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,abdullah-zaid,A. Zaid,Abdullah,Zaid,2004-01-08,170,Right,Saudi Arabia
+853574,Diriyah,1094482,Adil Boulbina,M,10,3100000.0,2029-06-30,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,adil-boulbina,A. Boulbina,Adil Boulbina,,2003-05-02,183,Right,Algeria
+853574,Diriyah,1597194,Clayton Diandy,M,17,945000.0,,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,clayton-diandy,C. Diandy,Clayton,Diandy,2006-07-29,174,Right,Senegal
+853574,Diriyah,957889,Enzo Millot,M,20,23000000.0,2027-06-30,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,enzo-millot,E. Millot,Enzo,Millot,2002-07-17,175,Left,France
+853574,Diriyah,893218,Husain Al-Qahtani,M,52,310000.0,,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,husain-al-monassar,H. Al-Qahtani,,,1994-12-20,177,Right,Saudi Arabia
+853574,Diriyah,106337,Idrissa Gana Gueye,M,5,485000.0,2027-06-30,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,idrissa-gana-gueye,I. Gueye,Idrissa Gana,Gueye,1989-09-26,174,Right,Senegal
+853574,Diriyah,1801391,Lovro Chelfi,M,25,330000.0,,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,lovro-chelfi,L. Chelfi,,,2007-01-30,172,Left,Croatia
+853574,Diriyah,1545023,Mathys de Carvalho,M,39,,,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,mathys-de-carvalho,M. d. Carvalho,Mathys,de Carvalho,2005-05-01,183,Right,Portugal
+853574,Diriyah,908619,Sultan Farhan,M,6,190000.0,,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,sultan-farhan,S. Farhan,,,1996-09-25,180,Right,Saudi Arabia
+853574,Diriyah,889198,Sultan Saad Bin Jamal,M,6,,,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,sultan-saad-bin-jamal,S. S. B. Jamal,,,1996-09-25,,Right,Saudi Arabia
+853574,Diriyah,1549113,Ziyad Al Qahtani,M,8,265000.0,,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,ziyad-al-qahtani,Z. A. Qahtani,Ziyad Al Qahtani,,1995-11-13,183,Right,Saudi Arabia
+853574,Diriyah,794948,Óscar Rodríguez,M,14,1600000.0,,2026-11-28T17:39:30+00:00,al-diraiyah,Diriyah,DIR,Saudi Arabia,oscar-rodriguez,Ó. Rodríguez,,,1998-06-28,174,Right,Spain
+530631,Neom SC,1210456,Abdulmalik Al Oyayari,D,15,655000.0,2029-06-30,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,abdulmalik-al-oyayari,A. Al Oyayari,Abdulmalik,Al Oyayari,2003-12-10,175,Right,Saudi Arabia
+530631,Neom SC,1106232,Islam Ahmed Hawsawi,D,27,290000.0,2027-06-30,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,islam-ahmed-hawsawi,I. A. Hawsawi,Hawsawi Islam Ahmed,,2001-12-27,170,Left,Saudi Arabia
+530631,Neom SC,1542651,Khalid Al Rammah,D,75,97000.0,,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,khalid-al-rammah,K. A. Rammah,Khalid Al Rammah,,2005-04-30,180,Right,Saudi Arabia
+530631,Neom SC,931837,Khalifah Al-Dawsari,D,4,180000.0,2028-06-30,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,khalifah-al-dawsari,K. Al-Dawsari,,,1999-01-02,176,Right,Saudi Arabia
+530631,Neom SC,826203,Malang Sarr,D,5,21000000.0,,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,malang-sarr,M. Sarr,Malang,Sarr,1999-01-23,182,Left,Senegal
+530631,Neom SC,1549231,Mohammed Al Dossari,D,55,325000.0,,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,mohammed-al-dossari,M. A. Dossari,Mohammed Al Dossari,,2001-04-01,184,Right,Saudi Arabia
+530631,Neom SC,804096,Mohammed Alburayk,D,2,370000.0,2027-06-30,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,mohammed-alburayk,M. Alburayk,Mohammed,Alburayk,1992-09-15,173,Right,Saudi Arabia
+530631,Neom SC,1154687,Nathan Zeze,D,44,19100000.0,2030-06-30,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,zeze-nathan,N. Zeze,Nathan Zeze,,2005-06-18,190,Left,France
+530631,Neom SC,1884430,Abdulaziz Al-Othman,F,9,215000.0,,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,abdulaziz-al-othman,A. Al-Othman,Abdulaziz Al-Othman,,2004-01-02,182,Right,Saudi Arabia
+530631,Neom SC,50070,Alexandre Lacazette,F,91,3700000.0,2027-06-30,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,alexandre-lacazette,A. Lacazette,,,1991-05-28,176,Right,France
+530631,Neom SC,2837152,Desire Biaka,F,31,,,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,biaka-zassely-lopez-desire,Biaka ,,,,,,Côte d'Ivoire
+530631,Neom SC,926730,Haroune Camara,F,70,320000.0,2027-06-30,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,haroune-camara,H. Camara,,,1998-01-01,187,Right,Saudi Arabia
+530631,Neom SC,1019289,Khalil Al-Absi,F,14,190000.0,2029-06-30,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,khalil-al-absi,K. Al-Absi,,,2001-05-28,165,Both,Saudi Arabia
+530631,Neom SC,868611,Muhannad Al Saad,F,77,430000.0,2029-06-30,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,muhannad-al-saad,M. A. Saad,,,2003-06-29,172,Left,Saudi Arabia
+530631,Neom SC,2882429,Zassely Baika,F,,,,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,zassely-baika,Z. Baika,Zassely Baika,,2007-05-21,,,Côte d'Ivoire
+530631,Neom SC,868435,Abdurahman Daghriry,G,33,54000.0,,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,abdurahman-daghriry,A. Daghriry,,,1990-05-03,182,Right,Saudi Arabia
+530631,Neom SC,845797,Luís Maximiano,G,81,3100000.0,2029-06-30,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,luis-maximiano,L. Maximiano,Luis,Maximiano,1999-01-05,190,Both,Portugal
+530631,Neom SC,889590,Marcin Bułka,G,1,11600000.0,2029-06-30,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,marcin-bulka,M. Bułka,Marcin,Bulka,1999-10-04,198,Right,Poland
+530631,Neom SC,1649790,Mohammed Al Hakim,G,88,,,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,mohammed-al-hakim,M. A. Hakim,Mohammed Al Hakim,,2005-04-23,,Right,Saudi Arabia
+530631,Neom SC,1096520,Abbas Sadiq Alhassan,M,6,560000.0,2029-06-30,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,abbas-sadiq-alhassan,A. S. Alhassan,Abbas Sadiq Alhassan,,2004-03-14,174,Right,Saudi Arabia
+530631,Neom SC,1085115,Abdulaziz Noor,M,24,430000.0,2029-06-30,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,abdulaziz-noor,A. Noor,Abdulaziz Noor,,1999-01-18,173,Left,Saudi Arabia
+530631,Neom SC,1914787,Ahmed Al-Anzi,M,22,48000.0,2027-06-30,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,ahmed-al-anzi,A. Al-Anzi,Ahmed Al-Anzi,,2004-02-24,,,Saudi Arabia
+530631,Neom SC,826242,Ala'a Al-Hejji,M,18,290000.0,2028-06-30,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,alaa-al-hejji,A. Al-Hejji,,,1995-12-03,178,Right,Saudi Arabia
+530631,Neom SC,1586875,Amadou Koné,M,72,6600000.0,2029-06-30,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,kone-amadou,A. Kone,Amadou,Kone,2005-05-14,178,Left,Côte d'Ivoire
+530631,Neom SC,966452,Faisal Al-Ghamdi,M,8,1200000.0,2027-06-30,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,faisal-al-ghamdi,F. Al-Ghamdi,Faisal,Al-Ghamdi,2001-08-13,185,Right,Saudi Arabia
+530631,Neom SC,592560,Giorgos Masouras,M,7,1600000.0,2028-06-30,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,giorgos-masouras,G. Masouras,Giorgos,Masouras,1994-01-01,184,Right,Greece
+530631,Neom SC,1114775,Mohannad Abu Taha,M,19,535000.0,,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,mohannad-abu-taha,M. A. Taha,Abu Taha,,2003-02-02,176,Left,Jordan
+530631,Neom SC,354808,Saïd Benrahma,M,10,8000000.0,2027-06-30,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,said-benrahma,S. Benrahma,,,1995-08-10,172,Right,Algeria
+530631,Neom SC,580802,Valentín Vada,M,23,1500000.0,2027-06-30,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,valentin-vada,V. Vada,Valentin,Vada,1996-03-06,175,Right,Argentina
+530631,Neom SC,2881741,Lopez,,,,,2026-11-28T17:39:33+00:00,neom-sc,Neom,NEO,Saudi Arabia,lopez,Lopez,,,,,,

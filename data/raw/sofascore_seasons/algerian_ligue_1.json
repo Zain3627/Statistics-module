@@ -1,0 +1,116 @@
+[
+ {
+  "name": "Ligue 1 26/27",
+  "year": "26/27",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 5
+  },
+  "id": 100035
+ },
+ {
+  "name": "Ligue 1 25/26",
+  "year": "25/26",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 5
+  },
+  "id": 79568
+ },
+ {
+  "name": "Ligue 1 24/25",
+  "year": "24/25",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 4
+  },
+  "id": 64102
+ },
+ {
+  "name": "Ligue 1 23/24",
+  "year": "23/24",
+  "editor": false,
+  "seasonCoverageInfo": {
+   "editorCoverageLevel": 4
+  },
+  "id": 54499
+ },
+ {
+  "name": "Ligue 1 22/23",
+  "year": "22/23",
+  "editor": false,
+  "id": 45112
+ },
+ {
+  "name": "Ligue 1 21/22",
+  "year": "21/22",
+  "editor": false,
+  "id": 39334
+ },
+ {
+  "name": "Ligue 1 20/21",
+  "year": "20/21",
+  "editor": false,
+  "id": 34872
+ },
+ {
+  "name": "Ligue 1 19/20",
+  "year": "19/20",
+  "editor": false,
+  "id": 24749
+ },
+ {
+  "name": "Ligue 1 18/19",
+  "year": "18/19",
+  "editor": false,
+  "id": 18224
+ },
+ {
+  "name": "Ligue 1 17/18",
+  "year": "17/18",
+  "editor": false,
+  "id": 14043
+ },
+ {
+  "name": "Ligue 1 16/17",
+  "year": "16/17",
+  "editor": false,
+  "id": 12146
+ },
+ {
+  "name": "Ligue 1 15/16",
+  "year": "15/16",
+  "editor": false,
+  "id": 10640
+ },
+ {
+  "name": "Ligue 1 14/15",
+  "year": "14/15",
+  "editor": false,
+  "id": 8760
+ },
+ {
+  "name": "Ligue 1 13/14",
+  "year": "13/14",
+  "editor": false,
+  "id": 6803
+ },
+ {
+  "name": "Ligue 1 12/13",
+  "year": "12/13",
+  "editor": false,
+  "id": 5377
+ },
+ {
+  "name": "Ligue 1 11/12",
+  "year": "11/12",
+  "editor": false,
+  "id": 3815
+ },
+ {
+  "name": "Ligue 1 10/11",
+  "year": "10/11",
+  "editor": false,
+  "id": 3079
+ }
+]

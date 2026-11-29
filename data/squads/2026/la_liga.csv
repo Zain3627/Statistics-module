@@ -1,0 +1,550 @@
+team_source_id,team_name,player_source_id,player_name,player_position,jersey_number,market_value,contract_until,captured_at,team_slug,team_short_name,team_name_code,team_country,player_slug,player_short_name,player_first_name,player_last_name,player_date_of_birth,player_height_cm,player_preferred_foot,player_country
+2825,Athletic Club,959872,Aitor Paredes,D,4,7100000.0,2029-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,aitor-paredes,A. Paredes,Aitor,Paredes,2000-04-29,186,Right,Spain
+2825,Athletic Club,149734,Aymeric Laporte,D,14,8400000.0,2028-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,aymeric-laporte,A. Laporte,Aymeric,Laporte,1994-05-27,191,Left,Spain
+2825,Athletic Club,910978,Dani Vivian,D,3,18200000.0,2032-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,dani-vivian,D. Vivian,Dani,Vivian,1999-07-05,183,Right,Spain
+2825,Athletic Club,1632454,Hugo Rincón,D,15,3400000.0,2028-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,rincon-lumbreras-hugo,H. Rincón,Hugo,Rincon,2003-01-27,183,Right,Spain
+2825,Athletic Club,910267,Jesús Areso,D,12,5500000.0,2031-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,jesus-areso,J. Areso,Jesus,Areso,1999-07-02,183,Right,Spain
+2825,Athletic Club,1170526,Johaneko Louis Jean,D,31,1900000.0,2028-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,johaneko-louis-jean,J. L. Jean,Johaneko Louis Jean,,2004-06-28,175,Right,France
+2825,Athletic Club,1391374,Unai Eguíluz,D,13,410000.0,2028-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,unai-eguiluz,U. Eguíluz,,,2002-03-19,186,Right,Spain
+2825,Athletic Club,807648,Yeray Álvarez,D,5,930000.0,2028-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,yeray-alvarez,Y. Álvarez,Yeray,Alvarez,1995-01-24,183,Right,Spain
+2825,Athletic Club,84531,Yuri Berchiche,D,17,910000.0,2027-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,yuri-berchiche,Y. Berchiche,,,1990-02-10,181,Left,Spain
+2825,Athletic Club,605672,Gorka Guruzeta,F,11,4600000.0,2028-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,gorka-guruzeta,G. Guruzeta,Gorka,Guruzeta,1996-09-12,188,Right,Spain
+2825,Athletic Club,1994155,Jesus Vizcay Hurtado,F,34,180000.0,2028-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,jesus-vizcay-hurtado,J. V. Hurtado,,,2005-08-05,186,Right,Spain
+2825,Athletic Club,1520799,Maroan Sannadi,F,21,2800000.0,2029-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,maroan-sannadi,M. Sannadi,,,2001-02-01,192,Right,Morocco
+2825,Athletic Club,1160960,Álvaro Djaló,F,25,4300000.0,2029-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,alvaro-djalo,Á. Djaló,Álvaro Djaló,,1999-08-16,176,Right,Guinea-Bissau
+2825,Athletic Club,1155116,Alex Padilla,G,13,3100000.0,2029-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,padilla-alex,Á. Padilla,Álex Padilla,,2003-09-01,190,Right,Mexico
+2825,Athletic Club,797291,Unai Simón,G,1,21000000.0,2029-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,unai-simon,U. Simón,Unai,Simon,1997-06-11,189,Right,Spain
+2825,Athletic Club,2110897,Alejandro Rego Mora,M,20,5500000.0,2030-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,alejandro-rego-mora,A. Rego Mora,Alejandro,Rego Mora,2003-06-11,192,Right,Spain
+2825,Athletic Club,1171619,Beñat Gerenabarrena,M,24,5200000.0,2029-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,benat-gerenabarrena,B. Gerenabarrena,Beñat,Gerenabarrena Zendoia,2003-03-29,173,Right,Spain
+2825,Athletic Club,1012409,Beñat Prados,M,6,12400000.0,2031-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,benat-prados,B. Prados,,,2001-02-08,179,Right,Spain
+2825,Athletic Club,783374,Iñaki Williams,M,9,7300000.0,2028-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,inaki-williams,I. Williams,Inaki,Williams,1994-06-15,186,Right,Ghana
+2825,Athletic Club,96365,Iñigo Ruiz de Galarreta,M,16,1800000.0,2027-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,inigo-ruiz-de-galarreta,I. R. d. Galarreta,,,1993-08-06,174,Right,Spain
+2825,Athletic Club,1495844,Mikel Jauregizar,M,18,26000000.0,2031-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,mikel-jauregizar,M. Jauregizar,,,2003-11-13,177,Right,Spain
+2825,Athletic Club,1019318,Nico Serrano,M,22,1600000.0,2028-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,nico-serrano,N. Serrano,,,2003-03-05,178,Left,Spain
+2825,Athletic Club,1085400,Nico Williams,M,10,44000000.0,2035-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,nico-williams,N. Williams,,,2002-07-12,180,Right,Spain
+2825,Athletic Club,966801,Oihan Sancet,M,8,24000000.0,2032-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,oihan-sancet,O. Sancet,,,2000-04-25,188,Right,Spain
+2825,Athletic Club,1464648,Peio Canales,M,28,9700000.0,2029-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,peio-canales,P. Canales,Peio Canales,,2005-01-17,175,Right,Spain
+2825,Athletic Club,944165,Robert Navarro,M,23,7500000.0,2030-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,robert-navarro,R. Navarro,,,2002-04-12,178,Right,Spain
+2825,Athletic Club,592012,Álex Berenguer,M,7,4099999.0,2027-06-30,2026-11-28T17:26:05+00:00,athletic-club,Athletic Club,ATH,Spain,alex-berenguer,Á. Berenguer,Alex,Berenguer,1995-07-04,175,Right,Spain
+2836,Atlético Madrid,829932,Cristian Romero,D,21,37000000.0,2031-06-30,2026-11-28T17:26:08+00:00,atletico-madrid,Atlético Madrid,ATM,Spain,cristian-romero,C. Romero,Cristian,Romero,1998-04-27,185,Right,Argentina
+2836,Atlético Madrid,1414932,Dani Martinez,D,30,2700000.0,2030-06-30,2026-11-28T17:26:08+00:00,atletico-madrid,Atlético Madrid,ATM,Spain,daniel-moreno,D. Martinez,Daniel,Martinez Moreno,2004-05-05,186,Left,Spain
+2836,Atlético Madrid,807771,Dávid Hancko,D,17,36000000.0,2030-06-30,2026-11-28T17:26:08+00:00,atletico-madrid,Atlético Madrid,ATM,Spain,david-hancko,D. Hancko,David,Hancko,1997-12-13,188,Left,Slovakia
+2836,Atlético Madrid,1094106,Marc Pubill,D,18,48000000.0,2030-06-30,2026-11-28T17:26:08+00:00,atletico-madrid,Atlético Madrid,ATM,Spain,marc-pubill,M.Pubill,,,2003-06-20,190,Right,Spain
+2836,Atlético Madrid,353138,Marcos Llorente,D,14,21000000.0,2027-06-30,2026-11-28T17:26:08+00:00,atletico-madrid,Atlético Madrid,ATM,Spain,marcos-llorente,M. Llorente,Marcos,Llorente,1995-01-30,184,Right,Spain
+2836,Atlético Madrid,787751,Robin Le Normand,D,24,17200000.0,2029-06-30,2026-11-28T17:26:08+00:00,atletico-madrid,Atlético Madrid,ATM,Spain,robin-le-normand,R. Le Normand,Robin,Le Normand,1996-11-11,187,Right,Spain
+2836,Atlético Madrid,1542813,Romeo Hueso,D,26,97000.0,2029-06-30,2026-11-28T17:26:08+00:00,atletico-madrid,Atlético Madrid,ATM,Spain,romeo-hueso,R. Hueso,Romeo Hueso,,2007-04-03,178,Right,Spain
+2836,Atlético Madrid,824200,Ademola Lookman,F,11,44000000.0,2030-06-30,2026-11-28T17:26:08+00:00,atletico-madrid,Atlético Madrid,ATM,Spain,ademola-lookman,A. Lookman,,,1997-10-20,174,Right,Nigeria
+2836,Atlético Madrid,309078,Alexander Sørloth,F,9,15500000.0,2028-06-30,2026-11-28T17:26:08+00:00,atletico-madrid,Atlético Madrid,ATM,Spain,alexander-srloth,A. Sørloth,,,1995-12-05,195,Left,Norway
+2836,Atlético Madrid,935564,Jonathan David,F,15,29000000.0,2027-06-30,2026-11-28T17:26:08+00:00,atletico-madrid,Atlético Madrid,ATM,Spain,jonathan-david,J. David,Jonathan,David,2000-01-14,180,Both,Canada
+2836,Atlético Madrid,944656,Julián Alvarez,F,19,107000000.0,2030-06-30,2026-11-28T17:26:08+00:00,atletico-madrid,Atlético Madrid,ATM,Spain,julian-alvarez,J. Álvarez,,,2000-01-31,170,Right,Argentina
+2836,Atlético Madrid,69768,Jan Oblak,G,13,16000000.0,2028-06-30,2026-11-28T17:26:08+00:00,atletico-madrid,Atlético Madrid,ATM,Spain,jan-oblak,J. Oblak,,,1993-01-07,189,Right,Slovenia
+2836,Atlético Madrid,263651,Juan Musso,G,1,3200000.0,2028-06-30,2026-11-28T17:26:08+00:00,atletico-madrid,Atlético Madrid,ATM,Spain,juan-musso,J. Musso,Juan,Musso,1994-05-06,191,Right,Argentina
+2836,Atlético Madrid,1179149,Salvi Esquivel,G,25,970000.0,2029-06-30,2026-11-28T17:26:08+00:00,atletico-madrid,Atlético Madrid,ATM,Spain,salvi-esquivel,S. Esquivel,Salvi Esquivel,,2005-09-30,193,Left,Spain
+2836,Atlético Madrid,177177,Alejandro Grimaldo,M,22,19400000.0,2030-06-30,2026-11-28T17:26:08+00:00,atletico-madrid,Atlético Madrid,ATM,Spain,alex-grimaldo,A. Grimaldo,Alex,Grimaldo,1995-09-20,171,Left,Spain
+2836,Atlético Madrid,910031,Alex Baena,M,10,48000000.0,2030-06-30,2026-11-28T17:26:08+00:00,atletico-madrid,Atlético Madrid,ATM,Spain,alex-baena,A. Baena,Alex,Baena,2001-07-19,174,Right,Spain
+2836,Atlético Madrid,1143553,Arnau Ortiz,M,16,5800000.0,2028-06-30,2026-11-28T17:26:08+00:00,atletico-madrid,Atlético Madrid,ATM,Spain,arnau-ortiz,A. Ortiz,Arnau Ortiz,,2001-10-29,175,Both,Spain
+2836,Atlético Madrid,1099352,Giuliano Simeone,M,20,44000000.0,2030-06-30,2026-11-28T17:26:08+00:00,atletico-madrid,Atlético Madrid,ATM,Spain,giuliano-simeone,G. Simeone,,,2002-12-18,173,Right,Argentina
+2836,Atlético Madrid,990169,Johnny Cardoso,M,5,18700000.0,2030-06-30,2026-11-28T17:26:08+00:00,atletico-madrid,Atlético Madrid,ATM,Spain,johnny-cardoso,J. Cardoso,Johnny,Cardoso,2001-09-20,186,Right,USA
+2836,Atlético Madrid,917087,Kang-in Lee,M,7,37000000.0,2031-06-30,2026-11-28T17:26:08+00:00,atletico-madrid,Atlético Madrid,ATM,Spain,kang-in-lee,K. Lee,,,2001-02-19,173,Left,South Korea
+2836,Atlético Madrid,84539,Koke,M,6,4600000.0,2027-06-30,2026-11-28T17:26:08+00:00,atletico-madrid,Atlético Madrid,ATM,Spain,koke,Koke,,,1992-01-08,177,Right,Spain
+2836,Atlético Madrid,859917,Morten Hjulmand,M,23,48000000.0,2031-06-30,2026-11-28T17:26:08+00:00,atletico-madrid,Atlético Madrid,ATM,Spain,morten-hjulmand,M. Hjulmand,Morten,Hjulmand,1999-06-25,185,Right,Denmark
+2836,Atlético Madrid,1119345,Obed Vargas,M,3,9300000.0,2030-06-30,2026-11-28T17:26:08+00:00,atletico-madrid,Atlético Madrid,ATM,Spain,obed-vargas,O. Vargas,Obed Vargas,,2005-08-05,175,Right,Mexico
+2836,Atlético Madrid,1142588,Pablo Barrios,M,8,77000000.0,2030-06-30,2026-11-28T17:26:08+00:00,atletico-madrid,Atlético Madrid,ATM,Spain,pablo-barrios,P. Barrios,,,2003-06-15,181,Right,Spain
+2836,Atlético Madrid,1391752,Rodrigo Mendoza,M,4,21000000.0,2031-06-30,2026-11-28T17:26:08+00:00,atletico-madrid,Atlético Madrid,ATM,Spain,rodrigo-mendoza,R. Mendoza,Rodri,Mendoza,2005-03-15,182,Right,Spain
+2821,Celta Vigo,1529051,Abdoulaye Faye,D,4,4200000.0,2027-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,faye-abdoulaye,A. Faye,Abdoulaye Faye,,2004-09-22,191,Left,Senegal
+2821,Celta Vigo,360718,Carl Starfelt,D,2,4099999.0,2027-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,carl-starfelt,C. Starfelt,Carl,Starfelt,1995-06-01,185,Right,Sweden
+2821,Celta Vigo,825133,Javi Galán,D,22,1700000.0,2028-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,javi-galan,J. Galán,Javi,Galan,1994-11-19,172,Left,Spain
+2821,Celta Vigo,1526627,Javi Rodríguez,D,20,17500000.0,2030-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,javi-rodriguez,J. Rodríguez,,,2003-06-26,184,Right,Spain
+2821,Celta Vigo,69408,Marcos Alonso,D,3,1300000.0,2028-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,marcos-alonso,M. Alonso,,,1990-12-28,188,Left,Spain
+2821,Celta Vigo,924889,Sebastián Cáceres,D,21,4099999.0,2030-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,sebastian-caceres,S. Cáceres,Sebastian,Caceres,1999-08-18,183,Right,Uruguay
+2821,Celta Vigo,1145100,Yoel Lago,D,18,7000000.0,2029-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,yoel-lago,Y. Lago,Yoel,Lago,2004-03-25,185,Right,Spain
+2821,Celta Vigo,1012410,Álvaro Núñez,D,15,3900000.0,2030-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,nunez-alvaro,A. Núñez,,,2000-07-07,174,Right,Spain
+2821,Celta Vigo,785989,Borja Iglesias,F,7,2600000.0,2027-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,borja-iglesias,B. Iglesias,Borja,Iglesias,1993-01-17,187,Right,Spain
+2821,Celta Vigo,1047395,Couhaib Driouech,F,24,7100000.0,2030-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,couhaib-driouech,C. Driouech,,,2002-04-17,175,Right,Morocco
+2821,Celta Vigo,949962,Ferrán Jutglà,F,9,10700000.0,2029-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,ferran-jutgla,F. Jutglà,,,1999-02-01,175,Right,Spain
+2821,Celta Vigo,19356,Iago Aspas,F,10,1500000.0,2027-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,iago-aspas,I. Aspas,,,1987-08-01,176,Left,Spain
+2821,Celta Vigo,1173575,Jones El-Abdellaoui,F,39,8400000.0,2029-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,jones-el-abdellaoui,J. El-Abdellaoui,Jones El-Abdellaoui,,2006-01-12,184,Right,Morocco
+2821,Celta Vigo,1398524,Pablo Durán,F,11,4099999.0,2028-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,pablo-duran,P. Durán,Pablo Durán,,2001-05-25,176,Right,Spain
+2821,Celta Vigo,1126779,Williot Swedberg,F,19,18700000.0,2029-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,williot-swedberg,W. Swedberg,,,2004-02-01,185,Right,Sweden
+2821,Celta Vigo,815890,Altay Bayındır,G,1,3700000.0,2027-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,altay-bayindir,A. Bayındır,Altay,Bayindir,1998-04-14,198,Right,Türkiye
+2821,Celta Vigo,815202,Ionuț Radu,G,13,9700000.0,2029-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,ionut-radu,I. Radu,Ionut,Radu,1997-05-28,188,Right,Romania
+2821,Celta Vigo,848980,Iván Villar,G,25,960000.0,2027-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,ivan-villar,I. Villar,Ivan,Villar,1997-07-09,183,Right,Spain
+2821,Celta Vigo,286167,Aleix Febas,M,14,5200000.0,2029-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,aleix-febas,A. Febas,Aleix,Febas,1996-02-02,168,Right,Spain
+2821,Celta Vigo,1916256,Andrés Antañón,M,28,2100000.0,2029-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,andres-antanon,A. Antañón,Andrés Antañón,,2007-01-22,183,Right,Spain
+2821,Celta Vigo,1858279,Hugo Burcio,M,30,1900000.0,2028-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,hugo-burcio,H. Burcio,,,2006-10-31,187,Right,Spain
+2821,Celta Vigo,996931,Hugo González,M,16,3100000.0,2028-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,hugo-gonzalez,H. González,,,2003-02-07,181,Right,Spain
+2821,Celta Vigo,1154935,Hugo Álvarez,M,23,7800000.0,2028-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,hugo-alvarez,H. Álvarez,Hugo Álvarez,,2003-07-02,176,Right,Spain
+2821,Celta Vigo,962890,Ilaix Moriba,M,6,13700000.0,2029-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,ilaix-moriba,I. Moriba,,,2003-01-19,183,Right,Guinea
+2821,Celta Vigo,1008259,Javier Rueda,M,17,6200000.0,2029-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,javier-rueda,J. Rueda,,,2002-05-08,176,Right,Spain
+2821,Celta Vigo,1398526,Miguel Román,M,8,14400000.0,2028-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,miguel-roman,M. Román,Miguel Román,,2002-12-26,178,Right,Spain
+2821,Celta Vigo,1002764,Sergio Carreira,M,5,11500000.0,2029-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,sergio-carreira,S. Carreira,,,2000-10-13,170,Right,Spain
+2821,Celta Vigo,1832051,Ángel Arcos,M,31,485000.0,2027-06-30,2026-11-28T17:26:11+00:00,celta-vigo,Celta,CEL,Spain,angel-arcos,Á. Arcos,Ángel,Arcos,2006-04-18,181,Right,Spain
+2885,Deportivo Alavés,873717,Carlos Benavídez,D,23,960000.0,2028-06-30,2026-11-28T17:26:14+00:00,deportivo-alaves,Alavés,ALA,Spain,carlos-benavidez,C. Benavídez,Carlos,Protesoni,1998-03-30,185,Right,Uruguay
+2885,Deportivo Alavés,879875,Facundo Garcés,D,2,1300000.0,2028-06-30,2026-11-28T17:26:14+00:00,deportivo-alaves,Alavés,ALA,Spain,facundo-garces,F. Garcés,Facundo,Garces,1999-09-05,191,Right,Malaysia
+2885,Deportivo Alavés,1001967,Hugo Novoa,D,12,725000.0,2029-06-30,2026-11-28T17:26:14+00:00,deportivo-alaves,Alavés,ALA,Spain,hugo-novoa-ramos,H. N. Ramos,,,2003-01-24,182,Right,Spain
+2885,Deportivo Alavés,235648,Jonny Otto,D,17,2100000.0,2027-06-30,2026-11-28T17:26:14+00:00,deportivo-alaves,Alavés,ALA,Spain,jonny-otto,J. Otto,Jonny,Otto,1994-03-03,175,Both,Spain
+2885,Deportivo Alavés,896073,Nahuel Tenaglia,D,14,3200000.0,2029-06-30,2026-11-28T17:26:14+00:00,deportivo-alaves,Alavés,ALA,Spain,nahuel-tenaglia,N. Tenaglia,Nahuel,Tenaglia,1996-02-21,182,Right,Argentina
+2885,Deportivo Alavés,1116570,Nicolás Valentini,D,2,3100000.0,2029-06-30,2026-11-28T17:26:14+00:00,deportivo-alaves,Alavés,ALA,Spain,nicolas-valentini,N. Valentini,Nicolás Valentini,,2001-04-06,184,Left,Argentina
+2885,Deportivo Alavés,999178,Ville Koski,D,16,4300000.0,2031-06-30,2026-11-28T17:26:14+00:00,deportivo-alaves,Alavés,ALA,Spain,koski-ville,V. Koski,,,2002-01-27,185,Right,Finland
+2885,Deportivo Alavés,1606695,Xanet Olaiz,D,27,520000.0,2028-06-30,2026-11-28T17:26:14+00:00,deportivo-alaves,Alavés,ALA,Spain,xanet-olaiz,X. Olaiz,,,2005-07-18,183,Left,Spain
+2885,Deportivo Alavés,1403364,Youssef Enriquez,D,3,5300000.0,2029-06-30,2026-11-28T17:26:14+00:00,deportivo-alaves,Alavés,ALA,Spain,youssef-enriquez,Y. Enriquez,Youssef,Enriquez,2005-10-07,170,Left,Morocco
+2885,Deportivo Alavés,1639543,Aitor Mañas,F,20,570000.0,2030-06-30,2026-11-28T17:26:14+00:00,deportivo-alaves,Alavés,ALA,Spain,aitor-manas,A. Mañas,Aitor Mañas,,2003-01-05,185,Left,Spain
+2885,Deportivo Alavés,814385,Lucas Boyé,F,15,5300000.0,2029-06-30,2026-11-28T17:26:14+00:00,deportivo-alaves,Alavés,ALA,Spain,lucas-boye,L. Boyé,Lucas,Boye,1996-02-28,183,Right,Argentina
+2885,Deportivo Alavés,175753,Mariano Díaz,F,9,480000.0,2027-06-30,2026-11-28T17:26:14+00:00,deportivo-alaves,Alavés,ALA,Spain,mariano-diaz,M. Díaz,,,1993-08-01,180,Right,Dominican Republic
+2885,Deportivo Alavés,831253,Toni Martínez,F,11,7300000.0,2028-06-30,2026-11-28T17:26:14+00:00,deportivo-alaves,Alavés,ALA,Spain,toni-martinez,T. Martínez,Toni,Martinez,1997-06-30,180,Right,Spain
+2885,Deportivo Alavés,965822,Adrián Rodríguez,G,13,185000.0,2028-06-30,2026-11-28T17:26:14+00:00,deportivo-alaves,Alavés,ALA,Spain,adrian-rodriguez,A. Rodríguez,,,2000-12-12,195,Right,Argentina
+2885,Deportivo Alavés,369004,Antonio Sivera,G,1,5600000.0,2030-06-30,2026-11-28T17:26:14+00:00,deportivo-alaves,Alavés,ALA,Spain,antonio-sivera,A. Sivera,Antonio,Sivera,1996-08-11,184,Right,Spain
+2885,Deportivo Alavés,1082968,Abde Rebbach,M,21,2400000.0,2028-06-30,2026-11-28T17:26:14+00:00,deportivo-alaves,Alavés,ALA,Spain,abderrahman-rebbach,A. Rebbach,,,1998-08-11,176,Right,Algeria
+2885,Deportivo Alavés,891931,Ander Guevara,M,6,2700000.0,2027-06-30,2026-11-28T17:26:14+00:00,deportivo-alaves,Alavés,ALA,Spain,ander-guevara,A. Guevara,,,1997-07-07,180,Right,Spain
+2885,Deportivo Alavés,855832,Antonio Blanco,M,8,9700000.0,2027-06-30,2026-11-28T17:26:14+00:00,deportivo-alaves,Alavés,ALA,Spain,antonio-blanco,A. Blanco,Antonio,Blanco,2000-07-23,176,Right,Spain
+2885,Deportivo Alavés,794937,Carles Aleñá,M,10,2400000.0,2029-06-30,2026-11-28T17:26:14+00:00,deportivo-alaves,Alavés,ALA,Spain,carles-alena,C. Aleñá,Carles,Alena,1998-01-05,180,Left,Spain
+2885,Deportivo Alavés,138383,Denis Suárez,M,4,1100000.0,2027-06-30,2026-11-28T17:26:14+00:00,deportivo-alaves,Alavés,ALA,Spain,denis-suarez,D. Suárez,,,1994-01-06,176,Right,Spain
+2885,Deportivo Alavés,1014118,Miguel Rodríguez,M,22,4600000.0,2031-06-30,2026-11-28T17:26:14+00:00,deportivo-alaves,Alavés,ALA,Spain,miguel-rodriguez,M. Rodríguez,,,2003-04-29,179,Left,Spain
+2885,Deportivo Alavés,788142,Mikel Rodriguez,M,18,720000.0,2031-06-30,2026-11-28T17:26:14+00:00,deportivo-alaves,Alavés,ALA,Spain,mikel-rodriguez,M. Rodriguez,Mikel,Rodriguez,2002-04-03,175,Right,Spain
+2885,Deportivo Alavés,1084381,Pablo Ibáñez,M,19,4099999.0,2030-06-30,2026-11-28T17:26:14+00:00,deportivo-alaves,Alavés,ALA,Spain,pablo-ibanez-lumbreras,P. Ibáñez,,,1998-09-20,179,Right,Spain
+2885,Deportivo Alavés,1522234,Selu Diallo,M,24,820000.0,2028-06-30,2026-11-28T17:26:14+00:00,deportivo-alaves,Alavés,ALA,Spain,selu-diallo,S. Diallo,Selu Diallo,,2003-10-01,187,Right,Guinea
+2885,Deportivo Alavés,1513222,Ángel Pérez,M,7,4600000.0,2030-06-30,2026-11-28T17:26:14+00:00,deportivo-alaves,Alavés,ALA,Spain,angel-perez,Á. Pérez,,,2002-08-29,183,Right,Spain
+2832,Deportivo de A Coruña,980732,Adrià Altimira,D,2,1700000.0,2029-06-30,2026-11-28T17:26:17+00:00,deportivo-la-coruna,Deportivo,COR,Spain,altimira-adria,A. Altimira,,,2001-03-28,170,Right,Spain
+2832,Deportivo de A Coruña,901843,Arnau Comas,D,3,470000.0,2028-06-30,2026-11-28T17:26:17+00:00,deportivo-la-coruna,Deportivo,COR,Spain,arnau-comas,A. Comas,Arnau,Comas,2000-04-11,189,Right,Spain
+2832,Deportivo de A Coruña,1978292,Bright Ede,D,22,6200000.0,2031-06-30,2026-11-28T17:26:17+00:00,deportivo-la-coruna,Deportivo,COR,Spain,bright-ede,B. Ede,Bright,Ede,2007-02-18,193,Left,Poland
+2832,Deportivo de A Coruña,1100590,Dani Barcia,D,5,1300000.0,2028-06-30,2026-11-28T17:26:17+00:00,deportivo-la-coruna,Deportivo,COR,Spain,dani-barcia,D. Barcia,,,2003-01-19,186,Left,Spain
+2832,Deportivo de A Coruña,973300,Giacomo Quagliata,D,12,4099999.0,2028-06-30,2026-11-28T17:26:17+00:00,deportivo-la-coruna,Deportivo,COR,Spain,giacomo-quagliata,G. Quagliata,,,2000-02-19,177,Left,Italy
+2832,Deportivo de A Coruña,325355,José María Giménez,D,20,5800000.0,2027-06-30,2026-11-28T17:26:17+00:00,deportivo-la-coruna,Deportivo,COR,Spain,jose-maria-gimenez,J. M. Giménez,,,1995-01-20,185,Right,Uruguay
+2832,Deportivo de A Coruña,1127337,Lucas Noubi,D,4,3100000.0,2029-06-30,2026-11-28T17:26:17+00:00,deportivo-la-coruna,Deportivo,COR,Spain,lucas-noubi,L. Noubi,Lucas Noubi,,2005-01-15,184,Right,Belgium
+2832,Deportivo de A Coruña,811611,Miguel Loureiro,D,15,1200000.0,2028-06-30,2026-11-28T17:26:17+00:00,deportivo-la-coruna,Deportivo,COR,Spain,miguel-loureiro,M. Loureiro,Miguel,Loureiro,1996-11-21,180,Right,Spain
+2832,Deportivo de A Coruña,150864,Ximo Navarro,D,23,95000.0,2027-06-30,2026-11-28T17:26:17+00:00,deportivo-la-coruna,Deportivo,COR,Spain,ximo-navarro,X. Navarro,Ximo,Navarro,1990-01-23,176,Right,Spain
+2832,Deportivo de A Coruña,286165,Adama Traoré,F,24,3800000.0,2028-06-30,2026-11-28T17:26:17+00:00,deportivo-la-coruna,Deportivo,COR,Spain,adama-traore,A. Traoré,,,1996-01-25,178,Right,Spain
+2832,Deportivo de A Coruña,2335487,Bil Nsongo,F,32,5300000.0,2030-06-30,2026-11-28T17:26:17+00:00,deportivo-la-coruna,Deportivo,COR,Spain,bil-nsongo,B. Nsongo,,,2004-09-21,182,Right,Cameroon
+2832,Deportivo de A Coruña,1146545,Jonathan Asp Jensen,F,18,5800000.0,2031-06-30,2026-11-28T17:26:17+00:00,deportivo-la-coruna,Deportivo,COR,Spain,jensen-jonathan-asp,J. A. Jensen,,,2006-01-14,182,Right,Denmark
+2832,Deportivo de A Coruña,51498,Pierre-Emerick Aubameyang,F,7,2400000.0,2028-06-30,2026-11-28T17:26:17+00:00,deportivo-la-coruna,Deportivo,COR,Spain,pierre-emerick-aubameyang,P. Aubameyang,,,1989-06-18,187,Right,Gabon
+2832,Deportivo de A Coruña,1096950,Yeremay Hernández,F,10,23000000.0,2030-06-30,2026-11-28T17:26:17+00:00,deportivo-la-coruna,Deportivo,COR,Spain,yeremay-hernandez,Y. Hernández,,,2002-12-10,169,Right,Spain
+2832,Deportivo de A Coruña,979476,Zakaria Eddahchouri,F,9,2400000.0,2028-06-30,2026-11-28T17:26:17+00:00,deportivo-la-coruna,Deportivo,COR,Spain,zakaria-eddahchouri,Z. Eddahchouri,,,2000-05-11,187,Right,Netherlands
+2832,Deportivo de A Coruña,950678,Germán Parreño,G,1,190000.0,2028-06-30,2026-11-28T17:26:17+00:00,deportivo-la-coruna,Deportivo,COR,Spain,german-parreno-boix,G. Parreño,German,Parreno Boix,1993-02-16,189,Right,Spain
+2832,Deportivo de A Coruña,1131909,Leo Román,G,13,8700000.0,2031-06-30,2026-11-28T17:26:17+00:00,deportivo-la-coruna,Deportivo,COR,Spain,leo-roman,L. Román,,,2000-07-06,189,Right,Spain
+2832,Deportivo de A Coruña,852412,Álvaro Ferllo,G,25,1500000.0,2027-06-30,2026-11-28T17:26:17+00:00,deportivo-la-coruna,Deportivo,COR,Spain,alvaro-fernandez,Á. Ferllo,,,1998-04-13,186,Left,Spain
+2832,Deportivo de A Coruña,848355,Angeliño,M,17,3700000.0,2027-06-30,2026-11-28T17:26:17+00:00,deportivo-la-coruna,Deportivo,COR,Spain,angelino,Angeliño,Jose Angel,Angelino,1997-01-04,171,Left,Spain
+2832,Deportivo de A Coruña,1146312,David Mella,M,11,4500000.0,2029-06-30,2026-11-28T17:26:17+00:00,deportivo-la-coruna,Deportivo,COR,Spain,david-mella,D. Mella,,,2005-05-23,169,Left,Spain
+2832,Deportivo de A Coruña,964849,Diego Villares,M,8,1000000.0,2028-06-30,2026-11-28T17:26:17+00:00,deportivo-la-coruna,Deportivo,COR,Spain,diego-villares,D. Villares,,,1996-07-17,186,Right,Spain
+2832,Deportivo de A Coruña,1100207,Lorenzo Amatucci,M,16,10300000.0,2028-06-30,2026-11-28T17:26:17+00:00,deportivo-la-coruna,Deportivo,COR,Spain,amatucci-lorenzo,L. Amatucci,,,2004-02-05,172,Right,Italy
+2832,Deportivo de A Coruña,966526,Luismi Cruz,M,19,2100000.0,2029-06-30,2026-11-28T17:26:17+00:00,deportivo-la-coruna,Deportivo,COR,Spain,luismi-cruz,L. Cruz,,,2001-05-23,166,Left,Spain
+2832,Deportivo de A Coruña,1000483,Marc Casadó,M,6,14500000.0,2027-06-30,2026-11-28T17:26:17+00:00,deportivo-la-coruna,Deportivo,COR,Spain,marc-casado,M. Casadó,,,2003-09-14,172,Right,Spain
+2832,Deportivo de A Coruña,984622,Mario Soriano,M,21,5600000.0,2028-06-30,2026-11-28T17:26:17+00:00,deportivo-la-coruna,Deportivo,COR,Spain,mario-soriano,M. Soriano,,,2002-04-22,163,Right,Spain
+2832,Deportivo de A Coruña,950110,Riki Rodríguez,M,14,1400000.0,2029-06-30,2026-11-28T17:26:17+00:00,deportivo-la-coruna,Deportivo,COR,Spain,riki-rodriguez,R. Rodríguez,,,1997-09-25,175,Right,Spain
+2846,Elche,2558119,Alvaro Padilla,D,30,94000.0,2027-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,alvaro-padilla,Á. Padilla,,,2006-01-01,185,Left,Spain
+2846,Elche,849731,Bambo Diaby,D,4,850000.0,2027-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,bambo-diaby,B. Diaby,Bambo,Diaby,1997-12-17,186,Right,Senegal
+2846,Elche,1542721,Buba Sangaré,D,2,4900000.0,2031-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,sangare-buba,B. Sangaré,Buba Sangaré,,2007-08-06,184,Right,Spain
+2846,Elche,1003014,Kevin Lomónaco,D,15,5200000.0,2030-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,kevin-lomonaco,Kevin Lomónaco,Kevin,Lomonaco,2002-01-08,192,Right,Argentina
+2846,Elche,1542493,Matia Barzić,D,26,910000.0,2030-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,matia-barzic,M. Barzić,Matia Barzić,,2004-05-31,190,Right,Croatia
+2846,Elche,141832,Pedro Bigas,D,6,310000.0,2027-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,pedro-bigas,P. Bigas,Pedro,Bigas,1990-02-15,180,Left,Spain
+2846,Elche,1142085,Roy Revivo,D,3,4600000.0,2030-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,roy-revivo,R. Revivo,Roy Revivo,,2003-05-22,183,Left,Israel
+2846,Elche,1021165,Rubén Sánchez,D,22,1700000.0,2029-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,sanchez-saez-ruben,R. Sánchez,,,2001-02-04,184,Right,Spain
+2846,Elche,855831,Víctor Chust,D,23,2700000.0,2029-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,victor-chust,V. Chust,Victor,Chust,2000-03-05,182,Right,Spain
+2846,Elche,1190083,Abiel Osorio,F,24,1400000.0,2029-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,abiel-osorio,A. Osorio,Abiel,Osorio,2002-06-14,182,Right,Argentina
+2846,Elche,1518971,Adam Boayar,F,32,825000.0,2027-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,adam-boayar,A. Boayar,,,2005-10-13,180,Right,Morocco
+2846,Elche,356444,Ezequiel Ponce,F,9,3600000.0,2027-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,ezequiel-ponce,E. Ponce,Ezequiel,Ponce,1997-03-29,178,Right,Argentina
+2846,Elche,1016019,Fernando Niño,F,14,3600000.0,2030-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,fernando-nino,F. Niño,,,2000-10-24,190,Right,Spain
+2846,Elche,1019324,Alejandro Iturbe,G,13,1300000.0,2029-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,iturbe-alejandro,A. Iturbe,,,2003-09-02,186,Right,Spain
+2846,Elche,556884,Matías Dituro,G,1,105000.0,2027-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,matias-dituro,M. Dituro,Matias,Dituro,1987-05-08,191,Right,Argentina
+2846,Elche,1516812,Ali Houary,M,29,620000.0,2028-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,houary-ali,A. Houary,,,2005-08-05,178,Right,Morocco
+2846,Elche,1117025,Facundo Buonanotte,M,10,10900000.0,2027-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,facundo-buonanotte,F. Buonanotte,Facundo Buonanotte,,2004-12-23,174,Left,Argentina
+2846,Elche,1117026,Federico Redondo,M,5,2400000.0,2030-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,federico-redondo,F. Redondo,Federico Redondo,,2003-01-18,188,Right,Argentina
+2846,Elche,962710,Germán Valera,M,11,6200000.0,2027-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,german-valera,G. Valera,German,Valera,2002-03-16,170,Left,Spain
+2846,Elche,914765,Gonzalo Villar,M,12,1700000.0,2029-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,gonzalo-villar,G. Villar,,,1998-03-23,181,Right,Spain
+2846,Elche,848512,Grady Diangana,M,19,2100000.0,2027-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,grady-diangana,G. Diangana,Grady,Diangana,1998-04-19,180,Left,DR Congo
+2846,Elche,1832076,Javi Morcillo,M,47,2100000.0,2030-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,javi-morcillo,J. Morcillo,,,2006-03-15,183,Right,Spain
+2846,Elche,808955,Josan,M,17,105000.0,2027-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,josan,Josan,Jose Antonio,Josan,1989-12-03,175,Right,Spain
+2846,Elche,1126447,Lucas Cepeda,M,21,2600000.0,2030-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,lucas-cepeda,L. Cepeda,Lucas Cepeda,,2002-10-31,177,Left,Chile
+2846,Elche,1014595,Marc Aguado,M,8,3700000.0,2027-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,marc-aguado,M. Aguado,,,2000-02-22,178,Right,Spain
+2846,Elche,1100646,Martim Neto,M,16,3800000.0,2028-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,martim-neto,M. Neto,Martim,Neto,2003-01-14,185,Right,Portugal
+2846,Elche,605374,Tete Morente,M,20,1600000.0,2028-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,tete-morente,T. Morente,Tete,Morente,1996-12-04,180,Right,Spain
+2846,Elche,191182,Thomas Lemar,M,18,1900000.0,2027-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,thomas-lemar,T. Lemar,Thomas,Lemar,1995-11-12,170,Left,France
+2846,Elche,1092515,Yago Santiago,M,7,1100000.0,2027-06-30,2026-11-28T17:26:20+00:00,elche,Elche,ELC,Spain,yago-santiago,Y. Santiago,,,2003-03-15,177,Right,Spain
+2814,Espanyol,866810,Andoni Gorosabel,D,2,2900000.0,2027-06-30,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,andoni-gorosabel,A. Gorosabel,,,1996-08-04,174,Right,Spain
+2814,Espanyol,1129360,Clemens Riedel,D,5,3900000.0,2029-06-30,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,clemens-riedel,C. Riedel,,,2003-07-19,186,Right,Germany
+2814,Espanyol,81992,Leandro Cabrera,D,6,930000.0,2027-06-30,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,leandro-cabrera,L. Cabrera,,,1991-06-17,190,Left,Uruguay
+2814,Espanyol,1064026,Omar El Hilali,D,23,15900000.0,2027-06-30,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,omar-el-hilali,O. E. Hilali,,,2003-09-12,183,Right,Morocco
+2814,Espanyol,1392044,Quilindschy Hartman,D,3,11600000.0,2027-06-30,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,quilindschy-hartman,Q. Hartman,,,2001-11-14,183,Left,Netherlands
+2814,Espanyol,2065347,Roger Hinojo,D,21,3100000.0,2030-06-30,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,roger-hinojo,R. Hinojo,Roger Hinojo,,2005-02-21,180,Left,Spain
+2814,Espanyol,892521,Unai Núñez,D,14,3300000.0,2027-06-30,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,unai-nunez,U. Núñez,,,1997-01-30,186,Right,Spain
+2814,Espanyol,908617,Vanja Drkušić,D,16,5500000.0,2027-06-30,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,vanja-drkusic,V. Drkušić,Vanja,Drkusic,1999-10-30,186,Right,Slovenia
+2814,Espanyol,2812939,Alejandro Santiago Vargas,F,36,,,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,alejandro-santiago-vargas,A. S. Vargas,Alejandro,Santiago Vargas,2007-05-26,173,Left,Spain
+2814,Espanyol,1084730,Bryan Zaragoza,F,15,7500000.0,2027-06-30,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,bryan-zaragoza,B. Zaragoza,,,2001-09-09,165,Right,Spain
+2814,Espanyol,84972,Kike García,F,19,515000.0,2027-06-30,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,kike-garcia,K. García,,,1989-11-25,186,Right,Spain
+2814,Espanyol,2331113,Makar Kotovshchikov,F,34,,2028-06-30,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,makar-kotovshchikov,M. Kotovshchikov,,,2008-06-10,185,Right,Russia
+2814,Espanyol,1183542,Marcos Fernández,F,18,2100000.0,2028-06-30,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,marcos-fernandez,M. Fernández,,,2003-05-17,176,Right,Spain
+2814,Espanyol,1392592,Roberto Fernández,F,9,21000000.0,2031-06-30,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,roberto-fernandez,R. Fernández,,,2002-07-03,186,Right,Spain
+2814,Espanyol,94527,Marko Dmitrović,G,13,650000.0,2028-06-30,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,marko-dmitrovic,M. Dmitrović,,,1992-01-24,194,Left,Serbia
+2814,Espanyol,1082734,Ángel Fortuño,G,1,290000.0,2030-06-30,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,angel-fortuno,A. Fortuno,Angel,Fortuno,2001-01-01,183,Right,Spain
+2814,Espanyol,877262,Edu Expósito,M,8,4500000.0,2027-06-30,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,edu-exposito,E. Expósito,,,1996-08-01,175,Right,Spain
+2814,Espanyol,1485309,Gabriel Moscardo,M,20,7500000.0,2027-06-30,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,gabriel-moscardo,G. Moscardo,,,2005-09-28,185,Right,Brazil
+2814,Espanyol,891511,Javi Puado,M,7,7000000.0,2030-06-30,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,javi-puado,J. Puado,Javi,Puado,1998-05-25,178,Right,Spain
+2814,Espanyol,1514913,Javier Hernández,M,28,6400000.0,2028-06-30,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,hernandez-javier,J. Hernández,,,2004-01-30,175,Left,Spain
+2814,Espanyol,1019236,Jofre Carreras,M,17,2800000.0,2029-06-30,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,jofre,J. Carreras,,,2001-06-17,175,Right,Spain
+2814,Espanyol,175185,Pere Milla,M,11,965000.0,2027-06-30,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,pere-milla,P. Milla,Pere,Milla,1992-09-23,179,Left,Spain
+2814,Espanyol,826010,Pol Lozano,M,10,5800000.0,2027-06-30,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,pol-lozano,P. Lozano,Pol,Lozano,1999-10-06,176,Right,Spain
+2814,Espanyol,1841365,Rafael Bauzà,M,26,1100000.0,2028-06-30,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,rafael-bauza,R. Bauza,Rafael Bauza,,2005-01-30,183,Right,Spain
+2814,Espanyol,1063015,Tyrhys Dolan,M,24,10800000.0,2028-06-30,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,tyrhys-dolan,T. Dolan,Tyrhys Dolan,,2001-12-28,170,Right,England
+2814,Espanyol,1064009,Urko González,M,4,11600000.0,2030-06-30,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,urko-gonzalez,U. González,,,2001-03-20,189,Right,Spain
+2814,Espanyol,1136863,Álex Calatrava,M,22,4900000.0,2031-06-30,2026-11-28T17:26:23+00:00,espanyol,Espanyol,ESP,Spain,alex-calatrava,Á. Calatrava,,,2000-06-22,175,Left,Spain
+2817,FC Barcelona,997035,Alejandro Balde,D,3,44000000.0,2028-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,alejandro-balde,A. Balde,,,2003-10-18,177,Left,Spain
+2817,FC Barcelona,186795,Andreas Christensen,D,15,7700000.0,2028-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,andreas-christensen,A. Christensen,Andreas,Christensen,1996-04-10,188,Right,Denmark
+2817,FC Barcelona,876214,Eric García,D,24,44000000.0,2031-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,eric-garcia,E. García,Eric,Garcia,2001-01-09,182,Right,Spain
+2817,FC Barcelona,1094827,Gerard Martín,D,18,36000000.0,2028-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,gerard-martin,G. Martín,Gerard,,2002-02-26,186,Left,Spain
+2817,FC Barcelona,2128094,Jordi Pesquer,D,5,,2028-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,jordi-pesquer,J. Pesquer,Jordi Pesquer,,2009-01-26,183,Left,Spain
+2817,FC Barcelona,138892,João Cancelo,D,2,7500000.0,2029-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,joao-cancelo,J. Cancelo,,,1994-05-27,182,Right,Portugal
+2817,FC Barcelona,827212,Jules Koundé,D,23,58000000.0,2030-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,jules-kounde,J. Koundé,Jules,Kounde,1998-11-12,180,Right,France
+2817,FC Barcelona,1402913,Pau Cubarsí,D,5,94000000.0,2029-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,pau-cubarsi,P. Cubarsí,Pau Cubarsí,,2007-01-22,184,Right,Spain
+2817,FC Barcelona,1546073,Xavi Espart,D,12,26000000.0,2030-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,xavi-espart,X. Espart,,,2007-05-21,175,Right,Spain
+2817,FC Barcelona,1926117,Àlex Campos,D,41,455000.0,2029-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,alex-campos,A. Campos,Alex Campos,,2008-02-02,185,Right,Spain
+2817,FC Barcelona,914902,Anthony Gordon,F,17,82000000.0,2031-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,anthony-gordon,A. Gordon,Anthony,Gordon,2001-02-24,186,Right,England
+2817,FC Barcelona,794839,Gabriel Jesus,F,9,17600000.0,2029-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,gabriel-jesus,G. Jesus,Gabriel,Jesus,1997-04-03,175,Right,Brazil
+2817,FC Barcelona,1961596,Hamza Abdelkarim,F,29,8199999.0,2030-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,hamza-abdelkarim,H. Abdelkarim,Hamza Abdelkarim,,2008-01-01,182,Both,Egypt
+2817,FC Barcelona,940054,Karim Adeyemi,F,14,41000000.0,2031-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,karim-adeyemi,K. Adeyemi,,,2002-01-18,180,Left,Germany
+2817,FC Barcelona,1162107,Roony Bardghji,F,19,8300000.0,2029-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,roony-bardghji,R. Bardghji,Roony,Bardghji,2005-11-15,173,Left,Sweden
+2817,FC Barcelona,1539491,Òscar Gistau,F,11,52000.0,2028-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,oscar-gistau,Ò. Gistau,,,2008-03-08,185,Right,Spain
+2817,FC Barcelona,190419,Dominik Livaković,G,25,4099999.0,2030-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,dominik-livakovic,D. Livaković,,,1995-01-09,186,Right,Croatia
+2817,FC Barcelona,930267,Joan García,G,1,46000000.0,2031-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,joan-garcia,J. García,Joan,Garcia,2001-05-04,193,Right,Spain
+2817,FC Barcelona,50490,Wojciech Szczęsny,G,13,730000.0,2027-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,wojciech-szczesny,W. Szczęsny,,,1990-04-18,196,Right,Poland
+2817,FC Barcelona,1544613,Brian Fariñas,M,4,5500000.0,2028-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,brian-farinas,B. Fariñas,Brian Fariñas,,2006-02-09,180,Right,Spain
+2817,FC Barcelona,789071,Dani Olmo,M,20,58000000.0,2030-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,dani-olmo,D. Olmo,Dani,Olmo,1998-05-07,182,Right,Spain
+2817,FC Barcelona,1153270,Fermín López,M,7,113000000.0,2031-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,fermin-lopez,F. López,Fermín López,,2003-05-11,176,Right,Spain
+2817,FC Barcelona,795222,Frenkie de Jong,M,21,23000000.0,2029-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,frenkie-de-jong,F. de Jong,Frenkie,de Jong,1997-05-12,180,Right,Netherlands
+2817,FC Barcelona,1103693,Gavi,M,6,26000000.0,2030-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,gavi,Gavi,,,2004-08-05,173,Right,Spain
+2817,FC Barcelona,1506988,Jesse Bisiwu,M,27,7800000.0,2031-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,jesse-bisiwu,J. Bisiwu,,,2008-01-22,185,Right,Belgium
+2817,FC Barcelona,1402912,Lamine Yamal,M,10,237000000.0,2031-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,lamine-yamal,L. Yamal,,,2007-07-13,183,Left,Spain
+2817,FC Barcelona,1526618,Marc Bernal,M,22,39000000.0,2029-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,marc-bernal,M. Bernal,,,2007-05-26,193,Left,Spain
+2817,FC Barcelona,992587,Pedri,M,8,164000000.0,2030-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,pedri,Pedri,,,2002-11-25,174,Right,Spain
+2817,FC Barcelona,831005,Raphinha,M,11,63000000.0,2030-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,raphinha,Raphinha,,,1996-12-14,176,Left,Brazil
+2817,FC Barcelona,827606,Rodri,M,16,54000000.0,2030-06-30,2026-11-28T17:26:26+00:00,barcelona,Barcelona,BAR,Spain,rodri,Rodri,Rodrigo,Rodri,1996-06-22,191,Right,Spain
+2859,Getafe,1101232,Abdel Abqar,D,5,3300000.0,2028-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,abdel-abqar,A. Abqar,Abdel,Abqar,1999-03-10,188,Right,Morocco
+2859,Getafe,1457536,Andrés García,D,21,7600000.0,2027-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,andres-garcia,A. García,Andrés García,,2003-02-07,183,Right,Spain
+2859,Getafe,2921530,Bafode Gassama,D,40,,,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,bafode-gassama,B. Gassama,Bafode Gassama,,2008-01-25,,,Spain
+2859,Getafe,138572,Dani Carvajal,D,14,3400000.0,2027-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,dani-carvajal,D. Carvajal,Dani,Carvajal,1992-01-11,173,Right,Spain
+2859,Getafe,1918369,Davinchi,D,3,1800000.0,2028-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,davinchi,Davinchi,,,2007-10-16,182,Left,Spain
+2859,Getafe,307702,Djené,D,2,1500000.0,2027-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,djene,Djené,,,1991-12-31,178,Both,Togo
+2859,Getafe,1924859,Jean Ives Valou,D,26,550000.0,2027-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,jean-ives-valou,J. I. Valou,Jean Ives,Valou,2005-12-22,188,Left,Côte d'Ivoire
+2859,Getafe,344847,Johan Mojica,D,22,1400000.0,2027-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,johan-mojica,J. Mojica,Johan,Mojica,1992-08-21,185,Left,Colombia
+2859,Getafe,53739,Kiko Femenía,D,17,525000.0,2027-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,kiko-femenia,K. Femenía,,,1991-02-02,176,Right,Spain
+2859,Getafe,68332,Nemanja Gudelj,D,8,1900000.0,2027-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,nemanja-gudelj,N. Gudelj,,,1991-11-16,187,Right,Serbia
+2859,Getafe,1101751,Saba Sazonov,D,4,825000.0,2027-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,saba-sazonov,S. Sazonov,Saba,Sazonov,2002-02-01,194,Right,Georgia
+2859,Getafe,1392092,Sebastián Boselli,D,15,1500000.0,2030-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,sebastian-boselli,S. Boselli,Sebastian,Boselli,2003-12-04,183,Right,Uruguay
+2859,Getafe,1108450,Zaid Romero,D,24,4800000.0,2030-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,zaid-romero,Z. Romero,,,1999-12-15,192,Left,Argentina
+2859,Getafe,604954,Borja Mayoral,F,9,4700000.0,2027-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,borja-mayoral,B. Mayoral,Borja,Mayoral,1997-04-05,182,Right,Spain
+2859,Getafe,1884145,Christantus Uche,F,8,9900000.0,2028-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,christantus-uche,C. Uche,Christantus Uche,,2003-05-19,190,Both,Nigeria
+2859,Getafe,336655,Enes Ünal,F,19,6800000.0,2029-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,enes-unal,E. Ünal,,,1997-05-10,185,Right,Türkiye
+2859,Getafe,1000696,Ivan Azón,F,20,7700000.0,2027-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,ivan-azon-monzon,I. A. Monzón,,,2002-12-24,181,Right,Spain
+2859,Getafe,96369,Juanmi,F,7,910000.0,2027-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,juanmi,Juanmi,,,1993-05-20,169,Right,Spain
+2859,Getafe,2687048,Marcos Pachón,F,29,,,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,marcos-pachon,M. Pachón,Marcos Pachón,,2008-01-01,180,Right,Spain
+2859,Getafe,973536,Martín Satriano,F,10,10600000.0,2030-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,martin-satriano,M. Satriano,,,2001-02-20,187,Right,Uruguay
+2859,Getafe,604258,David Soria,G,13,2700000.0,2030-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,david-soria,D. Soria,David,Soria,1993-04-04,192,Right,Spain
+2859,Getafe,1893571,Diego Ferrer,G,35,105000.0,2028-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,diego-ferrer,D. Ferrer,,,2007-04-17,202,,Spain
+2859,Getafe,826047,Jiří Letáček,G,1,1900000.0,2028-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,jiri-letacek,J. Letáček,Jiri,Letacek,1999-01-09,196,Right,Czechia
+2859,Getafe,1841875,Alberto Risco,M,28,750000.0,2027-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,alberto-risco,A. Risco,Alberto Risco,,2005-08-30,178,Right,Spain
+2859,Getafe,1000676,Francho Serrano,M,16,3100000.0,2029-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,serrano-francho,F. Serrano,,,2001-10-17,177,Right,Spain
+2859,Getafe,2476474,Mady Macalou Soumano,M,39,,2030-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,mady-macalou-soumano,M. M. Soumano,,,2007-01-01,189,,Spain
+2859,Getafe,1154549,Mario Martín,M,6,10700000.0,2030-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,martin-mario,M. Martín,,,2004-03-05,177,Right,Spain
+2859,Getafe,793988,Orel Mangala,M,23,8600000.0,2027-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,orel-mangala,O. Mangala,Orel,Mangala,1998-03-18,178,Right,Belgium
+2859,Getafe,1088565,Ramón Terrats,M,11,3200000.0,2029-06-30,2026-11-28T17:26:29+00:00,getafe,Getafe,GET,Spain,ramon-terrats,R. Terrats,Ramón Terrats,,2000-10-18,179,Left,Spain
+2849,Levante UD,997244,Adrián de la Fuente,D,4,5200000.0,2027-06-30,2026-11-28T17:26:32+00:00,levante-ud,Levante,LEV,Spain,adrian-de-la-fuente,Adri,Adrian,Dela,1999-02-26,178,Right,Spain
+2849,Levante UD,1937795,Axel Tape,D,16,8700000.0,2027-06-30,2026-11-28T17:26:32+00:00,levante-ud,Levante,LEV,Spain,axel-tape,A. Tape,Axel Tape,,2007-08-10,180,Right,France
+2849,Levante UD,122810,Aïssa Mandi,D,2,1100000.0,2028-06-30,2026-11-28T17:26:32+00:00,levante-ud,Levante,LEV,Spain,aissa-mandi,A. Mandi,,,1991-10-22,186,Right,Algeria
+2849,Levante UD,1929673,Ifeanyi Ndukwe,D,3,3200000.0,2027-06-30,2026-11-28T17:26:32+00:00,levante-ud,Levante,LEV,Spain,ifeanyi-ndukwe,I. Ndukwe,Ifeanyi Ndukwe,,2008-03-03,198,Both,Austria
+2849,Levante UD,149606,Jeremy Toljan,D,22,1900000.0,2027-06-30,2026-11-28T17:26:32+00:00,levante-ud,Levante,LEV,Spain,jeremy-toljan,J. Toljan,Jeremy,Toljan,1994-08-08,182,Right,Germany
+2849,Levante UD,1807070,Jorge Cabello,D,14,930000.0,2028-06-30,2026-11-28T17:26:32+00:00,levante-ud,Levante,LEV,Spain,jorge-cabello,J. Cabello,Jorge Cabello,,2004-04-25,180,Left,Spain
+2849,Levante UD,984789,Manuel Sánchez,D,23,6400000.0,2027-06-30,2026-11-28T17:26:32+00:00,levante-ud,Levante,LEV,Spain,manuel-sanchez,M. Sánchez,,,2000-08-23,179,Left,Spain
+2849,Levante UD,2342523,Marc Santos,D,33,3600000.0,2029-06-30,2026-11-28T17:26:32+00:00,levante-ud,Levante,LEV,Spain,marc-santos,M. Santos,Marc Santos,,2010-11-09,170,Left,Spain
+2849,Levante UD,2049311,Nacho Pérez,D,29,1600000.0,2028-06-30,2026-11-28T17:26:32+00:00,levante-ud,Levante,LEV,Spain,nacho-perez,N. Pérez,Nacho Pérez,,2008-09-01,175,Right,Spain
+2849,Levante UD,1393673,Etta Eyong,F,21,9400000.0,2029-06-30,2026-11-28T17:26:32+00:00,levante-ud,Levante,LEV,Spain,etta-eyong,E. Eyong,Etta Eyong,,2003-10-14,181,Right,Cameroon
+2849,Levante UD,1014042,Iván Romero,F,9,7400000.0,2028-06-30,2026-11-28T17:26:32+00:00,levante-ud,Levante,LEV,Spain,ivan-romero,I. Romero,,,2001-04-10,172,Right,Spain
+2849,Levante UD,1869106,Paco Cortés,F,27,1900000.0,2028-06-30,2026-11-28T17:26:32+00:00,levante-ud,Levante,LEV,Spain,paco-cortes,P. Cortés,Paco Cortés,,2007-08-11,178,Right,Spain
+2849,Levante UD,1101942,Petar Ratkov,F,10,8400000.0,2027-06-30,2026-11-28T17:26:32+00:00,levante-ud,Levante,LEV,Spain,petar-ratkov,P. Ratkov,Petar,Ratkov,2003-08-18,187,Right,Serbia
+2849,Levante UD,1931573,Yanis Musuayi,F,11,3200000.0,2030-06-30,2026-11-28T17:26:32+00:00,levante-ud,Levante,LEV,Spain,yanis-musuayi,Y. Musuayi,Yanis Musuayi,,2007-06-26,190,Right,Belgium
+2849,Levante UD,1215079,Alejandro Primo,G,32,110000.0,2028-06-30,2026-11-28T17:26:32+00:00,levante-ud,Levante,LEV,Spain,alejandro-primo,A. Primo,Alejandro Primo,,2004-07-10,185,Right,Spain
+2849,Levante UD,134029,Mathew Ryan,G,13,1700000.0,2027-06-30,2026-11-28T17:26:32+00:00,levante-ud,Levante,LEV,Spain,mathew-ryan,M. Ryan,Mathew,Ryan,1992-04-08,184,Right,Australia
+2849,Levante UD,2660173,Pablo Cuñat,G,1,1600000.0,2027-06-30,2026-11-28T17:26:32+00:00,levante-ud,Levante,LEV,Spain,pablo-cunat-campos,P. C. Campos,,,2002-04-28,188,Left,Spain
+2849,Levante UD,1521658,Daniel Requena,M,6,1500000.0,2027-06-30,2026-11-28T17:26:32+00:00,levante-ud,Levante,LEV,Spain,daniel-requena,D. Requena,Daniel,Requena,2004-02-12,186,Right,Spain
+2849,Levante UD,996974,Enzo Bardeli,M,18,5800000.0,2029-06-30,2026-11-28T17:26:32+00:00,levante-ud,Levante,LEV,Spain,bardeli-enzo,E. Bardeli,,,2001-04-11,172,Right,France
+2849,Levante UD,1120669,Hugo Sotelo,M,5,4800000.0,2027-06-30,2026-11-28T17:26:32+00:00,levante-ud,Levante,LEV,Spain,hugo-sotelo,H. Sotelo,Hugo Sotelo,,2003-12-19,180,Right,Spain
+2849,Levante UD,1010383,Jon Ander Olasagasti,M,8,2700000.0,2028-06-30,2026-11-28T17:26:32+00:00,levante-ud,Levante,LEV,Spain,jon-ander-olasagasti,J. A. Olasagasti,,,2000-08-16,176,Left,Spain
+2849,Levante UD,2279571,Manel Usedo Domingo,M,34,,2028-06-30,2026-11-28T17:26:32+00:00,levante-ud,Levante,LEV,Spain,manel-usedo-domingo,M. U. Domingo,,,2007-05-18,190,Right,Spain
+2849,Levante UD,859769,Oriol Rey,M,20,1700000.0,2027-06-30,2026-11-28T17:26:32+00:00,levante-ud,Levante,LEV,Spain,oriol-rey,O. Rey,Oriol,Rey,1998-02-25,175,Left,Spain
+2849,Levante UD,909554,Roger Brugué,M,7,2800000.0,2028-06-30,2026-11-28T17:26:32+00:00,levante-ud,Levante,LEV,Spain,roger-brugue,R. Brugué,Roger,Brugue,1996-11-04,173,Left,Spain
+2849,Levante UD,1201412,Thiago Fernández,M,24,4700000.0,2027-06-30,2026-11-28T17:26:32+00:00,levante-ud,Levante,LEV,Spain,thiago-fernandez,T. Fernández,Thiago Fernández,,2004-04-03,175,Right,Argentina
+2849,Levante UD,952222,Víctor García,M,17,1500000.0,2027-06-30,2026-11-28T17:26:32+00:00,levante-ud,Levante,LEV,Spain,victor-garcia,V. García,,,1997-09-16,177,Right,Spain
+2830,Málaga CF,1466124,Adam Aznou,D,39,6200000.0,2027-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,adam-aznou,A. Aznou,Adam Aznou,,2006-06-02,178,Left,Morocco
+2830,Málaga CF,1164708,Carlos Puga,D,3,1000000.0,2029-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,carlos-puga,C. Puga,Carlos Puga,,2000-11-26,175,Right,Spain
+2830,Málaga CF,1410734,Diego Murillo,D,16,1600000.0,2029-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,diego-murillo,D. Murillo,Diego Murillo,,2001-03-14,182,Right,Spain
+2830,Málaga CF,344797,Einar Galilea,D,4,365000.0,2027-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,einar-galilea,E. Galilea,Einar,Galilea,1995-05-22,182,Left,Spain
+2830,Málaga CF,857205,Fernando Calero,D,20,2100000.0,2027-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,fernando-calero,F. Calero,Fernando,Calero,1995-09-14,183,Right,Spain
+2830,Málaga CF,1068891,Jose Salinas,D,12,1800000.0,2027-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,jose-salinas,J. Salinas,Jose,Salinas,2000-09-30,178,Left,Spain
+2830,Málaga CF,851226,Juan Berrocal,D,25,1500000.0,2027-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,juan-berrocal,J. Berrocal,Juan,Berrocal,1999-02-05,187,Both,Spain
+2830,Málaga CF,1156737,Oscar Gonzalez,D,26,47000.0,2027-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,oscar-gonzalez,O. Gonzalez,,,2004-02-22,175,Left,Spain
+2830,Málaga CF,1595666,Rafa Garrido,D,31,1400000.0,2029-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,rafa-garrido,R. Garrido,Rafa Garrido,,2004-11-09,170,Right,Spain
+2830,Málaga CF,928825,Álex Pastor,D,5,310000.0,2028-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,alex-pastor,Á. Pastor,,,1999-10-01,185,Right,Spain
+2830,Málaga CF,1123218,Ángel Recio,D,15,1000000.0,2029-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,angel-recio,Á. Recio,Ángel Recio,,2003-01-05,185,Right,Spain
+2830,Málaga CF,1402927,Adrián Niño,F,21,1900000.0,2029-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,adrian-nino,A. Niño,Adrián Niño,,2004-06-19,186,Right,Spain
+2830,Málaga CF,1913386,Chupete,F,9,10700000.0,2029-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,chupete,Chupete,Chupete,,2004-08-24,185,Right,Spain
+2830,Málaga CF,926418,Eneko Jauregi,F,17,720000.0,2027-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,eneko-jauregi,E. Jauregi,Eneko,Jauregi,1996-07-13,184,Right,Spain
+2830,Málaga CF,1021125,Haitam Abaida,F,7,205000.0,2027-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,haitam-abaida,H. Abaida,,,2002-06-01,172,Left,Morocco
+2830,Málaga CF,1006232,Julen Lobete,F,24,1200000.0,2027-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,julen-lobete,J. Lobete,,,2000-09-18,176,Right,Spain
+2830,Málaga CF,96371,Alfonso Herrero,G,1,420000.0,2028-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,alfonso-herrero,A. Herrero,,,1994-04-21,180,Right,Spain
+2830,Málaga CF,1442178,Carlos Lopez,G,13,95000.0,2029-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,carlos-lopez,C. Lopez,Carlos,Lopez,2004-11-13,184,Right,Spain
+2830,Málaga CF,1566178,Aarón Ochoa,M,35,870000.0,2029-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,aaron-ochoa,A. Ochoa,,,2007-04-18,167,Right,Ireland
+2830,Málaga CF,997221,Carlos Dotor,M,8,1200000.0,2027-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,carlos-dotor,C. Dotor,Carlos,Dotor,2001-03-15,180,Right,Spain
+2830,Málaga CF,1465424,Dani Lorenzo,M,22,2300000.0,2029-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,dani-lorenzo,D. Lorenzo,,,2003-04-05,176,Right,Spain
+2830,Málaga CF,1002405,David Larrubia,M,10,6300000.0,2028-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,david-larrubia,D. Larrubia,,,2002-04-20,172,Both,Spain
+2830,Málaga CF,1493488,Izan Merino,M,23,4800000.0,2028-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,izan-merino,I. Merino,Izan Merino,,2006-04-15,186,Right,Spain
+2830,Málaga CF,857671,Jens-Lys Cajuste,M,2,6600000.0,2027-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,jens-lys-cajuste,J. Cajuste,Jens-Lys,Cajuste,1999-08-10,188,Right,Sweden
+2830,Málaga CF,904964,Joaquín Muñoz,M,11,1900000.0,2027-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,joaquin-munoz,J. Muñoz,Joaquin,Munoz,1999-03-10,172,Both,Spain
+2830,Málaga CF,936234,Juan Cruz,M,19,1700000.0,2027-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,juan-cruz,J. Cruz,,,2000-04-25,179,Left,Spain
+2830,Málaga CF,927066,Pablo Martínez,M,18,3100000.0,2027-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,pablo-martinez,P. Martínez,,,1998-02-22,182,Right,Spain
+2830,Málaga CF,1465149,Rafa Rodríguez,M,14,930000.0,2028-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,rodriguez-rafa,R. Rodríguez,Rafa Rodríguez,,2003-07-10,180,Right,Spain
+2830,Málaga CF,990800,Ramón Enríquez,M,6,380000.0,2027-06-30,2026-11-28T17:26:35+00:00,malaga,Málaga,MCF,Spain,ramon-enriquez,R. Enríquez,,,2001-04-19,173,Right,Spain
+2820,Osasuna,1010165,Abel Bretones,D,23,3400000.0,2029-06-30,2026-11-28T17:26:38+00:00,osasuna,Osasuna,OSA,Spain,abel-bretones,A. Bretones,,,2000-08-21,188,Left,Spain
+2820,Osasuna,900792,Alejandro Catena,D,24,2700000.0,2028-06-30,2026-11-28T17:26:38+00:00,osasuna,Osasuna,OSA,Spain,alejandro-catena,A. Catena,Alejandro,Catena,1994-10-28,194,Right,Spain
+2820,Osasuna,1399702,Asier Osambela,D,29,2100000.0,2029-06-30,2026-11-28T17:26:38+00:00,osasuna,Osasuna,OSA,Spain,asier-osambela,A. Osambela,,,2004-10-30,186,Right,Spain
+2820,Osasuna,350560,Diego Rico,D,15,825000.0,2027-06-30,2026-11-28T17:26:38+00:00,osasuna,Osasuna,OSA,Spain,diego-rico,D. Rico,Diego,Rico,1993-02-23,181,Left,Spain
+2820,Osasuna,1067582,Enzo Boyomo,D,22,14600000.0,2029-06-30,2026-11-28T17:26:38+00:00,osasuna,Osasuna,OSA,Spain,enzo-boyomo,E. Boyomo,Enzo,Boyomo,2001-10-07,181,Right,Cameroon
+2820,Osasuna,1495856,Iñigo Arguibide,D,27,2700000.0,2030-06-30,2026-11-28T17:26:38+00:00,osasuna,Osasuna,OSA,Spain,inigo-arguibide,I. Arguibide,,,2005-04-19,178,Right,Spain
+2820,Osasuna,944225,Jorge Herrando,D,5,3200000.0,2030-06-30,2026-11-28T17:26:38+00:00,osasuna,Osasuna,OSA,Spain,jorge-herrando,J. Herrando,Jorge,Herrando,2001-02-28,192,Left,Spain
+2820,Osasuna,1507914,Rockson Yeboah,D,48,2800000.0,2031-06-30,2026-11-28T17:26:38+00:00,osasuna,Osasuna,OSA,Spain,yeboah-rockson,R. Yeboah,,,2004-08-02,189,Right,Ghana
+2820,Osasuna,1917864,Unai Santos,D,35,825000.0,2028-06-30,2026-11-28T17:26:38+00:00,osasuna,Osasuna,OSA,Spain,unai-santos,U. Santos,,,2005-11-03,180,Right,Spain
+2820,Osasuna,842419,Valentin Rosier,D,19,3100000.0,2028-06-30,2026-11-28T17:26:38+00:00,osasuna,Osasuna,OSA,Spain,valentin-rosier,V. Rosier,Valentin,Rosier,1996-08-19,175,Right,France
+2820,Osasuna,37318,Ante Budimir,F,17,2600000.0,2027-06-30,2026-11-28T17:26:38+00:00,osasuna,Osasuna,OSA,Spain,ante-budimir,A. Budimir,,,1991-07-22,190,Left,Croatia
+2820,Osasuna,591132,Kike Barja,F,11,1500000.0,2028-06-30,2026-11-28T17:26:38+00:00,osasuna,Osasuna,OSA,Spain,kike-barja,K. Barja,Kike,Barja,1997-04-04,178,Right,Spain
+2820,Osasuna,997280,Raúl García de Haro,F,9,3100000.0,2031-06-30,2026-11-28T17:26:38+00:00,osasuna,Osasuna,OSA,Spain,raul-garcia-de-haro,R. García,,,2000-11-03,192,Right,Spain
+2820,Osasuna,99516,Aitor Fernández,G,13,375000.0,2027-06-30,2026-11-28T17:26:38+00:00,osasuna,Osasuna,OSA,Spain,aitor-fernandez,A. Fernández,,,1991-05-03,182,Right,Spain
+2820,Osasuna,2030379,Rafa Fernandez,G,31,105000.0,2027-06-30,2026-11-28T17:26:38+00:00,osasuna,Osasuna,OSA,Spain,rafa-fernandez,R. Fernandez,Rafa,Fernandez,2004-05-02,187,Left,Spain
+2820,Osasuna,294377,Sergio Herrera,G,1,2600000.0,2028-06-30,2026-11-28T17:26:38+00:00,osasuna,Osasuna,OSA,Spain,sergio-herrera,S. Herrera,Sergio,Herrera,1993-05-06,192,Right,Spain
+2820,Osasuna,985329,Aimar Oroz,M,10,6900000.0,2029-06-30,2026-11-28T17:26:38+00:00,osasuna,Osasuna,OSA,Spain,aimar-oroz,A. Oroz,,,2001-11-27,177,Right,Spain
+2820,Osasuna,1119586,Iker Muñoz,M,8,1800000.0,2030-06-30,2026-11-28T17:26:38+00:00,osasuna,Osasuna,OSA,Spain,iker-munoz,I. Muñoz,,,2002-11-05,179,Right,Spain
+2820,Osasuna,976141,Jon Moncayola,M,7,7300000.0,2031-06-30,2026-11-28T17:26:38+00:00,osasuna,Osasuna,OSA,Spain,jon-moncayola,J. Moncayola,,,1998-05-13,182,Right,Spain
+2820,Osasuna,1094517,Jonathan Dubasin,M,21,4300000.0,2030-06-30,2026-11-28T17:26:38+00:00,osasuna,Osasuna,OSA,Spain,jonathan-dubasin,J. Dubasin,Jonathan Dubasin,,2000-02-02,180,Right,Spain
+2820,Osasuna,187313,Lucas Torró,M,6,2700000.0,2027-06-30,2026-11-28T17:26:38+00:00,osasuna,Osasuna,OSA,Spain,lucas-torro,L. Torró,,,1994-07-19,190,Right,Spain
+2820,Osasuna,1512107,Mauro Echegoyen,M,26,215000.0,2028-06-30,2026-11-28T17:26:38+00:00,osasuna,Osasuna,OSA,Spain,mauro-echegoyen,M. Echegoyen,,,2005-03-03,177,Right,Spain
+2820,Osasuna,149370,Moi Gómez,M,16,1600000.0,2027-06-30,2026-11-28T17:26:38+00:00,osasuna,Osasuna,OSA,Spain,moi-gomez,M. Gómez,,,1994-06-23,174,Right,Spain
+2820,Osasuna,980383,Raúl Moro,M,18,3300000.0,2031-06-30,2026-11-28T17:26:38+00:00,osasuna,Osasuna,OSA,Spain,raul-moro,R. Moro,Raul,Moro,2002-12-05,169,Right,Spain
+2820,Osasuna,825681,Romain Del Castillo,M,20,4600000.0,2028-06-30,2026-11-28T17:26:38+00:00,osasuna,Osasuna,OSA,Spain,romain-del-castillo,R. Del Castillo,Romain,Del Castillo,1996-03-29,172,Left,France
+2820,Osasuna,260031,Rubén García,M,14,1700000.0,2027-06-30,2026-11-28T17:26:38+00:00,osasuna,Osasuna,OSA,Spain,ruben-garcia,R. García,,,1993-07-14,171,Left,Spain
+2818,Rayo Vallecano,928672,Adrià Pedrosa,D,17,2700000.0,2027-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,adria-pedrosa,A. Pedrosa,,,1998-05-13,176,Left,Spain
+2818,Rayo Vallecano,965031,Andrei Rațiu,D,2,22000000.0,2030-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,andrei-ratiu,A. Rațiu,,,1998-06-20,183,Right,Romania
+2818,Rayo Vallecano,88528,Florian Lejeune,D,24,1700000.0,2028-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,florian-lejeune,F. Lejeune,,,1991-05-20,190,Right,France
+2818,Rayo Vallecano,152446,Iván Balliu,D,20,1100000.0,2027-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,ivan-balliu,I. Balliu,,,1992-01-01,175,Right,Albania
+2818,Rayo Vallecano,1120947,Jozhua Vertrouwd,D,33,2100000.0,2030-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,jozhua-vertrouwd,J. Vertrouwd,Jozhua Vertrouwd,,2004-08-21,188,Left,Netherlands
+2818,Rayo Vallecano,850035,Luiz Felipe,D,5,2100000.0,2027-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,luiz-felipe,L. Felipe,,,1997-03-22,187,Right,Italy
+2818,Rayo Vallecano,893642,Marash Kumbulla,D,3,2800000.0,2027-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,marash-kumbulla,M. Kumbulla,,,2000-02-08,191,Right,Albania
+2818,Rayo Vallecano,935309,Mujaid Sadick,D,15,4700000.0,2027-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,mujaid-sadick,M. Sadick,,,2000-03-14,185,Right,Spain
+2818,Rayo Vallecano,1139724,Pelayo Fernández,D,22,520000.0,2028-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,pelayo-fernandez,P. Fernández,,,2003-04-29,193,Right,Spain
+2818,Rayo Vallecano,981604,Alemão,F,9,4400000.0,2030-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,alemao,Alemão,,,1998-04-01,182,Right,Brazil
+2818,Rayo Vallecano,900003,Jorge de Frutos,F,19,10900000.0,2028-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,jorge-de-frutos,J. de Frutos,,,1996-11-30,173,Right,Spain
+2818,Rayo Vallecano,932764,Randy Nteka,F,11,1000000.0,2028-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,randy-nteka,R. Nteka,,,1997-12-06,190,Left,Angola
+2818,Rayo Vallecano,138387,Raúl de Tomás,F,9,440000.0,2027-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,raul-de-tomas,R. de Tomás,,,1994-10-17,181,Right,Spain
+2818,Rayo Vallecano,910024,Sergio Camello,F,10,10900000.0,2027-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,sergio-camello,S. Camello,Sergio,Camello,2001-02-10,177,Right,Spain
+2818,Rayo Vallecano,1893144,Adrián Molina,G,30,,,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,adrian-molina,A. Molina,,,2005-07-22,189,Right,Spain
+2818,Rayo Vallecano,358910,Augusto Batalla,G,13,5800000.0,2030-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,augusto-batalla,A. Batalla,Augusto,Batalla,1996-04-30,186,Right,Argentina
+2818,Rayo Vallecano,965832,Dani Cárdenas,G,1,1700000.0,2027-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,dani-cardenas,D. Cárdenas,,,1997-03-28,185,Right,Spain
+2818,Rayo Vallecano,318603,Emil Audero,G,25,2700000.0,2027-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,emil-audero,E. Audero,Emil,Audero,1997-01-18,190,Right,Indonesia
+2818,Rayo Vallecano,966637,Fran Pérez,M,21,2300000.0,2029-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,fran-perez,F. Pérez,,,2002-09-09,176,Right,Spain
+2818,Rayo Vallecano,875677,Giorgi Tsitaishvili,M,14,2700000.0,2029-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,giorgi-tsitaishvili,G. Tsitaishvili,Giorgi,Tsitaishvili,2000-11-18,171,Left,Georgia
+2818,Rayo Vallecano,2725780,Gnangoro Bouaré,M,36,940000.0,2031-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,bouare-samake-gnangoro,G. B. Samake,,,2004-06-13,184,Left,Spain
+2818,Rayo Vallecano,899982,Isi Palazón,M,7,3000000.0,2028-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,isi-palazon,I. Palazón,,,1994-12-27,169,Left,Spain
+2818,Rayo Vallecano,913679,Pathé Ismaël Ciss,M,6,1600000.0,2027-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,ismaila-ciss,P. I. Ciss,,,1994-03-16,183,Right,Senegal
+2818,Rayo Vallecano,900669,Pedro Díaz,M,4,2900000.0,2028-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,pedro-diaz,P. Díaz,,,1998-06-05,180,Right,Spain
+2818,Rayo Vallecano,1179148,Rayane Belaid,M,37,565000.0,2031-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,rayane-belaid,R. Belaid,Rayane Belaid Khellil,,2005-11-02,175,Right,Spain
+2818,Rayo Vallecano,588566,Unai López,M,8,2600000.0,2029-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,unai-lopez,U. López,Unai,Lopez,1995-10-30,169,Right,Spain
+2818,Rayo Vallecano,345111,Álvaro García,M,18,1500000.0,2028-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,alvaro-garcia,Á. García,,,1992-10-27,168,Both,Spain
+2818,Rayo Vallecano,900008,Óscar Valentín,M,23,1900000.0,2027-06-30,2026-11-28T17:26:41+00:00,rayo-vallecano,Rayo Vallecano,RAY,Spain,oscar-valentin,Ó. Valentín,,,1994-08-20,177,Right,Spain
+2816,Real Betis,893062,Aitor Ruibal,D,24,3900000.0,2028-06-30,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,aitor-ruibal,A. Ruibal,Aitor,Ruibal,1996-03-22,176,Right,Spain
+2816,Real Betis,1152139,Angel Ortiz,D,12,6600000.0,2029-06-30,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,angel-ortiz,Á. Ortiz,,,2004-07-25,167,Right,Spain
+2816,Real Betis,305278,Diego Llorente,D,3,2600000.0,2028-06-30,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,diego-llorente,D. Llorente,Diego,Llorente,1993-08-16,185,Right,Spain
+2816,Real Betis,851271,Fran García,D,11,6900000.0,2030-06-30,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,fran-garcia,F. Garcia,Francisco,Garcia,1999-08-14,170,Left,Spain
+2816,Real Betis,188365,Héctor Bellerín,D,2,2500000.0,2028-06-30,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,hector-bellerin,H. Bellerín,,,1995-03-19,178,Right,Spain
+2816,Real Betis,914835,Junior Firpo,D,23,3400000.0,2028-06-30,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,junior-firpo,J. Firpo,,,1996-08-22,184,Left,Dominican Republic
+2816,Real Betis,99519,Marc Bartra,D,5,930000.0,2027-06-30,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,marc-bartra,M. Bartra,,,1991-01-15,183,Right,Spain
+2816,Real Betis,1015287,Natan,D,4,32000000.0,2030-06-30,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,natan,Natan,,,2001-02-06,188,Left,Brazil
+2816,Real Betis,1186010,Valentín Gómez,D,16,11200000.0,2030-06-30,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,diego-gomez,V. Gómez,Valentín,Gómez,2003-06-26,181,Left,Argentina
+2816,Real Betis,887055,Cucho Hernández,F,9,16500000.0,2030-06-30,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,cucho-hernandez,C. Hernández,Cucho,Hernandez,1999-04-20,175,Right,Colombia
+2816,Real Betis,966555,Troy Parrott,F,19,18400000.0,2031-06-30,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,troy-parrott,T. Parrott,,,2002-02-04,185,Right,Ireland
+2816,Real Betis,2807799,Alejandro Postigo,G,51,,,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,alejandro-postigo,A. Postigo,Alejandro Postigo,,2006-01-01,,,Spain
+2816,Real Betis,951008,Diego Conde,G,13,3200000.0,2027-06-30,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,diego-conde,D. Conde,Diego,Conde,1998-10-28,188,Right,Spain
+2816,Real Betis,964983,Álvaro Valles,G,1,9300000.0,2030-06-30,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,alvaro-valles,Á. Valles,,,1997-07-25,192,Right,Spain
+2816,Real Betis,1011375,Abdessamad Ezzalzouli,M,10,43000000.0,2029-06-30,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,abdessamad-ezzalzouli,A. Ezzalzouli,,,2001-12-17,177,Right,Morocco
+2816,Real Betis,958380,Antony,M,7,37000000.0,2030-06-30,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,antony,Antony,,,2000-02-24,172,Left,Brazil
+2816,Real Betis,547838,Dani Ceballos,M,25,6300000.0,2029-06-30,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,dani-ceballos,D. Ceballos,Dani,Ceballos,1996-08-07,179,Right,Spain
+2816,Real Betis,1177404,Facundo Bernal,M,6,9700000.0,2031-06-30,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,facundo-bernal,F. Bernal,Facundo,Bernal,2003-08-21,187,Right,Uruguay
+2816,Real Betis,798835,Giovani Lo Celso,M,20,6800000.0,2028-06-30,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,lo-celso-giovani,G. Lo Celso,,,1996-04-09,177,Left,Argentina
+2816,Real Betis,103417,Isco,M,22,3600000.0,2028-06-30,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,isco,Isco,Francisco Roman,Isco,1992-04-21,176,Right,Spain
+2816,Real Betis,2006447,José Morante,M,27,965000.0,2030-06-30,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,jose-morante,J. Morante,José Morante,,2007-06-28,173,Both,Spain
+2816,Real Betis,847128,Marc Roca,M,21,4200000.0,2029-06-30,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,marc-roca,M. Roca,Marc,Roca,1996-11-26,184,Left,Spain
+2816,Real Betis,1129401,Nelson Deossa,M,18,9800000.0,2030-06-30,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,nelson-deossa,N. Deossa,Nelson Deossa,,2000-02-06,185,Left,Colombia
+2816,Real Betis,816763,Pablo Fornals,M,8,8400000.0,2029-06-30,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,pablo-fornals,P. Fornals,Pablo,Fornals,1996-02-22,178,Right,Spain
+2816,Real Betis,989113,Rodrigo Riquelme,M,17,4300000.0,2030-06-30,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,rodrigo-riquelme,R. Riquelme,,,2000-04-02,174,Right,Spain
+2816,Real Betis,838629,Álvaro Fidalgo,M,15,5400000.0,2030-06-30,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,alvaro-fidalgo,Á. Fidalgo,Alvaro,Fidalgo,1997-04-09,174,Right,Mexico
+2816,Real Betis,992331,Íker Losada,M,14,2000000.0,2029-06-30,2026-11-28T17:26:44+00:00,real-betis,Real Betis,BET,Spain,iker-losada,I. Losada,,,2001-08-01,175,Right,Spain
+2829,Real Madrid,142622,Antonio Rüdiger,D,22,6200000.0,2027-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,antonio-rudiger,A. Rüdiger,,,1993-03-03,191,Right,Germany
+2829,Real Madrid,1176744,Dean Huijsen,D,4,66000000.0,2030-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,dean-huijsen,D. Huijsen,,,2005-04-14,195,Both,Spain
+2829,Real Madrid,759520,Denzel Dumfries,D,24,26000000.0,2030-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,denzel-dumfries,D. Dumfries,Denzel,Dumfries,1996-04-18,188,Right,Netherlands
+2829,Real Madrid,792073,Ferland Mendy,D,23,4200000.0,2028-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,ferland-mendy,F. Mendy,Ferland,Mendy,1995-06-08,178,Left,France
+2829,Real Madrid,826215,Ibrahima Konaté,D,16,46000000.0,2030-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,ibrahima-konate,I. Konaté,Ibrahima,Konate,1999-05-25,195,Right,France
+2829,Real Madrid,794939,Marc Cucurella,D,17,62000000.0,2032-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,marc-cucurella,M. Cucurella,Marc,Cucurella,1998-07-22,175,Left,Spain
+2829,Real Madrid,1156645,Raúl Asencio,D,2,16300000.0,2031-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,raul-asencio,R. Asencio,,,2003-02-13,184,Right,Spain
+2829,Real Madrid,795064,Trent Alexander-Arnold,D,12,62000000.0,2031-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,trent-alexander-arnold,T. Alexander-Arnold,Trent,Alexander-Arnold,1998-10-07,180,Right,England
+2829,Real Madrid,1085081,Álvaro Carreras,D,18,53000000.0,2031-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,alvaro-carreras,Á. Carreras,,,2003-03-23,186,Left,Spain
+2829,Real Madrid,822519,Éder Militão,D,3,18900000.0,2028-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,eder-militao,É. Militão,Eder,Militao,1998-01-18,186,Right,Brazil
+2829,Real Madrid,1649918,Carlos Espí,F,19,44000000.0,2031-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,espi-carlos,C. Espí,,,2005-07-24,194,Right,Spain
+2829,Real Madrid,1174937,Endrick,F,9,42000000.0,2030-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,endrick,Endrick,,,2006-07-21,173,Left,Brazil
+2829,Real Madrid,826643,Kylian Mbappé,F,10,212000000.0,2029-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,kylian-mbappe,K. Mbappé,,,1998-12-20,180,Right,France
+2829,Real Madrid,910536,Rodrygo,F,11,48000000.0,2028-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,rodrygo,Rodrygo,Rodrygo,Rodrygo,2001-01-09,174,Right,Brazil
+2829,Real Madrid,868812,Vinícius Júnior,F,7,135000000.0,2032-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,vinicius-junior,Vinícius Jr.,,,2000-07-12,176,Right,Brazil
+2829,Real Madrid,2087085,Yan Diomande,F,25,132000000.0,2033-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,yan-diomande,Y. Diomande,Yan Diomande,,2006-11-14,180,Both,Côte d'Ivoire
+2829,Real Madrid,857574,Andriy Lunin,G,13,11300000.0,2030-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,andriy-lunin,A. Lunin,Andriy,Lunin,1999-02-11,191,Right,Ukraine
+2829,Real Madrid,1403015,Sergio Mestre,G,1,190000.0,2028-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,sergio-mestre,S. Mestre,Sergio Mestre,,2005-02-13,193,Right,Spain
+2829,Real Madrid,70988,Thibaut Courtois,G,1,14500000.0,2027-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,thibaut-courtois,T. Courtois,,,1992-05-11,200,Left,Belgium
+2829,Real Madrid,1091116,Arda Güler,M,15,97000000.0,2032-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,arda-guler,A. Güler,Arda Guler,,2005-02-25,176,Left,Türkiye
+2829,Real Madrid,859025,Aurélien Tchouaméni,M,14,73000000.0,2028-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,aurelien-tchouameni,A. Tchouaméni,Aurelien,Tchouameni,2000-01-27,188,Right,France
+2829,Real Madrid,331209,Bernardo Silva,M,20,21000000.0,2028-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,bernardo-silva,B. Silva,Bernardo,Silva,1994-08-10,173,Left,Portugal
+2829,Real Madrid,835485,Brahim Díaz,M,21,37000000.0,2027-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,brahim-diaz,B. Díaz,Brahim,Diaz,1999-08-03,170,Both,Morocco
+2829,Real Madrid,2049131,Diego Lacosta,M,8,,,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,diego-lacosta,D. Lacosta,Diego Lacosta,,2008-01-30,180,Right,Spain
+2829,Real Madrid,973887,Eduardo Camavinga,M,6,48000000.0,2029-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,eduardo-camavinga,E. Camavinga,Eduardo,Camavinga,2002-11-10,182,Left,France
+2829,Real Madrid,831808,Federico Valverde,M,8,87000000.0,2029-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,federico-valverde,F. Valverde,Federico,Valverde,1998-07-22,181,Right,Uruguay
+2829,Real Madrid,991011,Jude Bellingham,M,5,151000000.0,2029-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,jude-bellingham,J. Bellingham,,,2003-06-29,188,Right,England
+2829,Real Madrid,2237795,Thiago Pitarch,M,27,18200000.0,2030-06-30,2026-11-28T17:26:47+00:00,real-madrid,Real Madrid,RMA,Spain,thiago-pitarch-pinar,T. Pitarch,Thiago,Pitarch Pinar,2007-08-03,179,Right,Spain
+2835,Real Racing Club,1010792,Alvaro Mantilla,D,2,1200000.0,2028-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,alvaro-mantilla,A. Mantilla,,,2000-05-09,182,Right,Spain
+2835,Real Racing Club,1085103,Facundo González,D,16,3100000.0,2029-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,facundo-gonzalez,F. González,,,2003-06-06,193,Left,Uruguay
+2835,Real Racing Club,2450549,Hugo Pérez,D,38,27000.0,2029-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,hugo-perez,H. Pérez,,,2007-06-12,179,,Spain
+2835,Real Racing Club,1173172,Jeanuël Belocian,D,24,12900000.0,2027-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,jeanuel-belocian,J. Belocian,Jeanuel,Belocian,2005-02-17,186,Left,France
+2835,Real Racing Club,1861680,Jorge Salinas,D,17,10700000.0,2029-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,jorge-salinas,J. Salinas,Jorge Salinas,,2007-04-03,181,Left,Spain
+2835,Real Racing Club,851268,Manu Hernando,D,4,1400000.0,2028-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,manu-hernando,M. Hernando,Manu,Hernando,1998-07-19,181,Right,Spain
+2835,Real Racing Club,962381,Pablo Ramón,D,5,1500000.0,2029-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,pablo-ramon,P. Ramón,,,2001-06-30,186,Right,Spain
+2835,Real Racing Club,1485292,Pedro Felipe,D,22,1500000.0,2030-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,pedro-felipe,P. Felipe,,,2004-05-23,190,Right,Brazil
+2835,Real Racing Club,355072,Asier Villalibre,F,12,1500000.0,2029-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,asier-villalibre,A. Villalibre,Asier,Villalibre,1997-09-30,183,Left,Spain
+2835,Real Racing Club,965257,Giorgi Guliashvili,F,7,3400000.0,2029-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,giorgi-guliashvili,G. Guliashvili,Giorgi,Guliashvili,2001-09-05,179,Right,Georgia
+2835,Real Racing Club,1084464,Juan Carlos Arana,F,9,1100000.0,2028-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,juan-carlos-arana,J. C. Arana,,,2000-02-08,182,Right,Spain
+2835,Real Racing Club,1606013,Yassir Zabiri,F,21,22000000.0,2027-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,yassir-zabiri,Y. Zabiri,Yassir Zabiri,,2005-02-23,182,Left,Morocco
+2835,Real Racing Club,1014412,Julen Agirrezabala,G,13,6500000.0,2031-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,julen-agirrezabala,J. Agirrezabala,,,2000-12-26,187,Left,Spain
+2835,Real Racing Club,1472960,Simon Eriksson,G,1,2100000.0,2030-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,simon-eriksson,S. Eriksson,,,2006-04-24,194,Right,Sweden
+2835,Real Racing Club,797286,Aarón Martín,M,3,4900000.0,2027-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,aaron-martin,A. Martín,Aaron,Martin,1997-04-22,180,Left,Spain
+2835,Real Racing Club,845693,André Almeida,M,8,5200000.0,2027-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,andre-almeida,A. Almeida,Andre,Almeida,2000-05-30,176,Right,Portugal
+2835,Real Racing Club,922939,Andrés Martín,M,11,8199999.0,2028-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,andres-martin,A. Martín,,,1999-07-11,178,Left,Spain
+2835,Real Racing Club,2333376,Andrés Vallecillo,M,29,97000.0,2028-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,andres-vallecillo,A. Vallecillo,Andrés,Vallecillo,2006-02-21,187,,Spain
+2835,Real Racing Club,1961600,Belal Attia,M,,,2027-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,belal-ateya,B. Attia,Belal Attia,,2008-01-01,170,Right,Egypt
+2835,Real Racing Club,1544428,Iker Luque,M,19,2200000.0,2030-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,iker-luque,I. Luque,Iker Luque,,2005-06-05,168,Right,Spain
+2835,Real Racing Club,973699,Iván Martín,M,23,2700000.0,2030-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,ivan-martin,I. Martín,,,1999-02-14,178,Left,Spain
+2835,Real Racing Club,605674,Iñigo Vicente,M,10,6600000.0,2030-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,inigo-vicente,I. Vicente,Inigo,Vicente,1998-01-06,178,Right,Spain
+2835,Real Racing Club,1544430,Jorge Castellanos,M,33,49000.0,2028-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,jorge-castellanos,J. Castellanos,Jorge Castellanos,,2005-10-05,176,Left,Spain
+2835,Real Racing Club,1383421,Maguette Gueye,M,14,2600000.0,2029-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,maguette-gueye,M. Gueye,Maguette Gueye,,2002-12-30,183,Left,Senegal
+2835,Real Racing Club,1111640,Matteo Prati,M,18,5000000.0,2027-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,matteo-prati,M. Prati,Matteo,Prati,2003-12-28,182,Right,Italy
+2835,Real Racing Club,1893910,Pablo García,M,15,8199999.0,2030-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,pablo-garcia,P. García,,,2006-06-13,175,Left,Spain
+2835,Real Racing Club,41560,Sergio Canales,M,20,3200000.0,2028-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,sergio-canales,S. Canales,,,1991-02-16,176,Left,Spain
+2835,Real Racing Club,949459,Íñigo Sáinz-Maza,M,6,1000000.0,2028-06-30,2026-11-28T17:26:50+00:00,racing-de-santander,Racing Club,SAN,Spain,inigo-sainz-maza,Í.  Sáinz-Maza,,,1998-06-16,184,Right,Spain
+2824,Real Sociedad,966441,Aihen Muñoz,D,3,2600000.0,2027-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,aihen-munoz,A. Muñoz,,,1997-08-16,175,Left,Spain
+2824,Real Sociedad,1402908,Héctor Fort,D,22,14600000.0,2031-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,fort-hector,H. Fort,Héctor Fort,,2006-08-02,185,Right,Spain
+2824,Real Sociedad,838159,Igor Zubeldia,D,5,6300000.0,2029-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,igor-zubeldia,I. Zubeldia,Igor,Zubeldia,1997-03-30,180,Right,Spain
+2824,Real Sociedad,1116388,Jon Aramburu,D,2,13900000.0,2030-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,jon-aramburu,J. Aramburu,Jon Aramburu,,2002-07-23,176,Right,Venezuela
+2824,Real Sociedad,1466116,Jon Martin,D,6,24000000.0,2032-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,vicente-jon-martin,J. Martin,Jon Martín,,2006-04-23,185,Right,Spain
+2824,Real Sociedad,934383,Jon Pacheco,D,16,5200000.0,2030-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,jon-pacheco,J. Pacheco,Jon,Pacheco,2001-01-08,184,Left,Spain
+2824,Real Sociedad,1539149,Luken Beitia,D,34,2100000.0,2030-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,luken-beitia,L. Beitia,Luken,Beitia,2004-06-30,191,Right,Spain
+2824,Real Sociedad,1154657,Mamadou Sarr,D,19,24000000.0,2027-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,sarr-mamadou,M. Sarr,Mamadou Sarr,,2005-08-29,194,Right,Senegal
+2824,Real Sociedad,855835,Sergio Gómez,D,17,14600000.0,2030-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,sergio-gomez,S. Gómez,Sergio,Gomez,2000-09-04,171,Left,Spain
+2824,Real Sociedad,353250,Álvaro Odriozola,D,20,825000.0,2029-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,alvaro-odriozola,Á. Odriozola,,,1995-12-14,175,Right,Spain
+2824,Real Sociedad,823622,Mikel Oyarzabal,F,10,27000000.0,2028-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,mikel-oyarzabal,M. Oyarzabal,Mikel,Oyarzabal,1997-04-21,181,Left,Spain
+2824,Real Sociedad,1026015,Orri Óskarsson,F,9,21000000.0,2030-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,orri-steinn-oskarsson,O. S. Óskarsson,,,2004-08-29,186,Right,Iceland
+2824,Real Sociedad,1000247,Aitor Fraga,G,32,910000.0,2029-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,aitor-fraga,A. Fraga,,,2003-03-09,194,Right,Spain
+2824,Real Sociedad,1094782,Unai Marrero,G,13,1100000.0,2030-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,unai-marrero,U. Marrero,Unai Marrero,,2001-10-09,187,Right,Spain
+2824,Real Sociedad,791773,Álex Remiro,G,1,9600000.0,2027-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,alex-remiro,Á. Remiro,Alex,Remiro,1995-03-24,191,Right,Spain
+2824,Real Sociedad,1413858,Alex Lebarbier,M,28,625000.0,2028-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,lebarbier-alex,A. Lebarbier,,,2004-08-23,184,Right,France
+2824,Real Sociedad,1602590,Alex Marchal,M,11,3200000.0,2029-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,alex-marchal,A. Marchal,,,2007-09-17,181,Right,Spain
+2824,Real Sociedad,966862,Ander Barrenetxea,M,7,17200000.0,2030-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,ander-barrenetxea,A. Barrenetxea,,,2001-12-27,174,Right,Spain
+2824,Real Sociedad,1066045,Arsen Zakharyan,M,23,7300000.0,2029-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,arsen-zakharyan,A. Zakharyan,Arsen Zakharyan,,2003-05-26,183,Right,Russia
+2824,Real Sociedad,980410,Beñat Turrientes,M,8,10600000.0,2030-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,benat-turrientes,B. Turrientes,Benat,Turrientes,2002-01-31,179,Right,Spain
+2824,Real Sociedad,832427,Carlos Soler,M,18,6600000.0,2029-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,carlos-soler,C. Soler,Carlos,Soler,1997-01-02,180,Right,Spain
+2824,Real Sociedad,1466128,Dani Díaz,M,30,2900000.0,2029-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,dani-diaz,D. Díaz,Dani Díaz,,2006-06-22,165,Left,Spain
+2824,Real Sociedad,280979,Gonçalo Guedes,M,11,5700000.0,2028-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,goncalo-guedes,G. Guedes,,,1996-11-29,179,Right,Portugal
+2824,Real Sociedad,1111081,Job Ochieng,M,12,4300000.0,2028-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,job-ochieng,J. Ochieng,,,2003-01-17,185,Right,Kenya
+2824,Real Sociedad,1216309,Jon Gorrotxategi,M,4,27000000.0,2030-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,jon-gorrotxategi,J. Gorrotxategi,Jon Gorrotxategi,,2002-02-02,177,Right,Spain
+2824,Real Sociedad,949156,Luka Sučić,M,24,16300000.0,2029-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,luka-sucic,L. Sučić,Luka,Sucic,2002-09-08,185,Left,Croatia
+2824,Real Sociedad,1139409,Pablo Marín,M,15,7400000.0,2029-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,pablo-marin,P. Marín,Pablo Marín,,2003-07-03,178,Right,Spain
+2824,Real Sociedad,880218,Takefusa Kubo,M,14,21000000.0,2029-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,takefusa-kubo,T. Kubo,Takefusa,Kubo,2001-06-04,174,Left,Japan
+2824,Real Sociedad,839585,Yangel Herrera,M,21,5600000.0,2030-06-30,2026-11-28T17:26:53+00:00,real-sociedad,Real Sociedad,RSO,Spain,yangel-herrera,Y. Herrera,,,1998-01-07,184,Right,Venezuela
+2833,Sevilla,1428699,Andrés Castrin,D,5,8700000.0,2027-06-30,2026-11-28T17:26:56+00:00,sevilla,Sevilla,SEV,Spain,andres-castrin,A. Castrin,Andres,Castrin,2003-05-26,188,Right,Spain
+2833,Sevilla,1035988,Arouna Sangante,D,12,7700000.0,2031-06-30,2026-11-28T17:26:56+00:00,sevilla,Sevilla,SEV,Spain,arouna-sangante,A. Sangante,,,2002-04-12,189,Right,Senegal
+2833,Sevilla,252815,Fábio Cardoso,D,15,1400000.0,2028-06-30,2026-11-28T17:26:56+00:00,sevilla,Sevilla,SEV,Spain,fabio-cardoso,F. Cardoso,,,1994-04-19,187,Right,Portugal
+2833,Sevilla,818986,Gabriel Suazo,D,17,7600000.0,2028-06-30,2026-11-28T17:26:56+00:00,sevilla,Sevilla,SEV,Spain,gabriel-suazo,G. Suazo,,,1997-08-09,178,Left,Chile
+2833,Sevilla,1015240,José Ángel Carmona,D,22,9300000.0,2028-06-30,2026-11-28T17:26:56+00:00,sevilla,Sevilla,SEV,Spain,jose-angel-carmona,J. Á. Carmona,,,2002-01-29,183,Right,Spain
+2833,Sevilla,949707,Juan Iglesias,D,2,5800000.0,2030-06-30,2026-11-28T17:26:56+00:00,sevilla,Sevilla,SEV,Spain,juan-iglesias,J. Iglesias,,,1998-07-03,185,Right,Spain
+2833,Sevilla,1402990,Julio Díaz,D,3,1800000.0,2031-06-30,2026-11-28T17:26:56+00:00,sevilla,Sevilla,SEV,Spain,julio-diaz,J. Díaz,Julio Díaz,,2005-01-10,174,Left,Spain
+2833,Sevilla,1097719,Kike Salas,D,4,15400000.0,2029-06-30,2026-11-28T17:26:56+00:00,sevilla,Sevilla,SEV,Spain,kike-salas,K. Salas,,,2002-04-22,186,Left,Spain
+2833,Sevilla,840951,Marcão,D,23,2600000.0,2028-06-30,2026-11-28T17:26:56+00:00,sevilla,Sevilla,SEV,Spain,marcao,Marcão,Marcos,Marcao,1996-06-05,185,Left,Brazil
+2833,Sevilla,1468090,Alfon González,F,7,3300000.0,2028-06-30,2026-11-28T17:26:56+00:00,sevilla,Sevilla,SEV,Spain,alfon-gonzalez,A. González,,,1999-05-04,172,Right,Spain
+2833,Sevilla,875890,Chidera Ejuke,F,21,3700000.0,2027-06-30,2026-11-28T17:26:56+00:00,sevilla,Sevilla,SEV,Spain,chidera-ejuke,C. Ejuke,,,1998-01-02,176,Right,Nigeria
+2833,Sevilla,1018190,Isaac Romero,F,16,5200000.0,2028-06-30,2026-11-28T17:26:56+00:00,sevilla,Sevilla,SEV,Spain,romero-isaac,I. Romero,,,2000-05-18,184,Left,Spain
+2833,Sevilla,1126521,Lucas Stassin,F,19,15700000.0,2027-06-30,2026-11-28T17:26:56+00:00,sevilla,Sevilla,SEV,Spain,lucas-stassin,L. Stassin,,,2004-11-29,184,Right,Belgium
+2833,Sevilla,1142351,Robbie Ure,F,9,6800000.0,2031-06-30,2026-11-28T17:26:56+00:00,sevilla,Sevilla,SEV,Spain,robbie-ure,R. Ure,,,2004-02-26,189,Right,Scotland
+2833,Sevilla,1493226,Fran González,G,13,2700000.0,2031-06-30,2026-11-28T17:26:56+00:00,sevilla,Sevilla,SEV,Spain,gonzalez-fran,F. González,,,2005-06-24,199,Right,Spain
+2833,Sevilla,138149,Odysseas Vlachodimos,G,1,3200000.0,2027-06-30,2026-11-28T17:26:56+00:00,sevilla,Sevilla,SEV,Spain,odysseas-vlachodimos,O. Vlachodimos,Odysseas,Vlachodimos,1994-04-26,191,Right,Greece
+2833,Sevilla,934498,Félix Correia,M,20,9700000.0,2027-06-30,2026-11-28T17:26:56+00:00,sevilla,Sevilla,SEV,Spain,felix-correia,F. Correia,Felix,Correia,2001-01-22,178,Right,Portugal
+2833,Sevilla,886402,Giorgi Kochorashvili,M,8,4300000.0,2030-06-30,2026-11-28T17:26:56+00:00,sevilla,Sevilla,SEV,Spain,giorgi-kochorashvili,G. Kochorashvili,Giorgi,Kochorashvili,1999-06-28,176,Right,Georgia
+2833,Sevilla,788141,Jon Guridi,M,18,1700000.0,2028-06-30,2026-11-28T17:26:56+00:00,sevilla,Sevilla,SEV,Spain,jon-guridi,J. Guridi,Jon,Guridi,1995-02-28,179,Left,Spain
+2833,Sevilla,960006,Lucien Agoumé,M,6,18500000.0,2028-06-30,2026-11-28T17:26:56+00:00,sevilla,Sevilla,SEV,Spain,lucien-agoume,L. Agoumé,,,2002-02-09,185,Right,France
+2833,Sevilla,1142094,Manu Bueno,M,14,1500000.0,2027-06-30,2026-11-28T17:26:56+00:00,sevilla,Sevilla,SEV,Spain,bueno-manu,M. Bueno,,,2004-07-27,178,Left,Spain
+2833,Sevilla,2509247,Miguel Sierra,M,30,7600000.0,2029-06-30,2026-11-28T17:26:56+00:00,sevilla,Sevilla,SEV,Spain,miguel-angel-sierra-ortega,Miguel Sierra,,,2004-07-14,181,Left,Spain
+2833,Sevilla,997033,Peque Fernández,M,10,3300000.0,2028-06-30,2026-11-28T17:26:56+00:00,sevilla,Sevilla,SEV,Spain,peque-fernandez,P. Fernández,,,2002-10-04,168,Right,Spain
+2833,Sevilla,872919,Rubén Vargas,M,11,13900000.0,2029-06-30,2026-11-28T17:26:56+00:00,sevilla,Sevilla,SEV,Spain,ruben-vargas,R. Vargas,Ruben,Vargas,1998-08-05,179,Right,Switzerland
+2833,Sevilla,945062,Youssouf Fofana,M,24,16300000.0,2027-06-30,2026-11-28T17:26:56+00:00,sevilla,Sevilla,SEV,Spain,youssouf-fofana,Y. Fofana,,,1999-01-10,185,Right,France
+2828,Valencia,1084081,Arnau Martínez,D,22,10800000.0,2031-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,arnau-martinez,A. Martínez,Arnau Martinez,,2003-04-25,181,Right,Spain
+2828,Valencia,996928,César Tárrega,D,5,9300000.0,2030-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,cesar-tarrega,C. Tárrega,,,2002-02-26,193,Right,Spain
+2828,Valencia,151138,Dimitri Foulquier,D,20,545000.0,2027-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,dimitri-foulquier,D. Foulquier,Dimitri,Foulquier,1993-03-23,183,Right,Guadeloupe
+2828,Valencia,1563953,Iker Cordoba,D,36,970000.0,2027-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,iker-cordoba,I. Córdoba,,,2005-11-11,190,Left,Spain
+2828,Valencia,996929,Jesús Vázquez,D,21,4200000.0,2028-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,jesus-vazquez,J. Vázquez,,,2003-01-02,182,Left,Spain
+2828,Valencia,913695,José Copete,D,3,4500000.0,2029-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,jose-copete,J. Copete,,,1999-10-10,190,Left,Spain
+2828,Valencia,227922,José Luis Gayà,D,14,4300000.0,2027-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,jose-luis-gaya,J. L. Gayà,,,1995-05-25,172,Left,Spain
+2828,Valencia,876255,Justin De Haas,D,12,7700000.0,2030-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,justin-de-haas,J. De Haas,Justin,De Haas,2000-02-01,192,Left,Netherlands
+2828,Valencia,797306,Mouctar Diakhaby,D,4,1500000.0,2027-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,mouctar-diakhaby,M. Diakhaby,Mouctar,Diakhaby,1996-12-19,192,Right,Guinea
+2828,Valencia,788216,Pablo Maffeo,D,24,2400000.0,2027-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,pablo-maffeo,P. Maffeo,Pablo,Maffeo,1997-07-12,173,Right,Argentina
+2828,Valencia,1967732,Aimar Blazquez,F,37,185000.0,2027-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,aimar-blazquez,A. Blázquez,,,2006-03-19,194,Right,Spain
+2828,Valencia,827064,Arnaut Danjuma,F,7,2800000.0,2028-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,arnaut-danjuma,A. Danjuma,Arnaut,Danjuma,1997-01-31,178,Right,Netherlands
+2828,Valencia,873947,Dani Raba,F,19,1000000.0,2027-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,dani-raba,D. Raba,,,1995-10-29,184,Left,Spain
+2828,Valencia,1580022,David Otorbi,F,27,3300000.0,2031-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,otorbi-david,D. Otorbi,David Otorbi,,2007-10-16,180,Right,Spain
+2828,Valencia,909119,Hugo Duro,F,9,10700000.0,2028-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,hugo-duro,H. Duro,,,1999-11-10,180,Left,Spain
+2828,Valencia,754710,Umar Sadiq,F,6,3400000.0,2028-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,umar-sadiq,U. Sadiq,Umar,Sadiq,1997-02-02,192,Right,Nigeria
+2828,Valencia,914744,Cristian Rivero,G,13,94000.0,2027-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,cristian-rivero,C. Rivero,,,1998-03-21,188,Right,Spain
+2828,Valencia,1393970,Kayne van Oevelen,G,25,4099999.0,2027-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,kayne-van-oevelen,K. v. Oevelen,Kayne van Oevelen,,2003-08-08,199,Both,Netherlands
+2828,Valencia,97951,Stole Dimitrievski,G,1,2100000.0,2028-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,stole-dimitrievski,S. Dimitrievski,,,1993-12-25,188,Right,North Macedonia
+2828,Valencia,2468733,Aaron Mayol,M,33,4700000.0,2029-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,aaron-mayol,A. Mayol,Aaron,Mayol,2008-04-03,183,Right,Spain
+2828,Valencia,933780,Aliou Dieng,M,15,3100000.0,2028-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,aliou-dieng,A. Dieng,,,1997-10-16,184,Right,Mali
+2828,Valencia,998950,Diego López,M,16,9600000.0,2029-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,diego-lopez,D. López,,,2002-05-13,172,Right,Spain
+2828,Valencia,857482,Filip Ugrinić,M,23,5700000.0,2029-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,filip-ugrinic,F. Ugrinić,Filip,Ugrinic,1999-01-05,185,Right,Switzerland
+2828,Valencia,609752,Guido Rodríguez,M,2,3600000.0,2028-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,guido-rodriguez,G. Rodríguez,Guido,Rodriguez,1994-04-12,185,Right,Argentina
+2828,Valencia,955245,Harvey Elliott,M,10,18500000.0,2027-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,harvey-elliott,H. Elliott,,,2003-04-04,170,Left,England
+2828,Valencia,1122610,Javier Guerra,M,8,26000000.0,2029-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,javier-guerra,J. Guerra,,,2003-05-13,187,Right,Spain
+2828,Valencia,900433,Luis Rioja,M,11,1900000.0,2027-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,luis-rioja,L. Rioja,,,1993-10-16,173,Left,Spain
+2828,Valencia,826948,Pepelu,M,18,7300000.0,2028-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,pepelu,Pepelu,,,1998-08-11,185,Right,Spain
+2828,Valencia,1476200,Ryunosuke Sato,M,39,4099999.0,2031-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,sato-ryunosuke,R. Sato,,,2006-10-16,171,Right,Japan
+2828,Valencia,790833,Sergi Canós,M,7,630000.0,2027-06-30,2026-11-28T17:26:59+00:00,valencia,Valencia,VAL,Spain,sergi-canos,S. Canós,Sergi,Canos,1997-02-02,173,Right,Spain
+2819,Villarreal,1184541,Alexander Freeman,D,3,13800000.0,2032-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,alexander-freeman,A. Freeman,Alexander Freeman,,2004-08-09,188,Right,USA
+2819,Villarreal,1396048,Carlos Romero,D,20,24000000.0,2031-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,carlos-romero,C. Romero,Carlos Romero,,2001-10-29,174,Left,Spain
+2819,Villarreal,873189,Juan Foyth,D,8,8600000.0,2029-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,juan-foyth,J. Foyth,Juan,Foyth,1998-01-12,187,Right,Argentina
+2819,Villarreal,911853,Logan Costa,D,2,14600000.0,2030-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,logan-costa,L. Costa,Logan,Costa,2001-04-01,188,Right,Cape Verde
+2819,Villarreal,1525863,Pau Navarro,D,6,14600000.0,2031-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,pau-navarro,P. Navarro,Pau,Navarro,2005-04-25,185,Right,Spain
+2819,Villarreal,1087359,Renato Veiga,D,12,29000000.0,2032-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,renato-veiga,R. Veiga,,,2003-07-29,190,Left,Portugal
+2819,Villarreal,1468046,Santiago Mouriño,D,15,19400000.0,2030-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,santiago-mourino,S. Mouriño,,,2002-02-13,186,Right,Uruguay
+2819,Villarreal,986245,Sergi Cardona,D,23,8600000.0,2027-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,sergi-cardona,S. Cardona,,,1999-07-08,186,Left,Spain
+2819,Villarreal,345195,Ayoze Pérez,F,22,5400000.0,2028-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,ayoze-perez,A. Pérez,,,1993-07-23,180,Right,Spain
+2819,Villarreal,1009372,Georges Mikautadze,F,9,43000000.0,2031-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,georges-mikautadze,G. Mikautadze,Georges,Mikautadze,2000-10-31,176,Right,Georgia
+2819,Villarreal,146866,Gerard Moreno,F,7,2400000.0,2027-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,gerard-moreno,G. Moreno,Gerard,Moreno,1992-04-07,180,Left,Spain
+2819,Villarreal,1172477,Tani Oluwaseyi,F,21,7500000.0,2030-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,oluwaseyi-tani,T. Oluwaseyi,Tani Oluwaseyi,,2000-05-15,188,Left,Canada
+2819,Villarreal,1066603,Luiz Júnior,G,1,12400000.0,2030-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,luiz-junior,L. Júnior,Luiz Lúcio Reis Júnior,,2001-01-14,192,Left,Brazil
+2819,Villarreal,37096,Péter Gulácsi,G,25,970000.0,2028-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,peter-gulacsi,P. Gulácsi,,,1990-05-06,190,Right,Hungary
+2819,Villarreal,1407702,Rubén Gómez,G,13,390000.0,2027-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,ruben-gomez,R. Gómez,Rubén Gómez Peris,,2002-01-24,185,Right,Spain
+2819,Villarreal,1893907,Alassane Diatta,M,5,4700000.0,2030-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,alassane-diatta,A. Diatta,,,2005-05-14,190,Left,Senegal
+2819,Villarreal,1012444,Alberto Moleiro,M,10,54000000.0,2030-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,alberto-moleiro,A. Moleiro,,,2003-09-30,172,Right,Spain
+2819,Villarreal,2238900,Carlos Maciá,M,16,14500000.0,2031-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,carlos-macia,C. Macia,,,2008-09-01,194,Right,Spain
+2819,Villarreal,2274260,Cesar Bonafe Ceita,M,11,92000.0,2030-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,cesar-bonafe,C. Bonafé,Cesar,Bonafe Ceita,2006-07-27,191,Right,Spain
+2819,Villarreal,2137657,Cheikh Tidiane Thiam,M,8,96000.0,2031-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,cheikh-tidiane-thiam,C. T. Thiam,Cheikh Tidiane Thiam,,2005-11-07,182,Right,Senegal
+2819,Villarreal,1089108,Ilias Akhomach,M,11,11100000.0,2028-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,ilias-akhomach,I. Akhomach,,,2004-04-16,175,Left,Morocco
+2819,Villarreal,2428133,Joselillo Gaitán,M,7,875000.0,2030-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,jose-angel-gaitan-diaz,J. Á. G. Diaz,Jose,Gaitán,2007-02-25,181,Right,Spain
+2819,Villarreal,1093229,Nathan-Dylan Saliba,M,24,13800000.0,2031-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,nathan-saliba,N. Saliba,Nathan Saliba,,2004-02-07,173,Both,Canada
+2819,Villarreal,593526,Nicolas Pépé,M,19,6600000.0,2028-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,nicolas-pepe,N. Pépé,Nicolas,Pepe,1995-05-29,183,Left,Côte d'Ivoire
+2819,Villarreal,879694,Pape Gueye,M,18,39000000.0,2028-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,pape-gueye,P. Gueye,,,1999-01-24,187,Left,Senegal
+2819,Villarreal,843678,Santi Comesaña,M,14,8400000.0,2028-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,santi-comesana,S. Comesaña,Santi,Comesana,1996-10-05,187,Both,Spain
+2819,Villarreal,973290,Tajon Buchanan,M,17,13000000.0,2030-06-30,2026-11-28T17:27:02+00:00,villarreal,Villarreal,VIL,Spain,tajon-buchanan,T. Buchanan,,,1999-02-08,183,Right,Canada
