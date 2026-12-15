@@ -7,7 +7,8 @@
 --
 -- Conventions
 --   * Our own ids (identity); SofaScore ids live in source_id.
---   * Single-column foreign keys only. Foreign-key columns that do not lead a
+--   * Single-column foreign keys, except scouting_players, which extends a
+--     statistics row through its full key. Foreign-key columns that do not lead a
 --     primary key get an index (Postgres does not create them automatically).
 --   * Row Level Security is on for every table: anyone with the API key may
 --     read, nobody may write through the API. The loaders connect as the
@@ -238,12 +239,11 @@ comment on table public.player_competition_season_stats is 'One row per player, 
 -- ===========================================================================
 
 create table public.scouting_players (
-  player_id bigint not null references public.players (id),
-  start_year smallint not null,
-  team_id bigint not null references public.teams (id),
-  competition_season_id bigint not null references public.competition_seasons (id),
+  -- Key of the statistics row this row extends (minutes and all statistics live there)
+  player_id bigint not null,
+  team_id bigint not null,
+  competition_season_id bigint not null,
   position char(1) not null check (position in ('G', 'D', 'M', 'F')),
-  minutes_played integer not null,
 
   -- Team context (trait-search insights)
   team_matches_played numeric,
@@ -253,7 +253,8 @@ create table public.scouting_players (
   team_style_attack real,
   team_style_goal_difference real,
   team_style_shots_faced real,
-  -- Attempt counts behind ratio traits (low-sample warnings)
+  -- Attempt counts behind ratio traits that sum two statistics (low-sample warnings);
+  -- counts that are a single statistic are read from the statistics row
   sample_aerial_duels double precision,
   sample_caught_or_parried double precision,
   sample_claim_events double precision,
@@ -263,16 +264,6 @@ create table public.scouting_players (
   sample_outside_box_shots_faced double precision,
   sample_shots_faced double precision,
   sample_total_duels double precision,
-  sample_penalty_faced double precision,
-  sample_runs_out double precision,
-  sample_tackles double precision,
-  sample_total_chipped_passes double precision,
-  sample_total_contest double precision,
-  sample_total_cross double precision,
-  sample_total_long_balls double precision,
-  sample_total_passes double precision,
-  sample_total_shots double precision,
-  sample_touches double precision,
   -- Raw trait values (per 90 or ratio); NULL = not measured
   raw_passes_per90 double precision,
   raw_touches_per90 double precision,
@@ -441,11 +432,14 @@ create table public.scouting_players (
   trait_level_sweeper_actions_per90 real,
   trait_level_sweeper_success real,
   trait_level_penalty_save_rate real,
-  primary key (player_id, start_year)
+  primary key (player_id, team_id, competition_season_id),
+  constraint scouting_players_stats_fkey foreign key (player_id, team_id, competition_season_id)
+    references public.player_competition_season_stats (player_id, team_id, competition_season_id)
+    on delete cascade
 );
 create index scouting_players_team_id_idx on public.scouting_players (team_id);
 create index scouting_players_competition_season_id_idx on public.scouting_players (competition_season_id);
-comment on table public.scouting_players is 'Chosen players: domestic club with a team profile, known position, at least 450 minutes. One row per player per season.';
+comment on table public.scouting_players is 'Extension of player_competition_season_stats for chosen players (domestic club with a team profile, known position, at least min_minutes): one row per chosen statistics row, at most one per player and season. Holds only the scouting values; the statistics come from the referenced row.';
 
 create table public.player_embeddings (
   player_id bigint not null references public.players (id),
@@ -508,16 +502,21 @@ stable
 security invoker
 set search_path = public, extensions
 as $$
-  with q as (
+  with season as (
+    select sp.player_id, sp.team_id, sp.competition_season_id, sp.position
+      from scouting_players sp
+      join competition_seasons cs on cs.id = sp.competition_season_id
+     where cs.start_year = p_year
+  ), q as (
     select sp.position, sp.team_id,
            pe.embedding as pv, te.embedding as tv, le.embedding as lv
-    from scouting_players sp
-    join player_embeddings pe on (pe.player_id, pe.start_year) = (sp.player_id, sp.start_year)
+    from season sp
+    join player_embeddings pe on (pe.player_id, pe.start_year) = (sp.player_id, p_year)
     join team_embeddings te   on (te.team_id, te.competition_season_id, te.position)
                                = (sp.team_id, sp.competition_season_id, sp.position)
     join league_embeddings le on (le.competition_season_id, le.position)
                                = (sp.competition_season_id, sp.position)
-    where sp.player_id = p_player and sp.start_year = p_year
+    where sp.player_id = p_player
   )
   select c.player_id,
          0.3823 * (1 - (pe.embedding <=> q.pv))
@@ -527,9 +526,8 @@ as $$
          1 - (te.embedding <=> q.tv),
          1 - (le.embedding <=> q.lv)
   from q
-  join scouting_players c   on c.start_year = p_year and c.position = q.position
-                           and c.team_id <> q.team_id
-  join player_embeddings pe on (pe.player_id, pe.start_year) = (c.player_id, c.start_year)
+  join season c             on c.position = q.position and c.team_id <> q.team_id
+  join player_embeddings pe on (pe.player_id, pe.start_year) = (c.player_id, p_year)
   join team_embeddings te   on (te.team_id, te.competition_season_id, te.position)
                              = (c.team_id, c.competition_season_id, c.position)
   join league_embeddings le on (le.competition_season_id, le.position)

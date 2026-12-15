@@ -13,3 +13,4 @@ data/heatmaps/
 # Local secrets (DATABASE_URL)
 .env
 data/cache/
+data/backups/

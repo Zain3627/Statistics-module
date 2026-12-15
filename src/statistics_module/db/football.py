@@ -165,13 +165,17 @@ def replace_competition_season_stats(connection, competition_season_id: int, fra
                                      captured_at: datetime) -> tuple[LoadCounts, int]:
     """Replace a competition-season's statistics with a full new snapshot.
 
-    Rows of players no longer in the snapshot (or now filed under another club) are
-    removed. Returns the load counts and the number of rows deleted first.
+    Rows in the snapshot are upserted (so their scouting_players extension rows stay);
+    then rows of players no longer in the snapshot (or now filed under another club)
+    are removed, which also removes their scouting row (on delete cascade). Returns
+    the load counts and the number of rows removed.
     """
+    counts = load_competition_season_stats(connection, competition_season_id, frame, captured_at)
     deleted = connection.execute(
-        f"delete from {STATS_TABLE} where competition_season_id = %s", [competition_season_id]
+        f"delete from {STATS_TABLE} where competition_season_id = %s and captured_at <> %s",
+        [competition_season_id, captured_at],
     ).rowcount
-    return load_competition_season_stats(connection, competition_season_id, frame, captured_at), deleted
+    return counts, deleted
 
 
 EXCLUDED_ROWS_SQL = f"""

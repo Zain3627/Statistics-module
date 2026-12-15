@@ -34,6 +34,10 @@ logger = logging.getLogger(__name__)
 EMBEDDING_SIZE = 16
 ZERO_SHOT_TRAITS = ("expected_goals_per90", "goals_minus_xg_per90")
 SAMPLE_COLUMNS = sorted({trait.sample_column for trait in TRAIT_DEFINITIONS} - {"minutesPlayed"})
+# Sample counts that sum two statistics (e.g. _aerial_duels) are stored in scouting_players; the others
+# are a single statistics column (e.g. totalPasses) and are read from player_competition_season_stats.
+STORED_SAMPLE_COLUMNS = [source for source in SAMPLE_COLUMNS if source.startswith("_")]
+STATS_SAMPLE_COLUMNS = [source for source in SAMPLE_COLUMNS if not source.startswith("_")]
 
 
 def sample_column_name(source: str) -> str:
@@ -43,7 +47,7 @@ def sample_column_name(source: str) -> str:
 
 @dataclass
 class SeasonBuild:
-    players: pd.DataFrame          # scouting_players rows (SofaScore ids, competition slug)
+    players: pd.DataFrame          # scouting_players rows (SofaScore ids + competition slug = the stats row's key)
     player_vectors: pd.DataFrame   # player_source_id + e00..e15 (centred)
     team_vectors: pd.DataFrame     # team_source_id, competition, position + e00..e15 (centred)
     league_vectors: pd.DataFrame   # competition, position + e00..e15 (centred)
@@ -178,16 +182,14 @@ def build_season(rows: pd.DataFrame, positions: dict[str, str], season: int, lea
     stored = stored.merge(styles, on=["competition", "team_id"], how="left", validate="many_to_one")
     columns = {
         "player_source_id": stored.player_id.astype("int64"),
-        "start_year": pd.Series(season, index=stored.index),
         "team_source_id": stored.team_id.astype("int64"),
         "competition": stored.competition,
         "position": stored.player_position,
-        "minutes_played": pd.to_numeric(stored.minutesPlayed, errors="coerce").round().astype("Int64"),
         "team_matches_played": stored.team_matches_played,
     }
     columns.update({f"team_style_{style}": stored[f"team_style_{style}"] for style in TEAM_STYLES})
     columns.update({sample_column_name(source): pd.to_numeric(stored.get(source), errors="coerce")
-                    for source in SAMPLE_COLUMNS})
+                    for source in STORED_SAMPLE_COLUMNS})
     columns.update({f"raw_{trait.key}": stored[f"raw_{trait.key}"] for trait in TRAIT_DEFINITIONS})
     columns.update({f"trait_level_{trait.key}": stored[f"trait_level_{trait.key}"] for trait in TRAIT_DEFINITIONS})
     out = pd.DataFrame(columns)

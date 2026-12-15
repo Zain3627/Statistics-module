@@ -146,7 +146,7 @@ def run(connection, config: Config, year: int, slugs: list[str] | None = None, f
         state.mark_loaded(slug)
         outcomes.append(Outcome(slug, year, "downloaded and uploaded", counts.rows, counts.new_teams,
                                 counts.new_players))
-        logger.info("%s: %s rows (replaced %s; %s new teams, %s new players)", label, counts.rows, deleted,
+        logger.info("%s: %s rows (%s stale rows removed; %s new teams, %s new players)", label, counts.rows, deleted,
                     counts.new_teams, counts.new_players)
 
     if set(state.loaded) >= {c.slug for c in competitions}:

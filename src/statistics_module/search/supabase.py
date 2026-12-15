@@ -1,9 +1,9 @@
 """Trait search and similarity over the scouting tables in Supabase.
 
 `load_season` builds the player table trait search expects (same columns as the 2025
-files) from scouting_players joined with players, teams, current squads and the main
-club's statistics row. `similar_players` calls the database function of the same name.
-Player ids are our database ids (players.id).
+files) from scouting_players joined with the statistics row it extends (minutes and
+single-statistic sample counts), players, teams and current squads. `similar_players`
+calls the database function of the same name. Player ids are our database ids (players.id).
 """
 
 from __future__ import annotations
@@ -11,7 +11,8 @@ from __future__ import annotations
 import numpy as np
 import pandas as pd
 
-from statistics_module.scouting.build import SAMPLE_COLUMNS, sample_column_name
+from statistics_module.config import snake_case
+from statistics_module.scouting.build import SAMPLE_COLUMNS, STATS_SAMPLE_COLUMNS, sample_column_name
 from statistics_module.search.data import (
     SearchData, add_extra_risk_columns, fix_zero_shot_players, physical_unavailable_leagues, style_links,
 )
@@ -26,28 +27,31 @@ RENAMES = {
 }
 TEXT_COLUMNS = {"player_name", "player_slug", "team_name", "competition", "competition_name", "player_position",
                 "player_preferred_foot", "player_country_name", "player_date_of_birth"}
+STATS_SAMPLES_SQL = ", ".join(f"s.{snake_case(source)} as {sample_column_name(source)}"
+                              for source in STATS_SAMPLE_COLUMNS)
 
-PLAYERS_SQL = """
-select sp.*, p.name as player_name, p.slug as player_slug, p.date_of_birth::text as date_of_birth,
+PLAYERS_SQL = f"""
+select sp.*, cs.start_year, p.name as player_name, p.slug as player_slug, p.date_of_birth::text as date_of_birth,
        p.height_cm, p.preferred_foot, p.country, t.name as team_name, c.slug as competition,
-       c.name as competition_name, m.market_value, s.appearances, s.matches_started,
-       s.error_lead_to_goal, s.red_cards, s.aerial_lost, s.duel_lost
+       c.name as competition_name, m.market_value, s.minutes_played, s.appearances, s.matches_started,
+       s.error_lead_to_goal, s.red_cards, s.aerial_lost, s.duel_lost, {STATS_SAMPLES_SQL}
   from public.scouting_players sp
+  join public.player_competition_season_stats s
+    on (s.player_id, s.team_id, s.competition_season_id) = (sp.player_id, sp.team_id, sp.competition_season_id)
   join public.players p on p.id = sp.player_id
   join public.teams t on t.id = sp.team_id
   join public.competition_seasons cs on cs.id = sp.competition_season_id
   join public.competitions c on c.id = cs.competition_id
   left join public.player_team_memberships m on m.player_id = sp.player_id
-  left join public.player_competition_season_stats s
-         on s.player_id = sp.player_id and s.team_id = sp.team_id
-        and s.competition_season_id = sp.competition_season_id
- where sp.start_year = %s
+ where cs.start_year = %s
 """
 
 
 def available_seasons(connection) -> list[int]:
     return [row[0] for row in connection.execute(
-        "select distinct start_year from public.scouting_players order by start_year desc").fetchall()]
+        """select distinct cs.start_year from public.scouting_players sp
+             join public.competition_seasons cs on cs.id = sp.competition_season_id
+            order by 1 desc""").fetchall()]
 
 
 def season_players(connection, season: int) -> pd.DataFrame:

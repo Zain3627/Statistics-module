@@ -6,10 +6,10 @@ import numpy as np
 import pandas as pd
 
 from statistics_module import config as config_module
-from statistics_module.config import load_config
+from statistics_module.config import load_config, snake_case
 from statistics_module.scouting import encoders
 from statistics_module.scouting.build import (
-    SAMPLE_COLUMNS, build_cohort, centre, fix_zero_shot_players, main_club_rows, sample_column_name,
+    SAMPLE_COLUMNS, STATS_SAMPLE_COLUMNS, STORED_SAMPLE_COLUMNS, build_cohort, centre, fix_zero_shot_players, main_club_rows, sample_column_name,
 )
 from statistics_module.scouting.team_profiles import build_profiles, team_styles
 
@@ -44,10 +44,29 @@ class SchemaTests(unittest.TestCase):
 
     def test_sample_columns_match_table(self):
         sql = (ROOT / "db/schema.sql").read_text()
-        for source in SAMPLE_COLUMNS:
-            self.assertIn(f"  {sample_column_name(source)} double precision", sql)
+        block = re.search(r"create table public.scouting_players \((.*?)\n\);", sql, re.S).group(1)
+        stats = re.search(r"create table public.player_competition_season_stats \((.*?)\n\);", sql, re.S).group(1)
+        self.assertEqual(sorted(STORED_SAMPLE_COLUMNS + STATS_SAMPLE_COLUMNS), SAMPLE_COLUMNS)
+        for source in STORED_SAMPLE_COLUMNS:  # sums of two statistics: stored on the scouting row
+            self.assertIn(f"  {sample_column_name(source)} double precision", block)
+        for source in STATS_SAMPLE_COLUMNS:  # a single statistic: read from the statistics row
+            self.assertNotIn(sample_column_name(source), block)
+            self.assertIn(f"  {snake_case(source)} ", stats)
         self.assertEqual(sample_column_name("_aerial_duels"), "sample_aerial_duels")
         self.assertEqual(sample_column_name("totalPasses"), "sample_total_passes")
+
+    def test_scouting_players_extends_stats_without_shared_columns(self):
+        sql = (ROOT / "db/schema.sql").read_text()
+        block = re.search(r"create table public.scouting_players \((.*?)\n\);", sql, re.S).group(1)
+        stats = re.search(r"create table public.player_competition_season_stats \((.*?)\n\);", sql, re.S).group(1)
+        column = re.compile(r"^  ([a-z_0-9]+) ", re.M)
+        keys = {"player_id", "team_id", "competition_season_id", "primary", "constraint"}
+        shared = (set(column.findall(block)) & set(column.findall(stats))) - keys
+        self.assertEqual(shared, set())
+        self.assertNotIn("start_year", block)
+        self.assertIn("primary key (player_id, team_id, competition_season_id)", block)
+        self.assertIn("references public.player_competition_season_stats (player_id, team_id, competition_season_id)",
+                      block)
 
 
 class ModelFilesTests(unittest.TestCase):

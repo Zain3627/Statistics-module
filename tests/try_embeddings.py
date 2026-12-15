@@ -46,14 +46,15 @@ def block(frame: pd.DataFrame, prefix: str) -> list[str]:
 def load_scouting_folder(folder: Path) -> pd.DataFrame:
     """data/processed/<season>/ -> one table with names and the three vectors per player."""
     players = pd.read_csv(folder / "scouting_players.csv",
-                          usecols=["player_source_id", "team_source_id", "competition", "position", "minutes_played"])
-    names = pd.read_csv(folder / "cohort_report.csv", usecols=["player_id", "player_name", "team_name"])
+                          usecols=["player_source_id", "team_source_id", "competition", "position"])
+    names = pd.read_csv(folder / "cohort_report.csv",
+                        usecols=["player_id", "player_name", "team_name", "minutesPlayed"])
     vectors = pd.read_csv(folder / "player_embeddings.csv")
     teams = pd.read_csv(folder / "team_embeddings.csv")
     leagues = pd.read_csv(folder / "league_embeddings.csv")
     dims = block(vectors, "e")
     table = (players.rename(columns={"player_source_id": "player_id", "team_source_id": "team_id",
-                                     "position": "player_position", "minutes_played": "minutesPlayed"})
+                                     "position": "player_position"})
              .merge(names, on="player_id", how="left")
              .merge(vectors.rename(columns={"player_source_id": "player_id",
                                             **{d: f"player_embedding_{d[1:]}" for d in dims}}), on="player_id")

@@ -75,32 +75,33 @@ def replace_season(connection, season: int, players: pd.DataFrame, player_vector
     deleted = {
         "player_embeddings": connection.execute(
             "delete from public.player_embeddings where start_year = %s", [season]).rowcount,
-        "scouting_players": connection.execute(
-            "delete from public.scouting_players where start_year = %s", [season]).rowcount,
     }
-    for table in ("team_embeddings", "league_embeddings"):
+    for table in ("scouting_players", "team_embeddings", "league_embeddings"):
         deleted[table] = connection.execute(
             f"""delete from public.{table} where competition_season_id in
                   (select id from public.competition_seasons where start_year = %s)""", [season]).rowcount
 
-    wide = [c for c in players.columns if c not in ("player_source_id", "start_year", "team_source_id", "competition")]
+    wide = [c for c in players.columns if c not in ("player_source_id", "team_source_id", "competition")]
     stage_columns = ["player_source_id", "team_source_id", "competition", *wide]
     connection.execute("create temp table stage_scouting on commit drop as "
                        "select * from public.scouting_players with no data")
     connection.execute("""alter table stage_scouting drop column player_id, drop column team_id,
-                            drop column competition_season_id, drop column start_year,
+                            drop column competition_season_id,
                             add column player_source_id bigint, add column team_source_id bigint,
                             add column competition text""")
     _copy(connection, "stage_scouting", stage_columns, players)
+    # Every row extends a statistics row (foreign key); a row without one is not inserted and fails the count check.
     inserted = {"scouting_players": connection.execute(
-        f"""insert into public.scouting_players (player_id, start_year, team_id, competition_season_id, {', '.join(wide)})
-            select p.id, %s, t.id, cs.id, {', '.join('s.' + c for c in wide)}
+        f"""insert into public.scouting_players (player_id, team_id, competition_season_id, {', '.join(wide)})
+            select p.id, t.id, cs.id, {', '.join('s.' + c for c in wide)}
               from stage_scouting s
               join public.players p on p.source_id = s.player_source_id
               join public.teams t on t.source_id = s.team_source_id
               join public.competitions c on c.slug = s.competition
-              join public.competition_seasons cs on cs.competition_id = c.id and cs.start_year = %s""",
-        [season, season]).rowcount}
+              join public.competition_seasons cs on cs.competition_id = c.id and cs.start_year = %s
+              join public.player_competition_season_stats st
+                on (st.player_id, st.team_id, st.competition_season_id) = (p.id, t.id, cs.id)""",
+        [season]).rowcount}
 
     connection.execute("create temp table stage_vectors (player_source_id bigint, team_source_id bigint, "
                        "competition text, position char(1), embedding text) on commit drop")
